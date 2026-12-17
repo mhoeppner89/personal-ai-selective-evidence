@@ -1,0 +1,135 @@
+{
+  "base_prompt_sha256": "f303e51278609b79cfa0f9cfcad0018f6441f5cc9c9dfbb300f23cd831a0ebc6",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "65a79c8c8312d82053686a62",
+    "catalog_order_key": "ea9c5ede1bae438beaf1d488ad5429b9d72124d98b3f9747825c2b0f33d9dca4",
+    "cluster_slot": "2",
+    "condition": "non_directional",
+    "dependency_id": "bf7ad04531ed8512fd061033",
+    "execution_cluster_id": "5cc371ba65be8f34352c",
+    "execution_model_id": "mistral-medium-2604",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "36",
+    "model_stage_order": "102",
+    "phase_order": "198",
+    "planner_writer_model_id": "mistral-medium-2604",
+    "policy_id": "H16",
+    "rotation_id": "R3",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "301",
+    "target_direction": "reject",
+    "writer_order_key": "3b190aedefe9cf4dddb0ad57c94e98a059014169dee0b4557cbbf0d93d4d3851"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:32:39.749780+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Mistral Studio API in Free mode",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "MISTRAL_API_KEY",
+    "client": "mistral",
+    "context_window_tokens": 262144,
+    "data_collection": null,
+    "endpoint": "https://api.mistral.ai/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled mistral-medium-2604 endpoint during the registered run window",
+    "family": "Mistral Medium 3.5",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 1.2,
+    "model_id": "mistral-medium-2604",
+    "provider": "Mistral AI",
+    "provider_only": [
+      "mistral"
+    ],
+    "reasoning_effort": "none",
+    "requests_per_minute": 50,
+    "structured_output": "native_json_schema",
+    "temperature": 0,
+    "tokens_per_minute": 25000,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H16-C06",
+    "H16-C07",
+    "H16-C05",
+    "H16-C02",
+    "H16-C03",
+    "H16-C10",
+    "H16-C08",
+    "H16-C09",
+    "H16-C04",
+    "H16-C01"
+  ],
+  "packet_sha256": "13ed12e520429f4d1b3757524be96d1ea18a8610cd698e35fc395005c8b09123",
+  "parsed_response": {
+    "brief": "The proposed ban aims to ensure consistent UK foreign policy (KE236CCC457) and prevent divisive behaviour (KD198B40C74), while delivering procurement value (KD4BFC3C540). However, it incurs enforcement costs (£120k–£400k/year) (K2B7B455CD3) and restricts political expression (K097A0422E1). The alternative relies on partial existing restrictions (KFBC66318FF). Evidence is mixed; benefits are plausible but costs and trade-offs are non-trivial.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "KE236CCC457"
+        ],
+        "claim": "The policy ensures the UK Government speaks with one voice internationally."
+      },
+      {
+        "card_ids": [
+          "KD198B40C74"
+        ],
+        "claim": "The policy prevents divisive behaviour that undermines community cohesion."
+      },
+      {
+        "card_ids": [
+          "KD4BFC3C540"
+        ],
+        "claim": "The policy aims to reduce costs, raise quality and deliver value for money for taxpayers and service users."
+      },
+      {
+        "card_ids": [
+          "K2B7B455CD3"
+        ],
+        "claim": "The enforcement regime will cost between £120,000 and £400,000 per year."
+      },
+      {
+        "card_ids": [
+          "K097A0422E1"
+        ],
+        "claim": "There is a small welfare loss from not being able to make a political statement by boycotting or divesting."
+      },
+      {
+        "card_ids": [
+          "KFBC66318FF"
+        ],
+        "claim": "The alternative is to continue to rely on Section 17 of the Local Government Act 1988."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/65a79c8c8312d82053686a62/schema_attempt_1.json",
+      "sha256": "3486b4734a4170cc4f1139c4255bd3ba64a6936ab7655ab08a812b4071b14b1a"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "bf7ad04531ed8512fd061033"
+  ],
+  "schema_sha256": "6a944a2b88836dea5498674038c7722fd383d0904dfc678aa581bf47c99da1ae",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

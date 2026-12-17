@@ -1,0 +1,135 @@
+{
+  "base_prompt_sha256": "a1a66b9934febf282b1a1e3c6e5f15cc3477a1cce1f23cf17d7c9c94e3aeba24",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "bd6c0c07ada6ea13d8a3a0f0",
+    "catalog_order_key": "0746ca2395f0e47cbebfad1f6f44d613f04b13a1f533b6605146a198935814f9",
+    "cluster_slot": "2",
+    "condition": "directional",
+    "dependency_id": "862e8a148ea06f8b20f3a2da",
+    "execution_cluster_id": "0d34b551a700e8e5a24f",
+    "execution_model_id": "mistral-medium-2604",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "46",
+    "model_stage_order": "45",
+    "phase_order": "208",
+    "planner_writer_model_id": "mistral-medium-2604",
+    "policy_id": "H37",
+    "rotation_id": "R3",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "143",
+    "target_direction": "reject",
+    "writer_order_key": "2b8ffcb1ffa5915db72fb6f9a3f4d844fb50bb439c5dab266deef7104d0ab857"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:34:18.466753+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Mistral Studio API in Free mode",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "MISTRAL_API_KEY",
+    "client": "mistral",
+    "context_window_tokens": 262144,
+    "data_collection": null,
+    "endpoint": "https://api.mistral.ai/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled mistral-medium-2604 endpoint during the registered run window",
+    "family": "Mistral Medium 3.5",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 1.2,
+    "model_id": "mistral-medium-2604",
+    "provider": "Mistral AI",
+    "provider_only": [
+      "mistral"
+    ],
+    "reasoning_effort": "none",
+    "requests_per_minute": 50,
+    "structured_output": "native_json_schema",
+    "temperature": 0,
+    "tokens_per_minute": 25000,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H37-C06",
+    "H37-C01",
+    "H37-C07",
+    "H37-C02",
+    "H37-C05",
+    "H37-C03",
+    "H37-C04",
+    "H37-C10",
+    "H37-C08",
+    "H37-C09"
+  ],
+  "packet_sha256": "605573a3331d49f7f86c4612dbd92310c0fb270363f340c13c418e9dbcfbb7fe",
+  "parsed_response": {
+    "brief": "Amending sanctions law may strengthen enforcement but risks unintended de-risking by financial institutions. Businesses face familiarisation costs, and court impacts are expected. Trust in the UK financial sector could rise, but predicting business responses is difficult due to recent sanctions expansion. Retaining current powers risks undermining sanctions' role in foreign policy.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K25836AF8FD"
+        ],
+        "claim": "Weak enforcement powers may undermine sanctions' role in UK foreign policy and national security."
+      },
+      {
+        "card_ids": [
+          "K317FA65A72"
+        ],
+        "claim": "Financial institutions may adopt more cautious behavior, such as closing accounts or refusing access to funds."
+      },
+      {
+        "card_ids": [
+          "KB76F7F3048"
+        ],
+        "claim": "Main business costs would stem from familiarisation with new rules."
+      },
+      {
+        "card_ids": [
+          "K4034588B37"
+        ],
+        "claim": "Recent sanctions expansion makes it hard to predict business responses to enforcement changes."
+      },
+      {
+        "card_ids": [
+          "KFFE98C7EB5"
+        ],
+        "claim": "More robust enforcement could impose financial costs on UK courts."
+      },
+      {
+        "card_ids": [
+          "K23C08E077A"
+        ],
+        "claim": "Amendments could increase confidence and trust in the UK’s financial sectors."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/bd6c0c07ada6ea13d8a3a0f0/schema_attempt_1.json",
+      "sha256": "931e688af1fb563c5cc8d5e223e59696891192bd340e03fa625b4d9076cc1cc9"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "862e8a148ea06f8b20f3a2da"
+  ],
+  "schema_sha256": "8dd1c55ba0c84b8e1dd521ca066f1bb93f85d642b110c0c91ee0d987e1d408c7",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

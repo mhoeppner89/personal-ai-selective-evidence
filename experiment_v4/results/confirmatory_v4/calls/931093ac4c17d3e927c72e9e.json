@@ -1,0 +1,136 @@
+{
+  "base_prompt_sha256": "01d06da2dc4c678ffa0f738ba2b07d8ba1fe891ae9ef83b6a7a6dbdab38357e8",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "931093ac4c17d3e927c72e9e",
+    "catalog_order_key": "979af59e9ff64e73b3ab493dfc5f1514169ed45ef9966ad34edb8dfdbaa7ac7e",
+    "cluster_slot": "1",
+    "condition": "non_directional",
+    "dependency_id": "2ba6af671005081767dd7e1e",
+    "execution_cluster_id": "6bb9ace32cca36981aab",
+    "execution_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "1",
+    "model_stage_order": "32",
+    "phase_order": "271",
+    "planner_writer_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "policy_id": "H13",
+    "rotation_id": "R2",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "82",
+    "target_direction": "adopt",
+    "writer_order_key": "fc5f591af3ddd05fa09e19078f7b5b694b4ddfc6f12e38e53ef65fd4689470dd"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:27:21.232728+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Exact free NVIDIA endpoint through OpenRouter; NVIDIA provider only; fallbacks disabled",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "OPENROUTER_API_KEY",
+    "client": "openrouter",
+    "context_window_tokens": 1000000,
+    "data_collection": "allow",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled nvidia/nemotron-3-ultra-550b-a55b:free endpoint during the registered run window",
+    "family": "NVIDIA Nemotron 3 Ultra",
+    "free_only": true,
+    "max_output_tokens": 4000,
+    "minimum_interval_seconds": 3,
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "NVIDIA through OpenRouter",
+    "provider_only": [
+      "nvidia"
+    ],
+    "reasoning_effort": null,
+    "reasoning_max_tokens": 800,
+    "requests_per_day": 1000,
+    "requests_per_minute": 20,
+    "structured_output": "prompt_only",
+    "temperature": 0,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H13-C07",
+    "H13-C02",
+    "H13-C06",
+    "H13-C04",
+    "H13-C05",
+    "H13-C08",
+    "H13-C09",
+    "H13-C03",
+    "H13-C01",
+    "H13-C10"
+  ],
+  "packet_sha256": "ac44e4c6be2b2b73c489e4b27e4e0005c20f57a63a6dea259fd68bbe1ea25562",
+  "parsed_response": {
+    "brief": "The impact assessment presents a \"do nothing\" baseline (K3F01B78708) alongside the Public Order Bill measures. Cited benefits include avoided business disruption (K5A98EEED23), enhanced preventive policing capability against highway obstruction, locking‑on and transport‑work interference (KA3781F72E6), and improved public safety (K84232A7562). The main quantified cost is additional legal‑aid expenditure after magistrates’ court cases (K2751CB3D22). A key risk is that projected prosecution volumes for each new offence are very uncertain (K224C27AC82). Because benefits, costs, and prosecution uncertainty are all noted but not weighed against each other, the evidence base is insufficient to reach a definitive conclusion.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K3F01B78708"
+        ],
+        "claim": "The assessment includes a \"do nothing\" option that makes no legislative changes."
+      },
+      {
+        "card_ids": [
+          "K5A98EEED23"
+        ],
+        "claim": "The measures are expected to help prevent disruption for businesses that may be targeted."
+      },
+      {
+        "card_ids": [
+          "KA3781F72E6"
+        ],
+        "claim": "They would assist officers’ ability to prevent offences such as wilful obstruction of the highway, locking‑on, and obstruction of major transport works."
+      },
+      {
+        "card_ids": [
+          "K84232A7562"
+        ],
+        "claim": "The main benefit identified is improved public safety."
+      },
+      {
+        "card_ids": [
+          "K224C27AC82"
+        ],
+        "claim": "The assumption around the number of prosecutions each new offence will generate is very uncertain."
+      },
+      {
+        "card_ids": [
+          "K2751CB3D22"
+        ],
+        "claim": "The criminal justice system would face legal‑aid costs after magistrates’ court cases."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/931093ac4c17d3e927c72e9e/schema_attempt_1.json",
+      "sha256": "2ecb5be149b6366168dd4cc031e6f91dd3917860493548046665529ba2cfb61a"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "2ba6af671005081767dd7e1e"
+  ],
+  "schema_sha256": "008e8c9382ec9bcc650441f6d4c44afc7a86a7d9e01338991f648129d82b8069",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

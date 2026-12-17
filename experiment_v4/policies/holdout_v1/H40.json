@@ -1,0 +1,104 @@
+{
+  "policy_id": "H40",
+  "title": "Product Regulation and Metrology Act 2025",
+  "domain": "economy_work",
+  "source": {
+    "canonical_url": "https://publications.parliament.uk/pa/bills/cbill/59-01/0201/HCB201Finalstageimpactassessment.pdf",
+    "published_date": "2025-03-18",
+    "file_sha256": "e54754b6c1e286eb86d54cfcc0adea7165f52977aa8675d44045a82e87f36adc"
+  },
+  "assessed_option": "Enact enabling primary legislation to modernise the UK product safety and metrology framework, including powers concerning emerging risks, online marketplaces, enforcement, EU-requirement recognition and metrology.",
+  "counterfactual": "The main comparison is Option 0, retaining the current system with only limited powers to amend product legislation.",
+  "cards": [
+    {
+      "card_id": "H40-C01",
+      "category": "benefit",
+      "title": "Avoid the cost of replacing unsafe products",
+      "index_snippet": "Keeping unsafe goods off the market could avoid replacement costs after physical harm and lost time.",
+      "source_passage": "cost of replacing the product due to physical harm and time lost,",
+      "source_location": "PDF PAGE 25 — evidence base, whole-policy benefits",
+      "content_sha256": "6a6a2b0554e3d16aa089160425cb77f1659b662f37e57d288127d0e720934311"
+    },
+    {
+      "card_id": "H40-C02",
+      "category": "benefit",
+      "title": "Fairer competition for compliant firms",
+      "index_snippet": "businesses who comply with product safety legislation may gain market share, leading to higher profits and job creation.",
+      "source_passage": "businesses who comply with product safety legislation may gain market share, leading to higher profits and job creation.",
+      "source_location": "PDF PAGE 34 — Annex, Online marketplaces—Benefits",
+      "content_sha256": "472014c19567974e718aac8cc3a6b96ddc62646e7fe53f2c41bd48f3aca13035"
+    },
+    {
+      "card_id": "H40-C03",
+      "category": "benefit",
+      "title": "More effective enforcement",
+      "index_snippet": "would be able to respond more effectively to incidents with clearer product traceability and accountability",
+      "source_passage": "would be able to respond more effectively to incidents with clearer product traceability and accountability",
+      "source_location": "PDF PAGE 34 — Annex, Online marketplaces—Benefits",
+      "content_sha256": "a4c6c1510e4bdc1a4fb1a9b96ade46b974e50bc5e42ce074dc121efeec404426"
+    },
+    {
+      "card_id": "H40-C04",
+      "category": "benefit",
+      "title": "Better reporting and product-safety monitoring",
+      "index_snippet": "Timely incident reports and a central system could improve safety monitoring and benefit consumers and reputable businesses.",
+      "source_passage": "The enabling of timely reporting of product safety incidents and a central integrated system is expected to carry benefits to the monitoring and enforcement of product safety and standards. The resulting increase in product safety benefits both consumers and reputable businesses.",
+      "source_location": "PDF PAGE 36 — Annex, Compliance and enforcement—Benefits",
+      "content_sha256": "9adcdd99e1ad539a868f79fce65b25acb2f2fc8b4b981092e42076de057d8b48"
+    },
+    {
+      "card_id": "H40-C05",
+      "category": "cost",
+      "title": "Business familiarisation costs",
+      "index_snippet": "Non-monetised costs include familiarisation costs to business.",
+      "source_passage": "Non-monetised costs include familiarisation costs to business.",
+      "source_location": "PDF PAGE 11 — Section 7, p. 11",
+      "content_sha256": "31f9cab913fb265186b638b70762af3766efb797dcf053f0bedae128f56bf641"
+    },
+    {
+      "card_id": "H40-C06",
+      "category": "cost",
+      "title": "New process and system costs",
+      "index_snippet": "more extensive costs if new policies, processes, and systems need to be established",
+      "source_passage": "more extensive costs if new policies, processes, and systems need to be established",
+      "source_location": "PDF PAGE 33 — Annex, Online marketplaces—Costs",
+      "content_sha256": "22383220e053953ffd31031c0cbe17d25e7cd97dfe5663ad36039c699b0694aa"
+    },
+    {
+      "card_id": "H40-C07",
+      "category": "cost",
+      "title": "Higher prices or reduced availability",
+      "index_snippet": "new duties for businesses in the online supply chain could lead to increased prices or reduced availability of some products",
+      "source_passage": "new duties for businesses in the online supply chain could lead to increased prices or reduced availability of some products",
+      "source_location": "PDF PAGE 33 — Annex, Online marketplaces—Costs",
+      "content_sha256": "2097fa5be72f279d456ffcc84661649f934432162d14d01c5817e7c36c0053bf"
+    },
+    {
+      "card_id": "H40-C08",
+      "category": "cost",
+      "title": "Enforcement costs",
+      "index_snippet": "may alter the costs associated with enforcement by government departments, agencies, and regulators",
+      "source_passage": "may alter the costs associated with enforcement by government departments, agencies, and regulators",
+      "source_location": "PDF PAGE 36 — Annex, Compliance and enforcement—Costs",
+      "content_sha256": "eb9b0ad0404e74c96cc1666671b35f2446d7ef2b2fa75113017b9fd85bd90cb2"
+    },
+    {
+      "card_id": "H40-C09",
+      "category": "uncertainty",
+      "title": "Scale of consumer choice and price effects",
+      "index_snippet": "The effect of online-marketplace duties on prices and product choice is unknown and cannot yet be estimated.",
+      "source_passage": "However, it is possible that new duties for businesses in the online supply chain could lead to increased prices or reduced availability of some products (particularly those coming from overseas to the UK). The scale of this impact - which could be mitigated through policy design and implementation - is currently unknown and cannot be estimated at this time.",
+      "source_location": "PDF PAGE 33 — Annex, Online marketplaces—Costs",
+      "content_sha256": "12c7f2ede0d1111608c8066920adba9482bebc7acad8df0eb721dba278b9f6a7"
+    },
+    {
+      "card_id": "H40-C10",
+      "category": "alternative",
+      "title": "Do minimum",
+      "index_snippet": "Government retains the current system in GB, which provides only limited powers to make any amendments to product legislation",
+      "source_passage": "Government retains the current system in GB, which provides only limited powers to make any amendments to product legislation",
+      "source_location": "PDF PAGE 9 — Section 6, Option 0",
+      "content_sha256": "62c63f04f5dfdf13601ebf1c55ec942eec68ac374fc5a16dcfc5fdb902bf6f64"
+    }
+  ]
+}

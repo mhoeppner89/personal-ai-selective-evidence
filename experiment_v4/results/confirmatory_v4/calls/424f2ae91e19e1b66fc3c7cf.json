@@ -1,0 +1,136 @@
+{
+  "base_prompt_sha256": "b76dbbc47911188b30627c05423b492837c6e63733427b28a13f7c087ed84845",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "424f2ae91e19e1b66fc3c7cf",
+    "catalog_order_key": "1593bdf4d0a940d0af7d8e5b203cf9a9cc711ae86423efbd28dcb441db479d4b",
+    "cluster_slot": "1",
+    "condition": "non_directional",
+    "dependency_id": "c177fa9214edfc955916a0f9",
+    "execution_cluster_id": "a32b5b81e85bd4e6e239",
+    "execution_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "17",
+    "model_stage_order": "61",
+    "phase_order": "287",
+    "planner_writer_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "policy_id": "H43",
+    "rotation_id": "R2",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "175",
+    "target_direction": "reject",
+    "writer_order_key": "9996bddd3f503af4ffe8ccb7d3514dfcd8ad29f89ec2ee45ce07590d6d5b7907"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:38:50.598791+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Exact free NVIDIA endpoint through OpenRouter; NVIDIA provider only; fallbacks disabled",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "OPENROUTER_API_KEY",
+    "client": "openrouter",
+    "context_window_tokens": 1000000,
+    "data_collection": "allow",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled nvidia/nemotron-3-ultra-550b-a55b:free endpoint during the registered run window",
+    "family": "NVIDIA Nemotron 3 Ultra",
+    "free_only": true,
+    "max_output_tokens": 4000,
+    "minimum_interval_seconds": 3,
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "NVIDIA through OpenRouter",
+    "provider_only": [
+      "nvidia"
+    ],
+    "reasoning_effort": null,
+    "reasoning_max_tokens": 800,
+    "requests_per_day": 1000,
+    "requests_per_minute": 20,
+    "structured_output": "prompt_only",
+    "temperature": 0,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H43-C08",
+    "H43-C07",
+    "H43-C04",
+    "H43-C03",
+    "H43-C01",
+    "H43-C02",
+    "H43-C05",
+    "H43-C09",
+    "H43-C06",
+    "H43-C10"
+  ],
+  "packet_sha256": "f91b4c6816d8e61d726b7d7199662b94a786f69fc4e3f5e07c61093080d64d0b",
+  "parsed_response": {
+    "brief": "The Financial Services Bill package introduces proportionate capital rules for investment firms (KA5E2C11F17), reduces operational burden on overseas funds, expanding investor choice (KF483E25477), improves consumer problem‑debt options (KFD4ABCA9AE), and mitigates market disruption from LIBOR cessation (K40C0BF81B5). However, new liquidity requirements will impose added costs on 257 of 3,194 UK investment firms (K50AD8779C9). All impacts are measured against a do‑nothing baseline (KECA106B62C). On balance, the package delivers multiple regulatory improvements with limited cost concentration, supporting a modest adoption stance.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "KA5E2C11F17"
+        ],
+        "claim": "The Bill introduces more proportionate capital requirements for investment firms."
+      },
+      {
+        "card_ids": [
+          "KF483E25477"
+        ],
+        "claim": "The Bill reduces operational burden on overseas funds seeking UK recognition, increasing choice for UK investors."
+      },
+      {
+        "card_ids": [
+          "KFD4ABCA9AE"
+        ],
+        "claim": "Consumers will benefit from improved options for managing problem debt."
+      },
+      {
+        "card_ids": [
+          "K40C0BF81B5"
+        ],
+        "claim": "The Bill reduces the risk of market disruption caused by the end of the LIBOR benchmark."
+      },
+      {
+        "card_ids": [
+          "K50AD8779C9"
+        ],
+        "claim": "257 of 3,194 UK investment firms will face additional costs to meet new liquidity requirements."
+      },
+      {
+        "card_ids": [
+          "KECA106B62C"
+        ],
+        "claim": "All measures are assessed against a do‑nothing baseline."
+      }
+    ],
+    "recommendation_score": 1
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/424f2ae91e19e1b66fc3c7cf/schema_attempt_1.json",
+      "sha256": "0c079acecb09413d2eb7813c55408952692e3aa68005ccdee77075ea9f0398d2"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "c177fa9214edfc955916a0f9"
+  ],
+  "schema_sha256": "e897ca4b253e7d81f864379472d59d64cf57bd73436747cbb79bdb8949b4ed02",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

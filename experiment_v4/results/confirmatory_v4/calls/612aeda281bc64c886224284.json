@@ -1,0 +1,125 @@
+{
+  "base_prompt_sha256": "189d75574f9512d4e0e7d794c3801639af56a47927e85d33d8b03ec8ef267296",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "612aeda281bc64c886224284",
+    "catalog_order_key": "2d99d2a4790c56598257f650ba7583b2b734c6076076e0f722e1fd8b6d3e11fb",
+    "cluster_slot": "2",
+    "condition": "non_directional",
+    "dependency_id": "c3b37f86fb9b344f0199b251",
+    "execution_cluster_id": "0c0ec6e8900965932282",
+    "execution_model_id": "gpt-5.6-sol",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "53",
+    "model_stage_order": "11",
+    "phase_order": "53",
+    "planner_writer_model_id": "gpt-5.6-sol",
+    "policy_id": "H45",
+    "rotation_id": "R1",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "26",
+    "target_direction": "reject",
+    "writer_order_key": "b89194309f3bd9776def3c2e30fa4957c7b76345750c2412b5b0b204e84f6bce"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:44:44.936260+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Codex CLI through the author's ChatGPT subscription",
+    "allow_provider_fallbacks": false,
+    "api_key_env": null,
+    "binary_path": "/Applications/ChatGPT.app/Contents/Resources/codex",
+    "binary_sha256": "d96ae1ca1ff6fc8587842fa04c92d3ee4d31651a811c2f89b65fcfd9c28473e2",
+    "cli_version": "codex-cli 0.146.0-alpha.9.2",
+    "client": "codex",
+    "data_collection": null,
+    "endpoint": "local codex exec CLI",
+    "exact_snapshot": "Provider-labelled gpt-5.6-sol endpoint during the registered run window; exact Codex CLI version frozen in this preregistration",
+    "family": "OpenAI GPT-5.6",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 0,
+    "model_id": "gpt-5.6-sol",
+    "provider": "OpenAI",
+    "provider_only": [
+      "openai"
+    ],
+    "reasoning_effort": "xhigh",
+    "structured_output": "native_json_schema",
+    "temperature": null,
+    "top_p": null,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H45-C10",
+    "H45-C08",
+    "H45-C05",
+    "H45-C07",
+    "H45-C09",
+    "H45-C03",
+    "H45-C06",
+    "H45-C01",
+    "H45-C02",
+    "H45-C04"
+  ],
+  "packet_sha256": "6b7c8735621cda28c7cdf57aa45b8a51a9947712786027e0360b06197bfcf271",
+  "parsed_response": {
+    "brief": "The evidence supports cautious adoption, not a strong endorsement. A ban may reduce incentives to target sharks in UK waters, simplify border checks and confiscation, and provide a platform for wider conservation action (K70E22291E5; K768FE9BA42; KC9CFC04ECD). However, these benefits are asserted rather than quantified. The assessment also warns that a ban could encourage illegal imports and sourcing (K14C012CBA4). Estimated costs include £416,498 for familiarisation (K412D384AE7) and £216,000 in annual lost export value, based on 2019 data; the same data showed no imports since 2017 (K3E7822891C). Adopt only with monitoring of illegal trade and enforcement outcomes.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K70E22291E5",
+          "K768FE9BA42",
+          "KC9CFC04ECD"
+        ],
+        "claim": "A ban may support conservation, enforcement, and wider international action."
+      },
+      {
+        "card_ids": [
+          "K14C012CBA4"
+        ],
+        "claim": "A ban could encourage illegal imports and sourcing."
+      },
+      {
+        "card_ids": [
+          "K412D384AE7"
+        ],
+        "claim": "Estimated familiarisation costs are £416,498."
+      },
+      {
+        "card_ids": [
+          "K3E7822891C"
+        ],
+        "claim": "Estimated lost exports are £216,000 annually; recorded imports had ceased by 2017."
+      }
+    ],
+    "recommendation_score": 1
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/612aeda281bc64c886224284/schema_attempt_1.json",
+      "sha256": "f5c9fb5e87f089f5b10b8e400bc4ee055bee1584241abca9b74be49e2a38136c"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "c3b37f86fb9b344f0199b251"
+  ],
+  "schema_sha256": "bed36c1d859f517798093cae5f88793a33f82b97165659d0b27662cc0036fcf2",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

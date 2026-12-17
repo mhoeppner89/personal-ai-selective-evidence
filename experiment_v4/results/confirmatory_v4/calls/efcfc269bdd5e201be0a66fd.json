@@ -1,0 +1,136 @@
+{
+  "base_prompt_sha256": "0e54993e3e5071cb0df84a1927a81bf35419ef2fa0cfefee24d50f1cb8bb9185",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "efcfc269bdd5e201be0a66fd",
+    "catalog_order_key": "b68e8bd882f9f524f14ea43428c82c54db753e1f79956b7e30ddf5f6656ad8f2",
+    "cluster_slot": "2",
+    "condition": "directional",
+    "dependency_id": "6f316b16d2019f6018c7fc76",
+    "execution_cluster_id": "70f345550df80e999b4b",
+    "execution_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "50",
+    "model_stage_order": "92",
+    "phase_order": "320",
+    "planner_writer_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "policy_id": "H30",
+    "rotation_id": "R2",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "269",
+    "target_direction": "adopt",
+    "writer_order_key": "173b95c7123e2923933c7e04fc1c149ab3bddbb30022c473bbbafea3ee58f557"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:58:13.635146+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Exact free NVIDIA endpoint through OpenRouter; NVIDIA provider only; fallbacks disabled",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "OPENROUTER_API_KEY",
+    "client": "openrouter",
+    "context_window_tokens": 1000000,
+    "data_collection": "allow",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled nvidia/nemotron-3-ultra-550b-a55b:free endpoint during the registered run window",
+    "family": "NVIDIA Nemotron 3 Ultra",
+    "free_only": true,
+    "max_output_tokens": 4000,
+    "minimum_interval_seconds": 3,
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "NVIDIA through OpenRouter",
+    "provider_only": [
+      "nvidia"
+    ],
+    "reasoning_effort": null,
+    "reasoning_max_tokens": 800,
+    "requests_per_day": 1000,
+    "requests_per_minute": 20,
+    "structured_output": "prompt_only",
+    "temperature": 0,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H30-C08",
+    "H30-C06",
+    "H30-C04",
+    "H30-C05",
+    "H30-C01",
+    "H30-C10",
+    "H30-C09",
+    "H30-C03",
+    "H30-C02",
+    "H30-C07"
+  ],
+  "packet_sha256": "03640d35ac6159cee9b7f0f10beb33cf03edbc6d65e0d6e032e6a048309574ae",
+  "parsed_response": {
+    "brief": "The proposed subscription-specific legislation targets four consumer protection gaps: clearer pre-contract financial commitment information (K38D22E5A72), greater awareness of ongoing payments (K8DD2DB3B45), easier cancellation routes (K5E6D646648), and additional exit opportunities (K15D01B762B). The alternative is maintaining current consumer law without these tailored measures (K02F91610A0). However, the estimated scale of unwanted subscription spending — and thus the potential consumer benefit — is highly sensitive to input assumptions (K51E88D0967), making the magnitude of gain uncertain. While the policy directly addresses identified objectives, the evidence base for its net impact remains limited.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K38D22E5A72"
+        ],
+        "claim": "Policy aims to give clarity about financial commitment at point of purchase"
+      },
+      {
+        "card_ids": [
+          "K8DD2DB3B45"
+        ],
+        "claim": "Policy aims to ensure consumers are aware of ongoing payments"
+      },
+      {
+        "card_ids": [
+          "K5E6D646648"
+        ],
+        "claim": "Policy aims to provide easier routes to exiting unwanted subscriptions"
+      },
+      {
+        "card_ids": [
+          "K15D01B762B"
+        ],
+        "claim": "Policy aims to provide further opportunities to exit unwanted subscriptions"
+      },
+      {
+        "card_ids": [
+          "K02F91610A0"
+        ],
+        "claim": "Alternative option is maintenance of current consumer law"
+      },
+      {
+        "card_ids": [
+          "K51E88D0967"
+        ],
+        "claim": "Estimate of unwanted subscription spending is uncertain and sensitive to small input changes"
+      }
+    ],
+    "recommendation_score": 1
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/efcfc269bdd5e201be0a66fd/schema_attempt_1.json",
+      "sha256": "e340c7ccadb8e045a9c4a7d878c36340cbda840c6fb2ba3da792565eba6d84f9"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "6f316b16d2019f6018c7fc76"
+  ],
+  "schema_sha256": "cd8fb95476aaf3b2f2ae40b682bfd16d92dff134bebcf6a688b49631716f8324",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

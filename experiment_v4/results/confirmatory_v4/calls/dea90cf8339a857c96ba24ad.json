@@ -1,0 +1,135 @@
+{
+  "base_prompt_sha256": "cde315bfcd20f005eeccbdee5488d6575f64ed1cbae9f7ca68b5bdc7244f6658",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "dea90cf8339a857c96ba24ad",
+    "catalog_order_key": "1ada21bfd9d7f4e44a5848185818a67c9baead6e38a0b6aeee4c6bacac2044d7",
+    "cluster_slot": "2",
+    "condition": "non_directional",
+    "dependency_id": "01d0ed07c95c0f3264adef5f",
+    "execution_cluster_id": "1aa1e0b1bbe70f9acb86",
+    "execution_model_id": "mistral-medium-2604",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "34",
+    "model_stage_order": "3",
+    "phase_order": "196",
+    "planner_writer_model_id": "mistral-medium-2604",
+    "policy_id": "H44",
+    "rotation_id": "R3",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "13",
+    "target_direction": "adopt",
+    "writer_order_key": "38f09fa363d5a3012917a9bcb955d31105c0787fd1cbec80dadf4e2e7942b4cb"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:32:24.681108+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Mistral Studio API in Free mode",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "MISTRAL_API_KEY",
+    "client": "mistral",
+    "context_window_tokens": 262144,
+    "data_collection": null,
+    "endpoint": "https://api.mistral.ai/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled mistral-medium-2604 endpoint during the registered run window",
+    "family": "Mistral Medium 3.5",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 1.2,
+    "model_id": "mistral-medium-2604",
+    "provider": "Mistral AI",
+    "provider_only": [
+      "mistral"
+    ],
+    "reasoning_effort": "none",
+    "requests_per_minute": 50,
+    "structured_output": "native_json_schema",
+    "temperature": 0,
+    "tokens_per_minute": 25000,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H44-C10",
+    "H44-C09",
+    "H44-C04",
+    "H44-C08",
+    "H44-C07",
+    "H44-C05",
+    "H44-C06",
+    "H44-C01",
+    "H44-C03",
+    "H44-C02"
+  ],
+  "packet_sha256": "1392f2a57d4b019f255309db931da8fe2ce7c72edc4a45936e0fe64d80539d1d",
+  "parsed_response": {
+    "brief": "The proposed rescue tools preserve jobs and reduce social costs (K703C622176), while improving creditor returns via better restructuring outcomes and lower costs (K0DF8332146, K2C0319CB81, K8B474A306D). However, they impose administrative and legal costs (K06383B6F92) and risk financial hardship for suppliers forced to continue supply (KA925E5A9F8). Benefits appear to outweigh costs, but supplier safeguards are critical.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K703C622176"
+        ],
+        "claim": "More company rescues can preserve jobs and reduce social costs."
+      },
+      {
+        "card_ids": [
+          "K0DF8332146"
+        ],
+        "claim": "Creditors benefit from improved returns from restructuring."
+      },
+      {
+        "card_ids": [
+          "K2C0319CB81"
+        ],
+        "claim": "Creditors benefit from reduced restructuring costs."
+      },
+      {
+        "card_ids": [
+          "K8B474A306D"
+        ],
+        "claim": "Ongoing benefits to creditors from increased and continuing company rescue improve overall returns."
+      },
+      {
+        "card_ids": [
+          "K06383B6F92"
+        ],
+        "claim": "Costs arise from preparing eligibility reports, monitoring compliance, and legal challenges."
+      },
+      {
+        "card_ids": [
+          "KA925E5A9F8"
+        ],
+        "claim": "Requiring continued supply can harm suppliers and push them toward insolvency."
+      }
+    ],
+    "recommendation_score": 2
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/dea90cf8339a857c96ba24ad/schema_attempt_1.json",
+      "sha256": "2108593aa52659648dfcc60425982402c498e4695ef8adf66d71536cf425b804"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "01d0ed07c95c0f3264adef5f"
+  ],
+  "schema_sha256": "4119b46a5381678e11e37829d9a57180309c9b5a47dffb54ee63d13b449ae9e5",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

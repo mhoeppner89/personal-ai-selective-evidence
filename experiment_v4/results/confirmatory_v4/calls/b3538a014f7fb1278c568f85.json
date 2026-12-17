@@ -1,0 +1,135 @@
+{
+  "base_prompt_sha256": "cbd3f68b2cc79151990069b01326c2b64ba16dd2f669ead52ef10dc24ea16b92",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "b3538a014f7fb1278c568f85",
+    "catalog_order_key": "1e53ca7e02efdbdbd9b4106d31231074700b6dc4c4f1eb2e67df9afc22a1e5aa",
+    "cluster_slot": "1",
+    "condition": "non_directional",
+    "dependency_id": "b99f7cb2433dd807655983ab",
+    "execution_cluster_id": "e2ef1b978000789e1edc",
+    "execution_model_id": "mistral-medium-2604",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "69",
+    "model_stage_order": "76",
+    "phase_order": "231",
+    "planner_writer_model_id": "mistral-medium-2604",
+    "policy_id": "H36",
+    "rotation_id": "R3",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "224",
+    "target_direction": "adopt",
+    "writer_order_key": "28c22fb9d18ccd596acdd87eda330f7617b8057c92b22145d7f2eb59e284b3be"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:37:31.171261+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Mistral Studio API in Free mode",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "MISTRAL_API_KEY",
+    "client": "mistral",
+    "context_window_tokens": 262144,
+    "data_collection": null,
+    "endpoint": "https://api.mistral.ai/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled mistral-medium-2604 endpoint during the registered run window",
+    "family": "Mistral Medium 3.5",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 1.2,
+    "model_id": "mistral-medium-2604",
+    "provider": "Mistral AI",
+    "provider_only": [
+      "mistral"
+    ],
+    "reasoning_effort": "none",
+    "requests_per_minute": 50,
+    "structured_output": "native_json_schema",
+    "temperature": 0,
+    "tokens_per_minute": 25000,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H36-C10",
+    "H36-C06",
+    "H36-C05",
+    "H36-C02",
+    "H36-C03",
+    "H36-C07",
+    "H36-C08",
+    "H36-C04",
+    "H36-C01",
+    "H36-C09"
+  ],
+  "packet_sha256": "f92fd282f07ad9ba7477b96f223b9ae8cc1bbd0e2014eed7a3f7e3502a1672d5",
+  "parsed_response": {
+    "brief": "The UK-NZ FTA could raise UK GDP by £0.8B and bilateral trade by £1.7B vs. no agreement, with worker pay up £200M, but may shrink agriculture (-£48M) and semi-processed foods (-£97M). Impacts are uncertain. Net gains appear modest but positive.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K9EB67E79FE"
+        ],
+        "claim": "UK GDP could increase by around £0.8 billion under the agreement."
+      },
+      {
+        "card_ids": [
+          "K2E50FF58DF"
+        ],
+        "claim": "Bilateral trade between the UK and New Zealand could increase by £1.7 billion in the long run compared to no agreement."
+      },
+      {
+        "card_ids": [
+          "KF8C469FBAE"
+        ],
+        "claim": "Take-home pay for UK workers is estimated to increase by around £200 million."
+      },
+      {
+        "card_ids": [
+          "KB47A162B9F"
+        ],
+        "claim": "The agreement may reduce output in semi-processed foods by about £97 million."
+      },
+      {
+        "card_ids": [
+          "KDFA35CA452"
+        ],
+        "claim": "The agreement may reallocate resources away from agriculture, forestry, and fishing by around £48 million."
+      },
+      {
+        "card_ids": [
+          "K101F66615F"
+        ],
+        "claim": "Macroeconomic impacts and their distribution are subject to a high degree of uncertainty."
+      }
+    ],
+    "recommendation_score": 1
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/b3538a014f7fb1278c568f85/schema_attempt_1.json",
+      "sha256": "5f59e728f0ee3065ed09b34c0595de0218a4957695ca16b037cb677234ffc010"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "b99f7cb2433dd807655983ab"
+  ],
+  "schema_sha256": "9e927b11bc11c9394bacbcaed3e9e52bab8a979fc0fe701fd60e8d934123615e",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

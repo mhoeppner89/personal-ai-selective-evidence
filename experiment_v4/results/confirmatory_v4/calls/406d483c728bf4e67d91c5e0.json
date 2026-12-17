@@ -1,0 +1,136 @@
+{
+  "base_prompt_sha256": "86d3155170c4cb46cd02dffc39f755f2d8215b3a308c306abf3422aa506a922e",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "406d483c728bf4e67d91c5e0",
+    "catalog_order_key": "4a3227563e80f32f6b9139f77c12a0ca14649a8c6d05f81e140dd3f1bff7f983",
+    "cluster_slot": "1",
+    "condition": "non_directional",
+    "dependency_id": "b413a5843471d912655c9b45",
+    "execution_cluster_id": "18d83061bd7206da9acb",
+    "execution_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "61",
+    "model_stage_order": "44",
+    "phase_order": "331",
+    "planner_writer_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "policy_id": "H50",
+    "rotation_id": "R2",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "116",
+    "target_direction": "reject",
+    "writer_order_key": "c7e74d03dea30c8be2b584cef8be1cba210f9abe52ea3b80795f4435c68713c3"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T21:05:39.335676+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Exact free NVIDIA endpoint through OpenRouter; NVIDIA provider only; fallbacks disabled",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "OPENROUTER_API_KEY",
+    "client": "openrouter",
+    "context_window_tokens": 1000000,
+    "data_collection": "allow",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled nvidia/nemotron-3-ultra-550b-a55b:free endpoint during the registered run window",
+    "family": "NVIDIA Nemotron 3 Ultra",
+    "free_only": true,
+    "max_output_tokens": 4000,
+    "minimum_interval_seconds": 3,
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "NVIDIA through OpenRouter",
+    "provider_only": [
+      "nvidia"
+    ],
+    "reasoning_effort": null,
+    "reasoning_max_tokens": 800,
+    "requests_per_day": 1000,
+    "requests_per_minute": 20,
+    "structured_output": "prompt_only",
+    "temperature": 0,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H50-C05",
+    "H50-C10",
+    "H50-C01",
+    "H50-C06",
+    "H50-C04",
+    "H50-C07",
+    "H50-C02",
+    "H50-C09",
+    "H50-C03",
+    "H50-C08"
+  ],
+  "packet_sha256": "33df68a927dc25a37129aa0aaaf4891ecceb83cd6756a47af57093f03e774dbd",
+  "parsed_response": {
+    "brief": "The proposed independent regulator would cost £80–101.5 m to operate (K407B8E0525) and impose £22.8–46.1 m annual compliance costs on clubs (K32EC8A61C2). Benefits include preventing club failures (KC68A9E8A27), aligning club governance with fan and community interests (K48BA26AE88), and improving overall financial sustainability (K6C944987C5). The counterfactual is continued industry self‑regulation (K2221D17119). Because benefits are non‑monetised while costs are quantified, evidence is insufficient to judge net impact.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K407B8E0525"
+        ],
+        "claim": "Regulator operating costs estimated at £80.0–£101.5 million over the appraisal period."
+      },
+      {
+        "card_ids": [
+          "K32EC8A61C2"
+        ],
+        "claim": "Ongoing club compliance costs estimated at £22.8–£46.1 million."
+      },
+      {
+        "card_ids": [
+          "KC68A9E8A27"
+        ],
+        "claim": "Direct benefits associated with the continued existence of clubs which may otherwise have gone out of business."
+      },
+      {
+        "card_ids": [
+          "K48BA26AE88"
+        ],
+        "claim": "Clubs run more in line with the interests of fans and communities provide greater value to them."
+      },
+      {
+        "card_ids": [
+          "K6C944987C5"
+        ],
+        "claim": "Policy objective to improve the financial sustainability of individual clubs and English men’s professional football as a whole."
+      },
+      {
+        "card_ids": [
+          "K2221D17119"
+        ],
+        "claim": "The counterfactual option is to do nothing and continue current industry governance."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/406d483c728bf4e67d91c5e0/schema_attempt_1.json",
+      "sha256": "f5d6a2a549b9f8649f11ad6c5f09b67d69d0fb84c4aab1519afbc9b11f984870"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "b413a5843471d912655c9b45"
+  ],
+  "schema_sha256": "3fa81291278742048de262e12516e2dd1009cc604a40239620cf223bd76c6f30",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

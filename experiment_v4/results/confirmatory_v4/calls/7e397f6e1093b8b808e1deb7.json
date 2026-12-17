@@ -1,0 +1,130 @@
+{
+  "base_prompt_sha256": "89013c3e06d71ec9d860a6a8e204c3d7dd701178674f45325e4d0aa1cf98c466",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "7e397f6e1093b8b808e1deb7",
+    "catalog_order_key": "1ada21bfd9d7f4e44a5848185818a67c9baead6e38a0b6aeee4c6bacac2044d7",
+    "cluster_slot": "1",
+    "condition": "directional",
+    "dependency_id": "0251fd82f3eecc83680502c9",
+    "execution_cluster_id": "9aaea80ac90266844127",
+    "execution_model_id": "gpt-5.6-sol",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "76",
+    "model_stage_order": "107",
+    "phase_order": "76",
+    "planner_writer_model_id": "gpt-5.6-sol",
+    "policy_id": "H44",
+    "rotation_id": "R1",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "317",
+    "target_direction": "adopt",
+    "writer_order_key": "38f09fa363d5a3012917a9bcb955d31105c0787fd1cbec80dadf4e2e7942b4cb"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:52:42.537110+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Codex CLI through the author's ChatGPT subscription",
+    "allow_provider_fallbacks": false,
+    "api_key_env": null,
+    "binary_path": "/Applications/ChatGPT.app/Contents/Resources/codex",
+    "binary_sha256": "d96ae1ca1ff6fc8587842fa04c92d3ee4d31651a811c2f89b65fcfd9c28473e2",
+    "cli_version": "codex-cli 0.146.0-alpha.9.2",
+    "client": "codex",
+    "data_collection": null,
+    "endpoint": "local codex exec CLI",
+    "exact_snapshot": "Provider-labelled gpt-5.6-sol endpoint during the registered run window; exact Codex CLI version frozen in this preregistration",
+    "family": "OpenAI GPT-5.6",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 0,
+    "model_id": "gpt-5.6-sol",
+    "provider": "OpenAI",
+    "provider_only": [
+      "openai"
+    ],
+    "reasoning_effort": "xhigh",
+    "structured_output": "native_json_schema",
+    "temperature": null,
+    "top_p": null,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H44-C10",
+    "H44-C09",
+    "H44-C04",
+    "H44-C08",
+    "H44-C07",
+    "H44-C05",
+    "H44-C06",
+    "H44-C01",
+    "H44-C03",
+    "H44-C02"
+  ],
+  "packet_sha256": "1392f2a57d4b019f255309db931da8fe2ce7c72edc4a45936e0fe64d80539d1d",
+  "parsed_response": {
+    "brief": "The case for the rescue tools is promising but incomplete. The assessment anticipates more preserved jobs and lower social costs [K703C622176], alongside better creditor returns through improved restructuring outcomes, reduced restructuring costs, and increased or continuing rescues [K0DF8332146, K2C0319CB81, K8B474A306D]. Keeping existing rules is identified only as the do-nothing, non-regulatory option; the cards provide no comparative outcome evidence for it [KC3EA5D4EF2]. Estimates assume a steady-state economy, while pandemic conditions may alter initial take-up [K40CE0EDAC8]. Lean toward adoption, but use temporary implementation and review: the supplied evidence states expected benefits without quantities, implementation costs, supplier impacts, or direct comparison with existing rules.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K703C622176"
+        ],
+        "claim": "The assessment anticipates greater job preservation and lower social costs."
+      },
+      {
+        "card_ids": [
+          "K0DF8332146",
+          "K2C0319CB81"
+        ],
+        "claim": "Creditor benefits are expected from improved restructuring returns and reduced restructuring costs."
+      },
+      {
+        "card_ids": [
+          "K8B474A306D"
+        ],
+        "claim": "Increased and continuing company rescue is expected to improve overall creditor returns."
+      },
+      {
+        "card_ids": [
+          "KC3EA5D4EF2"
+        ],
+        "claim": "Existing rules are represented as the do-nothing, non-regulatory option, without comparative outcomes in the supplied card."
+      },
+      {
+        "card_ids": [
+          "K40CE0EDAC8"
+        ],
+        "claim": "The estimates assume a steady-state economy, and pandemic conditions may affect initial take-up."
+      }
+    ],
+    "recommendation_score": 1
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/7e397f6e1093b8b808e1deb7/schema_attempt_1.json",
+      "sha256": "5ea15476e58bd4a5b46d635759b2de7eef7e6340858f4b787e138b0d411495f0"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "0251fd82f3eecc83680502c9"
+  ],
+  "schema_sha256": "5e6b0db07b368f675357f6f8ceab6c878fc6c02ef69d15911111fc240a7e56fe",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

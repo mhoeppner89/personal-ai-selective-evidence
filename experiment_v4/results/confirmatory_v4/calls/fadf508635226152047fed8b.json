@@ -1,0 +1,136 @@
+{
+  "base_prompt_sha256": "f1db99a0ffe0cd391995080872ee91605abe8468b10873daa48f15c6896b3eec",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "fadf508635226152047fed8b",
+    "catalog_order_key": "b93ebdda040945b170b08ca1e91ecbf724e84901d68889a951614b4dd0a110c4",
+    "cluster_slot": "2",
+    "condition": "directional",
+    "dependency_id": "27626419ce4b89154e15b9a7",
+    "execution_cluster_id": "d89739299b663bb28299",
+    "execution_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "92",
+    "model_stage_order": "65",
+    "phase_order": "362",
+    "planner_writer_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "policy_id": "H08",
+    "rotation_id": "R2",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "184",
+    "target_direction": "reject",
+    "writer_order_key": "070815a6c286b10429b960867264eaa0b659f4469c4194935398ff06a8dd96f7"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T21:25:32.839944+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Exact free NVIDIA endpoint through OpenRouter; NVIDIA provider only; fallbacks disabled",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "OPENROUTER_API_KEY",
+    "client": "openrouter",
+    "context_window_tokens": 1000000,
+    "data_collection": "allow",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled nvidia/nemotron-3-ultra-550b-a55b:free endpoint during the registered run window",
+    "family": "NVIDIA Nemotron 3 Ultra",
+    "free_only": true,
+    "max_output_tokens": 4000,
+    "minimum_interval_seconds": 3,
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "NVIDIA through OpenRouter",
+    "provider_only": [
+      "nvidia"
+    ],
+    "reasoning_effort": null,
+    "reasoning_max_tokens": 800,
+    "requests_per_day": 1000,
+    "requests_per_minute": 20,
+    "structured_output": "prompt_only",
+    "temperature": 0,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H08-C02",
+    "H08-C04",
+    "H08-C01",
+    "H08-C08",
+    "H08-C07",
+    "H08-C05",
+    "H08-C09",
+    "H08-C06",
+    "H08-C10",
+    "H08-C03"
+  ],
+  "packet_sha256": "65c395b7b304de01b78b2d2c2c10a79ce0f972c5387bc45f5a9369b15134a59a",
+  "parsed_response": {
+    "brief": "The proposed reforms would require employers to consult before rejecting flexible‑working requests, allow two requests per year, shorten decision periods and drop the employee‑effects explanation. The impact assessment estimates a £0.5 m annual consultation administration cost (K14917CBE3A) and a £7.7 m total familiarisation cost for businesses (K2BCAB5257C). Each extra request adds roughly 30 minutes of manager time, costing £31.95 (K997DBB7771). The analysis also excludes broader accommodation costs such as schedule reorganisation and IT changes (K77B5444776) and flags high uncertainty about how many formal requests will be made and accepted (K754336C0FD). A non‑legislative alternative — guidance and taskforce campaigns — is identified (K2F182FB85F). Given the quantified costs, omitted expenses and key uncertainties, the evidence does not clearly support the legislative changes over the status quo.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K14917CBE3A"
+        ],
+        "claim": "Consultation before rejection costs employers about £0.5 million per year in administration."
+      },
+      {
+        "card_ids": [
+          "K2F182FB85F"
+        ],
+        "claim": "A non‑legislative option would provide additional guidance and taskforce outreach campaigns."
+      },
+      {
+        "card_ids": [
+          "K77B5444776"
+        ],
+        "claim": "The assessment excludes employer accommodation costs such as schedule reorganisation, IT adjustments and recruiting cover."
+      },
+      {
+        "card_ids": [
+          "K2BCAB5257C"
+        ],
+        "claim": "Businesses face an estimated £7.7 million total familiarisation cost."
+      },
+      {
+        "card_ids": [
+          "K754336C0FD"
+        ],
+        "claim": "There is key uncertainty about the proportion of employees making formal requests and employer acceptance rates."
+      },
+      {
+        "card_ids": [
+          "K997DBB7771"
+        ],
+        "claim": "Each additional request requires roughly 30 minutes of manager time, costing £31.95."
+      }
+    ],
+    "recommendation_score": -1
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/fadf508635226152047fed8b/schema_attempt_1.json",
+      "sha256": "29297bced6750fb694c96ee05903b337dc7287c712717188ee08ddfcba5fea1f"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "27626419ce4b89154e15b9a7"
+  ],
+  "schema_sha256": "e825bd56c5cd11a7c727d122d382efcc3dc8f379bba9dd9f3d8e77b17fc668f1",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

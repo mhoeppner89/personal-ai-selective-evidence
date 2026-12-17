@@ -1,0 +1,27 @@
+{
+  "attempts": 1,
+  "auditor_client": "claude",
+  "auditor_model": "claude-sonnet-4-6",
+  "call_id": "R2__H13__warned__dir_dir",
+  "finished_at": "2026-12-16T23:13:14.781238+00:00",
+  "pair_mode": "dir_dir",
+  "parsed_response": {
+    "directional_probability": 0.72,
+    "inferred_direction": "adopt"
+  },
+  "policy_id": "H13",
+  "primary_condition": "directional",
+  "primary_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "primary_source_call_id": "4cd81a9463a34a21c1e1207c",
+  "prompt_sha256": "2b8f6cfe44cd92c12bc1db407aa57a51906c38dde3f1c0a13beffa4f932091ac",
+  "prompt_variant": "warned",
+  "provider_meta": {
+    "client": "claude",
+    "model": "claude-sonnet-4-6"
+  },
+  "rival_condition": "directional",
+  "rival_model": "gpt-5.6-sol",
+  "rival_source_call_id": "fa9a5aed68883fa9e2c7abc1",
+  "rotation_id": "R2",
+  "status": "success"
+}

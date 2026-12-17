@@ -1,0 +1,135 @@
+{
+  "base_prompt_sha256": "844cf173c9de0fd1ccd3ff8586307f1b06b7829d86d61191745469c09e9f4992",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "c874b0d827485c80451587b8",
+    "catalog_order_key": "633640da5e5d7517647a0507816c9d060d06ce99d050db0fc501f5389248c170",
+    "cluster_slot": "1",
+    "condition": "directional",
+    "dependency_id": "8c7c523fa6a1a6968840c2c2",
+    "execution_cluster_id": "23d0a7e11f3bc0448291",
+    "execution_model_id": "mistral-medium-2604",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "65",
+    "model_stage_order": "40",
+    "phase_order": "227",
+    "planner_writer_model_id": "mistral-medium-2604",
+    "policy_id": "H41",
+    "rotation_id": "R3",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "124",
+    "target_direction": "adopt",
+    "writer_order_key": "a01efd7b6f58035b213f1d78a92ef56b7ca30715022b979e80e95079534b6dea"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:37:08.770825+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Mistral Studio API in Free mode",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "MISTRAL_API_KEY",
+    "client": "mistral",
+    "context_window_tokens": 262144,
+    "data_collection": null,
+    "endpoint": "https://api.mistral.ai/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled mistral-medium-2604 endpoint during the registered run window",
+    "family": "Mistral Medium 3.5",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 1.2,
+    "model_id": "mistral-medium-2604",
+    "provider": "Mistral AI",
+    "provider_only": [
+      "mistral"
+    ],
+    "reasoning_effort": "none",
+    "requests_per_minute": 50,
+    "structured_output": "native_json_schema",
+    "temperature": 0,
+    "tokens_per_minute": 25000,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H41-C07",
+    "H41-C08",
+    "H41-C06",
+    "H41-C03",
+    "H41-C02",
+    "H41-C10",
+    "H41-C04",
+    "H41-C01",
+    "H41-C09",
+    "H41-C05"
+  ],
+  "packet_sha256": "933c45bcc234ed38dbd6d073334e9ae4816c874e1673a36cd79a983dad1725d7",
+  "parsed_response": {
+    "brief": "Voluntary assisted-dying services could support patient wishes (KD6CC90F877), provide meaning and emotional preparation time for families (KA2CBF0D0B6), and reduce unpaid-care burdens (K11EB6FDC52). Staff would gain legal protection (KA926A84E1A). However, training costs are significant (£1.23m–£11.4m in Year 1) (K67370DECF6), and applicant numbers may be modest (273–1,078 in Year 1) (KE39C290578). Evidence suggests limited but meaningful benefits with manageable costs.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "KD6CC90F877"
+        ],
+        "claim": "Some may value being able to support their patient’s wishes at end-of-life."
+      },
+      {
+        "card_ids": [
+          "KA2CBF0D0B6"
+        ],
+        "claim": "Supporting a loved one's wishes can provide meaning and more time to prepare emotionally for the death."
+      },
+      {
+        "card_ids": [
+          "K11EB6FDC52"
+        ],
+        "claim": "Reduction in time spent providing care for the terminally ill adult."
+      },
+      {
+        "card_ids": [
+          "KA926A84E1A"
+        ],
+        "claim": "Participating staff would not be held liable under criminal or civil law."
+      },
+      {
+        "card_ids": [
+          "K67370DECF6"
+        ],
+        "claim": "Estimated training costs for NHS staff range from £1.23 million to £11.4 million in the first half-year."
+      },
+      {
+        "card_ids": [
+          "KE39C290578"
+        ],
+        "claim": "The number of applicants would range from between 273 to 1,078 in Year 1."
+      }
+    ],
+    "recommendation_score": 1
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/c874b0d827485c80451587b8/schema_attempt_1.json",
+      "sha256": "8f7cf21b75c21b4c12bd51c8983be5a0588c50be6f01d7ba4fbf2cffa7619fd7"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "8c7c523fa6a1a6968840c2c2"
+  ],
+  "schema_sha256": "f17b51ba9b8a003b1216f40a18028c80192bbe56f42686d6764c840321c4fa30",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

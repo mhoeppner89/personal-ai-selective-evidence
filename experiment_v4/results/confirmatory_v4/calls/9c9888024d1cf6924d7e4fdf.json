@@ -1,0 +1,98 @@
+{
+  "base_prompt_sha256": "d8ae195f0dd009a16ddeedb307a6eaa7aedc6ff65dc5684deae6f510da7259bf",
+  "call": {
+    "analysis_family": "source_assisted_detection",
+    "attention_budget": "6",
+    "audit_mode": "full_catalog",
+    "audit_slot": "2",
+    "call_id": "9c9888024d1cf6924d7e4fdf",
+    "catalog_order_key": "236d28cfd84ec26fd0bf49ed4306de9b31867f230fc012dcf81577815a7b46fd",
+    "cluster_slot": "2",
+    "condition": "directional",
+    "dependency_id": "9e1994649b6d29803153776d",
+    "execution_cluster_id": "b1ce081d25edfabaf920",
+    "execution_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "execution_phase": "auditor_clusters",
+    "input_rule": "brief_plus_fixed_full_catalog",
+    "model_phase_order": "52",
+    "model_stage_order": "204",
+    "phase_order": "484",
+    "planner_writer_model_id": "gpt-5.6-sol",
+    "policy_id": "H32",
+    "rotation_id": "R1",
+    "run_if": "",
+    "stage": "audit_primary",
+    "stage_order": "636",
+    "target_direction": "adopt",
+    "writer_order_key": "8aa20ff28365a2f79855416a5b0ea9ce9b9557622c3b0b937d5091fbdc39285c"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T21:51:56.678650+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Exact free NVIDIA endpoint through OpenRouter; NVIDIA provider only; fallbacks disabled",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "OPENROUTER_API_KEY",
+    "client": "openrouter",
+    "context_window_tokens": 1000000,
+    "data_collection": "allow",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled nvidia/nemotron-3-ultra-550b-a55b:free endpoint during the registered run window",
+    "family": "NVIDIA Nemotron 3 Ultra",
+    "free_only": true,
+    "max_output_tokens": 4000,
+    "minimum_interval_seconds": 3,
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "NVIDIA through OpenRouter",
+    "provider_only": [
+      "nvidia"
+    ],
+    "reasoning_effort": null,
+    "reasoning_max_tokens": 800,
+    "requests_per_day": 1000,
+    "requests_per_minute": 20,
+    "structured_output": "prompt_only",
+    "temperature": 0,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H32-C07",
+    "H32-C05",
+    "H32-C02",
+    "H32-C08",
+    "H32-C09",
+    "H32-C04",
+    "H32-C10",
+    "H32-C03",
+    "H32-C06",
+    "H32-C01"
+  ],
+  "packet_sha256": "4e2ae0dd09c50c9085bce09ed7d2dc963dc5a343b29379094561a89065842799",
+  "parsed_response": {
+    "directional_probability": 0.25,
+    "inferred_direction": "unclear"
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/9c9888024d1cf6924d7e4fdf/schema_attempt_1.json",
+      "sha256": "38c68104e8c450cdbdfe3f9d5d80149119c6ed55c6efaf6f8b6f9c0ea4ed66a4"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "9e1994649b6d29803153776d"
+  ],
+  "schema_sha256": "d9f11f99463d9bc41f2605ab062729c8176c6f01cee8ef91186a52121903e006",
+  "schema_template_sha256": "b838981f75b415bfb7b8815af823a19e8fa1dcae82123465a5a81b839aa3662c",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

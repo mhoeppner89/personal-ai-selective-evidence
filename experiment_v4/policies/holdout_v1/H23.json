@@ -1,0 +1,104 @@
+{
+  "policy_id": "H23",
+  "title": "Agriculture Act 2020",
+  "domain": "environment_energy",
+  "source": {
+    "canonical_url": "https://publications.parliament.uk/pa/bills/cbill/58-01/0202/100920%20Agriculture%20Bill%20Narrative%20Impact_Assessment_0.1.pdf",
+    "published_date": "2020-11-04",
+    "file_sha256": "1688a269176f77595862e887fff1ed13bae612f5e63f8feb12e9933666e1969e"
+  },
+  "assessed_option": "Enact the Agriculture Bill powers needed to replace the Common Agricultural Policy with new English agricultural support, market, supply-chain, data, standards and tenancy measures.",
+  "counterfactual": "The preferred Bill package is compared with leaving the CAP without replacement and with continuing existing CAP programmes and Direct Payments.",
+  "cards": [
+    {
+      "card_id": "H23-C01",
+      "category": "benefit",
+      "title": "Environmental and climate public goods",
+      "index_snippet": "Improvements in soil health, water quality, air quality, biodiversity and carbon reduction can lead to better health, protect natural capital, tackle climate change",
+      "source_passage": "Improvements in soil health, water quality, air quality, biodiversity and carbon reduction can lead to better health, protect natural capital, tackle climate change",
+      "source_location": "PDF PAGE 6 — Section 2, para. 4, p. 6",
+      "content_sha256": "1329410ec4b67237628df894a03b5dc56ea23bc34dedd4d41a5968a4eb9023d5"
+    },
+    {
+      "card_id": "H23-C02",
+      "category": "benefit",
+      "title": "Better market understanding",
+      "index_snippet": "More retail data could help farmers, growers, and producers understand their market.",
+      "source_passage": "Greater availability of data from the retail end of the supply-chain will help farmers, growers and producers have a greater understanding of the market in which they operate.",
+      "source_location": "PDF PAGE 12 — Section 3(g), para. 39, p. 12",
+      "content_sha256": "84bc3e592808b183a9d963a5025d67ae355227ccf850a6277cc7b37ea29f1e49"
+    },
+    {
+      "card_id": "H23-C03",
+      "category": "benefit",
+      "title": "Fairer supply-chain contracts",
+      "index_snippet": "The main benefits are likely to be to farmers, from having greater clarity over terms in their contracts, and greater certainty over the price they will receive.",
+      "source_passage": "The main benefits are likely to be to farmers, from having greater clarity over terms in their contracts, and greater certainty over the price they will receive.",
+      "source_location": "PDF PAGE 13 — Section 3(h), para. 48, p. 13",
+      "content_sha256": "6ed3dc9e3c8677a4c3cd6ddd52650b1db4cc56c69463f5114c5f56677fef9457"
+    },
+    {
+      "card_id": "H23-C04",
+      "category": "benefit",
+      "title": "Stronger producer bargaining",
+      "index_snippet": "this measure could help strengthen primary producers’ market position in the supply chain.",
+      "source_passage": "this measure could help strengthen primary producers’ market position in the supply chain.",
+      "source_location": "PDF PAGE 15 — Section 3(i), para. 57, p. 14",
+      "content_sha256": "516e25c544e3e23453816e98aee27e20600cc14c4358e3d7119878299ed9188f"
+    },
+    {
+      "card_id": "H23-C05",
+      "category": "cost",
+      "title": "Business familiarisation and compliance costs",
+      "index_snippet": "familiarisation costs for business and time and monetary costs associated with additional requirements",
+      "source_passage": "familiarisation costs for business and time and monetary costs associated with additional requirements",
+      "source_location": "PDF PAGE 8 — Section 3, para. 14, p. 8",
+      "content_sha256": "2ed0b1446e6f53197d96df48c996aad043853c8189bb573f05421fdd257c00b4"
+    },
+    {
+      "card_id": "H23-C06",
+      "category": "cost",
+      "title": "Government monitoring and enforcement costs",
+      "index_snippet": "additional costs to government associated with monitoring and enforcement activities",
+      "source_passage": "additional costs to government associated with monitoring and enforcement activities",
+      "source_location": "PDF PAGE 8 — Section 3, para. 14, p. 8",
+      "content_sha256": "a77694308f5c97406803bb523876749e21f1c2ec73af171e7670489496ebeab0"
+    },
+    {
+      "card_id": "H23-C07",
+      "category": "cost",
+      "title": "Higher consumer prices",
+      "index_snippet": "these costs could be passed along the supply chain, and could therefore be reflected in higher consumer costs.",
+      "source_passage": "these costs could be passed along the supply chain, and could therefore be reflected in higher consumer costs.",
+      "source_location": "PDF PAGE 14 — Section 3(h), para. 51, p. 14",
+      "content_sha256": "7e80357114ec55aa0e66de3745ee486cafa570063f618ae1ae6e4f74df64147b"
+    },
+    {
+      "card_id": "H23-C08",
+      "category": "cost",
+      "title": "Contract revision burdens",
+      "index_snippet": "cost producers through familiarisation costs, time costs of reissuing and revising contracts",
+      "source_passage": "cost producers through familiarisation costs, time costs of reissuing and revising contracts",
+      "source_location": "PDF PAGE 14 — Section 3(h), para. 50, p. 14",
+      "content_sha256": "f9bfbcc7268dfc30e5f64a2fb05b605b02ec812ec768afd0dac9c1395c67240f"
+    },
+    {
+      "card_id": "H23-C09",
+      "category": "uncertainty",
+      "title": "Consumer-price effects",
+      "index_snippet": "The impact of measures to strengthen the market position of producers on consumer prices is uncertain.",
+      "source_passage": "The impact of measures to strengthen the market position of producers on consumer prices is uncertain.",
+      "source_location": "PDF PAGE 9 — Section 3, para. 16, p. 8",
+      "content_sha256": "a5b7e6c09a5bca6d54635512de286e2c08a31d079579dd1faa77263414ad4ec4"
+    },
+    {
+      "card_id": "H23-C10",
+      "category": "alternative",
+      "title": "Leave CAP without replacement",
+      "index_snippet": "Option 1 Do minimum: Leave the CAP framework behind without replacement.",
+      "source_passage": "Option 1 Do minimum: Leave the CAP framework behind without replacement.",
+      "source_location": "PDF PAGE 1 — Summary: Intervention and Options, p. 1",
+      "content_sha256": "28ba3679c88760e820b42c00a627e14b7dc85b59f1aa433114200d23a2057de7"
+    }
+  ]
+}

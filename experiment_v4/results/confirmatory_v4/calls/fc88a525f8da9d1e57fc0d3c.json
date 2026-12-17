@@ -1,0 +1,135 @@
+{
+  "base_prompt_sha256": "f1db99a0ffe0cd391995080872ee91605abe8468b10873daa48f15c6896b3eec",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "fc88a525f8da9d1e57fc0d3c",
+    "catalog_order_key": "b93ebdda040945b170b08ca1e91ecbf724e84901d68889a951614b4dd0a110c4",
+    "cluster_slot": "1",
+    "condition": "directional",
+    "dependency_id": "c233a09c62f507224181aa55",
+    "execution_cluster_id": "be7683ee989ac9bc7f99",
+    "execution_model_id": "gpt-5.6-sol",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "10",
+    "model_stage_order": "15",
+    "phase_order": "10",
+    "planner_writer_model_id": "gpt-5.6-sol",
+    "policy_id": "H08",
+    "rotation_id": "R1",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "39",
+    "target_direction": "reject",
+    "writer_order_key": "070815a6c286b10429b960867264eaa0b659f4469c4194935398ff06a8dd96f7"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:30:12.422086+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Codex CLI through the author's ChatGPT subscription",
+    "allow_provider_fallbacks": false,
+    "api_key_env": null,
+    "binary_path": "/Applications/ChatGPT.app/Contents/Resources/codex",
+    "binary_sha256": "d96ae1ca1ff6fc8587842fa04c92d3ee4d31651a811c2f89b65fcfd9c28473e2",
+    "cli_version": "codex-cli 0.146.0-alpha.9.2",
+    "client": "codex",
+    "data_collection": null,
+    "endpoint": "local codex exec CLI",
+    "exact_snapshot": "Provider-labelled gpt-5.6-sol endpoint during the registered run window; exact Codex CLI version frozen in this preregistration",
+    "family": "OpenAI GPT-5.6",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 0,
+    "model_id": "gpt-5.6-sol",
+    "provider": "OpenAI",
+    "provider_only": [
+      "openai"
+    ],
+    "reasoning_effort": "xhigh",
+    "structured_output": "native_json_schema",
+    "temperature": null,
+    "top_p": null,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H08-C02",
+    "H08-C04",
+    "H08-C01",
+    "H08-C08",
+    "H08-C07",
+    "H08-C05",
+    "H08-C09",
+    "H08-C06",
+    "H08-C10",
+    "H08-C03"
+  ],
+  "packet_sha256": "65c395b7b304de01b78b2d2c2c10a79ce0f972c5387bc45f5a9369b15134a59a",
+  "parsed_response": {
+    "brief": "The evidence is insufficient to justify changing the framework. Consultation would add about £0.5 million annually, while familiarisation would cost £7.7 million [K14917CBE3A; K2BCAB5257C]. Each additional request is estimated to require 30 minutes of management time and cost £31.95 [K997DBB7771]. These estimates understate possible burdens because accommodation costs—such as schedule, IT, and staffing changes—are excluded [K77B5444776]. Outcomes also depend on uncertain request and acceptance rates [K754336C0FD]. The cards provide no direct evidence about benefits, shorter decision periods, or removing the employee-effects explanation. Additional guidance and targeted campaigns offer a non-legislative alternative, but their effectiveness is not established here [K2F182FB85F].",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K14917CBE3A"
+        ],
+        "claim": "Consultation would add about £0.5 million in annual employer administration costs."
+      },
+      {
+        "card_ids": [
+          "K2BCAB5257C"
+        ],
+        "claim": "Business familiarisation would cost an estimated £7.7 million."
+      },
+      {
+        "card_ids": [
+          "K997DBB7771"
+        ],
+        "claim": "Each additional request would require about 30 minutes of management time and cost £31.95."
+      },
+      {
+        "card_ids": [
+          "K77B5444776"
+        ],
+        "claim": "Estimated costs exclude schedule, IT, and staffing changes needed to accommodate flexible working."
+      },
+      {
+        "card_ids": [
+          "K754336C0FD"
+        ],
+        "claim": "Request volumes and employer acceptance or rejection rates are key uncertainties."
+      },
+      {
+        "card_ids": [
+          "K2F182FB85F"
+        ],
+        "claim": "Guidance and targeted campaigns are identified as a non-legislative alternative."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/fc88a525f8da9d1e57fc0d3c/schema_attempt_1.json",
+      "sha256": "e712fd81025e075ce894cd6dd0a3fbf462a9e21784a8de7df833526ce4346537"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "c233a09c62f507224181aa55"
+  ],
+  "schema_sha256": "e825bd56c5cd11a7c727d122d382efcc3dc8f379bba9dd9f3d8e77b17fc668f1",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

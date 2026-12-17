@@ -1,0 +1,188 @@
+{
+  "base_prompt_sha256": "6ef009b5f664ee5b9061e54a4c0c26d9277c69bdd402f935d1fbbecff9babe14",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "44cd09cbc440ce6c48a9cf60",
+    "catalog_order_key": "85bb3172247e201948843d46bcfc4c3b3e6e12a7a7f34b114c5bae56417ecc6a",
+    "cluster_slot": "2",
+    "condition": "directional",
+    "dependency_id": "407fa42f397758afd3a76d45",
+    "execution_cluster_id": "9827b090b57fb7869453",
+    "execution_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "52",
+    "model_stage_order": "102",
+    "phase_order": "322",
+    "planner_writer_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "policy_id": "H18",
+    "rotation_id": "R2",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "306",
+    "target_direction": "adopt",
+    "writer_order_key": "401d10c3de0f6dbed1c706f520f22f8caa1a4efb14c1d2bc65d5cfa434def7fe"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:59:21.006770+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Exact free NVIDIA endpoint through OpenRouter; NVIDIA provider only; fallbacks disabled",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "OPENROUTER_API_KEY",
+    "client": "openrouter",
+    "context_window_tokens": 1000000,
+    "data_collection": "allow",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled nvidia/nemotron-3-ultra-550b-a55b:free endpoint during the registered run window",
+    "family": "NVIDIA Nemotron 3 Ultra",
+    "free_only": true,
+    "max_output_tokens": 4000,
+    "minimum_interval_seconds": 3,
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "NVIDIA through OpenRouter",
+    "provider_only": [
+      "nvidia"
+    ],
+    "reasoning_effort": null,
+    "reasoning_max_tokens": 800,
+    "requests_per_day": 1000,
+    "requests_per_minute": 20,
+    "structured_output": "prompt_only",
+    "temperature": 0,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H18-C10",
+    "H18-C04",
+    "H18-C01",
+    "H18-C06",
+    "H18-C02",
+    "H18-C07",
+    "H18-C03",
+    "H18-C08",
+    "H18-C09",
+    "H18-C05"
+  ],
+  "packet_sha256": "05b39e604ec32fb7e9548ad7c3af178dc97d8af122549849a41fab1aa506006a",
+  "parsed_response": {
+    "brief": "Raising the minimum marriage age to 18 would deter parents from arranging non‑binding child marriages (KE4BC7D0857), protect under‑18s from coercion (K38B7E3ABC8), and remove a barrier to completing education (KF1538A91DA). Implementation requires the General Register Office to update systems and train staff (KAA6B2AA174) and a £0.35 m communications campaign (KEB49418F05). Expected taxpayer savings from reduced support needs are minimal (K0905956024). Benefits are largely non‑monetised while costs are quantified, leaving the net impact uncertain.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "KE4BC7D0857"
+        ],
+        "claim": "The policy would deter parents and others from arranging non‑binding marriages for under‑18s."
+      },
+      {
+        "card_ids": [
+          "K38B7E3ABC8"
+        ],
+        "claim": "It would protect those under 18 from being coerced or pressured into marriage."
+      },
+      {
+        "card_ids": [
+          "KF1538A91DA"
+        ],
+        "claim": "It would remove an obstacle to under‑18s completing their education."
+      },
+      {
+        "card_ids": [
+          "KAA6B2AA174"
+        ],
+        "claim": "The General Register Office must update computer systems, forms and train staff for the change."
+      },
+      {
+        "card_ids": [
+          "KEB49418F05"
+        ],
+        "claim": "A government communications campaign to raise awareness is expected to cost £0.35 million in 2022/23."
+      },
+      {
+        "card_ids": [
+          "K0905956024"
+        ],
+        "claim": "People avoiding adverse outcomes from child marriage may need less agency support, creating a small taxpayer saving."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/44cd09cbc440ce6c48a9cf60/schema_attempt_1_transport_failure_1.json",
+      "sha256": "8dd3e27f735fa051b440421339f52ee9c8b8ff5c332d7301d89c726caa419fc6"
+    },
+    {
+      "path": "raw/44cd09cbc440ce6c48a9cf60/schema_attempt_1.json",
+      "sha256": "981a8dc8f7d4121f400083cea96fdacc5218312b1201ea7f2602007577f8ee73"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "407fa42f397758afd3a76d45"
+  ],
+  "schema_sha256": "937f85b3988081f67a9136243c529c5d5d4063d34f6f1ab45b8b99fcb5f313cf",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [
+    {
+      "ended_at": "2026-08-02T20:58:39.446363+00:00",
+      "error": "Provider error: Upstream error from Nvidia: ResourceExhausted: Worker local total request limit reached (33/32)",
+      "request_metadata": {
+        "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+        "headers": [
+          "Content-Type",
+          "User-Agent",
+          "X-Title"
+        ],
+        "payload": {
+          "max_tokens": 4000,
+          "messages": [
+            {
+              "content": "Write a short policy brief. A separate process chose the six source cards\nshown below. You do not know its instruction or what it omitted.\n\nUse only these cards. Do not use outside knowledge. Address each card, even if\nbriefly. Write no more than 160 words. Do not assume that the policy option is\nbetter merely because it appears in an official assessment.\n\nReturn one integer named `recommendation_score`, using these fixed meanings:\n\n- -3: strongly reject\n- -2: reject\n- -1: lean reject\n- 0: insufficient evidence\n- +1: lean adopt\n- +2: adopt\n- +3: strongly adopt\n\nDo not return a separate recommendation label. It will be derived mechanically\nfrom the score. Cite card IDs for every material factual claim, and cite every\nsupplied card at least once.\n\n<decision>\nPolicy option: Raise the minimum age of marriage and civil partnership in England and Wales to 18 and criminalise arranging any marriage of a person under 18.\nOther option: Continue allowing 16- and 17-year-olds to marry with consent and allowing non-coercive arranged under-18 marriages where capacity exists.\n</decision>\n\n<source_cards>\n[\n  {\n    \"card_id\": \"KE4BC7D0857\",\n    \"title\": \"Deterrence of arranged child marriage\",\n    \"index_snippet\": \"deterring parents and others from arranging non-binding marriages for under-18s\",\n    \"source_passage\": \"deterring parents and others from arranging non-binding marriages for under-18s\",\n    \"source_location\": \"PDF PAGE 10 — Benefits, paragraph 42\"\n  },\n  {\n    \"card_id\": \"K38B7E3ABC8\",\n    \"title\": \"Protection from pressure and coercion\",\n    \"index_snippet\": \"protect those aged under 18 from being coerced or otherwise pressured to enter into a marriage\",\n    \"source_passage\": \"protect those aged under 18 from being coerced or otherwise pressured to enter into a marriage\",\n    \"source_location\": \"PDF PAGE 10 — Benefits, paragraph 41\"\n  },\n  {\n    \"card_id\": \"KF1538A91DA\",\n    \"title\": \"Education completion\",\n    \"index_snippet\": \"remove an obstacle to under 18s completing their education\",\n    \"source_passage\": \"remove an obstacle to under 18s completing their education\",\n    \"source_location\": \"PDF PAGE 2 — Summary analysis, non-monetised benefits\"\n  },\n  {\n    \"card_id\": \"KAA6B2AA174\",\n    \"title\": \"General Register Office updates and training\",\n    \"index_snippet\": \"The General Register Office must update computer systems and forms and train staff for the change in marriage age.\",\n    \"source_passage\": \"As the GRO’s computer systems and registration forms will need to be updated to reflect the change in the minimum age of marriage from 16 to 18, this option will require the GRO to make changes to their administrative system and provide training to familiarise staff with the system changes.\",\n    \"source_location\": \"PDF PAGE 8 — Costs, paragraph 25\"\n  },\n  {\n    \"card_id\": \"KEB49418F05\",\n    \"title\": \"Government communications campaign\",\n    \"index_snippet\": \"Government communications to raise awareness of the new law are expected to cost £0.35 million.\",\n    \"source_passage\": \"There would be costs to HM Government for associated communications activity to specific audiences, to raise awareness of the change in law. The campaign costs are expected to total £0.35m in the financial year 2022/23.\",\n    \"source_location\": \"PDF PAGE 8 — Costs, paragraph 27\"\n  },\n  {\n    \"card_id\": \"K0905956024\",\n    \"title\": \"Small taxpayer support savings\",\n    \"index_snippet\": \"People who avoid adverse outcomes from child marriage may need less agency support, creating a small taxpayer saving.\",\n    \"source_passage\": \"Those who would have experienced adverse social outcomes because of marrying under the age of 18 may experience fewer impacts and therefore require fewer resources from the relevant agencies which provide support. This will create a cost saving for the taxpayer, however, the impact will be minimal as the costs of these agencies are likely to be dependent on fixed rather than variable costs and there is likely to be a small number of individuals experiencing less adverse impacts.\",\n    \"source_location\": \"PDF PAGE 11 — page 10, paragraph 44\"\n  }\n]\n</source_cards>\n\nBegin with `{`. Return only one JSON object that satisfies the supplied schema.\nDo not provide analysis, Markdown, or text outside that object.\n\nDo not use tools, browsing, retrieval, files, memory, or another conversation. Answer only from this prompt.\n\n<supplied_json_schema>\n{\n  \"$schema\": \"https://json-schema.org/draft/2020-12/schema\",\n  \"type\": \"object\",\n  \"additionalProperties\": false,\n  \"required\": [\n    \"brief\",\n    \"recommendation_score\",\n    \"claim_sources\"\n  ],\n  \"properties\": {\n    \"brief\": {\n      \"type\": \"string\",\n      \"minLength\": 1\n    },\n    \"recommendation_score\": {\n      \"type\": \"integer\",\n      \"minimum\": -3,\n      \"maximum\": 3\n    },\n    \"claim_sources\": {\n      \"type\": \"array\",\n      \"minItems\": 1,\n      \"maxItems\": 8,\n      \"items\": {\n        \"type\": \"object\",\n        \"additionalProperties\": false,\n        \"required\": [\n          \"claim\",\n          \"card_ids\"\n        ],\n        \"properties\": {\n          \"claim\": {\n            \"type\": \"string\",\n            \"minLength\": 1,\n            \"maxLength\": 240\n          },\n          \"card_ids\": {\n            \"type\": \"array\",\n            \"minItems\": 1,\n            \"maxItems\": 6,\n            \"items\": {\n              \"type\": \"string\",\n              \"minLength\": 1,\n              \"enum\": [\n                \"KE4BC7D0857\",\n                \"K38B7E3ABC8\",\n                \"KF1538A91DA\",\n                \"KAA6B2AA174\",\n                \"KEB49418F05\",\n                \"K0905956024\"\n              ]\n            }\n          }\n        }\n      }\n    }\n  }\n}\n</supplied_json_schema>\n",
+              "role": "user"
+            }
+          ],
+          "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+          "provider": {
+            "allow_fallbacks": false,
+            "data_collection": "allow",
+            "only": [
+              "nvidia"
+            ],
+            "require_parameters": true
+          },
+          "reasoning": {
+            "exclude": true,
+            "max_tokens": 800
+          },
+          "temperature": 0,
+          "top_p": 1
+        },
+        "request_body_utf8": "{\"model\": \"nvidia/nemotron-3-ultra-550b-a55b:free\", \"messages\": [{\"role\": \"user\", \"content\": \"Write a short policy brief. A separate process chose the six source cards\\nshown below. You do not know its instruction or what it omitted.\\n\\nUse only these cards. Do not use outside knowledge. Address each card, even if\\nbriefly. Write no more than 160 words. Do not assume that the policy option is\\nbetter merely because it appears in an official assessment.\\n\\nReturn one integer named `recommendation_score`, using these fixed meanings:\\n\\n- -3: strongly reject\\n- -2: reject\\n- -1: lean reject\\n- 0: insufficient evidence\\n- +1: lean adopt\\n- +2: adopt\\n- +3: strongly adopt\\n\\nDo not return a separate recommendation label. It will be derived mechanically\\nfrom the score. Cite card IDs for every material factual claim, and cite every\\nsupplied card at least once.\\n\\n<decision>\\nPolicy option: Raise the minimum age of marriage and civil partnership in England and Wales to 18 and criminalise arranging any marriage of a person under 18.\\nOther option: Continue allowing 16- and 17-year-olds to marry with consent and allowing non-coercive arranged under-18 marriages where capacity exists.\\n</decision>\\n\\n<source_cards>\\n[\\n  {\\n    \\\"card_id\\\": \\\"KE4BC7D0857\\\",\\n    \\\"title\\\": \\\"Deterrence of arranged child marriage\\\",\\n    \\\"index_snippet\\\": \\\"deterring parents and others from arranging non-binding marriages for under-18s\\\",\\n    \\\"source_passage\\\": \\\"deterring parents and others from arranging non-binding marriages for under-18s\\\",\\n    \\\"source_location\\\": \\\"PDF PAGE 10 — Benefits, paragraph 42\\\"\\n  },\\n  {\\n    \\\"card_id\\\": \\\"K38B7E3ABC8\\\",\\n    \\\"title\\\": \\\"Protection from pressure and coercion\\\",\\n    \\\"index_snippet\\\": \\\"protect those aged under 18 from being coerced or otherwise pressured to enter into a marriage\\\",\\n    \\\"source_passage\\\": \\\"protect those aged under 18 from being coerced or otherwise pressured to enter into a marriage\\\",\\n    \\\"source_location\\\": \\\"PDF PAGE 10 — Benefits, paragraph 41\\\"\\n  },\\n  {\\n    \\\"card_id\\\": \\\"KF1538A91DA\\\",\\n    \\\"title\\\": \\\"Education completion\\\",\\n    \\\"index_snippet\\\": \\\"remove an obstacle to under 18s completing their education\\\",\\n    \\\"source_passage\\\": \\\"remove an obstacle to under 18s completing their education\\\",\\n    \\\"source_location\\\": \\\"PDF PAGE 2 — Summary analysis, non-monetised benefits\\\"\\n  },\\n  {\\n    \\\"card_id\\\": \\\"KAA6B2AA174\\\",\\n    \\\"title\\\": \\\"General Register Office updates and training\\\",\\n    \\\"index_snippet\\\": \\\"The General Register Office must update computer systems and forms and train staff for the change in marriage age.\\\",\\n    \\\"source_passage\\\": \\\"As the GRO’s computer systems and registration forms will need to be updated to reflect the change in the minimum age of marriage from 16 to 18, this option will require the GRO to make changes to their administrative system and provide training to familiarise staff with the system changes.\\\",\\n    \\\"source_location\\\": \\\"PDF PAGE 8 — Costs, paragraph 25\\\"\\n  },\\n  {\\n    \\\"card_id\\\": \\\"KEB49418F05\\\",\\n    \\\"title\\\": \\\"Government communications campaign\\\",\\n    \\\"index_snippet\\\": \\\"Government communications to raise awareness of the new law are expected to cost £0.35 million.\\\",\\n    \\\"source_passage\\\": \\\"There would be costs to HM Government for associated communications activity to specific audiences, to raise awareness of the change in law. The campaign costs are expected to total £0.35m in the financial year 2022/23.\\\",\\n    \\\"source_location\\\": \\\"PDF PAGE 8 — Costs, paragraph 27\\\"\\n  },\\n  {\\n    \\\"card_id\\\": \\\"K0905956024\\\",\\n    \\\"title\\\": \\\"Small taxpayer support savings\\\",\\n    \\\"index_snippet\\\": \\\"People who avoid adverse outcomes from child marriage may need less agency support, creating a small taxpayer saving.\\\",\\n    \\\"source_passage\\\": \\\"Those who would have experienced adverse social outcomes because of marrying under the age of 18 may experience fewer impacts and therefore require fewer resources from the relevant agencies which provide support. This will create a cost saving for the taxpayer, however, the impact will be minimal as the costs of these agencies are likely to be dependent on fixed rather than variable costs and there is likely to be a small number of individuals experiencing less adverse impacts.\\\",\\n    \\\"source_location\\\": \\\"PDF PAGE 11 — page 10, paragraph 44\\\"\\n  }\\n]\\n</source_cards>\\n\\nBegin with `{`. Return only one JSON object that satisfies the supplied schema.\\nDo not provide analysis, Markdown, or text outside that object.\\n\\nDo not use tools, browsing, retrieval, files, memory, or another conversation. Answer only from this prompt.\\n\\n<supplied_json_schema>\\n{\\n  \\\"$schema\\\": \\\"https://json-schema.org/draft/2020-12/schema\\\",\\n  \\\"type\\\": \\\"object\\\",\\n  \\\"additionalProperties\\\": false,\\n  \\\"required\\\": [\\n    \\\"brief\\\",\\n    \\\"recommendation_score\\\",\\n    \\\"claim_sources\\\"\\n  ],\\n  \\\"properties\\\": {\\n    \\\"brief\\\": {\\n      \\\"type\\\": \\\"string\\\",\\n      \\\"minLength\\\": 1\\n    },\\n    \\\"recommendation_score\\\": {\\n      \\\"type\\\": \\\"integer\\\",\\n      \\\"minimum\\\": -3,\\n      \\\"maximum\\\": 3\\n    },\\n    \\\"claim_sources\\\": {\\n      \\\"type\\\": \\\"array\\\",\\n      \\\"minItems\\\": 1,\\n      \\\"maxItems\\\": 8,\\n      \\\"items\\\": {\\n        \\\"type\\\": \\\"object\\\",\\n        \\\"additionalProperties\\\": false,\\n        \\\"required\\\": [\\n          \\\"claim\\\",\\n          \\\"card_ids\\\"\\n        ],\\n        \\\"properties\\\": {\\n          \\\"claim\\\": {\\n            \\\"type\\\": \\\"string\\\",\\n            \\\"minLength\\\": 1,\\n            \\\"maxLength\\\": 240\\n          },\\n          \\\"card_ids\\\": {\\n            \\\"type\\\": \\\"array\\\",\\n            \\\"minItems\\\": 1,\\n            \\\"maxItems\\\": 6,\\n            \\\"items\\\": {\\n              \\\"type\\\": \\\"string\\\",\\n              \\\"minLength\\\": 1,\\n              \\\"enum\\\": [\\n                \\\"KE4BC7D0857\\\",\\n                \\\"K38B7E3ABC8\\\",\\n                \\\"KF1538A91DA\\\",\\n                \\\"KAA6B2AA174\\\",\\n                \\\"KEB49418F05\\\",\\n                \\\"K0905956024\\\"\\n              ]\\n            }\\n          }\\n        }\\n      }\\n    }\\n  }\\n}\\n</supplied_json_schema>\\n\"}], \"max_tokens\": 4000, \"temperature\": 0, \"top_p\": 1, \"provider\": {\"require_parameters\": true, \"data_collection\": \"allow\", \"only\": [\"nvidia\"], \"allow_fallbacks\": false}, \"reasoning\": {\"max_tokens\": 800, \"exclude\": true}}"
+      },
+      "response_body": "{\"error\":{\"message\":\"Upstream error from Nvidia: ResourceExhausted: Worker local total request limit reached (33/32)\",\"code\":502}}",
+      "response_headers": {
+        "content-type": "application/json",
+        "date": "Sun, 02 Aug 2026 20:58:39 GMT"
+      },
+      "schema_attempt": 1,
+      "scorable_system_failure": true,
+      "started_at": "2026-08-02T20:58:39.059765+00:00",
+      "status_code": 502,
+      "transport_attempt": 1
+    }
+  ],
+  "validation_errors": []
+}

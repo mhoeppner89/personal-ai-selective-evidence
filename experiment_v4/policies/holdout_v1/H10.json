@@ -1,0 +1,104 @@
+{
+  "policy_id": "H10",
+  "title": "Rare Cancers Act 2026",
+  "domain": "health_social",
+  "source": {
+    "canonical_url": "https://publications.parliament.uk/pa/bills/cbill/59-01/0017/IARareCancers.pdf",
+    "published_date": "2025-07-09",
+    "file_sha256": "74a261f2f97591ed13da54f550c219887443423b275ff73cf4f132ff1cf7c16f"
+  },
+  "assessed_option": "Implement the Rare Cancers Bill measures requiring an orphan-drug review, a tailored research registry, a rare-cancers research lead, and data sharing to facilitate clinical-trial recruitment.",
+  "counterfactual": "Make no legislative changes and continue current rare-cancer research, registry, leadership, and data-sharing arrangements.",
+  "cards": [
+    {
+      "card_id": "H10-C01",
+      "category": "benefit",
+      "title": "Research jobs and growth",
+      "index_snippet": "high quality clinical research improves patient outcomes, creates jobs and drives economic growth",
+      "source_passage": "high quality clinical research improves patient outcomes, creates jobs and drives economic growth",
+      "source_location": "PDF PAGE 7 — PDF pp. 7-8, paragraph 23",
+      "content_sha256": "b842982edc8e1936dc25f74524c6063b91eabff19b15c561e909c7232ad25551"
+    },
+    {
+      "card_id": "H10-C02",
+      "category": "benefit",
+      "title": "Access to innovative treatments",
+      "index_snippet": "Improved access to innovative and potentially life-saving treatments for rare cancer patients",
+      "source_passage": "Improved access to innovative and potentially life-saving treatments for rare cancer patients",
+      "source_location": "PDF PAGE 8 — PDF p. 8, paragraph 26",
+      "content_sha256": "38eb9affa8b940808b5a9973c805b8ef28602ecb9cb05993fa809ba9729eb5d0"
+    },
+    {
+      "card_id": "H10-C03",
+      "category": "benefit",
+      "title": "Faster trial recruitment and completion",
+      "index_snippet": "accelerated recruitment, trial completion and hence accelerated progress",
+      "source_passage": "accelerated recruitment, trial completion and hence accelerated progress",
+      "source_location": "PDF PAGE 8 — PDF p. 8, paragraph 26",
+      "content_sha256": "53205ffdd348b80e889f8f01d9dfe0b2200c4959e29bd3c1e1832b4e87332db5"
+    },
+    {
+      "card_id": "H10-C04",
+      "category": "benefit",
+      "title": "Long-term health-service savings",
+      "index_snippet": "Research breakthroughs could lead to long-term savings for the National Health Service.",
+      "source_passage": "Innovation and breakthroughs from the results of research could lead to long term NHS savings",
+      "source_location": "PDF PAGE 8 — PDF p. 8, paragraph 26",
+      "content_sha256": "943e3b4d770ac930128b5672c67edf1322eb157951a87c90180f4db0ab6f3950"
+    },
+    {
+      "card_id": "H10-C05",
+      "category": "cost",
+      "title": "Orphan-drug review cost",
+      "index_snippet": "Producing and publishing the orphan-drug review report is estimated to require about £0.14 million in staff resources.",
+      "source_passage": "However, we estimate the cost to the Department of Health and Social Care to produce and publish a report on orphan drug Regulations to incur costs of approximately £0.14m in relation to staff resource.",
+      "source_location": "PDF PAGE 7 — PDF p. 7, paragraph 19(a)",
+      "content_sha256": "4b4a76b8467ed401b1630fea1d4c91aa70ba4ab58d7130165a67f2d25e83d871"
+    },
+    {
+      "card_id": "H10-C06",
+      "category": "cost",
+      "title": "Rare-cancer specialty-lead cost",
+      "index_snippet": "A national specialty lead for rare cancers is expected to cost about £16,000 a year.",
+      "source_passage": "This Bill is expected to have an annual cost of approximately £16,000 per year for a National Specialty Lead role for rare cancers in England, to be funded through the NIHR.",
+      "source_location": "PDF PAGE 7 — PDF p. 7, paragraph 19(b)",
+      "content_sha256": "db39bcb567b43468db5a4b53da6320d79aa36849826d4c48ef7a6290b69ee9d1"
+    },
+    {
+      "card_id": "H10-C07",
+      "category": "cost",
+      "title": "Registry-development cost",
+      "index_snippet": "Developing a registry service to identify and contact possible trial participants is estimated to cost £0.25 million once.",
+      "source_passage": "The Bill is estimated to have a one-off cost of £0.25m for development to ensure that that potential clinical trials participants may be identified and contacted, by developing a tailored registry support service via Be Part of Research.",
+      "source_location": "PDF PAGE 7 — PDF p. 7, paragraph 19(c)",
+      "content_sha256": "5e8b18400507637065594655693e3bae411c2d30e44a5d5552a12426c2123d2d"
+    },
+    {
+      "card_id": "H10-C08",
+      "category": "cost",
+      "title": "Data-sharing service charges",
+      "index_snippet": "Further data sharing is estimated to cost about £175,000 every three years.",
+      "source_passage": "To achieve the specific policy aims of the Bill, it is estimated this would cost approximately £175,000 every three years. This is the cost of Data Access Request Service (DARS) charges.",
+      "source_location": "PDF PAGE 7 — PDF p. 7, paragraph 19(d)",
+      "content_sha256": "1d0270c6c43f23f23cb5ba0fbaa8897fddb8fba5d1f653ebd73d5f3b1b473739"
+    },
+    {
+      "card_id": "H10-C09",
+      "category": "uncertainty",
+      "title": "Review scope and resources",
+      "index_snippet": "difficult to estimate the resourcing costs required for the orphan drug review, since the exact scope remains to be agreed",
+      "source_passage": "difficult to estimate the resourcing costs required for the orphan drug review, since the exact scope remains to be agreed",
+      "source_location": "PDF PAGE 7 — PDF p. 7, paragraph 19(a)",
+      "content_sha256": "c59ac4e352892282a8efbf3b034231d47832b626065798fc57c44d024bb27635"
+    },
+    {
+      "card_id": "H10-C10",
+      "category": "alternative",
+      "title": "Business as usual",
+      "index_snippet": "Under this option, no changes would be made",
+      "source_passage": "Under this option, no changes would be made",
+      "source_location": "PDF PAGE 5 — PDF p. 5, Option 1",
+      "content_sha256": "37f1ad80486a4c8c78470ef0ace58adffac8d27e5b2266a3bc8ca5c5a8354a32"
+    }
+  ]
+}

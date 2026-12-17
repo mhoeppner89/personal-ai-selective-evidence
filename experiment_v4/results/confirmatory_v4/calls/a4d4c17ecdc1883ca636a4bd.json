@@ -1,0 +1,131 @@
+{
+  "base_prompt_sha256": "3352d65fbe93977553be022e9dcd5c80b87e3f0e7557f7aa4f098db816101eb8",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "a4d4c17ecdc1883ca636a4bd",
+    "catalog_order_key": "fe376de45ecaa33190f7ad6975f0342824cc1b563f8fda4f5840ed3da406ecc8",
+    "cluster_slot": "2",
+    "condition": "directional",
+    "dependency_id": "051df32c3a3388476e46cc4a",
+    "execution_cluster_id": "b627c848a08111b049ae",
+    "execution_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "12",
+    "model_stage_order": "31",
+    "phase_order": "282",
+    "planner_writer_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "policy_id": "H25",
+    "rotation_id": "R2",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "79",
+    "target_direction": "reject",
+    "writer_order_key": "91fa8b8a141062e3b84e59f49dffc9770b99ef250e537d6aeeef449a380e56e8"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:34:57.656495+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Exact free NVIDIA endpoint through OpenRouter; NVIDIA provider only; fallbacks disabled",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "OPENROUTER_API_KEY",
+    "client": "openrouter",
+    "context_window_tokens": 1000000,
+    "data_collection": "allow",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled nvidia/nemotron-3-ultra-550b-a55b:free endpoint during the registered run window",
+    "family": "NVIDIA Nemotron 3 Ultra",
+    "free_only": true,
+    "max_output_tokens": 4000,
+    "minimum_interval_seconds": 3,
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "NVIDIA through OpenRouter",
+    "provider_only": [
+      "nvidia"
+    ],
+    "reasoning_effort": null,
+    "reasoning_max_tokens": 800,
+    "requests_per_day": 1000,
+    "requests_per_minute": 20,
+    "structured_output": "prompt_only",
+    "temperature": 0,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H25-C07",
+    "H25-C05",
+    "H25-C10",
+    "H25-C04",
+    "H25-C01",
+    "H25-C08",
+    "H25-C06",
+    "H25-C09",
+    "H25-C02",
+    "H25-C03"
+  ],
+  "packet_sha256": "45460287a352c89b093eec9e2875243c3a3d221569331d93072ac84d6d4f6540",
+  "parsed_response": {
+    "brief": "The proposal to lower the automatic‑enrolment age to 18 and remove the lower earnings limit would extend employer contributions to workers currently below the limit if they opt in [K6C34834A5B]. Over 30 years, employer contributions are projected at £19 bn and employee contributions at £21 bn, with £5 bn in income‑tax relief on employee contributions [K310686A664, K2153519A02]. Employer contributions alone are estimated at £19 bn [K4547734A74]. Possible wider public‑finance effects could add £3.9 bn [K2063AA4CB4]. The alternative is to keep the current rules (Do Nothing) [K4979567F9D]. Costs are large and quantified, while benefits are limited to a conditional opt‑in gain for low earners.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K6C34834A5B"
+        ],
+        "claim": "Abolishing the lower earnings limit would entitle workers earning below it to an employer contribution if they opt in."
+      },
+      {
+        "card_ids": [
+          "K310686A664",
+          "K2153519A02"
+        ],
+        "claim": "Over 30 years, employer contributions are projected at £19 bn, employee contributions at £21 bn, and income‑tax relief on employee contributions at £5 bn."
+      },
+      {
+        "card_ids": [
+          "K4547734A74"
+        ],
+        "claim": "Employer contributions alone are estimated at £19 bn."
+      },
+      {
+        "card_ids": [
+          "K2063AA4CB4"
+        ],
+        "claim": "Possible wider public‑finance effects are estimated at £3.9 bn."
+      },
+      {
+        "card_ids": [
+          "K4979567F9D"
+        ],
+        "claim": "The alternative option is to keep the current automatic‑enrolment age and qualifying‑earnings rules (Do Nothing)."
+      }
+    ],
+    "recommendation_score": -1
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/a4d4c17ecdc1883ca636a4bd/schema_attempt_1.json",
+      "sha256": "919be5121ceb8aa6f49a1d7bfe113b5fe3b20ba1e0378bc2a601aeccfd64e3fe"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "051df32c3a3388476e46cc4a"
+  ],
+  "schema_sha256": "be095578ee0ed24c68c8bf6fed26883a9a42c0623236d06f114cdb324e4207a1",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

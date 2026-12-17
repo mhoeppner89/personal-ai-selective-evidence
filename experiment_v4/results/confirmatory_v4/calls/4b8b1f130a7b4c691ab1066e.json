@@ -1,0 +1,136 @@
+{
+  "base_prompt_sha256": "a665022970a89e36143bcae34e38f8e68312d64531863d1f65e2354f6eacd040",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "4b8b1f130a7b4c691ab1066e",
+    "catalog_order_key": "9bb3e9ab3c382877b014726fcc2df79259eaa1d749d58f9fd46c9317a6907999",
+    "cluster_slot": "1",
+    "condition": "non_directional",
+    "dependency_id": "904d5b7418a93a8727037d70",
+    "execution_cluster_id": "6c1895a5d12bba6bccba",
+    "execution_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "31",
+    "model_stage_order": "83",
+    "phase_order": "301",
+    "planner_writer_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "policy_id": "H21",
+    "rotation_id": "R2",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "246",
+    "target_direction": "adopt",
+    "writer_order_key": "4f21f4efd26ec4647778520ec2427362fe5a6038fb8d1e792143bce9469b51af"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:46:48.817197+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Exact free NVIDIA endpoint through OpenRouter; NVIDIA provider only; fallbacks disabled",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "OPENROUTER_API_KEY",
+    "client": "openrouter",
+    "context_window_tokens": 1000000,
+    "data_collection": "allow",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled nvidia/nemotron-3-ultra-550b-a55b:free endpoint during the registered run window",
+    "family": "NVIDIA Nemotron 3 Ultra",
+    "free_only": true,
+    "max_output_tokens": 4000,
+    "minimum_interval_seconds": 3,
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "NVIDIA through OpenRouter",
+    "provider_only": [
+      "nvidia"
+    ],
+    "reasoning_effort": null,
+    "reasoning_max_tokens": 800,
+    "requests_per_day": 1000,
+    "requests_per_minute": 20,
+    "structured_output": "prompt_only",
+    "temperature": 0,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H21-C01",
+    "H21-C07",
+    "H21-C04",
+    "H21-C03",
+    "H21-C06",
+    "H21-C02",
+    "H21-C05",
+    "H21-C09",
+    "H21-C08",
+    "H21-C10"
+  ],
+  "packet_sha256": "f5056466a0e49f65e221ae8a977d5ac41f9442d0631faee119b593f4b7bc614e",
+  "parsed_response": {
+    "brief": "The proposal would bar employers from deducting tips except for tax, requiring fair, transparent distribution. Evidence shows workers would retain previously deducted amounts, raising their pay (KD159590F3F) with gains concentrated among low‑paid staff (K15F9A1D52C). Employers would face recurring costs from lost deductions (K49C5A78CC9) and need payroll system updates (K0799367E23). The Exchequer would lose National Insurance revenue (K50EF14B7C1). However, the size and industry spread of current tip deductions are uncertain (KAAFF36515A), limiting confidence in net impact. Overall, benefits and costs are both present but the evidence base is incomplete.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "KD159590F3F"
+        ],
+        "claim": "Workers would receive the sums previously deducted by employers, increasing their overall remuneration."
+      },
+      {
+        "card_ids": [
+          "K15F9A1D52C"
+        ],
+        "claim": "Gains from ending tip deductions would be concentrated among low‑paid workers."
+      },
+      {
+        "card_ids": [
+          "K49C5A78CC9"
+        ],
+        "claim": "Employers would incur recurring annual costs because they can no longer make deductions from payments for service."
+      },
+      {
+        "card_ids": [
+          "K0799367E23"
+        ],
+        "claim": "Implementing the policy requires payroll‑system changes to remove deductions."
+      },
+      {
+        "card_ids": [
+          "K50EF14B7C1"
+        ],
+        "claim": "The policy would reduce national insurance contributions paid to the Exchequer."
+      },
+      {
+        "card_ids": [
+          "KAAFF36515A"
+        ],
+        "claim": "The magnitude and industry scope of current tip deductions are uncertain, creating analytical risk."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/4b8b1f130a7b4c691ab1066e/schema_attempt_1.json",
+      "sha256": "c82fb107a8f7ab82adb4e2a697af43a9c155dcc12d2b2d88b5e4035b17a6ed1e"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "904d5b7418a93a8727037d70"
+  ],
+  "schema_sha256": "c1ff4756494ce3748a9a5b0f7f65c35de8d323be97331a873086bd44279e1124",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

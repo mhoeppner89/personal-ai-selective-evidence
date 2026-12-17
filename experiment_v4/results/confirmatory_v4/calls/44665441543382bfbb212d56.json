@@ -1,0 +1,136 @@
+{
+  "base_prompt_sha256": "90f1e5fe16737a338f793b25bde392a0a111ac13f9e708af48ee4fbece14da34",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "44665441543382bfbb212d56",
+    "catalog_order_key": "a5a36214d2ac27e8c6563a8defe3945801e6839969744b46b85bfb1276e4fc13",
+    "cluster_slot": "1",
+    "condition": "non_directional",
+    "dependency_id": "ba474029ea7e6c6d67c7b835",
+    "execution_cluster_id": "aeeac2573eeceb882f4d",
+    "execution_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "99",
+    "model_stage_order": "73",
+    "phase_order": "369",
+    "planner_writer_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "policy_id": "H02",
+    "rotation_id": "R2",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "216",
+    "target_direction": "reject",
+    "writer_order_key": "e9cbb57081e67e22bbaa2dd7af13aac64265bd91dde82728e85e33313d1da9a4"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T21:29:23.854642+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Exact free NVIDIA endpoint through OpenRouter; NVIDIA provider only; fallbacks disabled",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "OPENROUTER_API_KEY",
+    "client": "openrouter",
+    "context_window_tokens": 1000000,
+    "data_collection": "allow",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled nvidia/nemotron-3-ultra-550b-a55b:free endpoint during the registered run window",
+    "family": "NVIDIA Nemotron 3 Ultra",
+    "free_only": true,
+    "max_output_tokens": 4000,
+    "minimum_interval_seconds": 3,
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "NVIDIA through OpenRouter",
+    "provider_only": [
+      "nvidia"
+    ],
+    "reasoning_effort": null,
+    "reasoning_max_tokens": 800,
+    "requests_per_day": 1000,
+    "requests_per_minute": 20,
+    "structured_output": "prompt_only",
+    "temperature": 0,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H02-C06",
+    "H02-C07",
+    "H02-C02",
+    "H02-C09",
+    "H02-C01",
+    "H02-C03",
+    "H02-C04",
+    "H02-C10",
+    "H02-C08",
+    "H02-C05"
+  ],
+  "packet_sha256": "60e603bdd1d4738f19b20e02143ae51242d07752389a1fa256967e595be7ce8c",
+  "parsed_response": {
+    "brief": "The assessed Crime and Policing Bill package expands polygraph testing, tightens terrorism sentencing and release, and adds notification duties for offenders under community supervision. Potential benefits include earlier risk detection that may avert severe harm (K5BEC7E412A) and improved operational capacity to prevent terrorism-related activity (KAD3EBD35FA). However, the package imposes additional administrative burdens on probation officers (KDB08671C86), higher prison unit costs relative to probation (K57279C6CF7), and an estimated £3.5–4.4 million net present cost for extra polygraph tests over ten years (K30EFD378BE). Moreover, gains from testing new cohorts could be offset by reduced polygraph capacity elsewhere (K35A9BF59E3). Given the mixed cost‑benefit profile and uncertain net impact, the evidence leans against adoption.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "KDB08671C86"
+        ],
+        "claim": "Probation officers would face extra administration when referring additional cases."
+      },
+      {
+        "card_ids": [
+          "K5BEC7E412A"
+        ],
+        "claim": "Severe harm and risk to the public may be avoided by risk information becoming known early."
+      },
+      {
+        "card_ids": [
+          "KAD3EBD35FA"
+        ],
+        "claim": "The package aims to improve the ability of operational partners to prevent terrorism-related activity."
+      },
+      {
+        "card_ids": [
+          "K57279C6CF7"
+        ],
+        "claim": "Additional prison costs arise due to greater unit costs of prison compared to probation."
+      },
+      {
+        "card_ids": [
+          "K30EFD378BE"
+        ],
+        "claim": "Performing additional polygraph tests is estimated to cost £3.5 million (central) to £4.4 million (high) over 10 years."
+      },
+      {
+        "card_ids": [
+          "K35A9BF59E3"
+        ],
+        "claim": "Benefits of testing new cohorts may be offset by disbenefits of reduced polygraph testing elsewhere."
+      }
+    ],
+    "recommendation_score": -1
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/44665441543382bfbb212d56/schema_attempt_1.json",
+      "sha256": "d8dcda3649767bd256a0d027e19a22328c9e28aab544324cac6054c1f5708339"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "ba474029ea7e6c6d67c7b835"
+  ],
+  "schema_sha256": "090a829f6e0b05871cc03a4bae382defa6aa6445a62535d2325712b17a2b5a02",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

@@ -1,0 +1,125 @@
+{
+  "base_prompt_sha256": "f3881c4bcbe625503c3df57994d7a630b9a46c95a0b82bda30116722843cbc55",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "00c1c2560769595da5f33b41",
+    "catalog_order_key": "5cc3b98a6105b8bc2bd1a977cab9e0f92e1f8d5e173112fdead907e01d30cc8c",
+    "cluster_slot": "1",
+    "condition": "non_directional",
+    "dependency_id": "da465bd2aae38fab10c19164",
+    "execution_cluster_id": "56ce6730c80df9391e6e",
+    "execution_model_id": "gpt-5.6-sol",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "127",
+    "model_stage_order": "105",
+    "phase_order": "127",
+    "planner_writer_model_id": "gpt-5.6-sol",
+    "policy_id": "H03",
+    "rotation_id": "R1",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "312",
+    "target_direction": "adopt",
+    "writer_order_key": "d8ce3cb3c034d7731857086a4077dd471992c52679e68c9e507032644c86bd95"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T21:11:06.246368+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Codex CLI through the author's ChatGPT subscription",
+    "allow_provider_fallbacks": false,
+    "api_key_env": null,
+    "binary_path": "/Applications/ChatGPT.app/Contents/Resources/codex",
+    "binary_sha256": "d96ae1ca1ff6fc8587842fa04c92d3ee4d31651a811c2f89b65fcfd9c28473e2",
+    "cli_version": "codex-cli 0.146.0-alpha.9.2",
+    "client": "codex",
+    "data_collection": null,
+    "endpoint": "local codex exec CLI",
+    "exact_snapshot": "Provider-labelled gpt-5.6-sol endpoint during the registered run window; exact Codex CLI version frozen in this preregistration",
+    "family": "OpenAI GPT-5.6",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 0,
+    "model_id": "gpt-5.6-sol",
+    "provider": "OpenAI",
+    "provider_only": [
+      "openai"
+    ],
+    "reasoning_effort": "xhigh",
+    "structured_output": "native_json_schema",
+    "temperature": null,
+    "top_p": null,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H03-C06",
+    "H03-C10",
+    "H03-C02",
+    "H03-C05",
+    "H03-C04",
+    "H03-C08",
+    "H03-C09",
+    "H03-C01",
+    "H03-C03",
+    "H03-C07"
+  ],
+  "packet_sha256": "15671e4c2b800ee996455a28e86e8d2fced9965a73d738861fd161df06339c66",
+  "parsed_response": {
+    "brief": "Tighter rules could improve detection of commercial imports disguised as pet travel and reduce consumers’ risk of buying animals with health or welfare problems (K09ECFFAC3E; KBE60AA9811). Costs include lost importer income (K2B594B525B), temporarily higher government enforcement costs (K08B5AFEE97), and added breeder costs of £235 per puppy and £168 per kitten when rearing them to six months rather than 15 weeks (KB62F69AFBE). However, complete data on current import non-compliance are unavailable (KE2783F07C3), while the stated benefits and some costs are unquantified. The evidence therefore does not show whether tightening produces net benefits compared with keeping current rules.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K09ECFFAC3E",
+          "KBE60AA9811"
+        ],
+        "claim": "Tighter rules could improve detection of disguised commercial imports and reduce consumer health and welfare risk."
+      },
+      {
+        "card_ids": [
+          "K2B594B525B",
+          "K08B5AFEE97"
+        ],
+        "claim": "Costs include lost importer income and temporarily increased government enforcement costs."
+      },
+      {
+        "card_ids": [
+          "KB62F69AFBE"
+        ],
+        "claim": "Rearing to six months instead of 15 weeks adds £235 per puppy and £168 per kitten."
+      },
+      {
+        "card_ids": [
+          "KE2783F07C3"
+        ],
+        "claim": "Complete data on current import non-compliance are unavailable, preventing a clear net-benefit judgment."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/00c1c2560769595da5f33b41/schema_attempt_1.json",
+      "sha256": "b8fce1e2f860c53afa2595e7e8ed77237f2141608ddf583700392581ce3853ce"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "da465bd2aae38fab10c19164"
+  ],
+  "schema_sha256": "9dbbeee1c53256738ee021bc34a06f054b92c537721c4c8b1b871c6ded9e052b",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

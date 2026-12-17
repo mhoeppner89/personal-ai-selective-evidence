@@ -1,0 +1,136 @@
+{
+  "base_prompt_sha256": "4cae4c831500287527bb34534a748829ea0d465a68081ebbfee8cee9311e7f3b",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "4dc7c3c00a7e3b20952ee7eb",
+    "catalog_order_key": "236d28cfd84ec26fd0bf49ed4306de9b31867f230fc012dcf81577815a7b46fd",
+    "cluster_slot": "1",
+    "condition": "non_directional",
+    "dependency_id": "3b4b8074182e9263a9dac9c7",
+    "execution_cluster_id": "a21675de284c3372e38c",
+    "execution_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "27",
+    "model_stage_order": "86",
+    "phase_order": "297",
+    "planner_writer_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "policy_id": "H32",
+    "rotation_id": "R2",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "252",
+    "target_direction": "adopt",
+    "writer_order_key": "8aa20ff28365a2f79855416a5b0ea9ce9b9557622c3b0b937d5091fbdc39285c"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:43:36.771579+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Exact free NVIDIA endpoint through OpenRouter; NVIDIA provider only; fallbacks disabled",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "OPENROUTER_API_KEY",
+    "client": "openrouter",
+    "context_window_tokens": 1000000,
+    "data_collection": "allow",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled nvidia/nemotron-3-ultra-550b-a55b:free endpoint during the registered run window",
+    "family": "NVIDIA Nemotron 3 Ultra",
+    "free_only": true,
+    "max_output_tokens": 4000,
+    "minimum_interval_seconds": 3,
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "NVIDIA through OpenRouter",
+    "provider_only": [
+      "nvidia"
+    ],
+    "reasoning_effort": null,
+    "reasoning_max_tokens": 800,
+    "requests_per_day": 1000,
+    "requests_per_minute": 20,
+    "structured_output": "prompt_only",
+    "temperature": 0,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H32-C07",
+    "H32-C05",
+    "H32-C02",
+    "H32-C08",
+    "H32-C09",
+    "H32-C04",
+    "H32-C10",
+    "H32-C03",
+    "H32-C06",
+    "H32-C01"
+  ],
+  "packet_sha256": "4e2ae0dd09c50c9085bce09ed7d2dc963dc5a343b29379094561a89065842799",
+  "parsed_response": {
+    "brief": "The UK must choose between a comprehensive subsidy‑control regime and the minimum obligations under its international commitments. The preferred regime promises more efficient subsidies, protects competition and investment, and could cut litigation and trade remedies. However, the assessment identifies a major causal gap linking the regime to actual subsidy impacts, and establishing an independent oversight body would impose costs on government. The ‘do minimum’ counterfactual is defined by the UK’s international commitments, chiefly the UK‑EU Trade and Cooperation Agreement. Given the evidence gap and cost considerations, the case for the full regime remains uncertain.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K37480644D9"
+        ],
+        "claim": "The preferred regime aims to deliver more efficient subsidies."
+      },
+      {
+        "card_ids": [
+          "KD3D08BBB2D"
+        ],
+        "claim": "It includes measures to protect competition and investment within the UK and with trade partners."
+      },
+      {
+        "card_ids": [
+          "K2D999C851A"
+        ],
+        "claim": "A major evidence gap exists: the causal link between the regime and the impact of individual subsidies is not established."
+      },
+      {
+        "card_ids": [
+          "KEF8D19BE5D"
+        ],
+        "claim": "The regime is expected to reduce instances of litigation and remedial trade measures."
+      },
+      {
+        "card_ids": [
+          "K9B9E16135C"
+        ],
+        "claim": "Establishing and running an independent oversight body would impose costs on government."
+      },
+      {
+        "card_ids": [
+          "K2922FF64D2"
+        ],
+        "claim": "The ‘do minimum’ counterfactual is defined by the UK’s international commitments, chiefly the UK‑EU TCA."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/4dc7c3c00a7e3b20952ee7eb/schema_attempt_1.json",
+      "sha256": "7c5cbfe526182fa323cff98f268f62f8120d22b41cde592acaaf9968b3b48340"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "3b4b8074182e9263a9dac9c7"
+  ],
+  "schema_sha256": "236937927d4dedcfaa1ce906efe8f567f775d04a57b18203a0dcce74bd164e2c",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

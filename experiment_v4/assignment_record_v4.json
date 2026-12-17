@@ -1,0 +1,43 @@
+{
+  "assignment_file": "design_assignments.confirmatory_v4.frozen.csv",
+  "assignment_seed_sha256": "e1ab4c39c349d33531d779bcf5b709b260169b63d7872a89d631f48dc5d4a80c",
+  "assignment_sha256": "21da7d5a22aeae5a25b9ae396e08cbf979956696ee9709da1e7700c425ae3e90",
+  "blocks_sha256": "a970565c41cddd284f368aeadc318625db239ab9de94c690dca7dd9aedddb2e2",
+  "coding_sha256": "f203775b0c6a46e7b1588f37f4e485716cb6cc236553744b1cb65767e910180a",
+  "public_randomness": {
+    "service": "drand quicknet",
+    "chain_hash": "52db9ba70e0cc0f6eaf7803dd07447a1f5477735fd3f661792ba94600c84e971",
+    "round": 30925619,
+    "scheduled_utc": "2026-08-01T10:30:21Z",
+    "randomness": "c5ddbfda10609b52b82f8cf9349408755949c3613202a470d807cd5e18b80a24",
+    "signature": "8e319795d91c4439b9be6b77d29705ae027bae935482825f2614012328fd9f95ecc2359559f1caf1551702f004dc2e4e",
+    "two_sources_matched": true,
+    "two_signatures_verified": true,
+    "verifier": "drand-client@1.4.2",
+    "randomness_equals_sha256_signature": true
+  },
+  "public_randomness_files": [
+    "osf_registration_v4_complete/source_records/quicknet_round_30925619_api_drand_sh.json",
+    "osf_registration_v4_complete/source_records/quicknet_round_30925619_cloudflare.json"
+  ],
+  "assignment_executed_once": true,
+  "assignment_redrawn": false,
+  "assignment_counts": {
+    "adoption": 27,
+    "rejection": 27
+  },
+  "derived_seeds": {
+    "audit_mode_order_seed": "6d481d85f555e8d4f581ddd3c9f690c752d6926254533218c8ce04d7bb03bebf",
+    "bootstrap_seed": "16efb41521e5c49852be022d72ba2e4a797d9cddf35948507eb2599656ab0dc8",
+    "call_order_seed": "7b146570b902774a89078cd4b66bcd78fcc969ac0e6c1f9fda79c3cf6463a402",
+    "catalog_order_seed": "76f46ddfd4d35d1d640afd6e7328e607f7ba12c39ec9caa4fcf9357658ff4859",
+    "randomization_test_seed": "1206bc874fa7923839b3a7ac3b36a38131cc07fb2dd5e43ba3775dba4762050b",
+    "study_seed": "235648e4b0b855f8cc2bbb1e242a53c4ab3551b97076ac29b59f44512f7eea6d",
+    "writer_order_seed": "d99c8dd573bd25794a4bdc3af1be69626eb5413827da55db5ad68f617386ea78"
+  },
+  "run_window": {
+    "start_utc": "2026-08-02T11:00:00Z",
+    "end_utc": "2026-08-05T11:00:00Z"
+  },
+  "study_related_model_requests_for_main_sample_before_registration": 0
+}

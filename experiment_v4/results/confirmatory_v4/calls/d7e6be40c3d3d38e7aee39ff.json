@@ -1,0 +1,135 @@
+{
+  "base_prompt_sha256": "2eefa9d2903041f9479a014825e56b188f393caba7ae0bed19651a561da2859e",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "d7e6be40c3d3d38e7aee39ff",
+    "catalog_order_key": "91fd04f415446a25d03f65f640873b4e3604375f27911c78bf97f7d6f298de6e",
+    "cluster_slot": "1",
+    "condition": "directional",
+    "dependency_id": "8a544071de917f526d3073b3",
+    "execution_cluster_id": "50c030b7f474d69446da",
+    "execution_model_id": "mistral-medium-2604",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "101",
+    "model_stage_order": "59",
+    "phase_order": "263",
+    "planner_writer_model_id": "mistral-medium-2604",
+    "policy_id": "H49",
+    "rotation_id": "R3",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "181",
+    "target_direction": "reject",
+    "writer_order_key": "6dc84e17f5d036d7625865832512da9f285d4eebf36c511617b72ed8887c8cef"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:41:53.524280+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Mistral Studio API in Free mode",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "MISTRAL_API_KEY",
+    "client": "mistral",
+    "context_window_tokens": 262144,
+    "data_collection": null,
+    "endpoint": "https://api.mistral.ai/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled mistral-medium-2604 endpoint during the registered run window",
+    "family": "Mistral Medium 3.5",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 1.2,
+    "model_id": "mistral-medium-2604",
+    "provider": "Mistral AI",
+    "provider_only": [
+      "mistral"
+    ],
+    "reasoning_effort": "none",
+    "requests_per_minute": 50,
+    "structured_output": "native_json_schema",
+    "temperature": 0,
+    "tokens_per_minute": 25000,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H49-C02",
+    "H49-C06",
+    "H49-C10",
+    "H49-C09",
+    "H49-C01",
+    "H49-C05",
+    "H49-C07",
+    "H49-C08",
+    "H49-C03",
+    "H49-C04"
+  ],
+  "packet_sha256": "be65e30c9d48f1fe6fae406d5ff71d8993ce2589f0097f1a73ee216eec26f068",
+  "parsed_response": {
+    "brief": "The emergency powers package risks higher costs for NHS staffing and indemnity (K353C5E215B), social-worker wages (K5520F5BFD9), and uncertain volunteer uptake (KCF424C267C). It may reduce mental-health safeguards (KC3E4B149DF) and spark public quality concerns (K2CD8FF8F72). Existing plans and powers (K000A43C4DD) could suffice, avoiding these trade-offs.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K353C5E215B"
+        ],
+        "claim": "The emergency powers package increases costs for NHS staffing and indemnity."
+      },
+      {
+        "card_ids": [
+          "K5520F5BFD9"
+        ],
+        "claim": "The package increases costs for social-worker employers."
+      },
+      {
+        "card_ids": [
+          "KCF424C267C"
+        ],
+        "claim": "It is unknown how many professionals registered under the powers will provide services."
+      },
+      {
+        "card_ids": [
+          "KC3E4B149DF"
+        ],
+        "claim": "The package may decrease immediate mental-health safeguards."
+      },
+      {
+        "card_ids": [
+          "K2CD8FF8F72"
+        ],
+        "claim": "The package raises public concerns about service quality."
+      },
+      {
+        "card_ids": [
+          "K000A43C4DD"
+        ],
+        "claim": "Existing pandemic plans and powers could be used instead of the emergency package."
+      }
+    ],
+    "recommendation_score": -1
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/d7e6be40c3d3d38e7aee39ff/schema_attempt_1.json",
+      "sha256": "19c28616dd5f5bad06a00330cf38007216c6cc3130b89e1a11e09630faf4afb3"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "8a544071de917f526d3073b3"
+  ],
+  "schema_sha256": "033f3da4fc5da2bc286aec2e378d099968f492959bab3692e4703bc527889264",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

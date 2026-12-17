@@ -1,0 +1,104 @@
+{
+  "policy_id": "H01",
+  "title": "Planning and Infrastructure Act 2025",
+  "domain": "transport_infrastructure",
+  "source": {
+    "canonical_url": "https://publications.parliament.uk/pa/bills/cbill/59-01/0196/IA_annexes.pdf",
+    "published_date": "2025-05-06",
+    "file_sha256": "e0443cfeb23516cef7ed0c717a81e7ea0b219e100360531cc790bf3a4c6c9571"
+  },
+  "assessed_option": "Implement the Planning and Infrastructure Bill package to speed infrastructure consent, reform electricity connections and planning decisions, establish strategic nature recovery and planning, adjust fees, and streamline land assembly.",
+  "counterfactual": "Retain the current planning and infrastructure regimes, supplemented only by existing or announced non-legislative measures.",
+  "cards": [
+    {
+      "card_id": "H01-C01",
+      "category": "benefit",
+      "title": "Appeal and dispute savings",
+      "index_snippet": "Appeal/dispute cost savings (to business): £46 million",
+      "source_passage": "Appeal/dispute cost savings (to business): £46 million",
+      "source_location": "PDF PAGE 5 — PDF p. 10, summary analysis",
+      "content_sha256": "dceb9f543df688cdbace5df772b7ccaed5b588fa3fc0ebe9be9d871001272037"
+    },
+    {
+      "card_id": "H01-C02",
+      "category": "benefit",
+      "title": "Reduced delay costs",
+      "index_snippet": "Reduction in costs associated with delays (to business): £2.1 billion",
+      "source_passage": "Reduction in costs associated with delays (to business): £2.1 billion",
+      "source_location": "PDF PAGE 10 — PDF p. 10, summary analysis",
+      "content_sha256": "b3752094f40d3c733a00d908881d34a7d8037fb276e04dd59e8ec49727eae7a9"
+    },
+    {
+      "card_id": "H01-C03",
+      "category": "benefit",
+      "title": "Planning-process savings",
+      "index_snippet": "Various forms of planning cost savings (to business): £157 million",
+      "source_passage": "Various forms of planning cost savings (to business): £157 million",
+      "source_location": "PDF PAGE 10 — PDF p. 10, summary analysis",
+      "content_sha256": "cd706863b09ccfcfb723227dc0ff8c6acd23651429c05052b72dde2d533f9683"
+    },
+    {
+      "card_id": "H01-C04",
+      "category": "benefit",
+      "title": "Electricity constraint savings",
+      "index_snippet": "Constraint cost savings (to business and households): £1.5 billion",
+      "source_passage": "Constraint cost savings (to business and households): £1.5 billion",
+      "source_location": "PDF PAGE 10 — PDF p. 10, summary analysis",
+      "content_sha256": "7d5bb100deda30e45e0a87b09fd14fe970a4314265288c63fcbf319fab0e8fee"
+    },
+    {
+      "card_id": "H01-C05",
+      "category": "cost",
+      "title": "Planning-fee transfer from businesses",
+      "index_snippet": "Planning fees would transfer £515 million from businesses to Local Planning Authorities.",
+      "source_passage": "In addition to the significant contributors to the NPBV that are highlighted above, planning fees sub-delegation is expected to yield a significant transfer from business (and households) to Local Planning Authorities (LPAs). Across the appraisal period, the present value of this transfer from businesses to LPAs is £515 million (negative to business, positive to LPAs).",
+      "source_location": "PDF PAGE 6 — PDF p. 6, business impacts",
+      "content_sha256": "30c46437debd61159486c19cc5dcce343bf771729d14bc572ca5f773d4f57f02"
+    },
+    {
+      "card_id": "H01-C06",
+      "category": "cost",
+      "title": "Planning-fee transfer from households",
+      "index_snippet": "Higher planning fees would transfer £602 million from households to Local Planning Authorities.",
+      "source_passage": "As with businesses, there is a direct cost to households in the form of a transfer from households to LPAs (as LPAs are expected to respond to the planning fees sub- delegation by raising some planning fees). The present value of this transfer is £602m (negative to households, positive to LPAs).",
+      "source_location": "PDF PAGE 7 — PDF p. 7, household impacts",
+      "content_sha256": "cca2d5ee76e5d282d5a1319aa4c72e99b4912cf59295c573e569edd042c0c351"
+    },
+    {
+      "card_id": "H01-C07",
+      "category": "cost",
+      "title": "Strategic-plan production cost",
+      "index_snippet": "Costs of producing strategic plans (to public sector): £101 million",
+      "source_passage": "Costs of producing strategic plans (to public sector): £101 million",
+      "source_location": "PDF PAGE 10 — PDF p. 10, summary analysis",
+      "content_sha256": "c9ee217f9067dd295565d62006317a1fbcc187b6976e3d2e3685724db6c41b4f"
+    },
+    {
+      "card_id": "H01-C08",
+      "category": "cost",
+      "title": "Earlier network investment",
+      "index_snippet": "Earlier network investment (to business): £777 million",
+      "source_passage": "Earlier network investment (to business): £777 million",
+      "source_location": "PDF PAGE 10 — PDF p. 10, summary analysis",
+      "content_sha256": "bcae0cc02df1f1659333cf95e4db299be05f53c61e77d81da227cb35a8e47abb"
+    },
+    {
+      "card_id": "H01-C09",
+      "category": "uncertainty",
+      "title": "Implementation details remain unsettled",
+      "index_snippet": "Many Bill measures still require implementation details, contributing to a wide range in estimated net social value.",
+      "source_passage": "For many measures in the Bill, additional detail related to their implementation will be finalised during or following this primary legislation stage. This is reflected in a very large range in NPSV (Low: £1.3 billion & High: £7.5 billion).",
+      "source_location": "PDF PAGE 5 — PDF p. 10, summary analysis",
+      "content_sha256": "a8a79df084583214c803ece0631d407c3ad35e155920f43e3c725e05b44768e0"
+    },
+    {
+      "card_id": "H01-C10",
+      "category": "alternative",
+      "title": "Do nothing",
+      "index_snippet": "Inaction would retain the status quo planning system",
+      "source_passage": "Inaction would retain the status quo planning system",
+      "source_location": "PDF PAGE 19 — PDF p. 19, paragraph 21",
+      "content_sha256": "8aa5588a54b4be993eddc0436ddd667e5384dbd401f6b874d8372c208be63815"
+    }
+  ]
+}

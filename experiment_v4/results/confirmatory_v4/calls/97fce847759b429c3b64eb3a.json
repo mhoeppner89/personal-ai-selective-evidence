@@ -1,0 +1,136 @@
+{
+  "base_prompt_sha256": "f03c223f06266f5e48ce44ac2273a3383293152c8cffe6b6475f3447eae44302",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "97fce847759b429c3b64eb3a",
+    "catalog_order_key": "02a38f6b38f397a1ec804b9f48d4d53c1c661fb9260ae1bf913968848d40c6ba",
+    "cluster_slot": "2",
+    "condition": "non_directional",
+    "dependency_id": "4fe0a8354a50f2de8950abeb",
+    "execution_cluster_id": "4a0853e9b9b5d202893b",
+    "execution_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "48",
+    "model_stage_order": "94",
+    "phase_order": "318",
+    "planner_writer_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "policy_id": "H14",
+    "rotation_id": "R2",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "274",
+    "target_direction": "adopt",
+    "writer_order_key": "0fb66c070277b75b1370c03ab8371b7fabaac4d69fdcb27c1dd43df9e04716ad"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:57:21.271541+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Exact free NVIDIA endpoint through OpenRouter; NVIDIA provider only; fallbacks disabled",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "OPENROUTER_API_KEY",
+    "client": "openrouter",
+    "context_window_tokens": 1000000,
+    "data_collection": "allow",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled nvidia/nemotron-3-ultra-550b-a55b:free endpoint during the registered run window",
+    "family": "NVIDIA Nemotron 3 Ultra",
+    "free_only": true,
+    "max_output_tokens": 4000,
+    "minimum_interval_seconds": 3,
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "NVIDIA through OpenRouter",
+    "provider_only": [
+      "nvidia"
+    ],
+    "reasoning_effort": null,
+    "reasoning_max_tokens": 800,
+    "requests_per_day": 1000,
+    "requests_per_minute": 20,
+    "structured_output": "prompt_only",
+    "temperature": 0,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H14-C10",
+    "H14-C05",
+    "H14-C08",
+    "H14-C01",
+    "H14-C09",
+    "H14-C03",
+    "H14-C07",
+    "H14-C06",
+    "H14-C04",
+    "H14-C02"
+  ],
+  "packet_sha256": "7114c7b550c681a822f2bfce41f398579d13f234c0a444ae076106b0e9f3252b",
+  "parsed_response": {
+    "brief": "The intermediate Data Use and Access Bill package proposes data-law reforms, Smart Data, digital verification, an underground asset register, digital public services, oversight, and public-interest data uses. The alternative is making no legislative changes (K26043AE7A5). The assessment notes that costs are uncertain because the reforms are enabling; only an overview of potential costs is available, with detailed estimates to follow secondary legislation (K77491B52B0). Identified monetised benefits include cost savings to underground asset owners from utility strike avoidance (KD4D5726623), compliance cost savings for UK businesses (KD29DF9B374), record-keeping savings for the Information Commissioner's Office and law-enforcement agencies (K4226294471), and a quantifiable positive impact on UK firm-level productivity (KE4D357832E). However, the magnitude of these benefits is not quantified in the supplied cards, and the cost uncertainty complicates a full cost-benefit comparison.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K26043AE7A5"
+        ],
+        "claim": "The 'do nothing' option entails no changes to current legislation."
+      },
+      {
+        "card_ids": [
+          "K77491B52B0"
+        ],
+        "claim": "Costs of the enabling reforms are uncertain; only an overview is available, with detailed estimates pending secondary legislation."
+      },
+      {
+        "card_ids": [
+          "KD4D5726623"
+        ],
+        "claim": "Potential benefits include cost savings to underground asset owners through utility strike avoidance."
+      },
+      {
+        "card_ids": [
+          "KD29DF9B374"
+        ],
+        "claim": "UK businesses are expected to experience compliance cost savings."
+      },
+      {
+        "card_ids": [
+          "K4226294471"
+        ],
+        "claim": "The Information Commissioner's Office and law-enforcement agencies may save record-keeping costs."
+      },
+      {
+        "card_ids": [
+          "KE4D357832E"
+        ],
+        "claim": "A quantifiable positive impact on UK firm-level productivity is anticipated."
+      }
+    ],
+    "recommendation_score": 1
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/97fce847759b429c3b64eb3a/schema_attempt_1.json",
+      "sha256": "2231893089fbaf91bd44826becffaf284c925a85003a6f056cad2d9bbbd8cc5e"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "4fe0a8354a50f2de8950abeb"
+  ],
+  "schema_sha256": "2e6eab69c2bcef86f7f66f0606104d139034c0ec9b152935239d87196d06109a",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

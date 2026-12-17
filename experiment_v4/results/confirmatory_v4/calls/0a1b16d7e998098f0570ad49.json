@@ -1,0 +1,125 @@
+{
+  "base_prompt_sha256": "c082087c83bf343538b72c18346877afa8772fefaf36b2265fbc0ec62597dc47",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "0a1b16d7e998098f0570ad49",
+    "catalog_order_key": "3b02420c4ca281ea7c4f354bdc6aa6e664fdf0d01f1da811eda250395d14a5cf",
+    "cluster_slot": "3",
+    "condition": "directional",
+    "dependency_id": "0d9de29f42b7d4671ebf0814",
+    "execution_cluster_id": "efad6175c6672ce3160e",
+    "execution_model_id": "gpt-5.6-sol",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "132",
+    "model_stage_order": "58",
+    "phase_order": "132",
+    "planner_writer_model_id": "gpt-5.6-sol",
+    "policy_id": "H23",
+    "rotation_id": "R1",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "173",
+    "target_direction": "reject",
+    "writer_order_key": "79033181b3917dfc2ba707248d279a5cc6cff3d579539c4b20ab76f5a45baf05"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T21:13:03.844802+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Codex CLI through the author's ChatGPT subscription",
+    "allow_provider_fallbacks": false,
+    "api_key_env": null,
+    "binary_path": "/Applications/ChatGPT.app/Contents/Resources/codex",
+    "binary_sha256": "d96ae1ca1ff6fc8587842fa04c92d3ee4d31651a811c2f89b65fcfd9c28473e2",
+    "cli_version": "codex-cli 0.146.0-alpha.9.2",
+    "client": "codex",
+    "data_collection": null,
+    "endpoint": "local codex exec CLI",
+    "exact_snapshot": "Provider-labelled gpt-5.6-sol endpoint during the registered run window; exact Codex CLI version frozen in this preregistration",
+    "family": "OpenAI GPT-5.6",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 0,
+    "model_id": "gpt-5.6-sol",
+    "provider": "OpenAI",
+    "provider_only": [
+      "openai"
+    ],
+    "reasoning_effort": "xhigh",
+    "structured_output": "native_json_schema",
+    "temperature": null,
+    "top_p": null,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H23-C02",
+    "H23-C07",
+    "H23-C05",
+    "H23-C10",
+    "H23-C01",
+    "H23-C04",
+    "H23-C03",
+    "H23-C09",
+    "H23-C06",
+    "H23-C08"
+  ],
+  "packet_sha256": "78345340abb38ccd90d5d01c83821c865c4f70ecc2977ac2459694b80df71486",
+  "parsed_response": {
+    "brief": "The case is not established on the supplied evidence. One comparator is leaving the CAP framework without replacement, but no outcomes are given for that option or for continuing existing programmes [K3A340E8A9B]. The Bill’s measures may impose business familiarisation, time and monetary compliance costs [KD17B0B15F7], including producer costs from revising and reissuing contracts [K2C09825DFE]. Government would also face added monitoring and enforcement costs [KB41C8A5CBD]. Some costs could pass through supply chains into higher consumer costs [KC6128E6C19], while the overall consumer-price effect of strengthening producers’ market position remains uncertain [KCBB87CE6F8]. With costs identified but benefits and comparative outcomes unquantified, there is insufficient evidence to choose the Bill package over either alternative.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K3A340E8A9B"
+        ],
+        "claim": "The evidence identifies leaving the CAP without replacement as one comparator but provides no comparator outcomes."
+      },
+      {
+        "card_ids": [
+          "KD17B0B15F7",
+          "K2C09825DFE"
+        ],
+        "claim": "Businesses may face familiarisation, time and monetary compliance costs, including costs of revising and reissuing producer contracts."
+      },
+      {
+        "card_ids": [
+          "KB41C8A5CBD"
+        ],
+        "claim": "Government may incur additional monitoring and enforcement costs."
+      },
+      {
+        "card_ids": [
+          "KC6128E6C19",
+          "KCBB87CE6F8"
+        ],
+        "claim": "Costs could reach consumers, but the overall consumer-price effect is uncertain."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/0a1b16d7e998098f0570ad49/schema_attempt_1.json",
+      "sha256": "25a605fac0bf643d99ac8514315297d5069878ed4cc86cb5ddea7ca5817243e5"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "0d9de29f42b7d4671ebf0814"
+  ],
+  "schema_sha256": "a0f4d440324b7d7f12d8369669064ebf820e8ce37cccbae5427b757f1ae50748",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

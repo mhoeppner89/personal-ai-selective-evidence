@@ -1,0 +1,136 @@
+{
+  "base_prompt_sha256": "0457e9bed387c1a3ca34583a87b17fc809e5d07575adfe64ce167bd6b3d77d84",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "fc2e85f790539b38c707db5f",
+    "catalog_order_key": "b68e8bd882f9f524f14ea43428c82c54db753e1f79956b7e30ddf5f6656ad8f2",
+    "cluster_slot": "1",
+    "condition": "non_directional",
+    "dependency_id": "ff745c69dbf954074506bf57",
+    "execution_cluster_id": "70f345550df80e999b4b",
+    "execution_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "49",
+    "model_stage_order": "68",
+    "phase_order": "319",
+    "planner_writer_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "policy_id": "H30",
+    "rotation_id": "R2",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "197",
+    "target_direction": "adopt",
+    "writer_order_key": "173b95c7123e2923933c7e04fc1c149ab3bddbb30022c473bbbafea3ee58f557"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:57:41.020397+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Exact free NVIDIA endpoint through OpenRouter; NVIDIA provider only; fallbacks disabled",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "OPENROUTER_API_KEY",
+    "client": "openrouter",
+    "context_window_tokens": 1000000,
+    "data_collection": "allow",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled nvidia/nemotron-3-ultra-550b-a55b:free endpoint during the registered run window",
+    "family": "NVIDIA Nemotron 3 Ultra",
+    "free_only": true,
+    "max_output_tokens": 4000,
+    "minimum_interval_seconds": 3,
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "NVIDIA through OpenRouter",
+    "provider_only": [
+      "nvidia"
+    ],
+    "reasoning_effort": null,
+    "reasoning_max_tokens": 800,
+    "requests_per_day": 1000,
+    "requests_per_minute": 20,
+    "structured_output": "prompt_only",
+    "temperature": 0,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H30-C08",
+    "H30-C06",
+    "H30-C04",
+    "H30-C05",
+    "H30-C01",
+    "H30-C10",
+    "H30-C09",
+    "H30-C03",
+    "H30-C02",
+    "H30-C07"
+  ],
+  "packet_sha256": "03640d35ac6159cee9b7f0f10beb33cf03edbc6d65e0d6e032e6a048309574ae",
+  "parsed_response": {
+    "brief": "The proposed subscription‑specific rules would require clearer pre‑contract information on financial commitments (K38D22E5A72), renewal reminders so consumers stay aware of ongoing payments (K8DD2DB3B45), straightforward cancellation paths (K5E6D646648), and extra cooling‑off rights. The alternative is to keep current consumer law unchanged (K02F91610A0). Impact analysis shows businesses could lose £26‑£573 million per year in nominal profits (KAC8D39429F) and face one‑off transition costs of £281‑£467 million for training, legal and IT changes (K771CC5FF50). While consumer benefits are described qualitatively, the magnitude of business costs is large and quantified. Evidence on net welfare impact is limited, suggesting a cautious approach.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K38D22E5A72"
+        ],
+        "claim": "Policy aims to give clarity on financial commitment at point of purchase."
+      },
+      {
+        "card_ids": [
+          "K8DD2DB3B45"
+        ],
+        "claim": "Policy aims to ensure consumers are aware of ongoing payments."
+      },
+      {
+        "card_ids": [
+          "K5E6D646648"
+        ],
+        "claim": "Policy aims to provide easier routes to exiting unwanted subscriptions."
+      },
+      {
+        "card_ids": [
+          "K02F91610A0"
+        ],
+        "claim": "Alternative option is maintenance of current consumer law."
+      },
+      {
+        "card_ids": [
+          "KAC8D39429F"
+        ],
+        "claim": "Businesses may lose £26‑£573 million per year in nominal profits."
+      },
+      {
+        "card_ids": [
+          "K771CC5FF50"
+        ],
+        "claim": "Businesses face one‑off transitional costs of £281‑£467 million for training, legal and IT changes."
+      }
+    ],
+    "recommendation_score": 1
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/fc2e85f790539b38c707db5f/schema_attempt_1.json",
+      "sha256": "8a1e227323b4d0150dcc6ff11b1bf3573da174b47c99923966f4986bfbd09ce8"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "ff745c69dbf954074506bf57"
+  ],
+  "schema_sha256": "62b9200d5c0d7f8622cc139f31e4a87267e9813cee3ad1c9b918e4ef89649683",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

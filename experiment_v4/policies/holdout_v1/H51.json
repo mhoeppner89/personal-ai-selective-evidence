@@ -1,0 +1,104 @@
+{
+  "policy_id": "H51",
+  "title": "Genetic Technology (Precision Breeding) Bill",
+  "domain": "environment_energy",
+  "source": {
+    "canonical_url": "https://publications.parliament.uk/pa/bills/cbill/58-03/0011/GeneticTechnologyBill_IA_0526.pdf",
+    "published_date": "2022-05-26",
+    "file_sha256": "94715fbb283ce461d40a93b07b6a1aac8f02061e2a897d0941db25e3395fe040"
+  },
+  "assessed_option": "Create a category for precision-bred plants, replace full genetically modified organism rules with a simpler notification and certification process, and keep self-certification for research and other non-marketing uses.",
+  "counterfactual": "Keep all organisms produced by genetic technology within the existing rules for genetically modified organisms.",
+  "cards": [
+    {
+      "card_id": "H51-C01",
+      "category": "benefit",
+      "title": "Data-generation savings",
+      "index_snippet": "Removing existing data-generation requirements is estimated to save businesses £0.6–£14.2 million per application.",
+      "source_passage": "Data generation cost savings (per application) – Currently, there are significant data generation and assembly time requirements prior to submitting a product through the marketing and authorisation process. This is estimated to save business between £0.6-£14.2m depending on the scale of plant breeders.",
+      "source_location": "PDF PAGE 4 — Summary analysis, monetised benefits",
+      "content_sha256": "a80a5bb0dcdeeae529897a318143380db334e4a9a6d31fc63b403076b08da003"
+    },
+    {
+      "card_id": "H51-C02",
+      "category": "benefit",
+      "title": "Submission and assessment savings",
+      "index_snippet": "Removing the submission and assessment stage is estimated to save businesses £0.05–£19.8 million per application.",
+      "source_passage": "Regulatory dossier submission cost savings (per application) – Plant breeders will no longer be required to complete the regulatory submission stage for marketing authorisation. This comprises of the generation of a submission dossier for DEFRA, and costs associated with the risk assessment and risk management process. These costs relate to field trials, staff time writing reports, and significant data analysis. This is estimated to save business between £0.05 - £19.8m per application depending on scale of plant breeder.",
+      "source_location": "PDF PAGE 4 — Summary analysis, monetised benefits",
+      "content_sha256": "ded6d471dd7e1411a86b10bf575def7bc90e8b42aa2e317cd5b747686dbebabe"
+    },
+    {
+      "card_id": "H51-C03",
+      "category": "benefit",
+      "title": "Monitoring savings",
+      "index_snippet": "Removing annual environmental-monitoring reports is estimated to save businesses £9,700 per application each year.",
+      "source_passage": "Monitoring and Surveillance cost saving (per application) - Once market authorisation is given the consent holder will no longer have to submit an annual report providing information on their plans to monitor the environmental effects of their product. This is estimated to save business £9,700 (£0.009m) per year per application.",
+      "source_location": "PDF PAGE 4 — Summary analysis, monetised benefits",
+      "content_sha256": "2d868fc10a4550bf2a6f4c3554830afc0d90436b98d23d3caff75b8009dabde9"
+    },
+    {
+      "card_id": "H51-C04",
+      "category": "benefit",
+      "title": "No repeat authorisation cost",
+      "index_snippet": "Ending the requirement to apply again after ten years is estimated to save businesses £0.001–£0.51 million per application.",
+      "source_passage": "Re-application of marketing authorisation (after 10 years) cost saving (per application) - Currently, GMO authorisations are valid for a maximum of 10 years under current regulations, after which the product owner (plant breeder) will need to reapply for market authorisation. Qualifying PBOs will not be required to reapply or market authorisation at any stage. This is estimated to save business around £0.001-0.51m per application.",
+      "source_location": "PDF PAGE 4 — Summary analysis, monetised benefits",
+      "content_sha256": "4da48f5b29100a9f9f76e13d00dae1bd953b9b3efb14ac1c9cda5a5717e26286"
+    },
+    {
+      "card_id": "H51-C05",
+      "category": "cost",
+      "title": "Lower developer participation from different UK rules",
+      "index_snippet": "Different rules in England and the devolved nations may deter developers from precision-bred plant trials.",
+      "source_passage": "The DAs have expressed a desire to stay in line with the European Union on their position towards GMOs regardless of whether the end product is similar to that which could occur naturally or via traditional breeding. This does not present a tangible barrier to marketing of PBOs in Great Britain (see risks section for more detail) but may reduce the appetite for developers to engage with PB technologies.",
+      "source_location": "PDF PAGE 27 — Devolved rules and developer participation, paragraphs 42–43",
+      "content_sha256": "6a898a6dd548133f1b41d8288fdb6752b688278b68c77c1922c9a3a80864aaeb"
+    },
+    {
+      "card_id": "H51-C06",
+      "category": "cost",
+      "title": "Failed-application costs",
+      "index_snippet": "incur additional costs through restarting a stage or abandoning the process completely",
+      "source_passage": "Full completion of regulatory process (Assumption) - We have assumed the costs for each stage to be the cost of successful application. However, it’s worth noting that a future application could fail at any stage of the process, and therefore incur additional costs through restarting a stage or abandoning the process completely.",
+      "source_location": "PDF PAGE 5 — Summary analysis, assumptions and risks",
+      "content_sha256": "3070c562755991baa2591283cc94a80f244fbfda8b483b255d2e019cdd9574ee"
+    },
+    {
+      "card_id": "H51-C07",
+      "category": "cost",
+      "title": "Possible new barriers to European Union trade",
+      "index_snippet": "Extra certification or other trade barriers could significantly affect food exports because the European Union is a major market.",
+      "source_passage": "Regulatory divergence from the EU (Assumption/sensitivity) – Despite divergence from the EU, DEFRA consultation with trade policy experts in DIT and FCDO assess that UK exports to the EU are unlikely to be directly, or indirectly, affected by the Bill. However, we have still explored the potential impact on trade if any additional trade barriers were to arise with the EU. Barriers would likely be in the form of additional certification or non-tariff measures (NTMs), which would have a significant impact on trade given the relative importance of the EU as an export market for UK food exports.",
+      "source_location": "PDF PAGE 5 — Summary analysis, assumptions and sensitivities",
+      "content_sha256": "281ddf053d60165f65e3cf3c4f7147f1dec36cc50242f53026b95c0125187f2b"
+    },
+    {
+      "card_id": "H51-C08",
+      "category": "cost",
+      "title": "Consumer demand for precision-bred products",
+      "index_snippet": "Low consumer demand for precision-bred products could especially limit opportunities for small businesses.",
+      "source_passage": "potential for a lack of consumer uptake of PB products",
+      "source_location": "PDF PAGE 45 — Small and Micro Business assessment, paragraph 134",
+      "content_sha256": "29106da5ae84edfbd30caae7404169574e87a66f6f19742acc88a71d30b5eaa0"
+    },
+    {
+      "card_id": "H51-C09",
+      "category": "uncertainty",
+      "title": "Number of market applications",
+      "index_snippet": "The estimated net benefit ranges from a £0.04 million loss to a £567 million gain, depending on whether applications rise from zero to as many as 18 per year.",
+      "source_passage": "Number of PBO applications to market per year (Assumption/sensitivity) – The benefits are directly dependent on how many PBO applications to market we expect following the introduction of the Bill. We have explored a range of scenarios over a 10-year appraisal, a low (0 applications per year), mid (1 application per year), high (1 increasing to 18 applications per year). This means the net benefit (PV) of the Bill ranges from £-0.04m to £567m depending on the scenario.",
+      "source_location": "PDF PAGE 5 — Summary analysis, assumptions and sensitivities",
+      "content_sha256": "49ad36ccf992a5d7f2e0870aa6991c33cdfe63626507f23489788acf4606cf9f"
+    },
+    {
+      "card_id": "H51-C10",
+      "category": "alternative",
+      "title": "Keep current genetic-technology rules",
+      "index_snippet": "Do nothing: keep existing rules for genetically modified organisms.",
+      "source_passage": "Option 1 - Do nothing – This leaves the existing GMO regulatory framework in place. All organisms produced by genetic technology continue to be regulated as GMOs.",
+      "source_location": "PDF PAGE 2 — options summary",
+      "content_sha256": "99fd2b4b28c2020e0bf12e949ce24ba081edadcc5b262ff60fa65f95a180e982"
+    }
+  ]
+}

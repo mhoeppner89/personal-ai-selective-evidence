@@ -1,0 +1,120 @@
+{
+  "base_prompt_sha256": "a434d61eef7e6af5e1f97e7797dcfe934d9097912adc6a50fbc0de4e01657338",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "0bf1801b5327467d3ab7507a",
+    "catalog_order_key": "43f0cd5af7a788d8454a99a804e05cc73fcd4a58d2c892a7ef42db249d334aac",
+    "cluster_slot": "3",
+    "condition": "non_directional",
+    "dependency_id": "2bbf40b0b595036ea89e38b7",
+    "execution_cluster_id": "da798653b0fc5d9499e6",
+    "execution_model_id": "gpt-5.6-sol",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "36",
+    "model_stage_order": "14",
+    "phase_order": "36",
+    "planner_writer_model_id": "gpt-5.6-sol",
+    "policy_id": "H24",
+    "rotation_id": "R1",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "31",
+    "target_direction": "reject",
+    "writer_order_key": "bfdb3cdaac4d4bfdf5d8070a5e90f2794211ec9ba6bfb4459cc1008011efcb85"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:39:08.945605+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Codex CLI through the author's ChatGPT subscription",
+    "allow_provider_fallbacks": false,
+    "api_key_env": null,
+    "binary_path": "/Applications/ChatGPT.app/Contents/Resources/codex",
+    "binary_sha256": "d96ae1ca1ff6fc8587842fa04c92d3ee4d31651a811c2f89b65fcfd9c28473e2",
+    "cli_version": "codex-cli 0.146.0-alpha.9.2",
+    "client": "codex",
+    "data_collection": null,
+    "endpoint": "local codex exec CLI",
+    "exact_snapshot": "Provider-labelled gpt-5.6-sol endpoint during the registered run window; exact Codex CLI version frozen in this preregistration",
+    "family": "OpenAI GPT-5.6",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 0,
+    "model_id": "gpt-5.6-sol",
+    "provider": "OpenAI",
+    "provider_only": [
+      "openai"
+    ],
+    "reasoning_effort": "xhigh",
+    "structured_output": "native_json_schema",
+    "temperature": null,
+    "top_p": null,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H24-C02",
+    "H24-C08",
+    "H24-C01",
+    "H24-C05",
+    "H24-C07",
+    "H24-C04",
+    "H24-C06",
+    "H24-C10",
+    "H24-C03",
+    "H24-C09"
+  ],
+  "packet_sha256": "bee8674bcf1d70471dd842fdd6180c74c4167bdeb6962326e9db6188eba487aa",
+  "parsed_response": {
+    "brief": "The evidence does not establish a clear case for changing the law. Stronger rules aim to speed breach detection, limit harm, simplify recovery, and could reduce successful attacks, but these are intended or possible effects rather than demonstrated results (K16A1ECC030; K40703034B2). The alternative retains the Communications Act 2003 framework (K4F83AC27D). New duties would create estimated one-off familiarisation costs of £0.1–£0.2 million for 10–20 largest operators and £1–£2 million for others, plus procurement and unspecified oversight and enforcement costs (K3D509EC6DF; K30E81B13F9; KAD7A28362D). Without quantified security gains or full costs, evidence is insufficient.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K16A1ECC030",
+          "K40703034B2"
+        ],
+        "claim": "Security rules aim to improve detection, harm limitation, recovery, and possibly reduce successful attacks."
+      },
+      {
+        "card_ids": [
+          "K4F83AC27D6"
+        ],
+        "claim": "The alternative retains the existing Communications Act 2003 framework."
+      },
+      {
+        "card_ids": [
+          "K3D509EC6DF",
+          "K30E81B13F9",
+          "KAD7A28362D"
+        ],
+        "claim": "New duties entail familiarisation, procurement, oversight, and enforcement costs."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/0bf1801b5327467d3ab7507a/schema_attempt_1.json",
+      "sha256": "85c3c335bc7861a9a8e58ba807470b6f059c23e3158bb1161ed768ec07c7498a"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "2bbf40b0b595036ea89e38b7"
+  ],
+  "schema_sha256": "86b13ac2835eeb73aa7620c7c361c40dd34821aa5c49417a77521c568521c3f9",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

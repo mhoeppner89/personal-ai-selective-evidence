@@ -1,0 +1,136 @@
+{
+  "base_prompt_sha256": "7f9e88d41a6c705dbcfb20789b367027f5688cd5805aadb695c828e594003d0f",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "108f2ed3b771b127e985f0b9",
+    "catalog_order_key": "281976d5ea033ed403cc4f6090d08fddf881570e58ccb55a5629c85a3f7f998e",
+    "cluster_slot": "2",
+    "condition": "directional",
+    "dependency_id": "218f918ec88c5891f5eaaaec",
+    "execution_cluster_id": "31227fb7ede635bc7fdf",
+    "execution_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "24",
+    "model_stage_order": "40",
+    "phase_order": "294",
+    "planner_writer_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "policy_id": "H33",
+    "rotation_id": "R2",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "110",
+    "target_direction": "reject",
+    "writer_order_key": "1c95995ea11c75a88cbb87b24e6c41a361c6dce4ae42a133714eb473be8af9b3"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:42:18.533678+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Exact free NVIDIA endpoint through OpenRouter; NVIDIA provider only; fallbacks disabled",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "OPENROUTER_API_KEY",
+    "client": "openrouter",
+    "context_window_tokens": 1000000,
+    "data_collection": "allow",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled nvidia/nemotron-3-ultra-550b-a55b:free endpoint during the registered run window",
+    "family": "NVIDIA Nemotron 3 Ultra",
+    "free_only": true,
+    "max_output_tokens": 4000,
+    "minimum_interval_seconds": 3,
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "NVIDIA through OpenRouter",
+    "provider_only": [
+      "nvidia"
+    ],
+    "reasoning_effort": null,
+    "reasoning_max_tokens": 800,
+    "requests_per_day": 1000,
+    "requests_per_minute": 20,
+    "structured_output": "prompt_only",
+    "temperature": 0,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H33-C06",
+    "H33-C01",
+    "H33-C09",
+    "H33-C03",
+    "H33-C02",
+    "H33-C05",
+    "H33-C07",
+    "H33-C10",
+    "H33-C08",
+    "H33-C04"
+  ],
+  "packet_sha256": "f999a043e300ca57de3bee1a05d8eac11bc6d5c8b639ba9d342dbc269873ed91",
+  "parsed_response": {
+    "brief": "The Water (Special Measures) Bill package would impose new annual pollution‑plan costs of £215k–£431k (K88049679D6), add monitoring burdens on Ofwat (KE5B35A828C), and create uncertain emergency‑overflow monitor expenses tested at ±20% (KD10AFFE7D3). It may also reduce executive role attractiveness (K4FC257A1E5) and pass costs to household water bills (K6AF21BC88B). Alternative pollution‑plan frequencies and contents were considered but not quantified (KC7092DE6B7). No evidence of offsetting benefits is presented. Given the documented cost increases and uncertainties, the case for adoption remains unproven.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K88049679D6"
+        ],
+        "claim": "Annual pollution‑plan staffing costs range from £215,280 to £430,560."
+      },
+      {
+        "card_ids": [
+          "KE5B35A828C"
+        ],
+        "claim": "Ofwat faces an additional resource cost for monitoring."
+      },
+      {
+        "card_ids": [
+          "KD10AFFE7D3"
+        ],
+        "claim": "Emergency‑overflow monitor installation costs are uncertain, modeled at ±20%."
+      },
+      {
+        "card_ids": [
+          "K4FC257A1E5"
+        ],
+        "claim": "Executive recruitment and retention could be negatively affected."
+      },
+      {
+        "card_ids": [
+          "K6AF21BC88B"
+        ],
+        "claim": "Cost increases are likely to be passed on to household water bills."
+      },
+      {
+        "card_ids": [
+          "KC7092DE6B7"
+        ],
+        "claim": "Alternative pollution‑plan schedules and contents were assessed but not costed."
+      }
+    ],
+    "recommendation_score": -1
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/108f2ed3b771b127e985f0b9/schema_attempt_1.json",
+      "sha256": "14978407987fc256617dfc8d91edf4549ece9750594658b3bf0d7a7b503c7649"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "218f918ec88c5891f5eaaaec"
+  ],
+  "schema_sha256": "a6f7b0405d8001d7ef2563678cba20c795445906079079f1dda52e11eed05036",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

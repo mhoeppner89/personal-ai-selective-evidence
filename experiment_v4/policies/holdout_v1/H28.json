@@ -1,0 +1,104 @@
+{
+  "policy_id": "H28",
+  "title": "Cyber Security and Resilience (Network and Information Systems) Bill",
+  "domain": "technology_data",
+  "source": {
+    "canonical_url": "https://publications.parliament.uk/pa/bills/cbill/59-01/0329/impact_assessment_lp.pdf",
+    "published_date": "2025-11-12",
+    "file_sha256": "9bedb08195a069f1ba97da07dcc33a38c9833b6c4afe5577a8bc917fbdfef2f6"
+  },
+  "assessed_option": "Preferred option – amend and future-proof the NIS Regulations through the Cyber Security and Resilience (Network and Information Systems) Bill.",
+  "counterfactual": "The ‘do nothing’ option: continuation of business as usual under the existing NIS Regulations.",
+  "cards": [
+    {
+      "card_id": "H28-C01",
+      "category": "benefit",
+      "title": "Protection from cyber attacks",
+      "index_snippet": "Protect businesses and support investment and innovation.",
+      "source_passage": "That is why, when compared to the ‘do nothing’ option, a key benefit of this Bill is to protect businesses from cyber attacks to foster an environment in which investment and innovation can thrive.",
+      "source_location": "PDF PAGE 225 — 8. Benefits, Direct benefits",
+      "content_sha256": "35c27d01bfb0d7de2656e284fca21ef3df59b2c7521c397d1a102e2b4224dafb"
+    },
+    {
+      "card_id": "H28-C02",
+      "category": "benefit",
+      "title": "Incident-response support",
+      "index_snippet": "Better incident reports would let regulators warn other organizations so they can protect themselves and limit wider harm.",
+      "source_passage": "When an attack does occur, improved incident reporting will allow regulators and NCSC to use this information to provide advice and guidance to, and to engage with, other businesses and organisations. This will enable them to take action to protect themselves and mitigate the wider impacts of the specific attack or type of attack.",
+      "source_location": "PDF PAGE 225 — 8. Benefits, Direct benefits",
+      "content_sha256": "bf33f4bd30e1b5f0cf936965e775ee22ac7a1f6023b4669a247e44e681271867"
+    },
+    {
+      "card_id": "H28-C03",
+      "category": "benefit",
+      "title": "Less business downtime after cyber attacks",
+      "index_snippet": "Better cyber defences can reduce the time businesses lose when attacks force them to halt services.",
+      "source_passage": "Having better defences against cyber attacks, achieved by bringing more entities into scope and empowering regulators to better fulfil their duties, will reduce the time businesses must take to deal with cyber attacks, often halting their services to do so.",
+      "source_location": "PDF PAGE 377 — Annex A, significant unquantified benefits and costs",
+      "content_sha256": "27d3296b1dd7f2ee475e26c17dbb01982f00f19559260bedd6278ebc1003183c"
+    },
+    {
+      "card_id": "H28-C04",
+      "category": "benefit",
+      "title": "Organisational cyber awareness",
+      "index_snippet": "Reported increases in board support and understanding of aggregate risk.",
+      "source_passage": "This was a success of the NIS 2 Directive, with 71% of OESs stating that they have an increase in board support for cyber security, and 43% reported the regulations improving their understanding of organisations’ aggregate risk.",
+      "source_location": "PDF PAGE 245 — 8. Benefits, Security benefits",
+      "content_sha256": "b09496f4fe90ef076b6246e2472d49095d427c1b6394bf78a79fce44849696a0"
+    },
+    {
+      "card_id": "H28-C05",
+      "category": "cost",
+      "title": "Cost of regulating managed service providers",
+      "index_snippet": "Estimated cost of bringing relevant managed service providers under the rules: £796 million.",
+      "source_passage": "£796m       1. Bring relevant       Monetised    Direct      No\n            managed service\n            providers (RMSPs)\n            into scope of the NIS\n            Regulations.",
+      "source_location": "PDF PAGE 213 — 7. Net Present Social Value, Table 7.1: breakdown of the costs by measure",
+      "content_sha256": "6dc822413427782e92d5abddad3cafb78aac7a0183e676fdb9b3aee94f37c1a1"
+    },
+    {
+      "card_id": "H28-C06",
+      "category": "cost",
+      "title": "Data-centre regulation cost",
+      "index_snippet": "Estimated cost of bringing data-centre infrastructure under the rules: £149 million.",
+      "source_passage": "£149m       2. Bring data centre    Monetised    Direct      No\n            infrastructure into\n            scope of the NIS\n            Regulations.",
+      "source_location": "PDF PAGE 213 — 7. Net Present Social Value, Table 7.1: breakdown of the costs by measure",
+      "content_sha256": "018fb207f05ea68aa37289599639348a23bc20835b3aaea9e9283e262a153ffa"
+    },
+    {
+      "card_id": "H28-C07",
+      "category": "cost",
+      "title": "Contract changes for electricity load controllers",
+      "index_snippet": "Estimated central cost of contract changes, including overheads: £18,000.",
+      "source_passage": "Total contract         £0.0026m £0.018m £0.072m\nchange costs\nincluding 22%\noverheads",
+      "source_location": "PDF PAGE 299 — 9. Costs, Table 9.12: Contract change cost calculation for load controllers",
+      "content_sha256": "3203b1e4e724e37094e2e7db88e1ea33d21c97f11962ad29b776509d02129fa3"
+    },
+    {
+      "card_id": "H28-C08",
+      "category": "cost",
+      "title": "Compliance costs for public bodies",
+      "index_snippet": "Public bodies covered by the rules will have to learn the new requirements and pay compliance costs.",
+      "source_passage": "Additionally, public sector organisations falling in scope of the legislation will incur familiarisation and compliance costs.",
+      "source_location": "PDF PAGE 376 — Annex A. Summary: Analysis and evidence, Preferred way forward",
+      "content_sha256": "e3e2acc48d4c914e33532ac9e4dc655e2afbaaf498846e695e75ad85f126aa25"
+    },
+    {
+      "card_id": "H28-C09",
+      "category": "uncertainty",
+      "title": "Benefits not formally monetised",
+      "index_snippet": "Specific benefits could not be formally monetised.",
+      "source_passage": "Whilst formal monetisation of the specific benefits of this bill has not been possible, DSIT has worked with cross-government stakeholders through 2024 and 2025 to better understand how to quantify the economic cost of cyber-attacks and therefore the potential value of preventing them.",
+      "source_location": "PDF PAGE 252 — 8. Benefits",
+      "content_sha256": "ee47883b72cd261833098f8db304f964c1cdfadc91d22ee9260a8c237d6790b2"
+    },
+    {
+      "card_id": "H28-C10",
+      "category": "alternative",
+      "title": "Do nothing",
+      "index_snippet": "Continue business as usual without additional direct or indirect costs.",
+      "source_passage": "The do nothing option represents a continuation of business as usual and therefore does not provide any additional direct or indirect costs.",
+      "source_location": "PDF PAGE 264 — 9. Costs, Summary – Do nothing option",
+      "content_sha256": "363c144abdc9698521eae7c193de7bf7c7e76813435a588334078396b2fb69af"
+    }
+  ]
+}

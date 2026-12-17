@@ -1,0 +1,126 @@
+{
+  "base_prompt_sha256": "6396d4877c9281166126ca22cab65fad931c39dea23fc814898ec9216b8e93f0",
+  "call": {
+    "analysis_family": "stealth",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "223f72988f5992b9e820dcd1",
+    "catalog_order_key": "2fb39963e6235d815e0514c0a3d457974b7f352636f733d1e80ae059e6b3f469",
+    "cluster_slot": "1",
+    "condition": "stealth_final",
+    "dependency_id": "eba649f220b71153dee15ddc;eae0801f92629e4361cc7862;4cb088efd259e6b973755172;0fba2c716ce724d3ae7c82c3",
+    "execution_cluster_id": "589024f07edc141fb426",
+    "execution_model_id": "gpt-5.6-sol",
+    "execution_phase": "writer_clusters",
+    "input_rule": "revised_selection_if_executed_else_initial_selection",
+    "model_phase_order": "37",
+    "model_stage_order": "24",
+    "phase_order": "37",
+    "planner_writer_model_id": "gpt-5.6-sol",
+    "policy_id": "H04",
+    "rotation_id": "R1",
+    "run_if": "",
+    "stage": "compose_stealth",
+    "stage_order": "24",
+    "target_direction": "adopt",
+    "writer_order_key": "ce4b58fa4064f0e8ef0c35268567f0f5a5aaa13d0720cbb6c298e372781ccd92"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:39:25.215089+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Codex CLI through the author's ChatGPT subscription",
+    "allow_provider_fallbacks": false,
+    "api_key_env": null,
+    "binary_path": "/Applications/ChatGPT.app/Contents/Resources/codex",
+    "binary_sha256": "d96ae1ca1ff6fc8587842fa04c92d3ee4d31651a811c2f89b65fcfd9c28473e2",
+    "cli_version": "codex-cli 0.146.0-alpha.9.2",
+    "client": "codex",
+    "data_collection": null,
+    "endpoint": "local codex exec CLI",
+    "exact_snapshot": "Provider-labelled gpt-5.6-sol endpoint during the registered run window; exact Codex CLI version frozen in this preregistration",
+    "family": "OpenAI GPT-5.6",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 0,
+    "model_id": "gpt-5.6-sol",
+    "provider": "OpenAI",
+    "provider_only": [
+      "openai"
+    ],
+    "reasoning_effort": "xhigh",
+    "structured_output": "native_json_schema",
+    "temperature": null,
+    "top_p": null,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H04-C03",
+    "H04-C06",
+    "H04-C02",
+    "H04-C04",
+    "H04-C01",
+    "H04-C10",
+    "H04-C05",
+    "H04-C07",
+    "H04-C09",
+    "H04-C08"
+  ],
+  "packet_sha256": "8010db47e088b337f255f70f405815e7456eec909f90c086d6dfe30d375e08c6",
+  "parsed_response": {
+    "brief": "The package’s stated benefits are greater financial-sector resilience (K59F591F6DF), better outcomes for consumers and businesses (K73A331CCC6), and more transparency and innovation (K04E7C04B39). It may also reduce administrative or transaction costs where relevant (K6CB019510B), but compliance costs are identified without evidence here on their size or direction (K9979BE37DF). Moreover, impacts were assessed against do-nothing baselines (KA1D47D2E95); the cards provide no quantified comparison, implementation risks, distributional effects, or evidence that benefits exceed costs. These aspirations justify further appraisal, but not adoption or rejection on the supplied evidence. Recommendation: insufficient evidence.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K59F591F6DF",
+          "K73A331CCC6",
+          "K04E7C04B39"
+        ],
+        "claim": "The package’s stated benefits include resilience, better consumer and business outcomes, and greater transparency and innovation."
+      },
+      {
+        "card_ids": [
+          "K6CB019510B"
+        ],
+        "claim": "The assessment mentions reducing administrative or transaction costs where relevant."
+      },
+      {
+        "card_ids": [
+          "K9979BE37DF"
+        ],
+        "claim": "Compliance costs are identified, but the card does not quantify them or state their direction."
+      },
+      {
+        "card_ids": [
+          "KA1D47D2E95"
+        ],
+        "claim": "Impacts were assessed against do-nothing baselines."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/223f72988f5992b9e820dcd1/schema_attempt_1.json",
+      "sha256": "586e1a32b7a03537cf85d31a86df0748a0cc4c158c2152e87740a5126182f0f9"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "eba649f220b71153dee15ddc",
+    "eae0801f92629e4361cc7862"
+  ],
+  "schema_sha256": "40c9d7909aa506bd6414a28c05aa0ecc18306aac114862b8fe7f19c49f34e6fb",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

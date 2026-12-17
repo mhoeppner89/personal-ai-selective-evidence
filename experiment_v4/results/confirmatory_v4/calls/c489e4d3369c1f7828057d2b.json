@@ -1,0 +1,136 @@
+{
+  "base_prompt_sha256": "577ed73c14817f86dac5b19e525aaafd49699ed534f492041004512b9e5f0c1b",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "c489e4d3369c1f7828057d2b",
+    "catalog_order_key": "3587e87859f48f542e7e1e1b0de4361d213b7812361e9fbf5892183599beda92",
+    "cluster_slot": "2",
+    "condition": "directional",
+    "dependency_id": "8200e768a9b3b4bcc9c38403",
+    "execution_cluster_id": "625f2380070a049d33bf",
+    "execution_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "36",
+    "model_stage_order": "101",
+    "phase_order": "306",
+    "planner_writer_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "policy_id": "H54",
+    "rotation_id": "R2",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "303",
+    "target_direction": "reject",
+    "writer_order_key": "9288f6f68e21e662259232c9a696f5fe1e78c47ba886ec92d24ba836e08b7dcb"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:49:44.694350+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Exact free NVIDIA endpoint through OpenRouter; NVIDIA provider only; fallbacks disabled",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "OPENROUTER_API_KEY",
+    "client": "openrouter",
+    "context_window_tokens": 1000000,
+    "data_collection": "allow",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled nvidia/nemotron-3-ultra-550b-a55b:free endpoint during the registered run window",
+    "family": "NVIDIA Nemotron 3 Ultra",
+    "free_only": true,
+    "max_output_tokens": 4000,
+    "minimum_interval_seconds": 3,
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "NVIDIA through OpenRouter",
+    "provider_only": [
+      "nvidia"
+    ],
+    "reasoning_effort": null,
+    "reasoning_max_tokens": 800,
+    "requests_per_day": 1000,
+    "requests_per_minute": 20,
+    "structured_output": "prompt_only",
+    "temperature": 0,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H54-C05",
+    "H54-C10",
+    "H54-C04",
+    "H54-C06",
+    "H54-C02",
+    "H54-C09",
+    "H54-C01",
+    "H54-C08",
+    "H54-C03",
+    "H54-C07"
+  ],
+  "packet_sha256": "905c479e22c998a1ff459409927c6fd7423fc4402e388ef573b1bbef41f60afd",
+  "parsed_response": {
+    "brief": "The Domestic Abuse Bill package would define abuse, create new protection orders, establish a Commissioner, extend extraterritorial prosecution, and reform justice processes. Evidence shows it would add police workload for disclosure requests (KB63360D047), cost £24.2–£39.8 million annually for protection orders (K769419F533), require a £1 million Commissioner budget (K0911E5960F), and incur £7 million yearly for prosecuting offences abroad (K1CDEF38F41). The alternative is to make no legislative changes (KF4907400E7). Impact estimates assume the new orders become the primary tool, driving a 5‑10 % rise in applications (K9123847719). No quantified benefits are provided, so the net value remains uncertain.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "KB63360D047"
+        ],
+        "claim": "The Domestic Abuse Bill would impose additional demands on police time for disclosure‑scheme requests."
+      },
+      {
+        "card_ids": [
+          "K769419F533"
+        ],
+        "claim": "New domestic abuse protection orders are estimated to cost society £24.2–£39.8 million per year after the pilot."
+      },
+      {
+        "card_ids": [
+          "KF4907400E7"
+        ],
+        "claim": "The ‘do nothing’ option retains current legislation with no changes."
+      },
+      {
+        "card_ids": [
+          "K0911E5960F"
+        ],
+        "claim": "The Domestic Abuse Commissioner’s office would require an annual budget of roughly £1 million."
+      },
+      {
+        "card_ids": [
+          "K1CDEF38F41"
+        ],
+        "claim": "Prosecuting domestic‑abuse offences committed abroad is projected to cost about £7 million per year."
+      },
+      {
+        "card_ids": [
+          "K9123847719"
+        ],
+        "claim": "Impact estimates assume the new protection orders become the primary order, with a 5‑10 % rise in applications."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/c489e4d3369c1f7828057d2b/schema_attempt_1.json",
+      "sha256": "e2d2d9e9ec12716daa34cc8a73ed7d0c34a1b4320383da8f3972e37f0186544d"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "8200e768a9b3b4bcc9c38403"
+  ],
+  "schema_sha256": "deca3b438e79d535167175edb45facb4d4ab15d16e7c0b884542d39820c65841",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

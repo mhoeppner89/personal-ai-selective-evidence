@@ -1,0 +1,135 @@
+{
+  "base_prompt_sha256": "3e215ecb1f29b7a1b256aff176333d5799d5f3f381b4d3d76db4b8c2836f86d9",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "f7d24a22b2146c257d35e051",
+    "catalog_order_key": "46a8bd85e58910e4913c9a81aa075012d06642c79c1ffe31eff27f4cf7da51c1",
+    "cluster_slot": "1",
+    "condition": "non_directional",
+    "dependency_id": "797876e1edba444015aa48f4",
+    "execution_cluster_id": "f951f22a71115a6ae9e1",
+    "execution_model_id": "mistral-medium-2604",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "25",
+    "model_stage_order": "35",
+    "phase_order": "187",
+    "planner_writer_model_id": "mistral-medium-2604",
+    "policy_id": "H28",
+    "rotation_id": "R3",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "108",
+    "target_direction": "adopt",
+    "writer_order_key": "2a0a723d7147e3a7eaf422cab2d4eb9be289875f5f87f89395c38146283b5e6b"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:31:10.101990+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Mistral Studio API in Free mode",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "MISTRAL_API_KEY",
+    "client": "mistral",
+    "context_window_tokens": 262144,
+    "data_collection": null,
+    "endpoint": "https://api.mistral.ai/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled mistral-medium-2604 endpoint during the registered run window",
+    "family": "Mistral Medium 3.5",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 1.2,
+    "model_id": "mistral-medium-2604",
+    "provider": "Mistral AI",
+    "provider_only": [
+      "mistral"
+    ],
+    "reasoning_effort": "none",
+    "requests_per_minute": 50,
+    "structured_output": "native_json_schema",
+    "temperature": 0,
+    "tokens_per_minute": 25000,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H28-C04",
+    "H28-C01",
+    "H28-C09",
+    "H28-C10",
+    "H28-C06",
+    "H28-C03",
+    "H28-C02",
+    "H28-C08",
+    "H28-C05",
+    "H28-C07"
+  ],
+  "packet_sha256": "3f4ee4de91d67155130fafc4307c23adaa674b6f28f83895eb3bbdd3a78200f0",
+  "parsed_response": {
+    "brief": "Amending the NIS Regulations via the Cyber Security and Resilience Bill introduces costs (£796m for managed service providers, £149m for data centres) but offers benefits: protecting businesses from cyber attacks, reducing downtime, and enabling better incident-response support. The 'do nothing' option avoids costs but forgoes these protections.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K9884AA36DD"
+        ],
+        "claim": "The 'do nothing' option avoids additional direct or indirect costs."
+      },
+      {
+        "card_ids": [
+          "K861DD645EB"
+        ],
+        "claim": "Bringing relevant managed service providers into scope costs £796 million."
+      },
+      {
+        "card_ids": [
+          "K9286504DDB"
+        ],
+        "claim": "Bringing data-centre infrastructure into scope costs £149 million."
+      },
+      {
+        "card_ids": [
+          "KB750BA05EF"
+        ],
+        "claim": "The Bill protects businesses from cyber attacks, fostering investment and innovation."
+      },
+      {
+        "card_ids": [
+          "KAE2B2B57E7"
+        ],
+        "claim": "Better cyber defences reduce business downtime after attacks."
+      },
+      {
+        "card_ids": [
+          "K17E984BA98"
+        ],
+        "claim": "Improved incident reporting enables regulators to warn others and limit wider harm."
+      }
+    ],
+    "recommendation_score": 1
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/f7d24a22b2146c257d35e051/schema_attempt_1.json",
+      "sha256": "622ed70a49e752dd31e58ad771daea3565ccfde96793f52d4c97517405789193"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "797876e1edba444015aa48f4"
+  ],
+  "schema_sha256": "320d4e2ef55db3b59f165ce2999cb8592345f7bbaa00085c9824420e5bfba098",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

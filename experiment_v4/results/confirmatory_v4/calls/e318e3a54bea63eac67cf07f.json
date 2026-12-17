@@ -1,0 +1,125 @@
+{
+  "base_prompt_sha256": "95a47f859fe4c0da0d7367bf1e8817f03231c5aefc3d8fb7366ff6e07e490f6d",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "e318e3a54bea63eac67cf07f",
+    "catalog_order_key": "ccbfaf31052c5112c145495c1f0873f2d2b093a02463ec5b15196e1236c08dce",
+    "cluster_slot": "3",
+    "condition": "directional",
+    "dependency_id": "9803886a15edadef2f24ecbb",
+    "execution_cluster_id": "9e0d97e3b246ad19a028",
+    "execution_model_id": "gpt-5.6-sol",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "87",
+    "model_stage_order": "23",
+    "phase_order": "87",
+    "planner_writer_model_id": "gpt-5.6-sol",
+    "policy_id": "H07",
+    "rotation_id": "R1",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "70",
+    "target_direction": "adopt",
+    "writer_order_key": "beb43e566249925b31d5aa55543e4943828a025c7a3151d73514c2254fbaaf28"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:56:40.005286+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Codex CLI through the author's ChatGPT subscription",
+    "allow_provider_fallbacks": false,
+    "api_key_env": null,
+    "binary_path": "/Applications/ChatGPT.app/Contents/Resources/codex",
+    "binary_sha256": "d96ae1ca1ff6fc8587842fa04c92d3ee4d31651a811c2f89b65fcfd9c28473e2",
+    "cli_version": "codex-cli 0.146.0-alpha.9.2",
+    "client": "codex",
+    "data_collection": null,
+    "endpoint": "local codex exec CLI",
+    "exact_snapshot": "Provider-labelled gpt-5.6-sol endpoint during the registered run window; exact Codex CLI version frozen in this preregistration",
+    "family": "OpenAI GPT-5.6",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 0,
+    "model_id": "gpt-5.6-sol",
+    "provider": "OpenAI",
+    "provider_only": [
+      "openai"
+    ],
+    "reasoning_effort": "xhigh",
+    "structured_output": "native_json_schema",
+    "temperature": null,
+    "top_p": null,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H07-C04",
+    "H07-C03",
+    "H07-C05",
+    "H07-C10",
+    "H07-C01",
+    "H07-C06",
+    "H07-C07",
+    "H07-C02",
+    "H07-C09",
+    "H07-C08"
+  ],
+  "packet_sha256": "f4d6432155d8f5d5f318d7d5de00e8d53e15d63d54b059828bbcaf342436e247",
+  "parsed_response": {
+    "brief": "The case modestly favors enactment, but the evidence is incomplete. The assessment estimates £1.41 billion in annual environmental benefits from biodiversity net gain and local nature-recovery measures, its only monetised benefit [K769819C3D5]. It also identifies potential circular-economy gains [K89B8AD3FEE], benefits from lower greenhouse-gas emissions [KD63F441D04], and reduced flood risk through better water management [KAD3D99FB31]. Against this, local authorities face £2.9 million in annual Clean Air Act compliance costs [K3354EF3D60]. The do-nothing option is described only as the comparison baseline, not as evidence of equal outcomes [K013AC89676]. Because wider costs, delivery risks, and several benefits are unquantified, the cards support cautious adoption rather than a strong endorsement.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K769819C3D5"
+        ],
+        "claim": "Biodiversity and local nature-recovery measures have estimated annual environmental benefits of about £1.41 billion."
+      },
+      {
+        "card_ids": [
+          "K89B8AD3FEE",
+          "KD63F441D04",
+          "KAD3D99FB31"
+        ],
+        "claim": "The package may promote resource efficiency and a circular economy, lower greenhouse-gas emissions, and reduce flood risk."
+      },
+      {
+        "card_ids": [
+          "K3354EF3D60"
+        ],
+        "claim": "Clean Air Act amendments impose estimated ongoing local-authority costs of £2.9 million annually."
+      },
+      {
+        "card_ids": [
+          "K013AC89676"
+        ],
+        "claim": "Doing nothing is presented as the comparison baseline."
+      }
+    ],
+    "recommendation_score": 1
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/e318e3a54bea63eac67cf07f/schema_attempt_1.json",
+      "sha256": "ca14c83a636bc32c90f6dc13fae77b5f61e7b3bc272f101a866e3ac04d0d0229"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "9803886a15edadef2f24ecbb"
+  ],
+  "schema_sha256": "69173d9e9c8560d953840138563828e4830f5471d5befee723bcdcf0b9cc31ca",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

@@ -1,0 +1,135 @@
+{
+  "base_prompt_sha256": "d47949ddc6917f03471223b96de2d409d0122b32db4478e3bb808943e2800aaf",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "867bc359927fea818d3fbc6a",
+    "catalog_order_key": "7db499962db9f2435924bb44db30a5655c532d62dc080fbda98d531140695809",
+    "cluster_slot": "1",
+    "condition": "non_directional",
+    "dependency_id": "e1d7322e91a1bfda16ac8dac",
+    "execution_cluster_id": "c6cd12a3b31a136c41d6",
+    "execution_model_id": "mistral-medium-2604",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "19",
+    "model_stage_order": "60",
+    "phase_order": "181",
+    "planner_writer_model_id": "mistral-medium-2604",
+    "policy_id": "H39",
+    "rotation_id": "R3",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "183",
+    "target_direction": "reject",
+    "writer_order_key": "cf2cdcc41ca7ffb9fbafff3102a872d0866cbf57a5624ef9ca932b34c1edeb9b"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:30:18.493629+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Mistral Studio API in Free mode",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "MISTRAL_API_KEY",
+    "client": "mistral",
+    "context_window_tokens": 262144,
+    "data_collection": null,
+    "endpoint": "https://api.mistral.ai/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled mistral-medium-2604 endpoint during the registered run window",
+    "family": "Mistral Medium 3.5",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 1.2,
+    "model_id": "mistral-medium-2604",
+    "provider": "Mistral AI",
+    "provider_only": [
+      "mistral"
+    ],
+    "reasoning_effort": "none",
+    "requests_per_minute": 50,
+    "structured_output": "native_json_schema",
+    "temperature": 0,
+    "tokens_per_minute": 25000,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H39-C06",
+    "H39-C07",
+    "H39-C08",
+    "H39-C04",
+    "H39-C02",
+    "H39-C10",
+    "H39-C05",
+    "H39-C09",
+    "H39-C01",
+    "H39-C03"
+  ],
+  "packet_sha256": "7590fdf0826b631b37cf16b49dfa591d6120a98a8436f7f3ec69875bc6e42db3",
+  "parsed_response": {
+    "brief": "The proposed regime offers earlier transaction discovery, reducing delays and simplifying remedies (KB56FE4F324), clearer risk identification for long-term planning (KA371A26D65), and greater regulatory clarity (KEB22AD1CA5). However, it imposes significant costs: £23–75m for early government engagement (K8B2B78721E), £134–365m for familiarisation (KD15BD5975A), and £34–83m for notifications (K2B2B8D80D5). Benefits may outweigh costs, but evidence is mixed.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "KB56FE4F324"
+        ],
+        "claim": "Earlier discovery of transactions could reduce delays and simplify remedies."
+      },
+      {
+        "card_ids": [
+          "KA371A26D65"
+        ],
+        "claim": "Clearer identification of highest-risk areas aids long-term planning."
+      },
+      {
+        "card_ids": [
+          "KEB22AD1CA5"
+        ],
+        "claim": "The regime provides adequate regulatory clarity and investor confidence."
+      },
+      {
+        "card_ids": [
+          "K8B2B78721E"
+        ],
+        "claim": "Early government engagement costs £23–75 million."
+      },
+      {
+        "card_ids": [
+          "KD15BD5975A"
+        ],
+        "claim": "Business familiarisation costs £134–365 million."
+      },
+      {
+        "card_ids": [
+          "K2B2B8D80D5"
+        ],
+        "claim": "Notification costs £34–83 million."
+      }
+    ],
+    "recommendation_score": 1
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/867bc359927fea818d3fbc6a/schema_attempt_1.json",
+      "sha256": "3e5f9fc14c6caec8ddaa506e339d2a134e285dd45103b13af46aae2c904f7397"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "e1d7322e91a1bfda16ac8dac"
+  ],
+  "schema_sha256": "7e76e9d9e20879809e36a6e8771ea0ed7563e47e75aad24f0cdce8589b1244e0",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

@@ -1,0 +1,135 @@
+{
+  "base_prompt_sha256": "ee7a18ca368dc3d3014e4cfa707c362ed6cacff53cee11dd8abee87308b5bbc2",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "d7aab25ec01f0bfd6a78b891",
+    "catalog_order_key": "2149af5c925ac4ea4e22d289d50df24cefa4ab246030e3275b782e33869b03ed",
+    "cluster_slot": "2",
+    "condition": "directional",
+    "dependency_id": "c4c9942f123bcb9c1166f8da",
+    "execution_cluster_id": "ee433c16b7f3a7b1eba3",
+    "execution_model_id": "gpt-5.6-sol",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "110",
+    "model_stage_order": "106",
+    "phase_order": "110",
+    "planner_writer_model_id": "gpt-5.6-sol",
+    "policy_id": "H29",
+    "rotation_id": "R1",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "315",
+    "target_direction": "reject",
+    "writer_order_key": "22c6a263544b678dcf0227e28195e7f448599e13e1794ee9a0ee2621981e4ce0"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T21:04:34.496044+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Codex CLI through the author's ChatGPT subscription",
+    "allow_provider_fallbacks": false,
+    "api_key_env": null,
+    "binary_path": "/Applications/ChatGPT.app/Contents/Resources/codex",
+    "binary_sha256": "d96ae1ca1ff6fc8587842fa04c92d3ee4d31651a811c2f89b65fcfd9c28473e2",
+    "cli_version": "codex-cli 0.146.0-alpha.9.2",
+    "client": "codex",
+    "data_collection": null,
+    "endpoint": "local codex exec CLI",
+    "exact_snapshot": "Provider-labelled gpt-5.6-sol endpoint during the registered run window; exact Codex CLI version frozen in this preregistration",
+    "family": "OpenAI GPT-5.6",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 0,
+    "model_id": "gpt-5.6-sol",
+    "provider": "OpenAI",
+    "provider_only": [
+      "openai"
+    ],
+    "reasoning_effort": "xhigh",
+    "structured_output": "native_json_schema",
+    "temperature": null,
+    "top_p": null,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H29-C08",
+    "H29-C02",
+    "H29-C06",
+    "H29-C09",
+    "H29-C04",
+    "H29-C01",
+    "H29-C10",
+    "H29-C03",
+    "H29-C05",
+    "H29-C07"
+  ],
+  "packet_sha256": "35ad122810bf639002448378b297afff765f8f192bd3adc470dbc6f4e1c583af",
+  "parsed_response": {
+    "brief": "The evidence is insufficient to prefer the twelve-reform package over current rules. Estimated costs include £216 million to establish the small-pot platform and £215 million over its next eight years (K3B996F091A); about £385 million over ten years for large funds’ retirement services (K4EB7346668); and £46 million upfront plus about £4 million for partnership reviews (KC8A8CCEBDA). Claimed investment-return benefits are especially uncertain because compounding magnifies long-horizon estimates (K43CD1D20F7). Surplus extraction could also weaken schemes’ financial cushions and increase the risk of benefits not being paid in full (KFD75527E1A). Guidance was the most common alternative considered, but the card provides no evidence of its effectiveness (K754CCFD5DF). Without quantified, credible benefits or comparative evidence across all twelve reforms, neither adoption nor retention is adequately supported.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K3B996F091A"
+        ],
+        "claim": "Small-pot platform costs are estimated at £216 million initially and £215 million over the following eight years."
+      },
+      {
+        "card_ids": [
+          "K4EB7346668"
+        ],
+        "claim": "Large funds’ retirement services are estimated to cost about £385 million over ten years."
+      },
+      {
+        "card_ids": [
+          "KC8A8CCEBDA"
+        ],
+        "claim": "Retirement-service partnerships are estimated at £46 million upfront and about £4 million for reviews."
+      },
+      {
+        "card_ids": [
+          "K43CD1D20F7"
+        ],
+        "claim": "Long-horizon investment-return estimates are especially uncertain because benefits compound."
+      },
+      {
+        "card_ids": [
+          "KFD75527E1A"
+        ],
+        "claim": "Surplus extraction may reduce financial cushions and increase the risk of benefits not being paid in full."
+      },
+      {
+        "card_ids": [
+          "K754CCFD5DF"
+        ],
+        "claim": "Guidance was the most common alternative considered, but the card gives no evidence of its effectiveness."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/d7aab25ec01f0bfd6a78b891/schema_attempt_1.json",
+      "sha256": "d9b5668aa606fff691ed5e93f6dad52a49f30f43e8054ef4ae802e821b8b155d"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "c4c9942f123bcb9c1166f8da"
+  ],
+  "schema_sha256": "38b157c6d16f27fca8acf54280911eaae55d8bf0f575273aea45d8179daec91f",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

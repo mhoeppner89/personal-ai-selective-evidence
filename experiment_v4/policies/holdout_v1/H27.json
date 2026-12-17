@@ -1,0 +1,104 @@
+{
+  "policy_id": "H27",
+  "title": "Sentencing Act 2026",
+  "domain": "justice_governance",
+  "source": {
+    "canonical_url": "https://publications.parliament.uk/pa/bills/cbill/59-01/0299/hcb299.ia.pdf",
+    "published_date": "2025-09-02",
+    "file_sha256": "27df26e1f7e446a2647046a6cec09d42818a0a681b877a1ce114076595504f42"
+  },
+  "assessed_option": "Implement the Sentencing Bill measures on suspended sentences, progression and recall, probation, and remand to reduce prison demand and strengthen community-based punishment.",
+  "counterfactual": "Make no changes to existing sentencing legislation while prison demand continues to rise.",
+  "cards": [
+    {
+      "card_id": "H27-C01",
+      "category": "benefit",
+      "title": "Reduced prison demand",
+      "index_snippet": "reducing demand by 7,500 places in 2028",
+      "source_passage": "reducing demand by 7,500 places in 2028",
+      "source_location": "PDF PAGE 2 — PDF p. 2, non-monetised benefits",
+      "content_sha256": "991dea43c7684e8f9f8beb67d3894c55e44f82ea808888ae79f54470d6f1e41f"
+    },
+    {
+      "card_id": "H27-C02",
+      "category": "benefit",
+      "title": "Continued arrests and trials",
+      "index_snippet": "arrests and court trials continuing to go ahead",
+      "source_passage": "arrests and court trials continuing to go ahead",
+      "source_location": "PDF PAGE 2 — PDF p. 2, non-monetised benefits",
+      "content_sha256": "96ed09b947104dc1b3955111a12bd3f0e055de967e21a5a5447d6f8159e5dce2"
+    },
+    {
+      "card_id": "H27-C03",
+      "category": "benefit",
+      "title": "Public protection",
+      "index_snippet": "protected from the most serious offenders by ensuring prison places are available",
+      "source_passage": "protected from the most serious offenders by ensuring prison places are available",
+      "source_location": "PDF PAGE 2 — PDF p. 2, non-monetised benefits",
+      "content_sha256": "3e2833bf2d0829d87440832d36039ee71093815ac445b1c767a5ff2d507ed4c0"
+    },
+    {
+      "card_id": "H27-C04",
+      "category": "benefit",
+      "title": "Probation savings from progression changes",
+      "index_snippet": "Changes to how sentences progress and probation measures are expected to save probation services money.",
+      "source_passage": "This is from the Progression Model and Probation measures offsetting some of the increased caseload on the Probation Service, delivering average savings for probation of £13.5 m and £29.6m per year respectively.",
+      "source_location": "PDF PAGE 2 — PDF p. 2, monetised benefits",
+      "content_sha256": "270cc9a99ebee52590fd488b174cf99b263ede9ace535932339b15a8c211d644"
+    },
+    {
+      "card_id": "H27-C05",
+      "category": "cost",
+      "title": "Suspended-sentence policy cost",
+      "index_snippet": "The presumption to suspend short prison sentences and the wider use of suspended sentences are estimated to cost £35.3 million per year.",
+      "source_passage": "the Presumption to Suspend Short Custodial Sentences and Extension of Suspended Sentence Orders is estimated to cost £35.3m per year;",
+      "source_location": "PDF PAGE 2 — PDF p. 2, monetised costs",
+      "content_sha256": "ce4d686d365875eac2d25ad98afaa262f9bcc5332f5cdaa4fcb7fd37781d8355"
+    },
+    {
+      "card_id": "H27-C06",
+      "category": "cost",
+      "title": "Progression and recall cost",
+      "index_snippet": "Changes to sentence progression and recall are estimated to cost £27.3 million per year.",
+      "source_passage": "the Progression Model including recall is estimated to cost £27.3m per year;",
+      "source_location": "PDF PAGE 2 — PDF p. 2, monetised costs",
+      "content_sha256": "e9f40ed55dee328074437d18002a1b6357f20373366683920e09792195458a1b"
+    },
+    {
+      "card_id": "H27-C07",
+      "category": "cost",
+      "title": "Probation-model cost",
+      "index_snippet": "The new probation model is estimated to cost £2.2 million per year.",
+      "source_passage": "the Probation model is estimated to cost £2.2m per year;",
+      "source_location": "PDF PAGE 2 — PDF p. 2, monetised costs",
+      "content_sha256": "3f1507ba6127c3693f3b5bb7f6207f536e5b41659c48b98457996ea3eacffbeb"
+    },
+    {
+      "card_id": "H27-C08",
+      "category": "cost",
+      "title": "Remand-change cost",
+      "index_snippet": "Changes to remand are estimated to cost £4.9 million per year.",
+      "source_passage": "the changes to remand are estimated to cost £4.9m per year.",
+      "source_location": "PDF PAGE 2 — PDF p. 2, monetised costs",
+      "content_sha256": "970d170783d64c9690be48ba651c3276a2e473ab84f2887c9da9d211649676d5"
+    },
+    {
+      "card_id": "H27-C09",
+      "category": "uncertainty",
+      "title": "Implementation date",
+      "index_snippet": "estimated impacts could change if the implementation date is different",
+      "source_passage": "estimated impacts could change if the implementation date is different",
+      "source_location": "PDF PAGE 2 — PDF p. 2, assumptions",
+      "content_sha256": "26c081d8b1c838f4690e09e9199ea725f339490d48ad92ce84b5496ed36ed277"
+    },
+    {
+      "card_id": "H27-C10",
+      "category": "alternative",
+      "title": "Do nothing",
+      "index_snippet": "Make no changes to existing legislation",
+      "source_passage": "Make no changes to existing legislation",
+      "source_location": "PDF PAGE 1 — PDF p. 1, Option 0",
+      "content_sha256": "6e331fcb17d692cfe32e2183f9ad955733ca5ec5451b22a83111168c74052dfa"
+    }
+  ]
+}

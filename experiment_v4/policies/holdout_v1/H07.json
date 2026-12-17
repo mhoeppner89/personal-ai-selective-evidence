@@ -1,0 +1,104 @@
+{
+  "policy_id": "H07",
+  "title": "Environment Act 2021",
+  "domain": "environment_energy",
+  "source": {
+    "canonical_url": "https://publications.parliament.uk/pa/bills/cbill/58-01/0009/Environment%20Bill%20Impact%20Assessment.pdf",
+    "published_date": "2020-03-12",
+    "file_sha256": "d47e51fed7821227a710344a15a2073c349bfab31bc6ab066f9383e7eda16e09"
+  },
+  "assessed_option": "Implement the Environment Bill package establishing domestic environmental governance and measures for waste and resource efficiency, air quality, water management, nature, biodiversity, conservation, and chemicals.",
+  "counterfactual": "Do not enact the Bill, leaving reduced post-EU environmental governance and existing measures unchanged.",
+  "cards": [
+    {
+      "card_id": "H07-C01",
+      "category": "benefit",
+      "title": "Lower greenhouse-gas emissions",
+      "index_snippet": "large benefits to the environment, health and society from reducing the emissions of greenhouse gases",
+      "source_passage": "large benefits to the environment, health and society from reducing the emissions of greenhouse gases",
+      "source_location": "PDF PAGE 2 — page 2, non-monetised benefits",
+      "content_sha256": "676e7ab2c511b9484f0aab4cec1a3e819631307ee8803b1d52f7807c27ca6cb4"
+    },
+    {
+      "card_id": "H07-C02",
+      "category": "benefit",
+      "title": "Biodiversity and local nature-recovery benefits",
+      "index_snippet": "Biodiversity net gain and local nature-recovery strategies are estimated to provide £1.41 billion in environmental benefits each year.",
+      "source_passage": "The only monetised benefit is from the biodiversity net gain and local nature recovery strategies measures, where the estimated annualised environmental benefits are around £1.41 billion per year, as described in the published Impact Assessment.",
+      "source_location": "PDF PAGE 2 — page 2, monetised benefits",
+      "content_sha256": "346dcf012e4f1882cf5bd8599112eb3773e106046d86579d677b2fb9ba2a0e2e"
+    },
+    {
+      "card_id": "H07-C03",
+      "category": "benefit",
+      "title": "Circular-economy gains",
+      "index_snippet": "increasing resource efficiency and sustainability by helping to deliver a circular economy",
+      "source_passage": "increasing resource efficiency and sustainability by helping to deliver a circular economy",
+      "source_location": "PDF PAGE 2 — page 2, non-monetised benefits",
+      "content_sha256": "52bbe451e6cd6c770882a0abdd4a3b5d689fbe910bffeeba98fa9cdef523e940"
+    },
+    {
+      "card_id": "H07-C04",
+      "category": "benefit",
+      "title": "Lower flood risk",
+      "index_snippet": "Improved surface-water, groundwater and wastewater management may benefit the economy by reducing flood risk.",
+      "source_passage": "Furthermore, the improvement of surface water, ground water and waste water management would generate benefits to the economy more widely, for example through the reduction of the risk of flooding.",
+      "source_location": "PDF PAGE 30 — water-management benefits",
+      "content_sha256": "3cfab3ca94684a0d878ba34e88562c43af894949c53c4d8317fffd2ea5753703"
+    },
+    {
+      "card_id": "H07-C05",
+      "category": "cost",
+      "title": "Biodiversity-net-gain business costs",
+      "index_snippet": "annualised costs to business of £196.6m due to biodiversity net gain.",
+      "source_passage": "annualised costs to business of £196.6m due to biodiversity net gain.",
+      "source_location": "PDF PAGE 2 — page 2, monetised costs",
+      "content_sha256": "ba7a161f70cbf2e3ee84cd201aa3b313b5707c10d043c6e3d1add33e7c1e9e79"
+    },
+    {
+      "card_id": "H07-C06",
+      "category": "cost",
+      "title": "Local-authority air costs",
+      "index_snippet": "Ongoing costs to local authorities of complying w ith Clean Air Act amendments: £2.9m per year",
+      "source_passage": "Ongoing costs to local authorities of complying w ith Clean Air Act amendments: £2.9m per year",
+      "source_location": "PDF PAGE 24 — PDF p. 24, Table 6",
+      "content_sha256": "f7f0ab41847518198c42b23b329e0e260abd5aa8fca8864bc0818efdfc9dc9dd"
+    },
+    {
+      "card_id": "H07-C07",
+      "category": "cost",
+      "title": "Nature public-sector costs",
+      "index_snippet": "c. £12.5m annualised costs to local authorities and the public sector",
+      "source_passage": "c. £12.5m annualised costs to local authorities and the public sector",
+      "source_location": "PDF PAGE 37 — PDF p. 32, Table 10",
+      "content_sha256": "a91561098a8d0b311841694a5a0852994e7a5a00f97b206c7ac00c5a7c53a612"
+    },
+    {
+      "card_id": "H07-C08",
+      "category": "cost",
+      "title": "Waste-policy costs to business",
+      "index_snippet": "Deposit-return and producer-responsibility measures are initially estimated to cost businesses £1.0–£1.4 billion a year on a net present annualised basis.",
+      "source_passage": "Initial and indicative analysis from consultations on DRS for drink containers and EPR for packaging estimate that these measures will jointly deliver net present annualised costs to business of £1.0 - £1.4 billion.",
+      "source_location": "PDF PAGE 22 — waste and resource-efficiency impacts",
+      "content_sha256": "181addd1d813bf77d1f9c2c3eb6f6e46a459010c87f0515fdaeaa106621a2d98"
+    },
+    {
+      "card_id": "H07-C09",
+      "category": "uncertainty",
+      "title": "Uncertain effects and policy interactions",
+      "index_snippet": "The effects of many Bill measures and their interactions with other policies are uncertain.",
+      "source_passage": "For most of these measures there are uncertainties about their effects and interactions across different policies leading to some challenges in assessing impacts to the diverse actors who use the environment.",
+      "source_location": "PDF PAGE 13 — PDF pp. 13-15, impacts by chapter",
+      "content_sha256": "08064dfa00e0a255a5d45718bb0cd9b75b27506e0dbe23dfaa5f368a8fe6a643"
+    },
+    {
+      "card_id": "H07-C10",
+      "category": "alternative",
+      "title": "Do nothing",
+      "index_snippet": "do nothing provides the basis for comparision for the preferred option.",
+      "source_passage": "do nothing provides the basis for comparision for the preferred option.",
+      "source_location": "PDF PAGE 1 — PDF p. 1, options",
+      "content_sha256": "fc42dd35380643ac537f1501e4f171002822a1b0679f88c93c3cb7ca31e342cb"
+    }
+  ]
+}

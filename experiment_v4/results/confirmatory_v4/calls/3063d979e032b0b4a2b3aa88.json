@@ -1,0 +1,136 @@
+{
+  "base_prompt_sha256": "0f253103f36f93961d389cf3de353b087f2eca132d8b700eaeb44b1b17c226a8",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "3063d979e032b0b4a2b3aa88",
+    "catalog_order_key": "435519545fa4a4ab99075490593e68b926560c16e025a06ebac6c462c27ddaa8",
+    "cluster_slot": "2",
+    "condition": "directional",
+    "dependency_id": "bb579b2457989abc8fd80343",
+    "execution_cluster_id": "cb969046bdfae0e426b3",
+    "execution_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "40",
+    "model_stage_order": "39",
+    "phase_order": "310",
+    "planner_writer_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "policy_id": "H31",
+    "rotation_id": "R2",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "105",
+    "target_direction": "adopt",
+    "writer_order_key": "662e660cc7eef0a7697eb91ecc438b380a0c401261fb0da36390edd1d7489c59"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:52:22.686098+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Exact free NVIDIA endpoint through OpenRouter; NVIDIA provider only; fallbacks disabled",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "OPENROUTER_API_KEY",
+    "client": "openrouter",
+    "context_window_tokens": 1000000,
+    "data_collection": "allow",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled nvidia/nemotron-3-ultra-550b-a55b:free endpoint during the registered run window",
+    "family": "NVIDIA Nemotron 3 Ultra",
+    "free_only": true,
+    "max_output_tokens": 4000,
+    "minimum_interval_seconds": 3,
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "NVIDIA through OpenRouter",
+    "provider_only": [
+      "nvidia"
+    ],
+    "reasoning_effort": null,
+    "reasoning_max_tokens": 800,
+    "requests_per_day": 1000,
+    "requests_per_minute": 20,
+    "structured_output": "prompt_only",
+    "temperature": 0,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H31-C10",
+    "H31-C01",
+    "H31-C08",
+    "H31-C04",
+    "H31-C06",
+    "H31-C07",
+    "H31-C05",
+    "H31-C09",
+    "H31-C03",
+    "H31-C02"
+  ],
+  "packet_sha256": "4abfa5c672c6924ac4f0fdc450390579c02594ddb024f3dea336df077d7cb7ab",
+  "parsed_response": {
+    "brief": "The Bill grants DWP and the Public Sector Fraud Authority coordinated powers for verification, information gathering, search and seizure, penalties, investigation, oversight and recovery. Evidence shows the information powers could support fraud investigations saving £4 m/yr (KAA9F1ACD43). A digital platform for requests will cost £530 k/yr (K5E1ABB392F). Businesses face ~2,040 extra requests costing £80 k/yr (K991F7FAD89). Eligibility checks are projected to cut overpayments by £500 m/yr once fully rolled out (KC63E9E9360) and enable quicker correction of wrongly paid claims, preventing large claimant debts (K5962EFE472). New debt‑recovery powers could recover an additional £2.4 bn (K479892705E). Annual costs (~£610 k) are far outweighed by quantified savings (£500 m+).",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "KAA9F1ACD43"
+        ],
+        "claim": "Information powers support fraud investigations saving £4 m per year."
+      },
+      {
+        "card_ids": [
+          "K5E1ABB392F"
+        ],
+        "claim": "Digital platform for information requests costs £530 k per year."
+      },
+      {
+        "card_ids": [
+          "K991F7FAD89"
+        ],
+        "claim": "Businesses incur about 2,040 extra requests costing £80 k annually."
+      },
+      {
+        "card_ids": [
+          "KC63E9E9360"
+        ],
+        "claim": "Eligibility checks expected to save £500 m per year after full rollout."
+      },
+      {
+        "card_ids": [
+          "K5962EFE472"
+        ],
+        "claim": "Quicker correction of wrongly paid claims prevents large claimant debts."
+      },
+      {
+        "card_ids": [
+          "K479892705E"
+        ],
+        "claim": "New debt‑recovery powers could recover an additional £2.4 bn."
+      }
+    ],
+    "recommendation_score": 2
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/3063d979e032b0b4a2b3aa88/schema_attempt_1.json",
+      "sha256": "89f5866e8a2cc2bd46aea38eecaf6bb86fa1137ef323fe5887fa07dffb05669c"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "bb579b2457989abc8fd80343"
+  ],
+  "schema_sha256": "ab6e3d10110e55ef3c98506aabf6a4033495721281bf0a65f54d32b999e60134",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

@@ -1,0 +1,104 @@
+{
+  "policy_id": "H38",
+  "title": "Mental Health Act 2025",
+  "domain": "health_social",
+  "source": {
+    "canonical_url": "https://bills.parliament.uk/publications/56782/documents/5311",
+    "published_date": "2024-11-06",
+    "file_sha256": "df579d9e0e20420c294112abc5239bacd4ca6c2105c5efb576fb8f6bd3286f14"
+  },
+  "assessed_option": "Implement the Mental Health Bill reforms to modernise detention and treatment rules, strengthen patient choice and safeguards, and limit long-term civil detention of people with a learning disability or autism.",
+  "counterfactual": "Continue the Mental Health Act 1983 without the proposed reforms.",
+  "cards": [
+    {
+      "card_id": "H38-C01",
+      "category": "benefit",
+      "title": "Fewer admissions through advance choices",
+      "index_snippet": "Advance choice documents are estimated to reduce admissions by about 1,500 per year and provide £400 million in benefits.",
+      "source_passage": "£400m of benefits from fewer overall admissions (either as an informal patient or detention) due to ACDs (estimated to equate to a reduction in admissions in England by around 1,500 per year on average once reforms are fully implemented).",
+      "source_location": "PDF PAGE 5 — PDF p. 5, monetised benefits",
+      "content_sha256": "53eead09ff8500605a3ca4e84eeef87101064266d7083bf24e9870e49bb753eb"
+    },
+    {
+      "card_id": "H38-C02",
+      "category": "benefit",
+      "title": "Fewer learning-disability and autism detentions",
+      "index_snippet": "£5.1 billion of benefits from fewer detentions due to reforms for people with a learning disability and autistic people",
+      "source_passage": "£5.1 billion of benefits from fewer detentions due to reforms for people with a learning disability and autistic people",
+      "source_location": "PDF PAGE 5 — PDF p. 5, monetised benefits",
+      "content_sha256": "c446b48b81f18d5c1b702cba7a86c79ab54ad32c637f9bf5b490bb70b6ab3b78"
+    },
+    {
+      "card_id": "H38-C03",
+      "category": "benefit",
+      "title": "Improved patient experience and safeguards",
+      "index_snippet": "Stronger safeguards and greater patient control could improve people’s experience under the Mental Health Act.",
+      "source_passage": "The key non-monetised benefits pertain to improved patient experience of the MHA due to improved safeguards and increased patient empowerment",
+      "source_location": "PDF PAGE 5 — PDF p. 5, non-monetised benefits",
+      "content_sha256": "92b1cbe8734bb171b3f7f27b06fefe7c4e95847879275333ab04b3c3a9918881"
+    },
+    {
+      "card_id": "H38-C04",
+      "category": "benefit",
+      "title": "Shorter detention",
+      "index_snippet": "a potential reduction in length of detentions",
+      "source_passage": "a potential reduction in length of detentions",
+      "source_location": "PDF PAGE 5 — PDF p. 5, non-monetised benefits",
+      "content_sha256": "0db400ab191edaa506d4ff8739537d71ccdc7832d7b5c37584aec1e415ec7008"
+    },
+    {
+      "card_id": "H38-C05",
+      "category": "cost",
+      "title": "National Health Service costs",
+      "index_snippet": "The reforms are estimated to cost the National Health Service £1.9 billion in England.",
+      "source_passage": "£1.9 billion of costs for the NHS (excluding housing costs for reforms relating to people with a learning disability or autistic people)",
+      "source_location": "PDF PAGE 4 — PDF p. 4, monetised costs",
+      "content_sha256": "3cbfdb3da01fc08bdc8edda3c64eda437d7e117bdfe1eaecdf49bf25c92c01e3"
+    },
+    {
+      "card_id": "H38-C06",
+      "category": "cost",
+      "title": "Local-authority costs",
+      "index_snippet": "£396 million of costs for Local Authorities",
+      "source_passage": "£396 million of costs for Local Authorities",
+      "source_location": "PDF PAGE 4 — PDF p. 4, monetised costs",
+      "content_sha256": "adc3ac98a2a53389c7f90805cac1a40debe7165dd7a9a4786fecda46e247c85b"
+    },
+    {
+      "card_id": "H38-C07",
+      "category": "cost",
+      "title": "Housing and care costs",
+      "index_snippet": "£2.5 billion of housing-and care-related costs for reforms for people with a learning disability or autistic people",
+      "source_passage": "£2.5 billion of housing-and care-related costs for reforms for people with a learning disability or autistic people",
+      "source_location": "PDF PAGE 4 — PDF p. 4, monetised costs",
+      "content_sha256": "cd09c938e86ded24f6533687417d70c9ad14bc229360360254a352975f12610e"
+    },
+    {
+      "card_id": "H38-C08",
+      "category": "cost",
+      "title": "Care Quality Commission costs",
+      "index_snippet": "£78 million of costs for the Care Quality Commission",
+      "source_passage": "£78 million of costs for the Care Quality Commission",
+      "source_location": "PDF PAGE 4 — PDF p. 4, monetised costs",
+      "content_sha256": "f65dd2539ab0898e704f7b914d62532229e670ada6439e2d3f92e5ec5a35526e"
+    },
+    {
+      "card_id": "H38-C09",
+      "category": "uncertainty",
+      "title": "Workforce and community-cost assumptions",
+      "index_snippet": "sensitivity analysis which varies key assumptions, such as the impact of reforms on workforce time requirements, community costs and baseline detention scenarios",
+      "source_passage": "sensitivity analysis which varies key assumptions, such as the impact of reforms on workforce time requirements, community costs and baseline detention scenarios",
+      "source_location": "PDF PAGE 5 — PDF p. 5, assumptions and risks",
+      "content_sha256": "00605a753b43c78b80b7e791aa487b7731a9a7c654bbad904289f25eef03cb94"
+    },
+    {
+      "card_id": "H38-C10",
+      "category": "alternative",
+      "title": "Keep the current Mental Health Act unchanged",
+      "index_snippet": "Make no changes to the Mental Health Act.",
+      "source_passage": "Option 1: Business as Usual (BAU) with no changes to the MHA.",
+      "source_location": "PDF PAGE 1 — PDF p. 1, policy options",
+      "content_sha256": "d3f6868011044d64826ccae93450e364ab17f6fbefef32a4213ba6a7cd988b74"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "policy_id": "H35",
+  "title": "Rating (Coronavirus) and Directors Disqualification (Dissolved Companies) Act 2021",
+  "domain": "economy_work",
+  "source": {
+    "canonical_url": "https://publications.parliament.uk/pa/bills/cbill/58-02/0011/Directors%20disqualification%20(dissolved%20companies)%20IA.pdf",
+    "published_date": "2021-06-11",
+    "file_sha256": "3b3580ef1bf43dc2ccdf9e4b36f54a3aaa39b4270c3e7e54f96059a148e1c547"
+  },
+  "assessed_option": "Extend Insolvency Service investigation and enforcement powers to former directors of dissolved companies without first restoring the company to the register.",
+  "counterfactual": "Retain the current regime, under which a dissolved company normally must be restored through court proceedings before director conduct can be investigated.",
+  "cards": [
+    {
+      "card_id": "H35-C01",
+      "category": "benefit",
+      "title": "Greater lender confidence",
+      "index_snippet": "Increasing confidence of banks and other lenders to extend credit to smaller companies",
+      "source_passage": "Increasing confidence of banks and other lenders to extend credit to smaller companies",
+      "source_location": "PDF PAGE 3 — PDF p. 3, non-monetised benefits",
+      "content_sha256": "f228d04c77bfc8dd5b43c0c3cddde900640afe1b42c73667c9592482d346e79c"
+    },
+    {
+      "card_id": "H35-C02",
+      "category": "benefit",
+      "title": "Business and supply-chain trust",
+      "index_snippet": "Increased trust amongst businesses and supply-chains encouraging economic activity",
+      "source_passage": "Increased trust amongst businesses and supply-chains encouraging economic activity",
+      "source_location": "PDF PAGE 3 — PDF p. 3, non-monetised benefits",
+      "content_sha256": "c91150562f2233834ec69dc584916d91414c5bbb5df7c75e26433261a37bb1f8"
+    },
+    {
+      "card_id": "H35-C03",
+      "category": "benefit",
+      "title": "Deterrence of rogue directors",
+      "index_snippet": "act as a deterrent to undesirable behaviour by rogue directors",
+      "source_passage": "act as a deterrent to undesirable behaviour by rogue directors",
+      "source_location": "PDF PAGE 3 — PDF p. 3, non-monetised benefits",
+      "content_sha256": "a242a2da59c37b32dc7e11c98ca2351f4787898b07436edf0b1c06cec9f10812"
+    },
+    {
+      "card_id": "H35-C04",
+      "category": "benefit",
+      "title": "Fairer competition",
+      "index_snippet": "Promoting a level playing field and fair competition",
+      "source_passage": "Promoting a level playing field and fair competition",
+      "source_location": "PDF PAGE 3 — PDF p. 3, non-monetised benefits",
+      "content_sha256": "1f0119d15438560fb5ef5b8028c4341632ff2dadd551b32ffdd96dead8992a14"
+    },
+    {
+      "card_id": "H35-C05",
+      "category": "cost",
+      "title": "Director familiarisation costs",
+      "index_snippet": "Ongoing familiarisation costs for directors",
+      "source_passage": "Ongoing familiarisation costs for directors",
+      "source_location": "PDF PAGE 3 — PDF p. 3, monetised costs",
+      "content_sha256": "5472dc407724271a456b9da355c6a8e128a9cfc6f2a9dfb7eac37104b7d804d3"
+    },
+    {
+      "card_id": "H35-C06",
+      "category": "cost",
+      "title": "Insolvency-practitioner familiarisation costs",
+      "index_snippet": "One-off familiarisation costs for Insolvency Practitioners",
+      "source_passage": "One-off familiarisation costs for Insolvency Practitioners",
+      "source_location": "PDF PAGE 3 — PDF p. 3, monetised costs",
+      "content_sha256": "37f6ab49183b2513b0d9d7218e6db801cdeb943e9d774d1b845835c9e1325f17"
+    },
+    {
+      "card_id": "H35-C07",
+      "category": "cost",
+      "title": "Altered incentives to become a director",
+      "index_snippet": "may affect the incentives to become a director",
+      "source_passage": "may affect the incentives to become a director",
+      "source_location": "PDF PAGE 20 — PDF p. 20, risks and assumptions",
+      "content_sha256": "947c7e86c44d92ed00a1e0594ba3a8e122bf7382f6944d4570a40336e6271787"
+    },
+    {
+      "card_id": "H35-C08",
+      "category": "cost",
+      "title": "Displacement of other investigations",
+      "index_snippet": "could displace investigations into the conduct of directors of dissolved companies leading to few investigations of this kind",
+      "source_passage": "could displace investigations into the conduct of directors of dissolved companies leading to few investigations of this kind",
+      "source_location": "PDF PAGE 21 — PDF p. 21, risks and assumptions",
+      "content_sha256": "7f79819444b9f0bd9c8eacc1f1bf5643da0258726b7671a3432434616591c5fc"
+    },
+    {
+      "card_id": "H35-C09",
+      "category": "uncertainty",
+      "title": "Scale of Bounce Back Loan fraud",
+      "index_snippet": "The extent of Bounce Back Loan fraud is highly uncertain",
+      "source_passage": "The extent of Bounce Back Loan fraud is highly uncertain",
+      "source_location": "PDF PAGE 9 — PDF p. 8, paragraph 16",
+      "content_sha256": "c60ebc95636d331b11f671dc234b7019c6900d947893a8a22365e273a6b6e1b9"
+    },
+    {
+      "card_id": "H35-C10",
+      "category": "alternative",
+      "title": "Do nothing",
+      "index_snippet": "Option 1: Do Nothing. This would maintain the status quo",
+      "source_passage": "Option 1: Do Nothing. This would maintain the status quo",
+      "source_location": "PDF PAGE 1 — PDF p. 1, policy options",
+      "content_sha256": "f41d77ef6a788d9f9401aba4f0e17e8a4c913c178512bf340f60fc0e12e92090"
+    }
+  ]
+}

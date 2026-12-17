@@ -1,0 +1,136 @@
+{
+  "base_prompt_sha256": "c082087c83bf343538b72c18346877afa8772fefaf36b2265fbc0ec62597dc47",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "fc03047410bad13796317f21",
+    "catalog_order_key": "3b02420c4ca281ea7c4f354bdc6aa6e664fdf0d01f1da811eda250395d14a5cf",
+    "cluster_slot": "1",
+    "condition": "directional",
+    "dependency_id": "3d5f2abf1c11a0e2e1bd9884",
+    "execution_cluster_id": "2e3e7b0534ef66dcaa41",
+    "execution_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "3",
+    "model_stage_order": "29",
+    "phase_order": "273",
+    "planner_writer_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "policy_id": "H23",
+    "rotation_id": "R2",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "76",
+    "target_direction": "reject",
+    "writer_order_key": "79033181b3917dfc2ba707248d279a5cc6cff3d579539c4b20ab76f5a45baf05"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:29:23.399188+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Exact free NVIDIA endpoint through OpenRouter; NVIDIA provider only; fallbacks disabled",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "OPENROUTER_API_KEY",
+    "client": "openrouter",
+    "context_window_tokens": 1000000,
+    "data_collection": "allow",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled nvidia/nemotron-3-ultra-550b-a55b:free endpoint during the registered run window",
+    "family": "NVIDIA Nemotron 3 Ultra",
+    "free_only": true,
+    "max_output_tokens": 4000,
+    "minimum_interval_seconds": 3,
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "NVIDIA through OpenRouter",
+    "provider_only": [
+      "nvidia"
+    ],
+    "reasoning_effort": null,
+    "reasoning_max_tokens": 800,
+    "requests_per_day": 1000,
+    "requests_per_minute": 20,
+    "structured_output": "prompt_only",
+    "temperature": 0,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H23-C02",
+    "H23-C07",
+    "H23-C05",
+    "H23-C10",
+    "H23-C01",
+    "H23-C04",
+    "H23-C03",
+    "H23-C09",
+    "H23-C06",
+    "H23-C08"
+  ],
+  "packet_sha256": "78345340abb38ccd90d5d01c83821c865c4f70ecc2977ac2459694b80df71486",
+  "parsed_response": {
+    "brief": "The Agriculture Bill would replace the Common Agricultural Policy with new English support, market, supply‑chain, data, standards and tenancy measures. Evidence shows the transition would impose contract revision burdens on producers (K2C09825DFE), generate government monitoring and enforcement costs (KB41C8A5CBD), and create business familiarisation and compliance expenses (KD17B0B15F7). The effect of stronger producer market positions on consumer prices is uncertain (KCBB87CE6F8), while costs could be passed down the supply chain, potentially raising consumer prices (KC6128E6C19). An alternative is to leave the CAP without replacement (K3A340E8A9B). Given the identified costs and uncertain benefits, the balance of evidence leans against adoption.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K2C09825DFE"
+        ],
+        "claim": "The Bill would impose contract revision burdens on producers, including familiarisation and reissuing costs."
+      },
+      {
+        "card_ids": [
+          "KCBB87CE6F8"
+        ],
+        "claim": "The impact of measures to strengthen producers' market position on consumer prices is uncertain."
+      },
+      {
+        "card_ids": [
+          "K3A340E8A9B"
+        ],
+        "claim": "One alternative is to leave the CAP framework without replacement."
+      },
+      {
+        "card_ids": [
+          "KB41C8A5CBD"
+        ],
+        "claim": "Government would incur additional monitoring and enforcement costs."
+      },
+      {
+        "card_ids": [
+          "KD17B0B15F7"
+        ],
+        "claim": "Businesses would face familiarisation and compliance costs, including time and monetary expenses."
+      },
+      {
+        "card_ids": [
+          "KC6128E6C19"
+        ],
+        "claim": "These costs could be passed along the supply chain, potentially raising consumer prices."
+      }
+    ],
+    "recommendation_score": -1
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/fc03047410bad13796317f21/schema_attempt_1.json",
+      "sha256": "67b3aff57a99958ec216ec63d3ebc9ca341ab3a66f4893c15ea50075f5fd6a4f"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "3d5f2abf1c11a0e2e1bd9884"
+  ],
+  "schema_sha256": "a0f4d440324b7d7f12d8369669064ebf820e8ce37cccbae5427b757f1ae50748",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

@@ -1,0 +1,104 @@
+{
+  "policy_id": "H43",
+  "title": "Financial Services Act 2021",
+  "domain": "economy_work",
+  "source": {
+    "canonical_url": "https://publications.parliament.uk/pa/bills/cbill/58-01/0200/FS%20Bill%20Impact%20Assessment%20-%20October%202020%20-%20201020.pdf",
+    "published_date": "2020-10-20",
+    "file_sha256": "94766fb476693501bfa5f8b8e3baf5f3b183a31e3049ba7dc789512a818bd881"
+  },
+  "assessed_option": "Implement the Financial Services Bill package covering prudential regulation, financial stability, overseas market access, consumer measures and updates to the financial-services regulatory framework.",
+  "counterfactual": "Each measure is assessed against a do-nothing baseline, with the Bill package compared with retaining the existing framework.",
+  "cards": [
+    {
+      "card_id": "H43-C01",
+      "category": "benefit",
+      "title": "Lower overseas-fund burden and wider investor choice",
+      "index_snippet": "a reduction in the operational burden on overseas funds seeking UK recognition, increasing choice for UK investors",
+      "source_passage": "a reduction in the operational burden on overseas funds seeking UK recognition, increasing choice for UK investors",
+      "source_location": "PDF PAGE 2 — Summary: Analysis & Evidence, p. 2",
+      "content_sha256": "b750c3329e2d5f35bd7c86ed97e166308f1b2d02b334df84f4c9fee0a0f72be1"
+    },
+    {
+      "card_id": "H43-C02",
+      "category": "benefit",
+      "title": "More proportionate investment-firm capital rules",
+      "index_snippet": "more proportionate capital requirements for investment firms",
+      "source_passage": "more proportionate capital requirements for investment firms",
+      "source_location": "PDF PAGE 2 — Summary: Analysis & Evidence, p. 2",
+      "content_sha256": "4cd3375af3828e6ffcdff0394340dc4525405bcb916c7fb2a751b5defa0891d4"
+    },
+    {
+      "card_id": "H43-C03",
+      "category": "benefit",
+      "title": "Lower disruption when a major interest-rate benchmark ends",
+      "index_snippet": "Reduce market disruption when the London Interbank Offered Rate benchmark ends.",
+      "source_passage": "reducing the risk of market disruption caused by the end of the LIBOR benchmark",
+      "source_location": "PDF PAGE 2 — Summary: Analysis & Evidence, p. 2",
+      "content_sha256": "36dd083db8c1f7b75a8fdbcdb0a1175e66442e83626d074b6c486991fc4cddc8"
+    },
+    {
+      "card_id": "H43-C04",
+      "category": "benefit",
+      "title": "Better problem-debt options",
+      "index_snippet": "Consumers will benefit from improved options for managing problem debt",
+      "source_passage": "Consumers will benefit from improved options for managing problem debt",
+      "source_location": "PDF PAGE 2 — Summary: Analysis & Evidence, p. 2",
+      "content_sha256": "3cbc9ffb2a693b99b8ddc68f660174d60000ffe29ef8075f85f593f2ff003bee"
+    },
+    {
+      "card_id": "H43-C05",
+      "category": "cost",
+      "title": "Higher borrowing costs",
+      "index_snippet": "The consequences could be higher costs for borrowers",
+      "source_passage": "The consequences could be higher costs for borrowers",
+      "source_location": "PDF PAGE 38 — Basel standards, para. 3.121, p. 37",
+      "content_sha256": "bf10abe76c20372677b8621f6648c88a1cee2316fb075b49ca00062a9cea44fa"
+    },
+    {
+      "card_id": "H43-C06",
+      "category": "cost",
+      "title": "IT, reporting and implementation costs",
+      "index_snippet": "developing new or adapting current IT systems, as well as adapting to changing reporting requirements",
+      "source_passage": "developing new or adapting current IT systems, as well as adapting to changing reporting requirements",
+      "source_location": "PDF PAGE 38 — Basel standards, para. 3.123, p. 38",
+      "content_sha256": "05ba17f27fba854a6a99d717a3f67dd6d3f684848b7e6b444f8ad16705425ca8"
+    },
+    {
+      "card_id": "H43-C07",
+      "category": "cost",
+      "title": "Investment-firm compliance costs",
+      "index_snippet": "Investment firms face one-off costs to set up structures that comply with the new rules.",
+      "source_passage": "The introduction of the new UK regime means that investment firms will face one-off costs from establishing structures to comply with the new framework.",
+      "source_location": "PDF PAGE 14 — Investment-firm compliance, paragraph 2.44",
+      "content_sha256": "3271b2d3d61e524125bb92adb875bafa347e542de1151c04feec3eccd48df858"
+    },
+    {
+      "card_id": "H43-C08",
+      "category": "cost",
+      "title": "Costs of holding assets that can be sold quickly",
+      "index_snippet": "About 257 of 3,194 covered UK investment firms are expected to face added costs from holding more cash or other assets that can be sold quickly.",
+      "source_passage": "257 of the 3194 UK investment firms to which this regime will apply will face additional costs to meet the new liquidity requirements.",
+      "source_location": "PDF PAGE 13 — Investment-firm liquidity requirements, paragraph 2.39",
+      "content_sha256": "00162a1a87ed09d618e998a4552c801bba596b2ada016aaa1a8af36dec3f2c9d"
+    },
+    {
+      "card_id": "H43-C09",
+      "category": "uncertainty",
+      "title": "Dependence on later rules",
+      "index_snippet": "The ultimate impact on businesses will be determined by the subsequent legislation and regulations made following this Bill.",
+      "source_passage": "The ultimate impact on businesses will be determined by the subsequent legislation and regulations made following this Bill.",
+      "source_location": "PDF PAGE 2 — Summary: Analysis & Evidence, p. 2",
+      "content_sha256": "bc40c72601fefd7dfa0e4eddfd6227aa0a45228da973fbf18f94b89a07040bac"
+    },
+    {
+      "card_id": "H43-C10",
+      "category": "alternative",
+      "title": "Do nothing baseline",
+      "index_snippet": "For each measure, the impacts have been assessed against a “do nothing” baseline",
+      "source_passage": "For each measure, the impacts have been assessed against a “do nothing” baseline",
+      "source_location": "PDF PAGE 1 — Summary: Intervention and Options, p. 1",
+      "content_sha256": "ffe5745229d9c93047e8097388cb3561c070a17d91390871b2a04ba9969d3096"
+    }
+  ]
+}

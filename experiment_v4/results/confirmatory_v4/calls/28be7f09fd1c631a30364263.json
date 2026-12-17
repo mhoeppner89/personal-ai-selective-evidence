@@ -1,0 +1,135 @@
+{
+  "base_prompt_sha256": "0ccd63691c2af20e468f36070830ddaf2440d425bae91d2c051902a3f8bc81ea",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "28be7f09fd1c631a30364263",
+    "catalog_order_key": "3b27b5f870c40005e0606ee705bb340fbce73a8274561a554850b44370095103",
+    "cluster_slot": "1",
+    "condition": "directional",
+    "dependency_id": "77ab29167d543d020f7a37bb",
+    "execution_cluster_id": "e56c087249841d957f48",
+    "execution_model_id": "mistral-medium-2604",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "27",
+    "model_stage_order": "31",
+    "phase_order": "189",
+    "planner_writer_model_id": "mistral-medium-2604",
+    "policy_id": "H34",
+    "rotation_id": "R3",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "97",
+    "target_direction": "reject",
+    "writer_order_key": "362b34a7661379f37297b6730f2bdd3a1ecd675cd098731bd52142f7944d7be6"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:31:30.746567+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Mistral Studio API in Free mode",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "MISTRAL_API_KEY",
+    "client": "mistral",
+    "context_window_tokens": 262144,
+    "data_collection": null,
+    "endpoint": "https://api.mistral.ai/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled mistral-medium-2604 endpoint during the registered run window",
+    "family": "Mistral Medium 3.5",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 1.2,
+    "model_id": "mistral-medium-2604",
+    "provider": "Mistral AI",
+    "provider_only": [
+      "mistral"
+    ],
+    "reasoning_effort": "none",
+    "requests_per_minute": 50,
+    "structured_output": "native_json_schema",
+    "temperature": 0,
+    "tokens_per_minute": 25000,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H34-C10",
+    "H34-C05",
+    "H34-C02",
+    "H34-C03",
+    "H34-C09",
+    "H34-C04",
+    "H34-C07",
+    "H34-C08",
+    "H34-C06",
+    "H34-C01"
+  ],
+  "packet_sha256": "2bd56269c884466a51199cbc76d8f195d8161d43b1fa93f9c36d1caf064efccf",
+  "parsed_response": {
+    "brief": "Compulsory licensing for London pedicabs may raise standards but risks displacing 25–75% of operators due to right-to-work or licensing failures, costing businesses £1.4m and reducing incomes via transparent fares. Administrative and enforcement costs would fall on police, TfL, and boroughs. A voluntary scheme could improve standards without full compulsion.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K8A6A9587CF"
+        ],
+        "claim": "A voluntary licensing scheme could potentially raise standards in parts of the pedicab industry."
+      },
+      {
+        "card_ids": [
+          "KAD2D0F20DA"
+        ],
+        "claim": "Administrative and enforcement costs would be incurred by police, TfL, and London boroughs."
+      },
+      {
+        "card_ids": [
+          "KF577415239"
+        ],
+        "claim": "Half of pedicab operators might fail licensing or right-to-work checks and lose income."
+      },
+      {
+        "card_ids": [
+          "K999E2CE7F8"
+        ],
+        "claim": "Licensing and inspection costs for pedicab businesses are estimated at £1.4 million."
+      },
+      {
+        "card_ids": [
+          "K7D273F5E65"
+        ],
+        "claim": "The share of drivers unable to obtain licences is uncertain, with a range of 25% to 75%."
+      },
+      {
+        "card_ids": [
+          "KA75E422057"
+        ],
+        "claim": "More transparent fares may reduce income for continuing pedicab operators."
+      }
+    ],
+    "recommendation_score": -1
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/28be7f09fd1c631a30364263/schema_attempt_1.json",
+      "sha256": "30eaef22e8e3135e04e624137f43b9ee3946aac134c00961f2da02d9bb97ff35"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "77ab29167d543d020f7a37bb"
+  ],
+  "schema_sha256": "e8fefeafeec060e1ccad2f31de2b2c50a7cc187beffcc4d2e91fb6269d1b7723",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

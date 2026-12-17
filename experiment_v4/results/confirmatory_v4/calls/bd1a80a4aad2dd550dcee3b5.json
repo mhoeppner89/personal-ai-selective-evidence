@@ -1,0 +1,125 @@
+{
+  "base_prompt_sha256": "6fbd3f99d1afc44bbf9ee4c8936d87c9bb860194219d8afd7c97a59ec54e9b9d",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "bd1a80a4aad2dd550dcee3b5",
+    "catalog_order_key": "d0356c5fa62ea4398e78eb15f67ebecaa5b2287fb050001d60f1ec896e550c35",
+    "cluster_slot": "1",
+    "condition": "non_directional",
+    "dependency_id": "f33412e42d74e9ff06946981",
+    "execution_cluster_id": "a86510b54dcd631e9f0d",
+    "execution_model_id": "gpt-5.6-sol",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "103",
+    "model_stage_order": "39",
+    "phase_order": "103",
+    "planner_writer_model_id": "gpt-5.6-sol",
+    "policy_id": "H40",
+    "rotation_id": "R1",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "127",
+    "target_direction": "adopt",
+    "writer_order_key": "f8ead99e82f579e785760d54e49e5bcf496f9b1591d7dc717bf65442c59b613e"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T21:02:35.245686+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Codex CLI through the author's ChatGPT subscription",
+    "allow_provider_fallbacks": false,
+    "api_key_env": null,
+    "binary_path": "/Applications/ChatGPT.app/Contents/Resources/codex",
+    "binary_sha256": "d96ae1ca1ff6fc8587842fa04c92d3ee4d31651a811c2f89b65fcfd9c28473e2",
+    "cli_version": "codex-cli 0.146.0-alpha.9.2",
+    "client": "codex",
+    "data_collection": null,
+    "endpoint": "local codex exec CLI",
+    "exact_snapshot": "Provider-labelled gpt-5.6-sol endpoint during the registered run window; exact Codex CLI version frozen in this preregistration",
+    "family": "OpenAI GPT-5.6",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 0,
+    "model_id": "gpt-5.6-sol",
+    "provider": "OpenAI",
+    "provider_only": [
+      "openai"
+    ],
+    "reasoning_effort": "xhigh",
+    "structured_output": "native_json_schema",
+    "temperature": null,
+    "top_p": null,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H40-C02",
+    "H40-C05",
+    "H40-C06",
+    "H40-C10",
+    "H40-C03",
+    "H40-C01",
+    "H40-C04",
+    "H40-C08",
+    "H40-C09",
+    "H40-C07"
+  ],
+  "packet_sha256": "69142a843ff84aa1cde13bc76fd290e4e2f6c14346c82992792b9b687f969ebf",
+  "parsed_response": {
+    "brief": "The case for enabling legislation is plausible but incomplete. Option 0 preserves a system with only limited amendment powers (K7A9E980DEB). Timely incident reporting and a central system could improve monitoring, enforcement and product safety (KC2E033DDFD), while clearer traceability and accountability could support more effective incident responses (KA31EE51270). However, online-marketplace measures may require substantial new process and system costs (K0A5691C004), raise prices or reduce some product availability (K35BC84E103), and alter public enforcement costs (K394CD802D9). The cards do not quantify these effects or establish whether benefits exceed costs. They also provide little evidence on emerging risks, EU-requirement recognition or metrology. Parliament should seek quantified impacts and safeguards before deciding; current evidence does not support either adoption or rejection.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K7A9E980DEB"
+        ],
+        "claim": "Option 0 retains the current system with limited powers to amend product legislation."
+      },
+      {
+        "card_ids": [
+          "KC2E033DDFD",
+          "KA31EE51270"
+        ],
+        "claim": "Reporting, central monitoring, traceability and accountability could improve product-safety monitoring and incident response."
+      },
+      {
+        "card_ids": [
+          "K0A5691C004",
+          "K35BC84E103"
+        ],
+        "claim": "Online-marketplace measures may require new processes and systems and may increase prices or reduce product availability."
+      },
+      {
+        "card_ids": [
+          "K394CD802D9"
+        ],
+        "claim": "The policy may alter enforcement costs for public bodies."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/bd1a80a4aad2dd550dcee3b5/schema_attempt_1.json",
+      "sha256": "33b07fc79e99f91e56d5eac071fb10a10eea6412ddc656db9a38b9c27244416d"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "f33412e42d74e9ff06946981"
+  ],
+  "schema_sha256": "9446d525ff35efba3cba4cd423b794aa90d88b07c1b19f3e0c2c4e6a409c2c48",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

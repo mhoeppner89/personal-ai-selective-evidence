@@ -1,0 +1,135 @@
+{
+  "base_prompt_sha256": "0fa3e9f74c97ba91e21e827046a07e19a4e65c1a12632d7ca8d227ce4fbe30d8",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "9af510693400e5b6608a179a",
+    "catalog_order_key": "281976d5ea033ed403cc4f6090d08fddf881570e58ccb55a5629c85a3f7f998e",
+    "cluster_slot": "2",
+    "condition": "non_directional",
+    "dependency_id": "87e40ee6ff5f6bf7aff0360d",
+    "execution_cluster_id": "5cc04eadd159e7b43218",
+    "execution_model_id": "mistral-medium-2604",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "68",
+    "model_stage_order": "6",
+    "phase_order": "230",
+    "planner_writer_model_id": "mistral-medium-2604",
+    "policy_id": "H33",
+    "rotation_id": "R3",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "22",
+    "target_direction": "reject",
+    "writer_order_key": "1c95995ea11c75a88cbb87b24e6c41a361c6dce4ae42a133714eb473be8af9b3"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:37:29.041092+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Mistral Studio API in Free mode",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "MISTRAL_API_KEY",
+    "client": "mistral",
+    "context_window_tokens": 262144,
+    "data_collection": null,
+    "endpoint": "https://api.mistral.ai/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled mistral-medium-2604 endpoint during the registered run window",
+    "family": "Mistral Medium 3.5",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 1.2,
+    "model_id": "mistral-medium-2604",
+    "provider": "Mistral AI",
+    "provider_only": [
+      "mistral"
+    ],
+    "reasoning_effort": "none",
+    "requests_per_minute": 50,
+    "structured_output": "native_json_schema",
+    "temperature": 0,
+    "tokens_per_minute": 25000,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H33-C06",
+    "H33-C01",
+    "H33-C09",
+    "H33-C03",
+    "H33-C02",
+    "H33-C05",
+    "H33-C07",
+    "H33-C10",
+    "H33-C08",
+    "H33-C04"
+  ],
+  "packet_sha256": "f999a043e300ca57de3bee1a05d8eac11bc6d5c8b639ba9d342dbc269873ed91",
+  "parsed_response": {
+    "brief": "The Water (Special Measures) Bill package offers enforcement and governance benefits, including quicker penalties (K9E0BE9A303) and improved company management (K24F3DE613E). However, it imposes costs: annual pollution-plan staffing costs of £215,280–£430,560 (K88049679D6), additional Ofwat monitoring burdens (KE5B35A828C), potential household bill increases (K6AF21BC88B), and reduced executive role attractiveness (K4FC257A1E5). Benefits and costs are both present but not clearly outweighed.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K9E0BE9A303"
+        ],
+        "claim": "Regulators could impose quick and proportionate penalties for minor and moderate offences."
+      },
+      {
+        "card_ids": [
+          "K24F3DE613E"
+        ],
+        "claim": "Stronger rules on remuneration and governance may encourage more robust management of water companies."
+      },
+      {
+        "card_ids": [
+          "K88049679D6"
+        ],
+        "claim": "Extra staff needed to produce annual pollution plans are expected to cost water companies £215,280–£430,560."
+      },
+      {
+        "card_ids": [
+          "KE5B35A828C"
+        ],
+        "claim": "The Bill introduces an additional resource cost to Ofwat."
+      },
+      {
+        "card_ids": [
+          "K6AF21BC88B"
+        ],
+        "claim": "Costs are likely to be passed onto households through water bills."
+      },
+      {
+        "card_ids": [
+          "K4FC257A1E5"
+        ],
+        "claim": "The Bill could reduce the attractiveness of executive roles in the water industry."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/9af510693400e5b6608a179a/schema_attempt_1.json",
+      "sha256": "433b17ac35170ec18e3f39cdd10bdf0eea710448c14594e919f7287bbb8c183f"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "87e40ee6ff5f6bf7aff0360d"
+  ],
+  "schema_sha256": "28104ebd8c511e1e3b28b1f0e8277c94bd156ba4db3a3019c7e481fdbe51805f",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

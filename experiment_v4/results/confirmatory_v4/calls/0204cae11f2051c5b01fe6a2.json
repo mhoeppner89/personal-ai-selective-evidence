@@ -1,0 +1,126 @@
+{
+  "base_prompt_sha256": "896bbd268581a4b4b7ff979f4123c850653177c1cdd2ee20a1ded988b2ba34fa",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "0204cae11f2051c5b01fe6a2",
+    "catalog_order_key": "2fb39963e6235d815e0514c0a3d457974b7f352636f733d1e80ae059e6b3f469",
+    "cluster_slot": "2",
+    "condition": "non_directional",
+    "dependency_id": "307b44be6ed0baa795dfac3e",
+    "execution_cluster_id": "2de3cbac1ca13fbf7613",
+    "execution_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "96",
+    "model_stage_order": "35",
+    "phase_order": "366",
+    "planner_writer_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "policy_id": "H04",
+    "rotation_id": "R2",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "87",
+    "target_direction": "adopt",
+    "writer_order_key": "ce4b58fa4064f0e8ef0c35268567f0f5a5aaa13d0720cbb6c298e372781ccd92"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T21:27:49.441695+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Exact free NVIDIA endpoint through OpenRouter; NVIDIA provider only; fallbacks disabled",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "OPENROUTER_API_KEY",
+    "client": "openrouter",
+    "context_window_tokens": 1000000,
+    "data_collection": "allow",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled nvidia/nemotron-3-ultra-550b-a55b:free endpoint during the registered run window",
+    "family": "NVIDIA Nemotron 3 Ultra",
+    "free_only": true,
+    "max_output_tokens": 4000,
+    "minimum_interval_seconds": 3,
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "NVIDIA through OpenRouter",
+    "provider_only": [
+      "nvidia"
+    ],
+    "reasoning_effort": null,
+    "reasoning_max_tokens": 800,
+    "requests_per_day": 1000,
+    "requests_per_minute": 20,
+    "structured_output": "prompt_only",
+    "temperature": 0,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H04-C03",
+    "H04-C06",
+    "H04-C02",
+    "H04-C04",
+    "H04-C01",
+    "H04-C10",
+    "H04-C05",
+    "H04-C07",
+    "H04-C09",
+    "H04-C08"
+  ],
+  "packet_sha256": "8010db47e088b337f255f70f405815e7456eec909f90c086d6dfe30d375e08c6",
+  "parsed_response": {
+    "brief": "The Financial Services and Markets Bill package aims to increase sector resilience (K59F591F6DF), improve consumer and business outcomes (K73A331CCC6), and enhance transparency and innovation (K04E7C04B39). However, the assessment notes compliance costs (K9979BE37DF) and uses a do‑nothing baseline that retains current rules (KA1D47D2E95). Crucially, the ultimate impact on businesses will depend on subsequent legislation and regulator decisions (K54C97377CC). The available evidence consists of high‑level directional claims without quantification of net benefits or cost magnitudes, making it impossible to judge whether the package outperforms the baseline.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K59F591F6DF",
+          "K73A331CCC6",
+          "K04E7C04B39"
+        ],
+        "claim": "The Bill targets greater financial sector resilience, better consumer and business outcomes, and increased transparency and innovation."
+      },
+      {
+        "card_ids": [
+          "K9979BE37DF"
+        ],
+        "claim": "Compliance costs are identified as a key impact of the package."
+      },
+      {
+        "card_ids": [
+          "KA1D47D2E95"
+        ],
+        "claim": "Impacts are assessed against a do‑nothing baseline that retains existing legal and regulatory arrangements."
+      },
+      {
+        "card_ids": [
+          "K54C97377CC"
+        ],
+        "claim": "The ultimate impact on businesses will be determined by later legislation and regulations made under the Bill."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/0204cae11f2051c5b01fe6a2/schema_attempt_1.json",
+      "sha256": "54961e32170b513db70127079c0eddb913dab493d2d089aafffd6b223d6e0592"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "307b44be6ed0baa795dfac3e"
+  ],
+  "schema_sha256": "d14936bc67960d11f5d56b1fd8d46cbc003299d97a483514355d247e1c89af50",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

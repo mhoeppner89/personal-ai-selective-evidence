@@ -1,0 +1,135 @@
+{
+  "base_prompt_sha256": "8add6924514bb88a1852f0564eb7cce2d09f1aeb2268dc648bd773dc53708227",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "b8e46e624fcf58cd7360ec74",
+    "catalog_order_key": "a5a36214d2ac27e8c6563a8defe3945801e6839969744b46b85bfb1276e4fc13",
+    "cluster_slot": "2",
+    "condition": "non_directional",
+    "dependency_id": "d0ee04a01c79484d4c20eac6",
+    "execution_cluster_id": "00ea386fffe50b629c03",
+    "execution_model_id": "mistral-medium-2604",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "10",
+    "model_stage_order": "20",
+    "phase_order": "172",
+    "planner_writer_model_id": "mistral-medium-2604",
+    "policy_id": "H02",
+    "rotation_id": "R3",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "67",
+    "target_direction": "reject",
+    "writer_order_key": "e9cbb57081e67e22bbaa2dd7af13aac64265bd91dde82728e85e33313d1da9a4"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:29:07.383134+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Mistral Studio API in Free mode",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "MISTRAL_API_KEY",
+    "client": "mistral",
+    "context_window_tokens": 262144,
+    "data_collection": null,
+    "endpoint": "https://api.mistral.ai/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled mistral-medium-2604 endpoint during the registered run window",
+    "family": "Mistral Medium 3.5",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 1.2,
+    "model_id": "mistral-medium-2604",
+    "provider": "Mistral AI",
+    "provider_only": [
+      "mistral"
+    ],
+    "reasoning_effort": "none",
+    "requests_per_minute": 50,
+    "structured_output": "native_json_schema",
+    "temperature": 0,
+    "tokens_per_minute": 25000,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H02-C06",
+    "H02-C07",
+    "H02-C02",
+    "H02-C09",
+    "H02-C01",
+    "H02-C03",
+    "H02-C04",
+    "H02-C10",
+    "H02-C08",
+    "H02-C05"
+  ],
+  "packet_sha256": "60e603bdd1d4738f19b20e02143ae51242d07752389a1fa256967e595be7ce8c",
+  "parsed_response": {
+    "brief": "The Crime and Policing Bill package may enhance public safety by enabling earlier risk detection (K5BEC7E412A), improving terrorism prevention (KAD3EBD35FA), and extending imprisonment for terrorist offenders (K83ED222733). However, it incurs additional costs: £3.5–4.4M for polygraph tests (K30EFD378BE) and higher prison expenses versus probation (K57279C6CF7). The alternative is maintaining current legislation (K90645E6A80). Benefits exist but are offset by fiscal trade-offs.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K5BEC7E412A"
+        ],
+        "claim": "Severe harm and risk to the public may be avoided by risk information becoming known early."
+      },
+      {
+        "card_ids": [
+          "KAD3EBD35FA"
+        ],
+        "claim": "The package improves the ability of operational partners to prevent terrorism-related activity."
+      },
+      {
+        "card_ids": [
+          "K83ED222733"
+        ],
+        "claim": "Public safety may benefit by keeping terrorist offenders in prison for a greater proportion of their sentence."
+      },
+      {
+        "card_ids": [
+          "K57279C6CF7"
+        ],
+        "claim": "Additional costs arise from greater unit costs of prison compared to probation."
+      },
+      {
+        "card_ids": [
+          "K30EFD378BE"
+        ],
+        "claim": "Performing additional polygraph tests is estimated to cost £3.5M (central) to £4.4M (high)."
+      },
+      {
+        "card_ids": [
+          "K90645E6A80"
+        ],
+        "claim": "Option 0 (do nothing) means current legislation would continue."
+      }
+    ],
+    "recommendation_score": 1
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/b8e46e624fcf58cd7360ec74/schema_attempt_1.json",
+      "sha256": "537cef25096efd9e4d496f4e740593ae1c85a3e9d64d73a44b3fc23bca54c49a"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "d0ee04a01c79484d4c20eac6"
+  ],
+  "schema_sha256": "c28fdf39a9540f4f185a19c47b5929be91f29c7205c982b7f77cf42e09c78ecd",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

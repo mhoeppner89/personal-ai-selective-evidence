@@ -1,0 +1,104 @@
+{
+  "policy_id": "H45",
+  "title": "Shark Fins Bill",
+  "domain": "environment_energy",
+  "source": {
+    "canonical_url": "https://publications.parliament.uk/pa/bills/cbill/58-03/0030/RegulatoryTriageAssessment.pdf",
+    "published_date": "2022-07-13",
+    "file_sha256": "c9e609f5149d2e83353acdde6214375ac832aecd8697158c85046dbd5fe67fc8"
+  },
+  "assessed_option": "Ban imports and exports of detached shark-fin products, subject to narrow scientific and training exemptions.",
+  "counterfactual": "Retain current rules, including the shark-finning ban and the 20 kg personal import allowance, without banning international trade in detached fins.",
+  "cards": [
+    {
+      "card_id": "H45-C01",
+      "category": "benefit",
+      "title": "International conservation leverage",
+      "index_snippet": "A strong domestic policy foundation can be used as a springboard to deliver tangible conservation benefits",
+      "source_passage": "A strong domestic policy foundation can be used as a springboard to deliver tangible conservation benefits",
+      "source_location": "PDF PAGE 14 — PDF p. 14, Benefits",
+      "content_sha256": "02cfbef967b97f91c8a0bb4f60d189262707577eb47d9990f40c6b9f890988ba"
+    },
+    {
+      "card_id": "H45-C02",
+      "category": "benefit",
+      "title": "Easier border enforcement",
+      "index_snippet": "Attempts to bring shark fins into the country would face the same border checks and confiscation as other banned goods.",
+      "source_passage": "There will be improved benefits to the enforcement process, as those attempting to bring shark fin products into the UK will be subject to the same border checks (and subsequent confiscation) as is the case with other products.",
+      "source_location": "PDF PAGE 14 — PDF p. 14, Benefits",
+      "content_sha256": "eca7fefcaceae7b739423620dde9e344ca094a360a46bce3d1e9e5a7a18b0ac0"
+    },
+    {
+      "card_id": "H45-C03",
+      "category": "benefit",
+      "title": "Shark conservation",
+      "index_snippet": "Shark species would be less sought after in UK waters if the opportunity to trade their fins is prohibited",
+      "source_passage": "Shark species would be less sought after in UK waters if the opportunity to trade their fins is prohibited",
+      "source_location": "PDF PAGE 14 — PDF p. 14, Benefits",
+      "content_sha256": "f442b4cc7ca7e45a214087c8410de0978d123bab0e533558cbd58f7ba5c74013"
+    },
+    {
+      "card_id": "H45-C04",
+      "category": "benefit",
+      "title": "Healthier marine ecosystems",
+      "index_snippet": "Improved health and number of shark species in UK waters will have subsequent benefits to the ecosystems",
+      "source_passage": "Improved health and number of shark species in UK waters will have subsequent benefits to the ecosystems",
+      "source_location": "PDF PAGE 14 — PDF p. 14, Benefits",
+      "content_sha256": "3cb9b3c0606fc4e2ecb05831d6055fa4cfc2716b9bc3b4d996b5a425d2f76f2d"
+    },
+    {
+      "card_id": "H45-C05",
+      "category": "cost",
+      "title": "Risk of an illegal domestic market",
+      "index_snippet": "The ban may encourage an illegal domestic market and illegal sourcing by sellers.",
+      "source_passage": "There is the potential for the creation of an internal market for shark fin products within the UK (which may encourage illegal imports), as well as proprietors of establishments that sell shark fin products sourcing the commodity through illegal means.",
+      "source_location": "PDF PAGE 7 — PDF p. 7, adverse effects",
+      "content_sha256": "36daf5a7bacb1754d8a55cdd7ced8e37df99f4900cba4b45732242abb170aff6"
+    },
+    {
+      "card_id": "H45-C06",
+      "category": "cost",
+      "title": "Lost export income",
+      "index_snippet": "Banning shark-fin exports is estimated to remove £216,000 a year in export value from businesses.",
+      "source_passage": "There would be an estimated cost to business of £216,000 per year (based on HMRC import and export data from 2019). This figure was provided by HMRC and is, therefore, considered to be reliable. To note, this figure pertains to export value of UK shark fins in 2019 only, because HMRC data indicate that shark fins have not been imported into the UK since 2017.",
+      "source_location": "PDF PAGE 12 — PDF p. 12, Monetisable costs",
+      "content_sha256": "f4031939ff4e86d5d41561d8cd6e7f91ea4a54f5d25619e9a04a21d32d4a992b"
+    },
+    {
+      "card_id": "H45-C07",
+      "category": "cost",
+      "title": "Familiarisation costs",
+      "index_snippet": "Total familiarisation cost (central) = £416,498",
+      "source_passage": "Total familiarisation cost (central) = £416,498",
+      "source_location": "PDF PAGE 13 — PDF p. 13, Familiarisation costs",
+      "content_sha256": "097dd38298b24db87b51fa0e984e4e5b6a95bd37d5ed87cc2b10ce46e64124b7"
+    },
+    {
+      "card_id": "H45-C08",
+      "category": "cost",
+      "title": "Lost income for importers and sellers",
+      "index_snippet": "The ban may reduce income or profit for legitimate wholesalers and people using illegal import routes.",
+      "source_passage": "Without readily available data, it is not possible to monetise these costs, but it can be assumed that there would be a loss in income or profit to some individuals, either wholesalers who legitimately import or those who use illegitimate import routes.",
+      "source_location": "PDF PAGE 13 — PDF p. 13, Non-monetisable costs",
+      "content_sha256": "1da0f9dab4e06419f5b3314e768908df2831809c942d38f6f08a85e4ec775fd6"
+    },
+    {
+      "card_id": "H45-C09",
+      "category": "uncertainty",
+      "title": "Future export-cost trajectory",
+      "index_snippet": "Shark-fin exports have fallen, but the future path is too uncertain to project export losses beyond one year.",
+      "source_passage": "The fall in exports of shark fin products over recent years suggest that the costs to business will fall over time, however the trajectory of this is uncertain and therefore no projections have been made as to the costs in future years. The costs stated in the table therefore represent a single year of costs.",
+      "source_location": "PDF PAGE 6 — PDF p. 6, costs table discussion",
+      "content_sha256": "f29a123b97393d8c0f9b483739b4c21671556444bf620a105e42e5b04bab381d"
+    },
+    {
+      "card_id": "H45-C10",
+      "category": "alternative",
+      "title": "Do nothing",
+      "index_snippet": "The UK would continue with its current regulation",
+      "source_passage": "The UK would continue with its current regulation",
+      "source_location": "PDF PAGE 4 — PDF p. 4, Option 0",
+      "content_sha256": "8279adbd1af84411e32b7eb09cc11da05c97b975e66afe646ef4f1bb36d59098"
+    }
+  ]
+}

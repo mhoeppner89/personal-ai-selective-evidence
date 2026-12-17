@@ -1,0 +1,136 @@
+{
+  "base_prompt_sha256": "3677ba69ea8f987bb6c6fa8361e6b1214ec1d5c59291eb16434d676fdbca29d7",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "c496f96eb79a9c522e1c1db5",
+    "catalog_order_key": "b73c1cacdc4728a4f636149fbb6d54e451d94a0db4c03bd7c2bbaaae94c70fc7",
+    "cluster_slot": "2",
+    "condition": "non_directional",
+    "dependency_id": "d40fe7ef7dfb82dd35be8f17",
+    "execution_cluster_id": "eea9574a6d84ba9a1523",
+    "execution_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "78",
+    "model_stage_order": "60",
+    "phase_order": "348",
+    "planner_writer_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "policy_id": "H15",
+    "rotation_id": "R2",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "174",
+    "target_direction": "adopt",
+    "writer_order_key": "3a08a775e3a4c4b588d4cf1b2acc3d8cc727c011e86f0dca2412fb7fd1a61f0f"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T21:16:55.310306+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Exact free NVIDIA endpoint through OpenRouter; NVIDIA provider only; fallbacks disabled",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "OPENROUTER_API_KEY",
+    "client": "openrouter",
+    "context_window_tokens": 1000000,
+    "data_collection": "allow",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled nvidia/nemotron-3-ultra-550b-a55b:free endpoint during the registered run window",
+    "family": "NVIDIA Nemotron 3 Ultra",
+    "free_only": true,
+    "max_output_tokens": 4000,
+    "minimum_interval_seconds": 3,
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "NVIDIA through OpenRouter",
+    "provider_only": [
+      "nvidia"
+    ],
+    "reasoning_effort": null,
+    "reasoning_max_tokens": 800,
+    "requests_per_day": 1000,
+    "requests_per_minute": 20,
+    "structured_output": "prompt_only",
+    "temperature": 0,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H15-C10",
+    "H15-C02",
+    "H15-C04",
+    "H15-C03",
+    "H15-C07",
+    "H15-C08",
+    "H15-C09",
+    "H15-C05",
+    "H15-C01",
+    "H15-C06"
+  ],
+  "packet_sha256": "bac1c3befcde41036928e0e3a99db83770a9463b0b5eea21df4bb8f362adb24e",
+  "parsed_response": {
+    "brief": "The proposed UK Bill of Rights would replace the Human Rights Act 1998 while keeping the European Convention framework (KAFC5D2EB94). Expected benefits include possible litigation savings at the permission stage for some public authorities (KDF0C3D4FFC) and wider societal gains from greater freedom of speech and debate (KA62321444B). However, the reform brings non‑monetised costs: transitional implementation and training expenses for courts, public bodies, businesses and charities (K25D8F056A9); legal uncertainty and extra litigation until new case law settles (K2942DED21A); and more declarations of incompatibility, increasing government costs and parliamentary workload (K5F1B2255F3). Because all impacts are described only qualitatively and no quantitative comparison is provided, the evidence base is too limited to judge whether the Bill of Rights improves on the current framework.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "KAFC5D2EB94"
+        ],
+        "claim": "Option 0 retains the existing Human Rights Act framework."
+      },
+      {
+        "card_ids": [
+          "KDF0C3D4FFC"
+        ],
+        "claim": "A permission stage may reduce litigation costs for some public authorities."
+      },
+      {
+        "card_ids": [
+          "KA62321444B"
+        ],
+        "claim": "The reform could increase freedom of speech and public debate."
+      },
+      {
+        "card_ids": [
+          "K25D8F056A9"
+        ],
+        "claim": "Implementation will require system changes, guidance updates and training for courts, public authorities, businesses and charities."
+      },
+      {
+        "card_ids": [
+          "K2942DED21A"
+        ],
+        "claim": "Differences between the Bill of Rights and the HRA may create legal uncertainty and extra litigation until case law settles."
+      },
+      {
+        "card_ids": [
+          "K5F1B2255F3"
+        ],
+        "claim": "Reduced judicial powers to read legislation compatibly and more declarations of incompatibility will likely raise government costs and parliamentary time."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/c496f96eb79a9c522e1c1db5/schema_attempt_1.json",
+      "sha256": "4723fb0573f186b339fd4cc9a3cd2464b41d14c3004e3705bf98b806e5f54e74"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "d40fe7ef7dfb82dd35be8f17"
+  ],
+  "schema_sha256": "ed15b267441226839b4a882baeb4e822600f2d20cf0c4b06f7724908844e2f10",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

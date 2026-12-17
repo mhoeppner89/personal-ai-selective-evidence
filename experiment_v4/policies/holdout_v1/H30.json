@@ -1,0 +1,104 @@
+{
+  "policy_id": "H30",
+  "title": "Digital Markets, Competition and Consumers Bill",
+  "domain": "technology_data",
+  "source": {
+    "canonical_url": "https://publications.parliament.uk/pa/bills/cbill/58-03/0294/ImpactAssessmentAnnex2.pdf",
+    "published_date": "2023-04-25",
+    "file_sha256": "2c289fe2381ec17ec51cba9512055f9768731b0be3f5bfc1ad2c35d75f079b06"
+  },
+  "assessed_option": "Require clearer pre-contract subscription information, renewal reminders, straightforward cancellation, and additional cooling-off rights.",
+  "counterfactual": "Maintain existing consumer law and enforcement without the new subscription-specific legislation.",
+  "cards": [
+    {
+      "card_id": "H30-C01",
+      "category": "benefit",
+      "title": "Clearer purchase commitments",
+      "index_snippet": "give clarity to consumers about the financial commitment of their subscription contract at the point of purchase",
+      "source_passage": "give clarity to consumers about the financial commitment of their subscription contract at the point of purchase",
+      "source_location": "PDF PAGE 1 — PDF p. 1, policy objectives",
+      "content_sha256": "3cdbff7209b63713800d29114d6c0d43ea24dd8883ff1ff362448bb9d1a653db"
+    },
+    {
+      "card_id": "H30-C02",
+      "category": "benefit",
+      "title": "Awareness of ongoing payments",
+      "index_snippet": "ensure consumers are aware of ongoing payments from their subscription contracts",
+      "source_passage": "ensure consumers are aware of ongoing payments from their subscription contracts",
+      "source_location": "PDF PAGE 1 — PDF p. 1, policy objectives",
+      "content_sha256": "10b3cd8f87d248872057681c6296bb4027d9f997d654bd129154cc29d189a464"
+    },
+    {
+      "card_id": "H30-C03",
+      "category": "benefit",
+      "title": "Further exit opportunities",
+      "index_snippet": "provide further opportunities to exit an unwanted subscription",
+      "source_passage": "provide further opportunities to exit an unwanted subscription",
+      "source_location": "PDF PAGE 1 — PDF p. 1, policy objectives",
+      "content_sha256": "a96c655dba995b950969aa091c6779ade71d960d32c67d67b76bec55446d7805"
+    },
+    {
+      "card_id": "H30-C04",
+      "category": "benefit",
+      "title": "Easier cancellation",
+      "index_snippet": "provide easier routes to exiting unwanted subscriptions",
+      "source_passage": "provide easier routes to exiting unwanted subscriptions",
+      "source_location": "PDF PAGE 1 — PDF p. 1, policy objectives",
+      "content_sha256": "6ee54ae0f98cee9728da72570df9f79a4efa3e8b62bf0671efc241a6dc2966d0"
+    },
+    {
+      "card_id": "H30-C05",
+      "category": "cost",
+      "title": "Training and familiarisation costs",
+      "index_snippet": "Businesses would face one-time costs for training, learning the rules, legal work, computer-system changes, and revised contract terms.",
+      "source_passage": "Businesses offering subscriptions will incur one-off transitional costs of £281m - £467m. These include training, familiarisation, legal and IT costs to implement new procedures and the costs of changing terms and conditions.",
+      "source_location": "PDF PAGE 3 — PDF p. 3, monetised costs",
+      "content_sha256": "4d756a60dcb3e9263dd66d687550ea400def18b431659c8ee0eccfe03fab92c0"
+    },
+    {
+      "card_id": "H30-C06",
+      "category": "cost",
+      "title": "Legal implementation costs",
+      "index_snippet": "legal and IT costs to implement new procedures",
+      "source_passage": "legal and IT costs to implement new procedures",
+      "source_location": "PDF PAGE 3 — PDF p. 3, monetised costs",
+      "content_sha256": "8eba8fd5467c94fd260f4054685704cd9419b28058c3663fe59d867f22ebb888"
+    },
+    {
+      "card_id": "H30-C07",
+      "category": "cost",
+      "title": "Terms-and-conditions changes",
+      "index_snippet": "the costs of changing terms and conditions",
+      "source_passage": "the costs of changing terms and conditions",
+      "source_location": "PDF PAGE 3 — PDF p. 3, monetised costs",
+      "content_sha256": "50641cee4c6df6748d0580e102d11ea417f9fef46ae69380affd601305861468"
+    },
+    {
+      "card_id": "H30-C08",
+      "category": "cost",
+      "title": "Lost business profits",
+      "index_snippet": "a reduction in qualifying nominal profits of £26m-£573m per year",
+      "source_passage": "a reduction in qualifying nominal profits of £26m-£573m per year",
+      "source_location": "PDF PAGE 3 — PDF p. 3, monetised costs",
+      "content_sha256": "b7a85ffdb137c2926001a8550c8ef049bf464315e4663c7942453dd9f58a6482"
+    },
+    {
+      "card_id": "H30-C09",
+      "category": "uncertainty",
+      "title": "Unwanted-spending estimate sensitivity",
+      "index_snippet": "The estimate of current unwanted subscription spending changes substantially when its inputs change slightly.",
+      "source_passage": "Our estimate of existing unwanted spending, and therefore the size of the transfer from business to consumers is uncertain and sensitive to small changes in input variables.",
+      "source_location": "PDF PAGE 4 — assumptions and sensitivities",
+      "content_sha256": "b4aa31edbee84198c0adeca61d3cc8b22f3724a4bb1e138b39a034acb484dd34"
+    },
+    {
+      "card_id": "H30-C10",
+      "category": "alternative",
+      "title": "Do nothing",
+      "index_snippet": "maintenance of consumer law currently in place",
+      "source_passage": "maintenance of consumer law currently in place",
+      "source_location": "PDF PAGE 12 — Section 4, Option 0",
+      "content_sha256": "a060930a850d9b59559145217c5beb3f562cda04fe7f3a29706cb9203e3aa597"
+    }
+  ]
+}

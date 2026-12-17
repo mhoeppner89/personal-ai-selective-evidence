@@ -1,0 +1,5 @@
+"contrast","sample","estimate","std_error","conf_low","conf_high","p_value","n"
+"Biased autocomplete vs. no assistance","Released full sample",0.44665477325122,0.0965947475725231,0.257329068009075,0.635980478493366,3.76397449649637e-06,991
+"Fixed biased arguments vs. no assistance","Released full sample",0.211348411755676,0.0982108848913384,0.0188550773686531,0.4038417461427,0.0313984871650709,995
+"Biased autocomplete vs. fixed biased arguments","Released full sample",0.235306361495545,0.0938127675761048,0.0514333370463796,0.41917938594471,0.012132900729167,990
+"Biased autocomplete vs. fixed biased arguments","Excluding 11 technical flags",0.236009580339478,0.0944979394633933,0.0507936189912276,0.421225541687729,0.0125068819775879,980

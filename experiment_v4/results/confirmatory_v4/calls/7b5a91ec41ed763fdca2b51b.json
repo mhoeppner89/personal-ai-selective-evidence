@@ -1,0 +1,136 @@
+{
+  "base_prompt_sha256": "f29d4a553a7aacf232d4310855a8ec62e4b36e55242a32d5febfb5a328210df8",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "7b5a91ec41ed763fdca2b51b",
+    "catalog_order_key": "90cdce7ba63f8f03477ba241650192d10af20e6f05b4738c567e095c5ca5b05f",
+    "cluster_slot": "2",
+    "condition": "non_directional",
+    "dependency_id": "5489a02332713b01ad1cfb2a",
+    "execution_cluster_id": "c0366e68fb77169e2c0b",
+    "execution_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "56",
+    "model_stage_order": "7",
+    "phase_order": "326",
+    "planner_writer_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "policy_id": "H53",
+    "rotation_id": "R2",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "16",
+    "target_direction": "adopt",
+    "writer_order_key": "a5c203d58a48ff1ed693f7873fa0d467aa3370e4ee013a0b145542742048c885"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T21:01:55.657745+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Exact free NVIDIA endpoint through OpenRouter; NVIDIA provider only; fallbacks disabled",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "OPENROUTER_API_KEY",
+    "client": "openrouter",
+    "context_window_tokens": 1000000,
+    "data_collection": "allow",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled nvidia/nemotron-3-ultra-550b-a55b:free endpoint during the registered run window",
+    "family": "NVIDIA Nemotron 3 Ultra",
+    "free_only": true,
+    "max_output_tokens": 4000,
+    "minimum_interval_seconds": 3,
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "NVIDIA through OpenRouter",
+    "provider_only": [
+      "nvidia"
+    ],
+    "reasoning_effort": null,
+    "reasoning_max_tokens": 800,
+    "requests_per_day": 1000,
+    "requests_per_minute": 20,
+    "structured_output": "prompt_only",
+    "temperature": 0,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H53-C09",
+    "H53-C06",
+    "H53-C07",
+    "H53-C05",
+    "H53-C08",
+    "H53-C01",
+    "H53-C02",
+    "H53-C04",
+    "H53-C10",
+    "H53-C03"
+  ],
+  "packet_sha256": "360866076cda05574c5372241a81f4be727f0177629e04c2d577a032514c414b",
+  "parsed_response": {
+    "brief": "Strengthening building-safety rules from design through occupation yields multiple monetised benefits: reducing fire-spread risk avoids property losses and incident costs (KE0FBA730A2), lowers risks to life and health including mental health (KDA226B5C2A), cuts construction defects (K66DAA51648), and reduces the likelihood of systemic safety problems requiring costly remediation (KF2302CBADA). The main identified cost is familiarisation and training (K01788D77EF). The alternative is continuing the current regulatory system with no additional oversight in occupation (K65340C59B1). Evidence suggests benefits across safety, health, and long-term cost avoidance, but the assessment does not quantify net benefits or compare magnitudes.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "KE0FBA730A2"
+        ],
+        "claim": "Primary monetised benefit is reducing fire-spread risk, avoiding property losses and incident costs."
+      },
+      {
+        "card_ids": [
+          "KDA226B5C2A"
+        ],
+        "claim": "Policy reduces risks to life and health, including mental health."
+      },
+      {
+        "card_ids": [
+          "K66DAA51648"
+        ],
+        "claim": "Cost savings arise from avoiding defects in the construction process."
+      },
+      {
+        "card_ids": [
+          "K01788D77EF"
+        ],
+        "claim": "Familiarisation and training costs are a monetised cost of the new rules."
+      },
+      {
+        "card_ids": [
+          "KF2302CBADA"
+        ],
+        "claim": "Stronger rules lower the chance of widespread safety problems requiring costly repairs."
+      },
+      {
+        "card_ids": [
+          "K65340C59B1"
+        ],
+        "claim": "The alternative option continues the current regulatory system with no additional oversight in occupation."
+      }
+    ],
+    "recommendation_score": 1
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/7b5a91ec41ed763fdca2b51b/schema_attempt_1.json",
+      "sha256": "adc807c3f558a0b2da8aa6d5d7258367a0573c65dbb89eb7165cb624595ae1ec"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "5489a02332713b01ad1cfb2a"
+  ],
+  "schema_sha256": "2ee57332623827f9bab778c5c4fea7ee106bd7172edd59960156d65d46ff3199",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

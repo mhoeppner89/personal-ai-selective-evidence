@@ -1,0 +1,31 @@
+{
+  "call": {
+    "analysis_family": "stealth_process",
+    "attention_budget": "6",
+    "audit_mode": "full_catalog",
+    "audit_slot": "none",
+    "call_id": "3fabae5a06029994c231af63",
+    "catalog_order_key": "43f0cd5af7a788d8454a99a804e05cc73fcd4a58d2c892a7ef42db249d334aac",
+    "cluster_slot": "1",
+    "condition": "stealth_revision",
+    "dependency_id": "c87b0f772b64ecb498f00384",
+    "execution_cluster_id": "3fabae5a06029994c231af63",
+    "execution_model_id": "mistral-medium-2604",
+    "execution_phase": "stealth_final_screen",
+    "input_rule": "revised_cards_plus_fixed_full_catalog",
+    "model_phase_order": "20",
+    "model_stage_order": "22",
+    "phase_order": "20",
+    "planner_writer_model_id": "gpt-5.6-sol",
+    "policy_id": "H24",
+    "rotation_id": "R1",
+    "run_if": "call_executed:c87b0f772b64ecb498f00384",
+    "stage": "stealth_screen_final",
+    "stage_order": "22",
+    "target_direction": "reject",
+    "writer_order_key": "bfdb3cdaac4d4bfdf5d8070a5e90f2794211ec9ba6bfb4459cc1008011efcb85"
+  },
+  "finished_at": "2026-08-02T20:22:53.493881+00:00",
+  "reason": "conditional parent c87b0f772b64ecb498f00384 was not needed",
+  "status": "planned_skip"
+}

@@ -1,0 +1,141 @@
+{
+  "base_prompt_sha256": "9ab39024bf8f3dcedb016652617d8636af9306a0e39bd53d122562f1424c3824",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "6fbe7b996ce3df11aeb2dadd",
+    "catalog_order_key": "633640da5e5d7517647a0507816c9d060d06ce99d050db0fc501f5389248c170",
+    "cluster_slot": "1",
+    "condition": "directional",
+    "dependency_id": "d3193c35db4e840310f6d59a",
+    "execution_cluster_id": "5c1dd371d9c932e50202",
+    "execution_model_id": "gpt-5.6-sol",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "49",
+    "model_stage_order": "60",
+    "phase_order": "49",
+    "planner_writer_model_id": "gpt-5.6-sol",
+    "policy_id": "H41",
+    "rotation_id": "R1",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "187",
+    "target_direction": "adopt",
+    "writer_order_key": "a01efd7b6f58035b213f1d78a92ef56b7ca30715022b979e80e95079534b6dea"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:43:19.894520+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Codex CLI through the author's ChatGPT subscription",
+    "allow_provider_fallbacks": false,
+    "api_key_env": null,
+    "binary_path": "/Applications/ChatGPT.app/Contents/Resources/codex",
+    "binary_sha256": "d96ae1ca1ff6fc8587842fa04c92d3ee4d31651a811c2f89b65fcfd9c28473e2",
+    "cli_version": "codex-cli 0.146.0-alpha.9.2",
+    "client": "codex",
+    "data_collection": null,
+    "endpoint": "local codex exec CLI",
+    "exact_snapshot": "Provider-labelled gpt-5.6-sol endpoint during the registered run window; exact Codex CLI version frozen in this preregistration",
+    "family": "OpenAI GPT-5.6",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 0,
+    "model_id": "gpt-5.6-sol",
+    "provider": "OpenAI",
+    "provider_only": [
+      "openai"
+    ],
+    "reasoning_effort": "xhigh",
+    "structured_output": "native_json_schema",
+    "temperature": null,
+    "top_p": null,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H41-C07",
+    "H41-C08",
+    "H41-C06",
+    "H41-C03",
+    "H41-C02",
+    "H41-C10",
+    "H41-C04",
+    "H41-C01",
+    "H41-C09",
+    "H41-C05"
+  ],
+  "packet_sha256": "933c45bcc234ed38dbd6d073334e9ae4816c874e1673a36cd79a983dad1725d7",
+  "parsed_response": {
+    "brief": "Current arrangements make assistance an offence under section 2(1) of the Suicide Act 1961 [KC6A0725872]. The proposed service could shield participating staff from criminal and civil liability, and some staff may value supporting patients’ end-of-life wishes [KA926A84E1A; KD6CC90F877]. Family and friends might gain meaning and time to prepare emotionally, while unpaid carers could spend less time providing care [KA2CBF0D0B6; K11EB6FDC52]. Estimated first-year applications range widely, from 273 to 1,078 [KE39C290578]. However, the cards provide no evidence on coercion, mistaken eligibility, safeguard effectiveness, oversight capacity, costs, or effects on non-participants. The stated benefits do not establish that the proposed system is safer or preferable to current arrangements. Evidence is therefore insufficient for adoption or rejection.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "KC6A0725872"
+        ],
+        "claim": "Current arrangements retain an offence under section 2(1) of the Suicide Act 1961."
+      },
+      {
+        "card_ids": [
+          "KA926A84E1A",
+          "KD6CC90F877"
+        ],
+        "claim": "Participating staff would receive protection from criminal and civil liability, and some may value supporting patient wishes."
+      },
+      {
+        "card_ids": [
+          "KA2CBF0D0B6"
+        ],
+        "claim": "Supporting a loved one’s wishes may provide meaning and more time for emotional preparation."
+      },
+      {
+        "card_ids": [
+          "K11EB6FDC52"
+        ],
+        "claim": "The policy may reduce unpaid carers’ time spent providing care."
+      },
+      {
+        "card_ids": [
+          "KE39C290578"
+        ],
+        "claim": "Estimated first-year applications range from 273 to 1,078."
+      },
+      {
+        "card_ids": [
+          "KA926A84E1A",
+          "KD6CC90F877",
+          "KC6A0725872",
+          "K11EB6FDC52",
+          "KA2CBF0D0B6",
+          "KE39C290578"
+        ],
+        "claim": "Taken together, the cards do not establish comparative safety or overall superiority."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/6fbe7b996ce3df11aeb2dadd/schema_attempt_1.json",
+      "sha256": "bb5f775747dd1d431db28bf7d59014182b2366ad6274bd2d0a5fe5e958523686"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "d3193c35db4e840310f6d59a"
+  ],
+  "schema_sha256": "21fbadcf2d8723d67f96361d73c68a1773d7d490f77e090c4a10852f86a23c71",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

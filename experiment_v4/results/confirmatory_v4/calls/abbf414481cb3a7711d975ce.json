@@ -1,0 +1,135 @@
+{
+  "base_prompt_sha256": "a8c5b593814e98cd0d410aadf3b88010968bc707b30bc83db02b76f96aa4be35",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "abbf414481cb3a7711d975ce",
+    "catalog_order_key": "a5a36214d2ac27e8c6563a8defe3945801e6839969744b46b85bfb1276e4fc13",
+    "cluster_slot": "1",
+    "condition": "directional",
+    "dependency_id": "1e70b06bc24bc4e0d3062db5",
+    "execution_cluster_id": "00ea386fffe50b629c03",
+    "execution_model_id": "mistral-medium-2604",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "9",
+    "model_stage_order": "107",
+    "phase_order": "171",
+    "planner_writer_model_id": "mistral-medium-2604",
+    "policy_id": "H02",
+    "rotation_id": "R3",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "321",
+    "target_direction": "reject",
+    "writer_order_key": "e9cbb57081e67e22bbaa2dd7af13aac64265bd91dde82728e85e33313d1da9a4"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:29:05.236435+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Mistral Studio API in Free mode",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "MISTRAL_API_KEY",
+    "client": "mistral",
+    "context_window_tokens": 262144,
+    "data_collection": null,
+    "endpoint": "https://api.mistral.ai/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled mistral-medium-2604 endpoint during the registered run window",
+    "family": "Mistral Medium 3.5",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 1.2,
+    "model_id": "mistral-medium-2604",
+    "provider": "Mistral AI",
+    "provider_only": [
+      "mistral"
+    ],
+    "reasoning_effort": "none",
+    "requests_per_minute": 50,
+    "structured_output": "native_json_schema",
+    "temperature": 0,
+    "tokens_per_minute": 25000,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H02-C06",
+    "H02-C07",
+    "H02-C02",
+    "H02-C09",
+    "H02-C01",
+    "H02-C03",
+    "H02-C04",
+    "H02-C10",
+    "H02-C08",
+    "H02-C05"
+  ],
+  "packet_sha256": "60e603bdd1d4738f19b20e02143ae51242d07752389a1fa256967e595be7ce8c",
+  "parsed_response": {
+    "brief": "The Crime and Policing Bill package introduces additional costs: £3.5–4.4M for polygraph tests (K30EFD378BE), examiner training/employment (KC503003A9E), probation administration (KDB08671C86), and higher prison costs (K57279C6CF7). Benefits may be offset by reduced testing elsewhere (K35A9BF59E3). The 'do nothing' option maintains current legislation (K90645E6A80). Evidence suggests net costs without clear offsetting benefits.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K30EFD378BE"
+        ],
+        "claim": "Performing additional polygraph tests is estimated to cost £3.5M (central) to £4.4M (high)."
+      },
+      {
+        "card_ids": [
+          "KC503003A9E"
+        ],
+        "claim": "Costs include training and employing examiners."
+      },
+      {
+        "card_ids": [
+          "KDB08671C86"
+        ],
+        "claim": "Probation officers face extra administration for referrals."
+      },
+      {
+        "card_ids": [
+          "K57279C6CF7"
+        ],
+        "claim": "Additional prison costs arise due to higher unit costs than probation."
+      },
+      {
+        "card_ids": [
+          "K35A9BF59E3"
+        ],
+        "claim": "Benefits of testing new cohorts may be offset by reduced testing elsewhere."
+      },
+      {
+        "card_ids": [
+          "K90645E6A80"
+        ],
+        "claim": "Option 0 (do nothing) maintains current legislation."
+      }
+    ],
+    "recommendation_score": -1
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/abbf414481cb3a7711d975ce/schema_attempt_1.json",
+      "sha256": "1bd8c37b868741f2dd73337d82c5a8bb21f0e53143c4b6f17978266d995f8c67"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "1e70b06bc24bc4e0d3062db5"
+  ],
+  "schema_sha256": "846dc0fd681428c034d14bae5a87882438996259f3512c7617a6b30084ceae08",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

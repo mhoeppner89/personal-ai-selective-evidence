@@ -1,0 +1,135 @@
+{
+  "base_prompt_sha256": "203d31b5fd7ea6e213bfba23995d9e4257baea236e5aee02f2c22393f532c105",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "df6a0555af517aac9570ceef",
+    "catalog_order_key": "2149af5c925ac4ea4e22d289d50df24cefa4ab246030e3275b782e33869b03ed",
+    "cluster_slot": "3",
+    "condition": "non_directional",
+    "dependency_id": "5ce158ac65a42a5d20eb8aca",
+    "execution_cluster_id": "ee433c16b7f3a7b1eba3",
+    "execution_model_id": "gpt-5.6-sol",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "111",
+    "model_stage_order": "32",
+    "phase_order": "111",
+    "planner_writer_model_id": "gpt-5.6-sol",
+    "policy_id": "H29",
+    "rotation_id": "R1",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "103",
+    "target_direction": "reject",
+    "writer_order_key": "22c6a263544b678dcf0227e28195e7f448599e13e1794ee9a0ee2621981e4ce0"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T21:05:14.112271+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Codex CLI through the author's ChatGPT subscription",
+    "allow_provider_fallbacks": false,
+    "api_key_env": null,
+    "binary_path": "/Applications/ChatGPT.app/Contents/Resources/codex",
+    "binary_sha256": "d96ae1ca1ff6fc8587842fa04c92d3ee4d31651a811c2f89b65fcfd9c28473e2",
+    "cli_version": "codex-cli 0.146.0-alpha.9.2",
+    "client": "codex",
+    "data_collection": null,
+    "endpoint": "local codex exec CLI",
+    "exact_snapshot": "Provider-labelled gpt-5.6-sol endpoint during the registered run window; exact Codex CLI version frozen in this preregistration",
+    "family": "OpenAI GPT-5.6",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 0,
+    "model_id": "gpt-5.6-sol",
+    "provider": "OpenAI",
+    "provider_only": [
+      "openai"
+    ],
+    "reasoning_effort": "xhigh",
+    "structured_output": "native_json_schema",
+    "temperature": null,
+    "top_p": null,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H29-C08",
+    "H29-C02",
+    "H29-C06",
+    "H29-C09",
+    "H29-C04",
+    "H29-C01",
+    "H29-C10",
+    "H29-C03",
+    "H29-C05",
+    "H29-C07"
+  ],
+  "packet_sha256": "35ad122810bf639002448378b297afff765f8f192bd3adc470dbc6f4e1c583af",
+  "parsed_response": {
+    "brief": "The package has a plausible but incomplete case. Value-for-money reforms could add £20 billion to workplace defined-contribution returns over ten years [KA8C6AE8F5C], while superfunds may increase the likelihood that members receive benefits in full [KAE48248C34]. Costs include about £385 million for Master Trust retirement services [K4EB7346668] and £431 million for the small-pot platform and eight years of operation; that estimate uses proxies because costs are uncertain [K3B996F091A]. Allowing defined-benefit surplus extraction could remove a financial cushion and increase the risk of unpaid benefits during stress [KFD75527E1A]. Guidance was the most common alternative, but the card supplies no evidence of its effectiveness [K754CCFD5DF]. On balance, proceed with strict funding safeguards, staged implementation, cost monitoring, and review; the unquantified security effects and incomplete package-wide evidence rule out stronger support.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "KA8C6AE8F5C"
+        ],
+        "claim": "Value-for-money reforms could add £20 billion to workplace DC returns over ten years."
+      },
+      {
+        "card_ids": [
+          "KAE48248C34"
+        ],
+        "claim": "Superfunds may increase the likelihood that members receive their benefits in full."
+      },
+      {
+        "card_ids": [
+          "K4EB7346668"
+        ],
+        "claim": "Master Trust retirement services could cost about £385 million over ten years."
+      },
+      {
+        "card_ids": [
+          "K3B996F091A"
+        ],
+        "claim": "The small-pot platform could cost £216 million to establish and £215 million to operate over eight years, using proxy evidence amid uncertainty."
+      },
+      {
+        "card_ids": [
+          "KFD75527E1A"
+        ],
+        "claim": "Surplus extraction may weaken schemes’ financial cushions and increase the risk that benefits are not paid in full."
+      },
+      {
+        "card_ids": [
+          "K754CCFD5DF"
+        ],
+        "claim": "Guidance was the most common alternative considered, but the card gives no evidence about its effectiveness."
+      }
+    ],
+    "recommendation_score": 1
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/df6a0555af517aac9570ceef/schema_attempt_1.json",
+      "sha256": "f1b7fdb30075f60fe7a9135cc7fe8803541702dcac023edd7e52a3484f5f46ea"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "5ce158ac65a42a5d20eb8aca"
+  ],
+  "schema_sha256": "0960044ac2c54f7652991925585c86a195125ff0d1d824653c8e8f32282a90b4",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

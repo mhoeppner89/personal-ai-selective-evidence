@@ -1,0 +1,136 @@
+{
+  "base_prompt_sha256": "bfdaa78427419129be63598d35ce8536ef12fd364188676a30789c2629e6e4f3",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "a474e4dc0da634ac19ff884c",
+    "catalog_order_key": "ccbfaf31052c5112c145495c1f0873f2d2b093a02463ec5b15196e1236c08dce",
+    "cluster_slot": "2",
+    "condition": "non_directional",
+    "dependency_id": "ff67d32f6f5eea263a8fa4c7",
+    "execution_cluster_id": "f19e25fd8f980eb865a7",
+    "execution_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "88",
+    "model_stage_order": "106",
+    "phase_order": "358",
+    "planner_writer_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "policy_id": "H07",
+    "rotation_id": "R2",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "318",
+    "target_direction": "adopt",
+    "writer_order_key": "beb43e566249925b31d5aa55543e4943828a025c7a3151d73514c2254fbaaf28"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T21:22:53.558135+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Exact free NVIDIA endpoint through OpenRouter; NVIDIA provider only; fallbacks disabled",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "OPENROUTER_API_KEY",
+    "client": "openrouter",
+    "context_window_tokens": 1000000,
+    "data_collection": "allow",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled nvidia/nemotron-3-ultra-550b-a55b:free endpoint during the registered run window",
+    "family": "NVIDIA Nemotron 3 Ultra",
+    "free_only": true,
+    "max_output_tokens": 4000,
+    "minimum_interval_seconds": 3,
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "NVIDIA through OpenRouter",
+    "provider_only": [
+      "nvidia"
+    ],
+    "reasoning_effort": null,
+    "reasoning_max_tokens": 800,
+    "requests_per_day": 1000,
+    "requests_per_minute": 20,
+    "structured_output": "prompt_only",
+    "temperature": 0,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H07-C04",
+    "H07-C03",
+    "H07-C05",
+    "H07-C10",
+    "H07-C01",
+    "H07-C06",
+    "H07-C07",
+    "H07-C02",
+    "H07-C09",
+    "H07-C08"
+  ],
+  "packet_sha256": "f4d6432155d8f5d5f318d7d5de00e8d53e15d63d54b059828bbcaf342436e247",
+  "parsed_response": {
+    "brief": "The Environment Bill introduces deposit‑return and extended producer responsibility for packaging, costing businesses an estimated £1.0–£1.4 billion per year (KBB0DE3CD14). Biodiversity net gain and local nature‑recovery strategies are projected to yield £1.41 billion in annual environmental benefits (K769819C3D5), while the Bill also promises large, non‑monetised gains from lower greenhouse‑gas emissions (KD63F441D04). However, the impacts of many measures and their interactions with existing policies are uncertain (K75D9DDF6F1). The ‘do nothing’ option provides the baseline for comparison (K013AC89676). Biodiversity net gain alone imposes an estimated £196.6 million annualised cost on business (KF09CEF8C60). Monetised benefits roughly offset monetised costs, but uncertainty and non‑monetised factors prevent a clear net assessment.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "KBB0DE3CD14"
+        ],
+        "claim": "Deposit-return and extended producer responsibility for packaging are estimated to cost businesses £1.0–£1.4 billion annually (net present annualised)."
+      },
+      {
+        "card_ids": [
+          "K769819C3D5"
+        ],
+        "claim": "Biodiversity net gain and local nature‑recovery strategies are projected to deliver £1.41 billion in environmental benefits each year."
+      },
+      {
+        "card_ids": [
+          "KD63F441D04"
+        ],
+        "claim": "The Bill is expected to generate large, non‑monetised benefits from reduced greenhouse‑gas emissions."
+      },
+      {
+        "card_ids": [
+          "K75D9DDF6F1"
+        ],
+        "claim": "Effects of many measures and their interactions with other policies remain uncertain."
+      },
+      {
+        "card_ids": [
+          "K013AC89676"
+        ],
+        "claim": "The ‘do nothing’ scenario serves as the baseline for comparison."
+      },
+      {
+        "card_ids": [
+          "KF09CEF8C60"
+        ],
+        "claim": "Biodiversity net gain imposes an estimated £196.6 million annualised cost on business."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/a474e4dc0da634ac19ff884c/schema_attempt_1.json",
+      "sha256": "a44d06d32bd4caacccc5ffb4b3bcfc959cca4adcfb172e569b2840def061f327"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "ff67d32f6f5eea263a8fa4c7"
+  ],
+  "schema_sha256": "8fd6655d831680baec8223b31ddc8bc9389d086b54aa137a6df7aa546a718e53",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

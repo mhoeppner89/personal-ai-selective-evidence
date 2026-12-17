@@ -1,0 +1,104 @@
+{
+  "policy_id": "H13",
+  "title": "Public Order Bill",
+  "domain": "justice_governance",
+  "source": {
+    "canonical_url": "https://publications.parliament.uk/pa/bills/cbill/58-03/0008/Impact%20Assessment%20-%20Public%20Order%20Bill%20-%2017May22.PDF",
+    "published_date": "2022-05-17",
+    "file_sha256": "33282518d6d412b507aadafecdc68e3440554e6947eb9870acdfdcc140bfb8c4"
+  },
+  "assessed_option": "Implement the Public Order Bill measures creating and extending protest offences, prevention orders, stop-and-search powers, and police decision powers.",
+  "counterfactual": "Make no changes to existing public-order legislation.",
+  "cards": [
+    {
+      "card_id": "H13-C01",
+      "category": "benefit",
+      "title": "Improved public safety",
+      "index_snippet": "The main benefit is improved public safety",
+      "source_passage": "The main benefit is improved public safety",
+      "source_location": "PDF PAGE 2 — PDF p. 2, non-monetised benefits",
+      "content_sha256": "8496a53052458ac7371bec4ace977d883aada9163033c4c62e6c3885ee6e63bf"
+    },
+    {
+      "card_id": "H13-C02",
+      "category": "benefit",
+      "title": "Avoided business disruption",
+      "index_snippet": "help prevent disruption for businesses that may have been targeted or affected",
+      "source_passage": "help prevent disruption for businesses that may have been targeted or affected",
+      "source_location": "PDF PAGE 11 — Measure (a), non-monetised benefits",
+      "content_sha256": "754f419098b260b2e80ef693b15bc21d106c7b60592c8a0660dc7aed160241a9"
+    },
+    {
+      "card_id": "H13-C03",
+      "category": "benefit",
+      "title": "Protection of transport works",
+      "index_snippet": "avoid the protest tactic of individuals obstructing major transport works to cause serious disruption",
+      "source_passage": "avoid the protest tactic of individuals obstructing major transport works to cause serious disruption",
+      "source_location": "PDF PAGE 14 — Measure (b), non-monetised benefits",
+      "content_sha256": "2987a52e1d8af759026dfb25e317f41dc6efacde3db451be520fc6a2fdb9dbea"
+    },
+    {
+      "card_id": "H13-C04",
+      "category": "benefit",
+      "title": "Preventive policing capability",
+      "index_snippet": "assist officers’ ability to prevent offences such as wilful obstruction of the highway, locking-on, obstruction of major transport works",
+      "source_passage": "assist officers’ ability to prevent offences such as wilful obstruction of the highway, locking-on, obstruction of major transport works",
+      "source_location": "PDF PAGE 22 — PDF p. 22, benefits of measure (e)",
+      "content_sha256": "8a087c23d38c5e5543ff0954613c46629ab37251d94d66495903ce8df5e8af2e"
+    },
+    {
+      "card_id": "H13-C05",
+      "category": "cost",
+      "title": "Familiarisation costs",
+      "index_snippet": "familiarisation costs associated with the police and criminal defence solicitors reading the letter on the new measures",
+      "source_passage": "familiarisation costs associated with the police and criminal defence solicitors reading the letter on the new measures",
+      "source_location": "PDF PAGE 2 — PDF p. 2, monetised costs",
+      "content_sha256": "b5bea813efaa3044d5abeab56da8a8400c68c59fcba0c2bd98a3e4cfcaf1e047"
+    },
+    {
+      "card_id": "H13-C06",
+      "category": "cost",
+      "title": "Court costs",
+      "index_snippet": "court time to process cases through magistrates’ courts",
+      "source_passage": "court time to process cases through magistrates’ courts",
+      "source_location": "PDF PAGE 2 — PDF p. 2, monetised costs",
+      "content_sha256": "e51d3d45d37f8d9f6b25c09e7553bbe9d6438380e3f07ce4488a88f06602be59"
+    },
+    {
+      "card_id": "H13-C07",
+      "category": "cost",
+      "title": "Legal aid costs",
+      "index_snippet": "The criminal justice system would face legal-aid costs after magistrates’ court cases.",
+      "source_passage": "The main cost is to the CJS and are the court time to process cases through magistrates’ courts, plus subsequent legal aid and prison costs.",
+      "source_location": "PDF PAGE 2 — PDF p. 2, monetised costs",
+      "content_sha256": "5381fb1bb5cf2d0c94940deddac93c22b131a3f7ae3e49c07ccd49f6514b3256"
+    },
+    {
+      "card_id": "H13-C08",
+      "category": "cost",
+      "title": "Prison costs",
+      "index_snippet": "The criminal justice system would also face prison costs.",
+      "source_passage": "The main cost is to the CJS and are the court time to process cases through magistrates’ courts, plus subsequent legal aid and prison costs.",
+      "source_location": "PDF PAGE 2 — PDF p. 2, monetised costs",
+      "content_sha256": "2884800fc3da61429e9495dd15ea39c5decae57957a38354e775d86b833e728b"
+    },
+    {
+      "card_id": "H13-C09",
+      "category": "uncertainty",
+      "title": "Future prosecution volumes",
+      "index_snippet": "The assumption around the number of prosecutions that each new offence will result in is very uncertain",
+      "source_passage": "The assumption around the number of prosecutions that each new offence will result in is very uncertain",
+      "source_location": "PDF PAGE 1 — PDF p. 1, assumptions and risks",
+      "content_sha256": "c2eaa444a779beb0a46f02f56847f09aaf58ca0fd3f15580b3971ed5ec371a15"
+    },
+    {
+      "card_id": "H13-C10",
+      "category": "alternative",
+      "title": "Do nothing",
+      "index_snippet": "Option 1: Do nothing. Make no changes to existing legislation",
+      "source_passage": "Option 1: Do nothing. Make no changes to existing legislation",
+      "source_location": "PDF PAGE 1 — PDF p. 1, policy options",
+      "content_sha256": "5c2de3988c15ce66679ad8a01a5070efe1fc48ac151744c6529a656b6ffef661"
+    }
+  ]
+}

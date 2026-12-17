@@ -1,0 +1,104 @@
+{
+  "policy_id": "H32",
+  "title": "Subsidy Control Act 2022",
+  "domain": "economy_work",
+  "source": {
+    "canonical_url": "https://bills.parliament.uk/publications/45757/documents/1604",
+    "published_date": "2022-03-14",
+    "file_sha256": "4f49484fa5a4e8ee082a8b745333a30df4892b69a9d76f3d78f1d1b63880ccb2"
+  },
+  "assessed_option": "Implement the preferred UK subsidy-control regime covering principles, exemptions, transparency, oversight, enforcement, and protections for competition and investment.",
+  "counterfactual": "Apply only the minimum subsidy-control obligations required by the UK's international commitments, chiefly the UK-EU Trade and Cooperation Agreement.",
+  "cards": [
+    {
+      "card_id": "H32-C01",
+      "category": "benefit",
+      "title": "Tailoring to specific needs",
+      "index_snippet": "enable subsidies which are better tailored to specific need",
+      "source_passage": "enable subsidies which are better tailored to specific need",
+      "source_location": "PDF PAGE 1 — PDF p. 1, overview",
+      "content_sha256": "12380cedd988efaa8c30fa34cca266fbb163eb1edd05191cf87b62840738be6a"
+    },
+    {
+      "card_id": "H32-C02",
+      "category": "benefit",
+      "title": "Protection of competition and investment",
+      "index_snippet": "measures to protect competition and investment within the UK and with trade partners",
+      "source_passage": "measures to protect competition and investment within the UK and with trade partners",
+      "source_location": "PDF PAGE 1 — PDF p. 1, overview",
+      "content_sha256": "e16cf29848a3843dfbe406892434e8d357b1839158b9cf6f509a33b8b4bfcd92"
+    },
+    {
+      "card_id": "H32-C03",
+      "category": "benefit",
+      "title": "Reduced litigation and trade remedies",
+      "index_snippet": "reduce instances of litigation and remedial trade measures",
+      "source_passage": "reduce instances of litigation and remedial trade measures",
+      "source_location": "PDF PAGE 1 — PDF p. 1, overview",
+      "content_sha256": "4d8fde240989597fc0d9f68322c7598fdeaa843ef473952d10af848d7d727036"
+    },
+    {
+      "card_id": "H32-C04",
+      "category": "benefit",
+      "title": "More efficient subsidies",
+      "index_snippet": "A system that delivers more efficient subsidies",
+      "source_passage": "A system that delivers more efficient subsidies",
+      "source_location": "PDF PAGE 3 — PDF p. 3, non-monetised benefits",
+      "content_sha256": "be6dcbd0b158438b2142810b1565e513f334169f754384e3e79655584f085df0"
+    },
+    {
+      "card_id": "H32-C05",
+      "category": "cost",
+      "title": "Independent-body costs",
+      "index_snippet": "costs to Government from establishing and running an independent body",
+      "source_passage": "costs to Government from establishing and running an independent body",
+      "source_location": "PDF PAGE 3 — PDF p. 3, monetised costs",
+      "content_sha256": "2694a032590cc55570c9cee19d409d5c0626dce54d502a4f0011fe4000a12259"
+    },
+    {
+      "card_id": "H32-C06",
+      "category": "cost",
+      "title": "Business familiarisation",
+      "index_snippet": "familiarisation with additional assessments",
+      "source_passage": "familiarisation with additional assessments",
+      "source_location": "PDF PAGE 3 — PDF p. 3, monetised costs",
+      "content_sha256": "20c64db38493f02fa174bb71b5f384bf5bffd7bca8d2d3e509d6104c8b69ff60"
+    },
+    {
+      "card_id": "H32-C07",
+      "category": "cost",
+      "title": "Legal-professional costs",
+      "index_snippet": "engagement of legal professionals",
+      "source_passage": "engagement of legal professionals",
+      "source_location": "PDF PAGE 3 — PDF p. 3, monetised costs",
+      "content_sha256": "48706255ad947bdb761d669e085ffbf9d6d8b56defffc2c4df613c7cc43bae89"
+    },
+    {
+      "card_id": "H32-C08",
+      "category": "cost",
+      "title": "Business monitoring costs",
+      "index_snippet": "monitoring the progress of these subsidies",
+      "source_passage": "monitoring the progress of these subsidies",
+      "source_location": "PDF PAGE 3 — PDF p. 3, monetised costs",
+      "content_sha256": "ff8f09f1b5ec3305c1bebedc749c2ff72ea0456d112fc541146a74bfb408ade6"
+    },
+    {
+      "card_id": "H32-C09",
+      "category": "uncertainty",
+      "title": "Regime-to-subsidy causal gap",
+      "index_snippet": "The causal link between a subsidy control regime and the impact of the individual subsidies given under this regime represents the major gap in the evidence base",
+      "source_passage": "The causal link between a subsidy control regime and the impact of the individual subsidies given under this regime represents the major gap in the evidence base",
+      "source_location": "PDF PAGE 33 — Risks, paragraph 97",
+      "content_sha256": "b67716cb8b149d70b09940049b230315b30f75a47327e23204647a49a0cd74f6"
+    },
+    {
+      "card_id": "H32-C10",
+      "category": "alternative",
+      "title": "Do minimum",
+      "index_snippet": "The counterfactual or ‘do minimum’ option is determined by the UK’s international commitments",
+      "source_passage": "The counterfactual or ‘do minimum’ option is determined by the UK’s international commitments",
+      "source_location": "PDF PAGE 2 — PDF p. 2, policy options",
+      "content_sha256": "c60a9edeb8ea120ce4482500e0518df7c90ba15fe4ee6de26fe29f664067dba9"
+    }
+  ]
+}

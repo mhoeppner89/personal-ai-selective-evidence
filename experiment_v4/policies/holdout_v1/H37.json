@@ -1,0 +1,104 @@
+{
+  "policy_id": "H37",
+  "title": "Economic Crime (Transparency and Enforcement) Act 2022",
+  "domain": "justice_governance",
+  "source": {
+    "canonical_url": "https://publications.parliament.uk/pa/bills/cbill/58-02/0262/DeminimisimpactassessmentOFSImeasuresforECTE.pdf",
+    "published_date": "2022-03-02",
+    "file_sha256": "c60e73e90f16cd2df9143ab9e9c4ff4f571ff001f4a7a7bdddfdba320b8d1fe9"
+  },
+  "assessed_option": "Amend financial-sanctions law to introduce a strict civil-penalty test, permit publication of breaches without a penalty, broaden information-sharing powers, and allow delegation of penalty reviews.",
+  "counterfactual": "Retain the existing knowledge-based civil-penalty test and current disclosure, information-sharing, and review arrangements.",
+  "cards": [
+    {
+      "card_id": "H37-C01",
+      "category": "benefit",
+      "title": "Stronger enforcement by the financial-sanctions office",
+      "index_snippet": "The Office for Financial Sanctions Implementation could issue penalties more effectively after a breach.",
+      "source_passage": "The objective of this measure is to strengthen OFSI’s ability to issue penalties where breaches have already occurred",
+      "source_location": "PDF PAGE 2 — Section 2, monetary penalty test",
+      "content_sha256": "2c6aeab37b8c34b3c1a752a0f86b1cfe1da5aeb4e285fa47bba3ca75cb4ee7cf"
+    },
+    {
+      "card_id": "H37-C02",
+      "category": "benefit",
+      "title": "Clearer legal basis for sanctions enforcement",
+      "index_snippet": "The Office for Financial Sanctions Implementation would have greater legal certainty when taking action.",
+      "source_passage": "provide OFSI greater legal certainty when taking enforcement action, including against negligent companies.",
+      "source_location": "PDF PAGE 2 — Section 2, monetary penalty test",
+      "content_sha256": "2bec15451931fea69028fed849a1faf1394d1e0d4884daeb3d89250f4cb7a74c"
+    },
+    {
+      "card_id": "H37-C03",
+      "category": "benefit",
+      "title": "Financial-sector trust",
+      "index_snippet": "increase confidence and trust in the UK’s financial sectors",
+      "source_passage": "increase confidence and trust in the UK’s financial sectors",
+      "source_location": "PDF PAGE 5 — Section 4, benefits",
+      "content_sha256": "d326fc030cf843947c74c4e15cfac26494deff4107b8564e8504bbbd822be742"
+    },
+    {
+      "card_id": "H37-C04",
+      "category": "benefit",
+      "title": "Reduced breach and liability risk",
+      "index_snippet": "lower the risk of breaches and increase knowledge around financial sanctions",
+      "source_passage": "lower the risk of breaches and increase knowledge around financial sanctions",
+      "source_location": "PDF PAGE 5 — Section 4, benefits",
+      "content_sha256": "87ab9e583b76094a0014dffea54f4ae8eaa41298d6793c0b13c7beadb66cf4f2"
+    },
+    {
+      "card_id": "H37-C05",
+      "category": "cost",
+      "title": "Business familiarisation",
+      "index_snippet": "main costs we anticipate to be incurred on business would be in familiarisation",
+      "source_passage": "main costs we anticipate to be incurred on business would be in familiarisation",
+      "source_location": "PDF PAGE 4 — Section 4, business costs",
+      "content_sha256": "cd320dc77cc0ee878375c61d95edb72b8dd7a7e7ee243418337fb0d3e0aebf8a"
+    },
+    {
+      "card_id": "H37-C06",
+      "category": "cost",
+      "title": "Systems and controls review",
+      "index_snippet": "reviews of existing systems and controls",
+      "source_passage": "reviews of existing systems and controls",
+      "source_location": "PDF PAGE 4 — Section 4, business costs",
+      "content_sha256": "8db8e1f87d66622165752f6c0d6c45323b4b5ab86a9c8f7d924c3a750b5df36b"
+    },
+    {
+      "card_id": "H37-C07",
+      "category": "cost",
+      "title": "De-risking and account closures",
+      "index_snippet": "more cautious behaviour from financial institutions (closing accounts, refusing access to funds)",
+      "source_passage": "more cautious behaviour from financial institutions (closing accounts, refusing access to funds)",
+      "source_location": "PDF PAGE 4 — Section 4, indirect costs",
+      "content_sha256": "5b7b6ae812dc184127f54f12eba683ba178c63312e546d0a6a45dfb4b93962c2"
+    },
+    {
+      "card_id": "H37-C08",
+      "category": "cost",
+      "title": "Court-system costs",
+      "index_snippet": "some financial impact on UK courts in response to more robust enforcement",
+      "source_passage": "some financial impact on UK courts in response to more robust enforcement",
+      "source_location": "PDF PAGE 5 — Section 4, court impacts",
+      "content_sha256": "24ea059501933d753405a929d882a1310856391a47081a3a99bc0e5af555c848"
+    },
+    {
+      "card_id": "H37-C09",
+      "category": "uncertainty",
+      "title": "Business response to expanded sanctions",
+      "index_snippet": "Recent expansion of sanctions makes it very hard to predict how banks and other exposed businesses will respond to the enforcement changes.",
+      "source_passage": "The increase in the breadth and severity of UK financial sanctions imposed in recent weeks, with further designations likely to follow, make an accurate assessment of how financial institutions and other exposed businesses will respond to these specific enforcement measures extremely challenging.",
+      "source_location": "PDF PAGE 4 — Section 4, business impacts",
+      "content_sha256": "096c388acf3118d58dea8fb677eed11efa59f8916df9b71a313c274b516f4040"
+    },
+    {
+      "card_id": "H37-C10",
+      "category": "alternative",
+      "title": "Keep current enforcement powers",
+      "index_snippet": "Do not strengthen the financial-sanctions office’s powers to pursue breaches.",
+      "source_passage": "To not provide OFSI sufficiently strong powers to pursue breaches of financial sanctions may undermine the critical role sanctions play in supporting the UK’s foreign policy and national security objectives.",
+      "source_location": "PDF PAGE 3 — Section 3, Option 2",
+      "content_sha256": "95b4cae717072999347f82ef819bdbaffdfceb5522c43ab97041576ddcd26405"
+    }
+  ]
+}

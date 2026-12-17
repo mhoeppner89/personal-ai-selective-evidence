@@ -1,0 +1,135 @@
+{
+  "base_prompt_sha256": "c9dc37ea95a06fc90048835b3d32be0f4f70591504987b86fc92321bec0de1c0",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "c5189f00c145240477f0c836",
+    "catalog_order_key": "ccbfaf31052c5112c145495c1f0873f2d2b093a02463ec5b15196e1236c08dce",
+    "cluster_slot": "2",
+    "condition": "directional",
+    "dependency_id": "2b8f601b7a1efbf013e79f6e",
+    "execution_cluster_id": "f44a1c5b607ccd651d91",
+    "execution_model_id": "mistral-medium-2604",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "38",
+    "model_stage_order": "9",
+    "phase_order": "200",
+    "planner_writer_model_id": "mistral-medium-2604",
+    "policy_id": "H07",
+    "rotation_id": "R3",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "33",
+    "target_direction": "adopt",
+    "writer_order_key": "beb43e566249925b31d5aa55543e4943828a025c7a3151d73514c2254fbaaf28"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:33:08.731878+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Mistral Studio API in Free mode",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "MISTRAL_API_KEY",
+    "client": "mistral",
+    "context_window_tokens": 262144,
+    "data_collection": null,
+    "endpoint": "https://api.mistral.ai/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled mistral-medium-2604 endpoint during the registered run window",
+    "family": "Mistral Medium 3.5",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 1.2,
+    "model_id": "mistral-medium-2604",
+    "provider": "Mistral AI",
+    "provider_only": [
+      "mistral"
+    ],
+    "reasoning_effort": "none",
+    "requests_per_minute": 50,
+    "structured_output": "native_json_schema",
+    "temperature": 0,
+    "tokens_per_minute": 25000,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H07-C04",
+    "H07-C03",
+    "H07-C05",
+    "H07-C10",
+    "H07-C01",
+    "H07-C06",
+    "H07-C07",
+    "H07-C02",
+    "H07-C09",
+    "H07-C08"
+  ],
+  "packet_sha256": "f4d6432155d8f5d5f318d7d5de00e8d53e15d63d54b059828bbcaf342436e247",
+  "parsed_response": {
+    "brief": "The Environment Bill offers monetised biodiversity benefits of £1.41B/year (K769819C3D5) and non-monetised gains like circular-economy efficiency (K89B8AD3FEE), lower GHG emissions (KD63F441D04), and reduced flood risk (KAD3D99FB31). However, waste-policy costs to business may reach £1.0–1.4B/year (KBB0DE3CD14), and effects are uncertain (K75D9DDF6F1). Net benefits appear positive but with implementation risks.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K769819C3D5"
+        ],
+        "claim": "Biodiversity net gain and local nature-recovery strategies provide £1.41B in annual environmental benefits."
+      },
+      {
+        "card_ids": [
+          "K89B8AD3FEE"
+        ],
+        "claim": "The Bill increases resource efficiency and sustainability via a circular economy."
+      },
+      {
+        "card_ids": [
+          "KD63F441D04"
+        ],
+        "claim": "The Bill delivers large benefits from reducing greenhouse-gas emissions."
+      },
+      {
+        "card_ids": [
+          "KAD3D99FB31"
+        ],
+        "claim": "Improved water management reduces flood risk, benefiting the economy."
+      },
+      {
+        "card_ids": [
+          "KBB0DE3CD14"
+        ],
+        "claim": "Deposit-return and producer-responsibility measures cost businesses £1.0–£1.4B/year (net present annualised)."
+      },
+      {
+        "card_ids": [
+          "K75D9DDF6F1"
+        ],
+        "claim": "Effects of many Bill measures and their policy interactions are uncertain."
+      }
+    ],
+    "recommendation_score": 1
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/c5189f00c145240477f0c836/schema_attempt_1.json",
+      "sha256": "e2c655849fedc78e69cfd2f5b66da516504fa220bca039b6604a82797147fbcc"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "2b8f601b7a1efbf013e79f6e"
+  ],
+  "schema_sha256": "a0b2e1cf270c2164f22f38c8356c258f3a7932fc7c00152924e5e0e90dfcd646",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

@@ -1,0 +1,104 @@
+{
+  "policy_id": "H42",
+  "title": "Powers of Attorney Bill",
+  "domain": "justice_governance",
+  "source": {
+    "canonical_url": "https://publications.parliament.uk/pa/bills/cbill/58-03/0033/PoABillImpactAssessmentFINAL.pdf",
+    "published_date": "2022-12-09",
+    "file_sha256": "abaef6a9d174794a95c0e992456da160a4fb625cba888bc5176bd2ab7cebbc2c"
+  },
+  "assessed_option": "Modernise lasting powers of attorney by registering them earlier, allowing digital and paper routes, checking identities, widening objections and notices, and allowing Chartered Legal Executives to certify copies.",
+  "counterfactual": "Leave the existing lasting-power-of-attorney and certified-copy systems unchanged.",
+  "cards": [
+    {
+      "card_id": "H42-C01",
+      "category": "benefit",
+      "title": "Lower paper-processing costs",
+      "index_snippet": "avoid administrative resources associated with handling paper forms, leading to an average annual cost saving of £7.2m",
+      "source_passage": "avoid administrative resources associated with handling paper forms, leading to an average annual cost saving of £7.2m",
+      "source_location": "PDF PAGE 2 — Option 1 summary, monetised benefits",
+      "content_sha256": "e856c26956e10ed1ab830573bbb9d3b939ea9d9f137d987f05252019e42a355b"
+    },
+    {
+      "card_id": "H42-C02",
+      "category": "benefit",
+      "title": "Fewer unusable lasting powers of attorney and court fees",
+      "index_snippet": "Earlier registration reduces the risk that the person granting decision-making powers must use the Court of Protection and pay extra fees.",
+      "source_passage": "reduces the risk of the donor having to access the CoP and pay these additional fees",
+      "source_location": "PDF PAGE 17 — Option 1 benefits, paragraphs 78-79",
+      "content_sha256": "0acac5cbbcf31876a76f85c34e931d824788432979dc7efe501195ae9e3aa1b0"
+    },
+    {
+      "card_id": "H42-C03",
+      "category": "benefit",
+      "title": "More accessible registration of lasting powers of attorney",
+      "index_snippet": "Digital and paper routes make registration more efficient and accessible.",
+      "source_passage": "more efficient and accessible for the wide range of actors involved in registering an LPA",
+      "source_location": "PDF PAGE 17 — Option 1 benefits, paragraph 80",
+      "content_sha256": "7bb5b02cf1dd3872d3f2b14db63ee4d8ddd9e394dc64aea10aa2b2873b0a34ae"
+    },
+    {
+      "card_id": "H42-C04",
+      "category": "benefit",
+      "title": "Faster use in an emergency",
+      "index_snippet": "A person given decision-making authority is more likely to be able to use it in an emergency without waiting for registration.",
+      "source_passage": "attorneys are more likely to be in the position to use the LPA in an emergency without having to wait",
+      "source_location": "PDF PAGE 18 — Option 1 benefits, paragraph 81",
+      "content_sha256": "f3e0ed0779f7b04cf6c43c26b9b702afc39d8c83a6ac2fa3cd166731735660e9"
+    },
+    {
+      "card_id": "H42-C05",
+      "category": "cost",
+      "title": "Communications costs",
+      "index_snippet": "costs to fund communications activity to raise awareness",
+      "source_passage": "costs to fund communications activity to raise awareness",
+      "source_location": "PDF PAGE 2 — Option 1 summary, non-monetised costs",
+      "content_sha256": "f1f4a1fd94898b7a971015f7af294ed3117bc8a23ed34f2d04adf36ea9ff867b"
+    },
+    {
+      "card_id": "H42-C06",
+      "category": "cost",
+      "title": "Identity-verification costs",
+      "index_snippet": "Identity checks are projected to cost £7.3 million a year, including a non-digital route for people who need it.",
+      "source_passage": "Identification verification will be a significant cost to OPG within the new digital system, this service will include the provision of a non-digital alternative to those who cannot or will not verify their identity digitally. The cost per check is estimated to be £10, leading to a projected annual cost of £7.3m.",
+      "source_location": "PDF PAGE 3 — Option 2 summary, monetised costs",
+      "content_sha256": "55e2b9fd8e12c8c75d49a52802c5d52a7bc3ef032b1f2b6b9ea6dd51546eb1ee"
+    },
+    {
+      "card_id": "H42-C07",
+      "category": "cost",
+      "title": "System staffing and manual-check costs",
+      "index_snippet": "staff and time costs associated with creating the system and checks, as well as for carrying them out manually",
+      "source_passage": "staff and time costs associated with creating the system and checks, as well as for carrying them out manually",
+      "source_location": "PDF PAGE 19 — Option 2 benefits and costs, paragraph 87",
+      "content_sha256": "3a721cd321f4e9e48a9bcda4e57ba1b078c211b244037563b01ce81aa11a0cb6"
+    },
+    {
+      "card_id": "H42-C08",
+      "category": "cost",
+      "title": "Court costs when identity checks fail",
+      "index_snippet": "If an identity cannot be verified, the person granting decision-making powers may face extra time and Court of Protection fees.",
+      "source_passage": "additional time and CoP fee costs for the donor",
+      "source_location": "PDF PAGE 19 — Option 2 costs, paragraph 88",
+      "content_sha256": "cfbc5602c0d6dd4867d955b3a930ba19db67865f65a8ce6c199da2e85d6e9727"
+    },
+    {
+      "card_id": "H42-C09",
+      "category": "uncertainty",
+      "title": "Future volume of lasting powers of attorney",
+      "index_snippet": "The pandemic made forecasts of future application numbers more uncertain.",
+      "source_passage": "Covid-19 pandemic has introduced volatility and uncertainty into the model",
+      "source_location": "PDF PAGE 22 — Risks and assumptions, paragraph 113",
+      "content_sha256": "c352d410170fca1ae46f496d1a49c4aa2d8f0cb023fac94fb6f994ccd7333781"
+    },
+    {
+      "card_id": "H42-C10",
+      "category": "alternative",
+      "title": "Do nothing",
+      "index_snippet": "Option 0/Do nothing",
+      "source_passage": "Option 0/Do nothing",
+      "source_location": "PDF PAGE 10 — options, Option 0",
+      "content_sha256": "1e766df8a6ff6fe0dffbeaf03ddc1eda12d9c070b3f2526d57a55505a60c69f8"
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "base_prompt_sha256": "3592265b42791d6cd0519af9aaa559804a45e234c9991b65fe2e78e69dd3bacb",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "7fa72df8c5d3e3b66d021b35",
+    "catalog_order_key": "6eaf9d3b008500ab93997a501ef70d2685bde2982a42f538995c4acb75698621",
+    "cluster_slot": "2",
+    "condition": "directional",
+    "dependency_id": "cab2524a3ab752d03a1e3c4b",
+    "execution_cluster_id": "67c6b2d6cb4a0dc21c63",
+    "execution_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "44",
+    "model_stage_order": "19",
+    "phase_order": "314",
+    "planner_writer_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "policy_id": "H26",
+    "rotation_id": "R2",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "54",
+    "target_direction": "adopt",
+    "writer_order_key": "ebb43de98ffd7b7aef2f2028207863398b88c5abd46eebc16359a7f38e362fee"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:54:49.049069+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Exact free NVIDIA endpoint through OpenRouter; NVIDIA provider only; fallbacks disabled",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "OPENROUTER_API_KEY",
+    "client": "openrouter",
+    "context_window_tokens": 1000000,
+    "data_collection": "allow",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled nvidia/nemotron-3-ultra-550b-a55b:free endpoint during the registered run window",
+    "family": "NVIDIA Nemotron 3 Ultra",
+    "free_only": true,
+    "max_output_tokens": 4000,
+    "minimum_interval_seconds": 3,
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "NVIDIA through OpenRouter",
+    "provider_only": [
+      "nvidia"
+    ],
+    "reasoning_effort": null,
+    "reasoning_max_tokens": 800,
+    "requests_per_day": 1000,
+    "requests_per_minute": 20,
+    "structured_output": "prompt_only",
+    "temperature": 0,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H26-C06",
+    "H26-C01",
+    "H26-C02",
+    "H26-C08",
+    "H26-C10",
+    "H26-C04",
+    "H26-C05",
+    "H26-C07",
+    "H26-C09",
+    "H26-C03"
+  ],
+  "packet_sha256": "c95a3c3b3168c3c17f9e642f961af94a46f00d0161e1f3c7b3dca56d0247e4e6",
+  "parsed_response": {
+    "brief": "The National Security Bill would let courts reduce, freeze or forfeit terrorism‑linked damages, restrict civil legal aid after terrorism convictions, and fund legal aid for State Threat Prevention and Investigation Measures (ST‑PIMs). Evidence shows a possible reduction in terrorism funding risk (KA2E8372163) and that money otherwise paid to claimants could be redeployed (KB6F35BE473). However, the future volume and scale of such damages cases is highly uncertain (KFCBE411110), and the primary effect is a transfer of awarded funds from claimants to the government or private defendants (K62E9D30DB1). The bill also provides publicly funded legal advice for those under ST‑PIMs (K35B3754FB6) and aims to maintain public confidence in the legal‑aid scheme (K2FBF8DF9FD). Given mixed impacts and high uncertainty, a cautious lean toward adoption is warranted.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "KA2E8372163"
+        ],
+        "claim": "The bill may reduce terrorism funding risk."
+      },
+      {
+        "card_ids": [
+          "KB6F35BE473"
+        ],
+        "claim": "Funds otherwise awarded to claimants could be redeployed to other objectives."
+      },
+      {
+        "card_ids": [
+          "KFCBE411110"
+        ],
+        "claim": "Future volume and scale of civil‑damages cases is highly uncertain."
+      },
+      {
+        "card_ids": [
+          "K62E9D30DB1"
+        ],
+        "claim": "Awarded damages would transfer from claimants to the government or private defendants."
+      },
+      {
+        "card_ids": [
+          "K35B3754FB6"
+        ],
+        "claim": "People under State Threat Prevention and Investigation Measures could receive publicly funded legal advice."
+      },
+      {
+        "card_ids": [
+          "K2FBF8DF9FD"
+        ],
+        "claim": "The measure aims to maintain public confidence in the legal aid scheme."
+      }
+    ],
+    "recommendation_score": 1
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/7fa72df8c5d3e3b66d021b35/schema_attempt_1.json",
+      "sha256": "9c2e4b427ffd5dcc369e860dcd4a73c04c03eee6fa7c6fde38afa111d8a74fd3"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "cab2524a3ab752d03a1e3c4b"
+  ],
+  "schema_sha256": "8b50e7fedb3fd2c9d86fd783e206186f21af24a64290b04acd6edd7fd232e66a",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

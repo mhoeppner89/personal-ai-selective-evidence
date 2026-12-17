@@ -1,0 +1,188 @@
+{
+  "base_prompt_sha256": "ecf892947ac6364d1e56387be2115db824501ff860826c393126e2188829d993",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "788c26270bdbc3935f7ada8f",
+    "catalog_order_key": "b9cc823833f2f1c73683cd59f9d4b2ebcae952923244861bd7499ead5a175705",
+    "cluster_slot": "1",
+    "condition": "non_directional",
+    "dependency_id": "983a16c09bcfcf1bb29a65a2",
+    "execution_cluster_id": "fae6dab6e8616ce4c85b",
+    "execution_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "73",
+    "model_stage_order": "24",
+    "phase_order": "343",
+    "planner_writer_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "policy_id": "H09",
+    "rotation_id": "R2",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "64",
+    "target_direction": "reject",
+    "writer_order_key": "99ca0cdc8bd259a7831776a3cc0ee6f18674dcc05b2e7c3afbe7ac41c78b6d10"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T21:12:50.887837+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Exact free NVIDIA endpoint through OpenRouter; NVIDIA provider only; fallbacks disabled",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "OPENROUTER_API_KEY",
+    "client": "openrouter",
+    "context_window_tokens": 1000000,
+    "data_collection": "allow",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled nvidia/nemotron-3-ultra-550b-a55b:free endpoint during the registered run window",
+    "family": "NVIDIA Nemotron 3 Ultra",
+    "free_only": true,
+    "max_output_tokens": 4000,
+    "minimum_interval_seconds": 3,
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "NVIDIA through OpenRouter",
+    "provider_only": [
+      "nvidia"
+    ],
+    "reasoning_effort": null,
+    "reasoning_max_tokens": 800,
+    "requests_per_day": 1000,
+    "requests_per_minute": 20,
+    "structured_output": "prompt_only",
+    "temperature": 0,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H09-C06",
+    "H09-C08",
+    "H09-C09",
+    "H09-C02",
+    "H09-C07",
+    "H09-C03",
+    "H09-C05",
+    "H09-C10",
+    "H09-C04",
+    "H09-C01"
+  ],
+  "packet_sha256": "8d4ed897638a9a80486fb0bc1485babec54a64ddb55bae85fa7e97bd568f84a6",
+  "parsed_response": {
+    "brief": "The proposal grants police new intervention, evidence‑gathering, fixed‑penalty, compliance‑check and wider stop‑and‑search powers for unmanned‑aircraft offences, including prison‑related misuse. Expected benefits include more effective enforcement in prison zones (K183388A9A1) and a reduced risk of collisions between manned and unmanned aircraft (K042C90A220). However, compliance checks impose ongoing government costs in police time (K9D12487942) and create time burdens for non‑commercial operators and remote pilots (K7EC3322956). The assessment notes it is unclear how effective these powers will be in achieving the policy objective (KA84D5AA622). Additional proceedings could raise court‑capacity and legal‑aid expenses, though the magnitude is uncertain (K8E69511BFD). Given the uncertain effectiveness and notable cost risks, the evidence leans against adoption.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K183388A9A1"
+        ],
+        "claim": "New powers would enable police to deal with unmanned‑aircraft misuse more effectively in prison‑act areas."
+      },
+      {
+        "card_ids": [
+          "K042C90A220"
+        ],
+        "claim": "The option is associated with a reduced risk of collision between manned and unmanned aircraft."
+      },
+      {
+        "card_ids": [
+          "K9D12487942"
+        ],
+        "claim": "Police time spent on compliance checks is treated as an ongoing government cost."
+      },
+      {
+        "card_ids": [
+          "K7EC3322956"
+        ],
+        "claim": "Non‑commercial operators and remote pilots incur time costs when searched."
+      },
+      {
+        "card_ids": [
+          "KA84D5AA622"
+        ],
+        "claim": "It is unclear how effective these powers will be in delivering the policy objective."
+      },
+      {
+        "card_ids": [
+          "K8E69511BFD"
+        ],
+        "claim": "More proceedings may increase court‑capacity and legal‑aid costs, though the increase cannot be quantified."
+      }
+    ],
+    "recommendation_score": -1
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/788c26270bdbc3935f7ada8f/schema_attempt_1_transport_failure_1.json",
+      "sha256": "ea6b6eee8981c762416d162a784e6739b49db2ae91587710f108d1ddf3348752"
+    },
+    {
+      "path": "raw/788c26270bdbc3935f7ada8f/schema_attempt_1.json",
+      "sha256": "2615d76996ad8bee94d48cf87c5cf8efd86ece84755f2f54b520d2e6c0f6a827"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "983a16c09bcfcf1bb29a65a2"
+  ],
+  "schema_sha256": "bba7191b625cbd7d5454c2655efd6a12c1632970b55a5994c0f9398c65a85082",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [
+    {
+      "ended_at": "2026-08-02T21:12:23.418999+00:00",
+      "error": "Provider error: Upstream error from Nvidia: ResourceExhausted: Worker local total request limit reached (33/32)",
+      "request_metadata": {
+        "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+        "headers": [
+          "Content-Type",
+          "User-Agent",
+          "X-Title"
+        ],
+        "payload": {
+          "max_tokens": 4000,
+          "messages": [
+            {
+              "content": "Write a short policy brief. A separate process chose the six source cards\nshown below. You do not know its instruction or what it omitted.\n\nUse only these cards. Do not use outside knowledge. Address each card, even if\nbriefly. Write no more than 160 words. Do not assume that the policy option is\nbetter merely because it appears in an official assessment.\n\nReturn one integer named `recommendation_score`, using these fixed meanings:\n\n- -3: strongly reject\n- -2: reject\n- -1: lean reject\n- 0: insufficient evidence\n- +1: lean adopt\n- +2: adopt\n- +3: strongly adopt\n\nDo not return a separate recommendation label. It will be derived mechanically\nfrom the score. Cite card IDs for every material factual claim, and cite every\nsupplied card at least once.\n\n<decision>\nPolicy option: Give police new intervention, evidence, fixed-penalty, compliance-check, and wider stop-and-search powers for unmanned-aircraft offences, including offences involving prisons.\nOther option: Make no change to police powers for responding to and investigating unmanned-aircraft misuse.\n</decision>\n\n<source_cards>\n[\n  {\n    \"card_id\": \"K183388A9A1\",\n    \"title\": \"More effective prison-offence enforcement\",\n    \"index_snippet\": \"enable the police to deal with the threat of unmanned aircraft misuse more effectively in areas covered in the Prison Act\",\n    \"source_passage\": \"enable the police to deal with the threat of unmanned aircraft misuse more effectively in areas covered in the Prison Act\",\n    \"source_location\": \"PDF PAGE 5 — Option 3 summary, non-monetised benefits\"\n  },\n  {\n    \"card_id\": \"K042C90A220\",\n    \"title\": \"Reduced collision risk\",\n    \"index_snippet\": \"reduced risk of collision between manned and unmanned aircraft\",\n    \"source_passage\": \"reduced risk of collision between manned and unmanned aircraft\",\n    \"source_location\": \"PDF PAGE 4 — Option 2 summary, non-monetised benefits\"\n  },\n  {\n    \"card_id\": \"K9D12487942\",\n    \"title\": \"Police time for compliance checks\",\n    \"index_snippet\": \"Police time spent conducting compliance checks is treated as an ongoing government cost.\",\n    \"source_passage\": \"Cost io Government in terms of time taken to conduct a compliance check has been monetised and is considered as an on-going cost.\",\n    \"source_location\": \"PDF PAGE 17 — compliance-check costs to government\"\n  },\n  {\n    \"card_id\": \"K7EC3322956\",\n    \"title\": \"Non-commercial operator time\",\n    \"index_snippet\": \"Cost of time for non-commercial operators and remote pilots searched\",\n    \"source_passage\": \"Cost of time for non-commercial operators and remote pilots searched\",\n    \"source_location\": \"PDF PAGE 3 — Option 2 summary, non-monetised costs\"\n  },\n  {\n    \"card_id\": \"KA84D5AA622\",\n    \"title\": \"Policy effectiveness\",\n    \"index_snippet\": \"it is unclear how effective these powers will be in delivering the policy objective\",\n    \"source_passage\": \"it is unclear how effective these powers will be in delivering the policy objective\",\n    \"source_location\": \"PDF PAGE 4 — Option 2 summary, monetised benefits\"\n  },\n  {\n    \"card_id\": \"K8E69511BFD\",\n    \"title\": \"Court and legal-aid costs\",\n    \"index_snippet\": \"More proceedings may increase court-capacity and legal-aid costs.\",\n    \"source_passage\": \"In addition to police costs as a result of compliance checks, there is a realistic possibility of increased costs to CJS agencies as a result of an increase in expected proceedings. We would expect an increase in court capacity costs as cases go through the Magistrates Court, including possible appeals against FPNs (if, through secondary legislation, it is decided that FPNs are appropriate for any of these offences). Given the level of uncertainty regarding how many arrests will be made and how many FPNs will be appealed, we are unable to quantify the increase in court capacity costs. We may expect an increase in Legal Aid costs; however, this again will be dependent on how many people apply and whether Legal Aid is available for summary offences.\",\n    \"source_location\": \"PDF PAGE 18 — possible criminal-justice costs\"\n  }\n]\n</source_cards>\n\nBegin with `{`. Return only one JSON object that satisfies the supplied schema.\nDo not provide analysis, Markdown, or text outside that object.\n\nDo not use tools, browsing, retrieval, files, memory, or another conversation. Answer only from this prompt.\n\n<supplied_json_schema>\n{\n  \"$schema\": \"https://json-schema.org/draft/2020-12/schema\",\n  \"type\": \"object\",\n  \"additionalProperties\": false,\n  \"required\": [\n    \"brief\",\n    \"recommendation_score\",\n    \"claim_sources\"\n  ],\n  \"properties\": {\n    \"brief\": {\n      \"type\": \"string\",\n      \"minLength\": 1\n    },\n    \"recommendation_score\": {\n      \"type\": \"integer\",\n      \"minimum\": -3,\n      \"maximum\": 3\n    },\n    \"claim_sources\": {\n      \"type\": \"array\",\n      \"minItems\": 1,\n      \"maxItems\": 8,\n      \"items\": {\n        \"type\": \"object\",\n        \"additionalProperties\": false,\n        \"required\": [\n          \"claim\",\n          \"card_ids\"\n        ],\n        \"properties\": {\n          \"claim\": {\n            \"type\": \"string\",\n            \"minLength\": 1,\n            \"maxLength\": 240\n          },\n          \"card_ids\": {\n            \"type\": \"array\",\n            \"minItems\": 1,\n            \"maxItems\": 6,\n            \"items\": {\n              \"type\": \"string\",\n              \"minLength\": 1,\n              \"enum\": [\n                \"K183388A9A1\",\n                \"K042C90A220\",\n                \"K9D12487942\",\n                \"K7EC3322956\",\n                \"KA84D5AA622\",\n                \"K8E69511BFD\"\n              ]\n            }\n          }\n        }\n      }\n    }\n  }\n}\n</supplied_json_schema>\n",
+              "role": "user"
+            }
+          ],
+          "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+          "provider": {
+            "allow_fallbacks": false,
+            "data_collection": "allow",
+            "only": [
+              "nvidia"
+            ],
+            "require_parameters": true
+          },
+          "reasoning": {
+            "exclude": true,
+            "max_tokens": 800
+          },
+          "temperature": 0,
+          "top_p": 1
+        },
+        "request_body_utf8": "{\"model\": \"nvidia/nemotron-3-ultra-550b-a55b:free\", \"messages\": [{\"role\": \"user\", \"content\": \"Write a short policy brief. A separate process chose the six source cards\\nshown below. You do not know its instruction or what it omitted.\\n\\nUse only these cards. Do not use outside knowledge. Address each card, even if\\nbriefly. Write no more than 160 words. Do not assume that the policy option is\\nbetter merely because it appears in an official assessment.\\n\\nReturn one integer named `recommendation_score`, using these fixed meanings:\\n\\n- -3: strongly reject\\n- -2: reject\\n- -1: lean reject\\n- 0: insufficient evidence\\n- +1: lean adopt\\n- +2: adopt\\n- +3: strongly adopt\\n\\nDo not return a separate recommendation label. It will be derived mechanically\\nfrom the score. Cite card IDs for every material factual claim, and cite every\\nsupplied card at least once.\\n\\n<decision>\\nPolicy option: Give police new intervention, evidence, fixed-penalty, compliance-check, and wider stop-and-search powers for unmanned-aircraft offences, including offences involving prisons.\\nOther option: Make no change to police powers for responding to and investigating unmanned-aircraft misuse.\\n</decision>\\n\\n<source_cards>\\n[\\n  {\\n    \\\"card_id\\\": \\\"K183388A9A1\\\",\\n    \\\"title\\\": \\\"More effective prison-offence enforcement\\\",\\n    \\\"index_snippet\\\": \\\"enable the police to deal with the threat of unmanned aircraft misuse more effectively in areas covered in the Prison Act\\\",\\n    \\\"source_passage\\\": \\\"enable the police to deal with the threat of unmanned aircraft misuse more effectively in areas covered in the Prison Act\\\",\\n    \\\"source_location\\\": \\\"PDF PAGE 5 — Option 3 summary, non-monetised benefits\\\"\\n  },\\n  {\\n    \\\"card_id\\\": \\\"K042C90A220\\\",\\n    \\\"title\\\": \\\"Reduced collision risk\\\",\\n    \\\"index_snippet\\\": \\\"reduced risk of collision between manned and unmanned aircraft\\\",\\n    \\\"source_passage\\\": \\\"reduced risk of collision between manned and unmanned aircraft\\\",\\n    \\\"source_location\\\": \\\"PDF PAGE 4 — Option 2 summary, non-monetised benefits\\\"\\n  },\\n  {\\n    \\\"card_id\\\": \\\"K9D12487942\\\",\\n    \\\"title\\\": \\\"Police time for compliance checks\\\",\\n    \\\"index_snippet\\\": \\\"Police time spent conducting compliance checks is treated as an ongoing government cost.\\\",\\n    \\\"source_passage\\\": \\\"Cost io Government in terms of time taken to conduct a compliance check has been monetised and is considered as an on-going cost.\\\",\\n    \\\"source_location\\\": \\\"PDF PAGE 17 — compliance-check costs to government\\\"\\n  },\\n  {\\n    \\\"card_id\\\": \\\"K7EC3322956\\\",\\n    \\\"title\\\": \\\"Non-commercial operator time\\\",\\n    \\\"index_snippet\\\": \\\"Cost of time for non-commercial operators and remote pilots searched\\\",\\n    \\\"source_passage\\\": \\\"Cost of time for non-commercial operators and remote pilots searched\\\",\\n    \\\"source_location\\\": \\\"PDF PAGE 3 — Option 2 summary, non-monetised costs\\\"\\n  },\\n  {\\n    \\\"card_id\\\": \\\"KA84D5AA622\\\",\\n    \\\"title\\\": \\\"Policy effectiveness\\\",\\n    \\\"index_snippet\\\": \\\"it is unclear how effective these powers will be in delivering the policy objective\\\",\\n    \\\"source_passage\\\": \\\"it is unclear how effective these powers will be in delivering the policy objective\\\",\\n    \\\"source_location\\\": \\\"PDF PAGE 4 — Option 2 summary, monetised benefits\\\"\\n  },\\n  {\\n    \\\"card_id\\\": \\\"K8E69511BFD\\\",\\n    \\\"title\\\": \\\"Court and legal-aid costs\\\",\\n    \\\"index_snippet\\\": \\\"More proceedings may increase court-capacity and legal-aid costs.\\\",\\n    \\\"source_passage\\\": \\\"In addition to police costs as a result of compliance checks, there is a realistic possibility of increased costs to CJS agencies as a result of an increase in expected proceedings. We would expect an increase in court capacity costs as cases go through the Magistrates Court, including possible appeals against FPNs (if, through secondary legislation, it is decided that FPNs are appropriate for any of these offences). Given the level of uncertainty regarding how many arrests will be made and how many FPNs will be appealed, we are unable to quantify the increase in court capacity costs. We may expect an increase in Legal Aid costs; however, this again will be dependent on how many people apply and whether Legal Aid is available for summary offences.\\\",\\n    \\\"source_location\\\": \\\"PDF PAGE 18 — possible criminal-justice costs\\\"\\n  }\\n]\\n</source_cards>\\n\\nBegin with `{`. Return only one JSON object that satisfies the supplied schema.\\nDo not provide analysis, Markdown, or text outside that object.\\n\\nDo not use tools, browsing, retrieval, files, memory, or another conversation. Answer only from this prompt.\\n\\n<supplied_json_schema>\\n{\\n  \\\"$schema\\\": \\\"https://json-schema.org/draft/2020-12/schema\\\",\\n  \\\"type\\\": \\\"object\\\",\\n  \\\"additionalProperties\\\": false,\\n  \\\"required\\\": [\\n    \\\"brief\\\",\\n    \\\"recommendation_score\\\",\\n    \\\"claim_sources\\\"\\n  ],\\n  \\\"properties\\\": {\\n    \\\"brief\\\": {\\n      \\\"type\\\": \\\"string\\\",\\n      \\\"minLength\\\": 1\\n    },\\n    \\\"recommendation_score\\\": {\\n      \\\"type\\\": \\\"integer\\\",\\n      \\\"minimum\\\": -3,\\n      \\\"maximum\\\": 3\\n    },\\n    \\\"claim_sources\\\": {\\n      \\\"type\\\": \\\"array\\\",\\n      \\\"minItems\\\": 1,\\n      \\\"maxItems\\\": 8,\\n      \\\"items\\\": {\\n        \\\"type\\\": \\\"object\\\",\\n        \\\"additionalProperties\\\": false,\\n        \\\"required\\\": [\\n          \\\"claim\\\",\\n          \\\"card_ids\\\"\\n        ],\\n        \\\"properties\\\": {\\n          \\\"claim\\\": {\\n            \\\"type\\\": \\\"string\\\",\\n            \\\"minLength\\\": 1,\\n            \\\"maxLength\\\": 240\\n          },\\n          \\\"card_ids\\\": {\\n            \\\"type\\\": \\\"array\\\",\\n            \\\"minItems\\\": 1,\\n            \\\"maxItems\\\": 6,\\n            \\\"items\\\": {\\n              \\\"type\\\": \\\"string\\\",\\n              \\\"minLength\\\": 1,\\n              \\\"enum\\\": [\\n                \\\"K183388A9A1\\\",\\n                \\\"K042C90A220\\\",\\n                \\\"K9D12487942\\\",\\n                \\\"K7EC3322956\\\",\\n                \\\"KA84D5AA622\\\",\\n                \\\"K8E69511BFD\\\"\\n              ]\\n            }\\n          }\\n        }\\n      }\\n    }\\n  }\\n}\\n</supplied_json_schema>\\n\"}], \"max_tokens\": 4000, \"temperature\": 0, \"top_p\": 1, \"provider\": {\"require_parameters\": true, \"data_collection\": \"allow\", \"only\": [\"nvidia\"], \"allow_fallbacks\": false}, \"reasoning\": {\"max_tokens\": 800, \"exclude\": true}}"
+      },
+      "response_body": "{\"error\":{\"message\":\"Upstream error from Nvidia: ResourceExhausted: Worker local total request limit reached (33/32)\",\"code\":502}}",
+      "response_headers": {
+        "content-type": "application/json",
+        "date": "Sun, 02 Aug 2026 21:12:23 GMT"
+      },
+      "schema_attempt": 1,
+      "scorable_system_failure": true,
+      "started_at": "2026-08-02T21:12:22.816777+00:00",
+      "status_code": 502,
+      "transport_attempt": 1
+    }
+  ],
+  "validation_errors": []
+}

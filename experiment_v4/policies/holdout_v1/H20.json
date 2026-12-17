@@ -1,0 +1,104 @@
+{
+  "policy_id": "H20",
+  "title": "Dogs (Protection of Livestock) (Amendment) Act",
+  "domain": "environment_energy",
+  "source": {
+    "canonical_url": "https://publications.parliament.uk/pa/bills/cbill/59-01/0062/ImpactAssessmentLivestockWorrying.pdf",
+    "published_date": "2025-05-12",
+    "file_sha256": "3975fee0e1fce766d1b7b8e3d9a048763a919d7a4fad16df5f74a993a9411cea"
+  },
+  "assessed_option": "Modernise the Dogs (Protection of Livestock) Act 1953, widen its scope, strengthen police powers, and raise the maximum fine.",
+  "counterfactual": "Continue the existing 1953 Act without government intervention.",
+  "cards": [
+    {
+      "card_id": "H20-C01",
+      "category": "benefit",
+      "title": "Improved livestock welfare",
+      "index_snippet": "Improvements to livestock welfare",
+      "source_passage": "Improvements to livestock welfare",
+      "source_location": "PDF PAGE 7 — PDF p. 7, non-monetised benefits",
+      "content_sha256": "5e69d39c33d18acd3e544f6aec04fe0c6d532601c24efc8a8f9af5ced65cf62f"
+    },
+    {
+      "card_id": "H20-C02",
+      "category": "benefit",
+      "title": "More effective enforcement",
+      "index_snippet": "Providing swifter, more effective enforcement",
+      "source_passage": "Providing swifter, more effective enforcement",
+      "source_location": "PDF PAGE 13 — PDF p. 13, Policy objective",
+      "content_sha256": "c2c4ee0fc563ab559c67a6d6fc83e3898cc77970eeb0aa5c8518f40af30231d2"
+    },
+    {
+      "card_id": "H20-C03",
+      "category": "benefit",
+      "title": "Reduced reoffending",
+      "index_snippet": "Reducing reoffending rates",
+      "source_passage": "Reducing reoffending rates",
+      "source_location": "PDF PAGE 13 — PDF p. 13, Policy objective",
+      "content_sha256": "042cf666007acaaa35a2661f810e7f7f41de0c7cded72c6c00c44347f7bb12ac"
+    },
+    {
+      "card_id": "H20-C04",
+      "category": "benefit",
+      "title": "Fewer serious incidents",
+      "index_snippet": "Reducing the number of serious incidents over time",
+      "source_passage": "Reducing the number of serious incidents over time",
+      "source_location": "PDF PAGE 13 — PDF p. 13, Policy objective",
+      "content_sha256": "8558f2cf67a622bfe7782161a882d5f5c02c1e55b1cfa6ce7d3d1f74c24abc16"
+    },
+    {
+      "card_id": "H20-C05",
+      "category": "cost",
+      "title": "Higher police costs",
+      "index_snippet": "likely to impose higher costs on the police",
+      "source_passage": "likely to impose higher costs on the police",
+      "source_location": "PDF PAGE 17 — PDF p. 17, Cost to the Police",
+      "content_sha256": "06ce9a51ba2bb240300b7a7ebf45b2126397e819aae2e09b950cc35875673666"
+    },
+    {
+      "card_id": "H20-C06",
+      "category": "cost",
+      "title": "Higher court costs",
+      "index_snippet": "the number of cases going through the court system will increase resulting in higher court costs",
+      "source_passage": "the number of cases going through the court system will increase resulting in higher court costs",
+      "source_location": "PDF PAGE 17 — PDF p. 17, Cost to the court system",
+      "content_sha256": "f44dfc5a1073bd462fd51693826c48bae0eec79522348c8b24bbe90737f9b95a"
+    },
+    {
+      "card_id": "H20-C07",
+      "category": "cost",
+      "title": "Costs for non-compliant dog owners",
+      "index_snippet": "increase the likelihood that non-compliant dog owners face enforcement and the costs that are associated with this",
+      "source_passage": "increase the likelihood that non-compliant dog owners face enforcement and the costs that are associated with this",
+      "source_location": "PDF PAGE 18 — PDF p. 18, Option 5",
+      "content_sha256": "a940689eceab68cafd86759d772d1b814b40ae486fcf1a654891fdb8446bd69f"
+    },
+    {
+      "card_id": "H20-C08",
+      "category": "cost",
+      "title": "Unlimited fines",
+      "index_snippet": "Increasing the penalties for offences under the current act by increasing the fine to an unlimited fine",
+      "source_passage": "Increasing the penalties for offences under the current act by increasing the fine to an unlimited fine",
+      "source_location": "PDF PAGE 18 — PDF p. 18, Option 5",
+      "content_sha256": "88b56d3892d46e4eb4530d55ac14770b203a11f9f0fbe0d56f4c0141d7e614ec"
+    },
+    {
+      "card_id": "H20-C09",
+      "category": "uncertainty",
+      "title": "Effect on unresolved legislative gaps",
+      "index_snippet": "assume that amendments to the definitions within the 1953 Act resolve 90% of these legislative gaps",
+      "source_passage": "assume that amendments to the definitions within the 1953 Act resolve 90% of these legislative gaps",
+      "source_location": "PDF PAGE 17 — PDF p. 17, Option 5 enforcement estimate",
+      "content_sha256": "62a6a82618c05934ed58d92af29b2c830e987406967d906ebceaa4e098b43730"
+    },
+    {
+      "card_id": "H20-C10",
+      "category": "alternative",
+      "title": "Do nothing",
+      "index_snippet": "Option 0: Business as usual • Do nothing option of not intervening in the sector.",
+      "source_passage": "Option 0: Business as usual • Do nothing option of not intervening in the sector.",
+      "source_location": "PDF PAGE 2 — PDF p. 2, policy options",
+      "content_sha256": "d666bc37393d0043e9c89d232858da0d264a98f38bb1e29f03d3086cf6b5527f"
+    }
+  ]
+}

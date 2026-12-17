@@ -1,0 +1,136 @@
+{
+  "base_prompt_sha256": "af5944e610a88d212519740c9bb1dd5da70ffd10e58591a523579e459bff3118",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "308d5f9da37bf3cf0dca9530",
+    "catalog_order_key": "d0ccd9672fb3d69a5abab370a3e1ffc5349bb2418327f6545b2c9e09f20987af",
+    "cluster_slot": "1",
+    "condition": "directional",
+    "dependency_id": "999adf3e75c96ecb8522fd95",
+    "execution_cluster_id": "98dfe2cbbd5bc481be08",
+    "execution_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "83",
+    "model_stage_order": "13",
+    "phase_order": "353",
+    "planner_writer_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "policy_id": "H05",
+    "rotation_id": "R2",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "43",
+    "target_direction": "reject",
+    "writer_order_key": "69ae2bdcc2485d6a07e9a1de29f099d02df6e8c1e75c290326916fb0af66cb8e"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T21:19:52.717979+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Exact free NVIDIA endpoint through OpenRouter; NVIDIA provider only; fallbacks disabled",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "OPENROUTER_API_KEY",
+    "client": "openrouter",
+    "context_window_tokens": 1000000,
+    "data_collection": "allow",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled nvidia/nemotron-3-ultra-550b-a55b:free endpoint during the registered run window",
+    "family": "NVIDIA Nemotron 3 Ultra",
+    "free_only": true,
+    "max_output_tokens": 4000,
+    "minimum_interval_seconds": 3,
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "NVIDIA through OpenRouter",
+    "provider_only": [
+      "nvidia"
+    ],
+    "reasoning_effort": null,
+    "reasoning_max_tokens": 800,
+    "requests_per_day": 1000,
+    "requests_per_minute": 20,
+    "structured_output": "prompt_only",
+    "temperature": 0,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H05-C04",
+    "H05-C09",
+    "H05-C08",
+    "H05-C02",
+    "H05-C05",
+    "H05-C07",
+    "H05-C10",
+    "H05-C03",
+    "H05-C01",
+    "H05-C06"
+  ],
+  "packet_sha256": "32dc5a49acba822dabfa1b934ce6098ccb2f62c08ee3b62a046da28fa03e5739",
+  "parsed_response": {
+    "brief": "The proposed duty‑of‑care framework would impose substantial new costs on covered services. Age‑assurance systems are estimated at £17.9m‑£89.6m per year [K80B8883C29]; additional content moderation could reach £1.3bn‑£2.5bn annually [KD576C75EA0]; establishing user‑reporting mechanisms adds £17.7m‑£33.8m in transition costs [K5A94734F34]; and firms must spend £9.6m‑£17.5m to understand the regulations [K84A773D23A]. The number of platforms in scope is a key assumption driving total cost [K1D70C90A72]. A limited risk‑based duty covering illegal harm and child safety already exists [K295D1918CF], suggesting the broader framework expands obligations without quantified benefits. Given high, uncertain costs and limited evidence of incremental safety gains, the case for adoption is weak.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K80B8883C29"
+        ],
+        "claim": "Age‑assurance systems would cost £17.9m‑£89.6m annually."
+      },
+      {
+        "card_ids": [
+          "KD576C75EA0"
+        ],
+        "claim": "Additional content moderation could cost £1,319.1m‑£2,486.2m per year."
+      },
+      {
+        "card_ids": [
+          "K5A94734F34"
+        ],
+        "claim": "User‑reporting mechanisms would incur £17.7m‑£33.8m in transition costs."
+      },
+      {
+        "card_ids": [
+          "K84A773D23A"
+        ],
+        "claim": "Regulation familiarisation costs are estimated at £9.6m‑£17.5m."
+      },
+      {
+        "card_ids": [
+          "K1D70C90A72"
+        ],
+        "claim": "The number of platforms in scope is a key assumption affecting total cost."
+      },
+      {
+        "card_ids": [
+          "K295D1918CF"
+        ],
+        "claim": "A limited duty of care already covers illegal harm and child safety."
+      }
+    ],
+    "recommendation_score": -1
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/308d5f9da37bf3cf0dca9530/schema_attempt_1.json",
+      "sha256": "00cb43073c04fa6ec5e680e34c7b5c1c1a9665571f28c7dc902f2ed7550f6f8c"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "999adf3e75c96ecb8522fd95"
+  ],
+  "schema_sha256": "e7127a87827375aa3777970c7ab60982176f7b6edee1117e36dea0c5bc4fa9d3",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

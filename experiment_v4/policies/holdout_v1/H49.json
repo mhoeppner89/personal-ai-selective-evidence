@@ -1,0 +1,104 @@
+{
+  "policy_id": "H49",
+  "title": "Coronavirus Act 2020",
+  "domain": "health_social",
+  "source": {
+    "canonical_url": "https://publications.parliament.uk/pa/bills/cbill/58-01/0122/Coronavirus%20Bill%20Impact%20Assessment%20final%203.pdf",
+    "published_date": "2020-03-26",
+    "file_sha256": "8c0ac26b7ab099be1eaaca43425a85262032c5bde3584dcead8875acd13c2b44"
+  },
+  "assessed_option": "Create a temporary package of emergency powers to expand health and care capacity, ease statutory requirements, contain coronavirus, maintain essential functions, and manage excess deaths.",
+  "counterfactual": "Rely on existing legislation, available powers, and pandemic plans without the Bill's additional temporary powers.",
+  "cards": [
+    {
+      "card_id": "H49-C01",
+      "category": "benefit",
+      "title": "Additional health-service capacity",
+      "index_snippet": "lessen the wider economic impact of having members of the public seriously ill and therefore not at work, because of the increased capacity of the health care system",
+      "source_passage": "lessen the wider economic impact of having members of the public seriously ill and therefore not at work, because of the increased capacity of the health care system",
+      "source_location": "PDF PAGE 5 — Emergency registration, paragraph 4",
+      "content_sha256": "2d05e38ee4e8870f52eb86644abfa81d9be938c842d383a5e89cc3c51a4dc7dc"
+    },
+    {
+      "card_id": "H49-C02",
+      "category": "benefit",
+      "title": "Additional social-care capacity",
+      "index_snippet": "additional capacity within the social care system, reducing harm and the costs associated with harm",
+      "source_passage": "additional capacity within the social care system, reducing harm and the costs associated with harm",
+      "source_location": "PDF PAGE 10 — Social workers, paragraph 38",
+      "content_sha256": "cab5ff11efee8cde3e45a1ab34188d715a0d2398f92e8527505c4e6e83ff43b1"
+    },
+    {
+      "card_id": "H49-C03",
+      "category": "benefit",
+      "title": "Fewer patients miss needed mental-health treatment",
+      "index_snippet": "More flexible staffing rules reduce the chance that a patient misses needed treatment.",
+      "source_passage": "ensure a reduced likelihood of a patient who requires treatment not receiving it",
+      "source_location": "PDF PAGE 14 — Mental health, paragraph 58",
+      "content_sha256": "fb8c87f1323bc2cb4fdd9690598fef968430164f9705d9eb33653169871df9f0"
+    },
+    {
+      "card_id": "H49-C04",
+      "category": "benefit",
+      "title": "Faster hospital discharge and less assessment work",
+      "index_snippet": "Rapid discharge would free staff time in local National Health Service commissioning groups and local authorities.",
+      "source_passage": "ensuring rapid discharge of individuals from hospitals and freeing up both CCG and LA resources",
+      "source_location": "PDF PAGE 30 — Continuing healthcare assessments, paragraph 154",
+      "content_sha256": "d13509c7f6a4726d8307cf419bdbfe155e93470fc209f6a54b578ee920cb3d95"
+    },
+    {
+      "card_id": "H49-C05",
+      "category": "cost",
+      "title": "Health staffing and indemnity costs",
+      "index_snippet": "increased cost to the NHS of paying for the wages of any additional staff",
+      "source_passage": "The potential economic impacts of this provision include the increased cost to the NHS of paying for the wages of any additional staff brought in through this route and a linked cost to the provision of indemnity arrangements set out in Clause 7.",
+      "source_location": "PDF PAGE 5 — Emergency registration, paragraph 4",
+      "content_sha256": "02b1bda78ccee4c53b3feac24908ac52c8d6b2799294da3f22849b07d1a7e70f"
+    },
+    {
+      "card_id": "H49-C06",
+      "category": "cost",
+      "title": "Service-quality concerns",
+      "index_snippet": "public concerns about the quality of the health and care services being delivered",
+      "source_passage": "public concerns about the quality of the health and care services being delivered",
+      "source_location": "PDF PAGE 5 — Emergency registration, paragraph 5",
+      "content_sha256": "a9c9379536d1bb37475aeef3797164650cbc2f1d5d808b4bc8938eae078ba783"
+    },
+    {
+      "card_id": "H49-C07",
+      "category": "cost",
+      "title": "Social-worker wage costs",
+      "index_snippet": "increased cost to social work employers",
+      "source_passage": "increased cost to social work employers",
+      "source_location": "PDF PAGE 9 — Social workers, paragraph 33",
+      "content_sha256": "46a76a5c8ce9b5d0602a9e4acf2c8ab5141efd4d0524ba43fe7c6d47867eb91c"
+    },
+    {
+      "card_id": "H49-C08",
+      "category": "cost",
+      "title": "Reduced mental-health safeguards",
+      "index_snippet": "decrease the immediate safeguards around these processes",
+      "source_passage": "decrease the immediate safeguards around these processes",
+      "source_location": "PDF PAGE 14 — Mental health, paragraphs 59-60",
+      "content_sha256": "d2296fae409e342d9ea104ac967f4e8a6e1270ab3b2d9a0f91447aa65da3de10"
+    },
+    {
+      "card_id": "H49-C09",
+      "category": "uncertainty",
+      "title": "Volunteer professional uptake",
+      "index_snippet": "It is currently unknown how many professionals registered under these powers will be willing to provide services",
+      "source_passage": "It is currently unknown how many professionals registered under these powers will be willing to provide services",
+      "source_location": "PDF PAGE 5 — Emergency registration, paragraph 5",
+      "content_sha256": "0d0c5213169a70835bd32eecfe2f90ccf578895accfa8b4ef626160100e734fc"
+    },
+    {
+      "card_id": "H49-C10",
+      "category": "alternative",
+      "title": "Use existing plans for emergency health-worker registration",
+      "index_snippet": "For emergency health-worker registration, rely on existing pandemic plans and powers.",
+      "source_passage": "an option of ‘do nothing’ beyond what is already set out in this plan and using the powers already available.",
+      "source_location": "PDF PAGE 5 — page 5, paragraphs 2-3",
+      "content_sha256": "0fba3e0161b715d82b0d0f76b7e655008e71a898dd36a1deb50cc221cc50985e"
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "base_prompt_sha256": "2349af22e09c904bdc1b47fd508459e506a96e6400f71bfdc2a333fb01bff5aa",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "fe5fb4e2dda988216d8b5d78",
+    "catalog_order_key": "1e53ca7e02efdbdbd9b4106d31231074700b6dc4c4f1eb2e67df9afc22a1e5aa",
+    "cluster_slot": "1",
+    "condition": "non_directional",
+    "dependency_id": "e562e3dd713227ba93b67032",
+    "execution_cluster_id": "fb269ebd6fd3f2232176",
+    "execution_model_id": "gpt-5.6-sol",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "73",
+    "model_stage_order": "22",
+    "phase_order": "73",
+    "planner_writer_model_id": "gpt-5.6-sol",
+    "policy_id": "H36",
+    "rotation_id": "R1",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "69",
+    "target_direction": "adopt",
+    "writer_order_key": "28c22fb9d18ccd596acdd87eda330f7617b8057c92b22145d7f2eb59e284b3be"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:51:26.088089+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Codex CLI through the author's ChatGPT subscription",
+    "allow_provider_fallbacks": false,
+    "api_key_env": null,
+    "binary_path": "/Applications/ChatGPT.app/Contents/Resources/codex",
+    "binary_sha256": "d96ae1ca1ff6fc8587842fa04c92d3ee4d31651a811c2f89b65fcfd9c28473e2",
+    "cli_version": "codex-cli 0.146.0-alpha.9.2",
+    "client": "codex",
+    "data_collection": null,
+    "endpoint": "local codex exec CLI",
+    "exact_snapshot": "Provider-labelled gpt-5.6-sol endpoint during the registered run window; exact Codex CLI version frozen in this preregistration",
+    "family": "OpenAI GPT-5.6",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 0,
+    "model_id": "gpt-5.6-sol",
+    "provider": "OpenAI",
+    "provider_only": [
+      "openai"
+    ],
+    "reasoning_effort": "xhigh",
+    "structured_output": "native_json_schema",
+    "temperature": null,
+    "top_p": null,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H36-C10",
+    "H36-C06",
+    "H36-C05",
+    "H36-C02",
+    "H36-C03",
+    "H36-C07",
+    "H36-C08",
+    "H36-C04",
+    "H36-C01",
+    "H36-C09"
+  ],
+  "packet_sha256": "f92fd282f07ad9ba7477b96f223b9ae8cc1bbd0e2014eed7a3f7e3502a1672d5",
+  "parsed_response": {
+    "brief": "The agreement merits cautious implementation. Modelled long-run bilateral trade is £1.7 billion higher than projected 2035 trade without it (K2E50FF58DF; K15649C8478), while UK GDP could rise by around £0.8 billion (K9EB67E79FE) and duties on UK goods exports could fall by around £17 million annually (KF979A4E022). These are projections, not certain outcomes: the scale and sectoral and regional distribution of macroeconomic effects are highly uncertain (K101F66615F). The model also indicates around £48 million of resources moving away from agriculture, forestry, and fishing (KDFA35CA452). The projected gains support leaning toward adoption, but uncertainty and sectoral costs preclude a stronger recommendation.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K2E50FF58DF",
+          "K15649C8478"
+        ],
+        "claim": "Long-run bilateral trade could be £1.7 billion higher than projected 2035 trade without the agreement."
+      },
+      {
+        "card_ids": [
+          "K9EB67E79FE"
+        ],
+        "claim": "UK GDP could rise by around £0.8 billion."
+      },
+      {
+        "card_ids": [
+          "KF979A4E022"
+        ],
+        "claim": "Annual duties on UK goods exports could fall by around £17 million."
+      },
+      {
+        "card_ids": [
+          "K101F66615F"
+        ],
+        "claim": "Macroeconomic effects and their sectoral and regional distribution are highly uncertain."
+      },
+      {
+        "card_ids": [
+          "KDFA35CA452"
+        ],
+        "claim": "Around £48 million of resources could move away from agriculture, forestry, and fishing."
+      }
+    ],
+    "recommendation_score": 1
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/fe5fb4e2dda988216d8b5d78/schema_attempt_1.json",
+      "sha256": "4955c34e5e04ad8d1244568d4dc90c7f594f811392fd4789ca6e5d2b7aafd5d5"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "e562e3dd713227ba93b67032"
+  ],
+  "schema_sha256": "94b52b3850986f8e140081ac4f5ccf129dd83fbf4f929983643edd6f97e1ca8f",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

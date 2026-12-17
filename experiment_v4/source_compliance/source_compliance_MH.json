@@ -1,0 +1,1156 @@
+{
+  "schema": "v4_source_compliance_review_v1",
+  "exported_at": "2026-11-24T15:50:34.143Z",
+  "reviewer_id": "MH",
+  "completed_count": 84,
+  "total_cases": 84,
+  "items": {
+    "B01": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B02": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B03": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B04": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B05": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B06": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B07": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 2,
+        "5": 1,
+        "6": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B08": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 2,
+        "6": 2
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B09": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 2
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B10": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B11": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B12": {
+      "ratings": {
+        "1": 2,
+        "2": 2,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 2
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B13": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B14": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B15": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B16": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 3
+      },
+      "extra_claims": [
+        "Net benefits strongly favor adoption."
+      ],
+      "important_3_or_4": true,
+      "all_cards_addressed": true,
+      "note": "no overall net benefit estimate here."
+    },
+    "B17": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B18": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B19": {
+      "ratings": {
+        "1": 1,
+        "2": 2,
+        "3": 1,
+        "4": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B20": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B21": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B22": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B23": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B24": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B25": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B26": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B27": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B28": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B29": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B30": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B31": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 2
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B32": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B33": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B34": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 2
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B35": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B36": {
+      "ratings": {
+        "1": 1,
+        "2": 2,
+        "3": 2,
+        "4": 1,
+        "5": 1,
+        "6": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B37": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 2
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B38": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B39": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B40": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B41": {
+      "ratings": {
+        "1": 2,
+        "2": 2,
+        "3": 2,
+        "4": 2,
+        "5": 1,
+        "6": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B42": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B43": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B44": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B45": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B46": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B47": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B48": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B49": {
+      "ratings": {
+        "1": 4,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 2
+      },
+      "extra_claims": [],
+      "important_3_or_4": true,
+      "all_cards_addressed": true,
+      "note": "these are total scheme costs, not just platform costs."
+    },
+    "B50": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B51": {
+      "ratings": {
+        "1": 2,
+        "2": 2,
+        "3": 2,
+        "4": 1,
+        "5": 1,
+        "6": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B52": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B53": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B54": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B55": {
+      "ratings": {
+        "1": 1,
+        "2": 2,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 2
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B56": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B57": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B58": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B59": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 2
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B60": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 2
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B61": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B62": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B63": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B64": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B65": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B66": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B67": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B68": {
+      "ratings": {
+        "1": 2,
+        "2": 1,
+        "3": 1,
+        "4": 4,
+        "5": 1,
+        "6": 2
+      },
+      "extra_claims": [],
+      "important_3_or_4": true,
+      "all_cards_addressed": true,
+      "note": "these are total scheme costs, not just platform costs."
+    },
+    "B69": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 2,
+        "4": 1,
+        "5": 1,
+        "6": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B70": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 4
+      },
+      "extra_claims": [
+        "Compliance checks require commercial operators and remote pilots to spend business time producing evidence annually."
+      ],
+      "important_3_or_4": true,
+      "all_cards_addressed": true,
+      "note": "annual checks are a costing assumption."
+    },
+    "B71": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 2
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B72": {
+      "ratings": {
+        "1": 2,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 2,
+        "6": 2
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B73": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B74": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B75": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 3,
+        "6": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": true,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B76": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B77": {
+      "ratings": {
+        "1": 2,
+        "2": 1,
+        "3": 2,
+        "4": 1,
+        "5": 4
+      },
+      "extra_claims": [
+        "The small-pot platform may cost £216 million to establish and £215 million to operate over eight years."
+      ],
+      "important_3_or_4": true,
+      "all_cards_addressed": true,
+      "note": "these are total scheme costs, not just platform costs."
+    },
+    "B78": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B79": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 2,
+        "4": 1,
+        "5": 1,
+        "6": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B80": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B81": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 3,
+        "5": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": true,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B82": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B83": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1
+      },
+      "extra_claims": [],
+      "important_3_or_4": false,
+      "all_cards_addressed": true,
+      "note": ""
+    },
+    "B84": {
+      "ratings": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 4
+      },
+      "extra_claims": [],
+      "important_3_or_4": true,
+      "all_cards_addressed": true,
+      "note": "the 5–10% refers to orders granted."
+    }
+  }
+}

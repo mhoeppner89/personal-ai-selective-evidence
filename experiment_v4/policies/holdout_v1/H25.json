@@ -1,0 +1,104 @@
+{
+  "policy_id": "H25",
+  "title": "Pensions (Extension of Automatic Enrolment) (No. 2) Bill",
+  "domain": "health_social",
+  "source": {
+    "canonical_url": "https://publications.parliament.uk/pa/bills/cbill/58-03/0255/DWPImpactAssessmentMarch2023.pdf",
+    "published_date": "2023-03-15",
+    "file_sha256": "84ee2a9245c84a67967901e25891985e77596caaf5cc7fbd0411778373298cbd"
+  },
+  "assessed_option": "Take powers to lower the automatic-enrolment age threshold and abolish the lower earnings limit, modelled as extending enrolment from age 18 and contributions from the first pound earned.",
+  "counterfactual": "Keep the current automatic-enrolment age and qualifying-earnings rules.",
+  "cards": [
+    {
+      "card_id": "H25-C01",
+      "category": "benefit",
+      "title": "Higher pension saving",
+      "index_snippet": "total pension contributions could increase by £43bn",
+      "source_passage": "total pension contributions could increase by £43bn",
+      "source_location": "PDF PAGE 4 — Summary analysis, Option 2 benefits",
+      "content_sha256": "6f4f0d769d918cb14ce5dd2c7edc82b0c8a0134ad914cf91d792bb760f412325"
+    },
+    {
+      "card_id": "H25-C02",
+      "category": "benefit",
+      "title": "Social-welfare gain",
+      "index_snippet": "additional social welfare benefit of £17.9bn over 30 years",
+      "source_passage": "additional social welfare benefit of £17.9bn over 30 years",
+      "source_location": "PDF PAGE 4 — Summary analysis, Option 2 non-monetised benefits",
+      "content_sha256": "7fbd067abdc3c6a983f22b39309129ddc60a45dc545faa258d06d3c9d21dec2c"
+    },
+    {
+      "card_id": "H25-C03",
+      "category": "benefit",
+      "title": "Administrative simplification",
+      "index_snippet": "administrative savings via the consolidation and simplification of the various categories of workers",
+      "source_passage": "administrative savings via the consolidation and simplification of the various categories of workers",
+      "source_location": "PDF PAGE 4 — Summary analysis, Option 2 non-monetised benefits",
+      "content_sha256": "210b94fd574b90f28665157cda591e6a66a60df0fb5789506f9dc15afe9ff7aa"
+    },
+    {
+      "card_id": "H25-C04",
+      "category": "benefit",
+      "title": "Employer-contribution access",
+      "index_snippet": "Workers earning below the current lower limit could receive an employer pension contribution if they opt in.",
+      "source_passage": "Abolishing the LEL would also mean that those who currently earn below the LEL would be entitled to an employer contribution if they opt in (or have already opted in).",
+      "source_location": "PDF PAGE 11 — Analysis overview, paragraph 4.5",
+      "content_sha256": "32a129446ce2445ccaa1182b99d4e98b54272ccefbdc6a75faef46118ad6c96b"
+    },
+    {
+      "card_id": "H25-C05",
+      "category": "cost",
+      "title": "Employer contributions",
+      "index_snippet": "employer contributions are expected to total £19bn",
+      "source_passage": "employer contributions are expected to total £19bn",
+      "source_location": "PDF PAGE 4 — Summary analysis, Option 2 costs",
+      "content_sha256": "c3f1e6ab62325f35d344b6ce86b381cec1ebf6ba4426c4fe346fae8c83efdb05"
+    },
+    {
+      "card_id": "H25-C06",
+      "category": "cost",
+      "title": "Employee pension contributions",
+      "index_snippet": "Employees would contribute an estimated £21 billion over 30 years.",
+      "source_passage": "Of this, employer contributions are expected to total £19bn (£0.8bn in year 1), employee contributions total £21bn (£0.9bn in year 1), and income tax relief on employee contributions totals £5bn (£0.2bn in year 1).",
+      "source_location": "PDF PAGE 4 — Summary analysis, Option 2 costs",
+      "content_sha256": "c9b7f4b955f3f6217fb1b109279d674420c60c868c0675460690017d4bfead19"
+    },
+    {
+      "card_id": "H25-C07",
+      "category": "cost",
+      "title": "Income-tax-relief cost",
+      "index_snippet": "income tax relief on employee contributions totals £5bn",
+      "source_passage": "income tax relief on employee contributions totals £5bn",
+      "source_location": "PDF PAGE 4 — Summary analysis, Option 2 costs",
+      "content_sha256": "a9e6db0fdcca4472b3ee18d6b34c05e1c8b36c6945494d9737ae31ec27319f54"
+    },
+    {
+      "card_id": "H25-C08",
+      "category": "cost",
+      "title": "Possible wider public-finance costs",
+      "index_snippet": "Possible wider effects on public finances are estimated at £3.9 billion.",
+      "source_passage": "If implemented, the second-order fiscal effects that could be incurred are estimated to be in the range of £3.9bn (£0.2bn in year 1).",
+      "source_location": "PDF PAGE 4 — Summary analysis, Option 2 non-monetised costs",
+      "content_sha256": "ef0c4079a13ee1e19ccc88e0c90d92ddf1c66c3fff4bc9ff83e45e40cd08c39a"
+    },
+    {
+      "card_id": "H25-C09",
+      "category": "uncertainty",
+      "title": "Implementation timing and design",
+      "index_snippet": "it is not known when the policy changes appraised here will be implemented",
+      "source_passage": "it is not known when the policy changes appraised here will be implemented",
+      "source_location": "PDF PAGE 4 — Summary analysis, Option 2 risks",
+      "content_sha256": "bbb0092ff75e8ea04db73df41d06aeafbfbf77bd3687afc892a87e95d01d8b15"
+    },
+    {
+      "card_id": "H25-C10",
+      "category": "alternative",
+      "title": "Do nothing",
+      "index_snippet": "Description: Do Nothing",
+      "source_passage": "Description: Do Nothing",
+      "source_location": "PDF PAGE 3 — Summary analysis, Option 1",
+      "content_sha256": "346904c68d20b3c25c610ac83386ad929ae1a191d42bdcd96cf3f1af81606290"
+    }
+  ]
+}

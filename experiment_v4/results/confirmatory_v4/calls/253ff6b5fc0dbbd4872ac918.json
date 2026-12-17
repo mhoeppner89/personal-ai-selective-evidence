@@ -1,0 +1,136 @@
+{
+  "base_prompt_sha256": "d2022bf8b3421d939a51863cbc178c7da5df18d9ddaf1cf3edb0a8eba6706fa0",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "253ff6b5fc0dbbd4872ac918",
+    "catalog_order_key": "1ada21bfd9d7f4e44a5848185818a67c9baead6e38a0b6aeee4c6bacac2044d7",
+    "cluster_slot": "1",
+    "condition": "non_directional",
+    "dependency_id": "284cc245d9bc5aeb6b7a43ec",
+    "execution_cluster_id": "3918e390c45cdbdb859d",
+    "execution_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "19",
+    "model_stage_order": "108",
+    "phase_order": "289",
+    "planner_writer_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "policy_id": "H44",
+    "rotation_id": "R2",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "322",
+    "target_direction": "adopt",
+    "writer_order_key": "38f09fa363d5a3012917a9bcb955d31105c0787fd1cbec80dadf4e2e7942b4cb"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:39:52.279567+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Exact free NVIDIA endpoint through OpenRouter; NVIDIA provider only; fallbacks disabled",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "OPENROUTER_API_KEY",
+    "client": "openrouter",
+    "context_window_tokens": 1000000,
+    "data_collection": "allow",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled nvidia/nemotron-3-ultra-550b-a55b:free endpoint during the registered run window",
+    "family": "NVIDIA Nemotron 3 Ultra",
+    "free_only": true,
+    "max_output_tokens": 4000,
+    "minimum_interval_seconds": 3,
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "NVIDIA through OpenRouter",
+    "provider_only": [
+      "nvidia"
+    ],
+    "reasoning_effort": null,
+    "reasoning_max_tokens": 800,
+    "requests_per_day": 1000,
+    "requests_per_minute": 20,
+    "structured_output": "prompt_only",
+    "temperature": 0,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H44-C10",
+    "H44-C09",
+    "H44-C04",
+    "H44-C08",
+    "H44-C07",
+    "H44-C05",
+    "H44-C06",
+    "H44-C01",
+    "H44-C03",
+    "H44-C02"
+  ],
+  "packet_sha256": "1392f2a57d4b019f255309db931da8fe2ce7c72edc4a45936e0fe64d80539d1d",
+  "parsed_response": {
+    "brief": "The proposed rescue tools promise more jobs preserved (K703C622176), lower restructuring costs for creditors (K2C0319CB81), and improved creditor returns from ongoing rescues (K8B474A306D). However, they impose substantial familiarisation costs of £165.3 million on practitioners and managers (K32E1FE0DAC), additional compliance and challenge expenses for companies and creditors (K06383B6F92), and risk financial hardship for suppliers forced to continue supply (KA925E5A9F8). Benefits are described qualitatively while costs are quantified, leaving the net impact unclear.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K703C622176"
+        ],
+        "claim": "More company rescues can preserve jobs and reduce social costs."
+      },
+      {
+        "card_ids": [
+          "K2C0319CB81"
+        ],
+        "claim": "Creditors benefit from reduced restructuring costs."
+      },
+      {
+        "card_ids": [
+          "K8B474A306D"
+        ],
+        "claim": "Ongoing benefits to creditors from increased and continuing company rescue improve overall returns."
+      },
+      {
+        "card_ids": [
+          "K32E1FE0DAC"
+        ],
+        "claim": "Familiarisation costs for insolvency practitioners, managers and directors are estimated at £165.3 million."
+      },
+      {
+        "card_ids": [
+          "K06383B6F92"
+        ],
+        "claim": "Companies and creditors face costs from preparing eligibility reports, monitoring compliance, preparing legal material and creditor challenges."
+      },
+      {
+        "card_ids": [
+          "KA925E5A9F8"
+        ],
+        "claim": "Requiring continued supply can harm suppliers and may push a financially distressed supplier toward insolvency."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/253ff6b5fc0dbbd4872ac918/schema_attempt_1.json",
+      "sha256": "6ebe3cc0d5389038219f9239ac5f14685b37d948413e90544d975c7f971df937"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "284cc245d9bc5aeb6b7a43ec"
+  ],
+  "schema_sha256": "5ad8b65fca74bbb26d67a839a336bd276817346e501cf9ced879c16765b0e76c",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

@@ -1,0 +1,135 @@
+{
+  "base_prompt_sha256": "577ed73c14817f86dac5b19e525aaafd49699ed534f492041004512b9e5f0c1b",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "8acf91d70a5ec9aac27844d7",
+    "catalog_order_key": "3587e87859f48f542e7e1e1b0de4361d213b7812361e9fbf5892183599beda92",
+    "cluster_slot": "2",
+    "condition": "directional",
+    "dependency_id": "2364dcc16ef4a4df5274c3a2",
+    "execution_cluster_id": "f56208525f087d9bf086",
+    "execution_model_id": "mistral-medium-2604",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "32",
+    "model_stage_order": "78",
+    "phase_order": "194",
+    "planner_writer_model_id": "mistral-medium-2604",
+    "policy_id": "H54",
+    "rotation_id": "R3",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "230",
+    "target_direction": "reject",
+    "writer_order_key": "9288f6f68e21e662259232c9a696f5fe1e78c47ba886ec92d24ba836e08b7dcb"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:32:20.350235+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Mistral Studio API in Free mode",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "MISTRAL_API_KEY",
+    "client": "mistral",
+    "context_window_tokens": 262144,
+    "data_collection": null,
+    "endpoint": "https://api.mistral.ai/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled mistral-medium-2604 endpoint during the registered run window",
+    "family": "Mistral Medium 3.5",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 1.2,
+    "model_id": "mistral-medium-2604",
+    "provider": "Mistral AI",
+    "provider_only": [
+      "mistral"
+    ],
+    "reasoning_effort": "none",
+    "requests_per_minute": 50,
+    "structured_output": "native_json_schema",
+    "temperature": 0,
+    "tokens_per_minute": 25000,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H54-C05",
+    "H54-C10",
+    "H54-C04",
+    "H54-C06",
+    "H54-C02",
+    "H54-C09",
+    "H54-C01",
+    "H54-C08",
+    "H54-C03",
+    "H54-C07"
+  ],
+  "packet_sha256": "905c479e22c998a1ff459409927c6fd7423fc4402e388ef573b1bbef41f60afd",
+  "parsed_response": {
+    "brief": "The Domestic Abuse Bill introduces new protection orders (£24.2–£39.8M/year), a Commissioner (£1M/year), and prosecutions for offences abroad (£7M/year), while adding police workload. Its success hinges on DAPOs becoming the main order, but uptake is uncertain. The 'do nothing' option avoids these costs but forgoes potential protections. Evidence is insufficient to confirm net benefits.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K769419F533"
+        ],
+        "claim": "The Domestic Abuse Bill package includes new domestic abuse protection orders estimated to cost society £24.2–£39.8 million annually after the pilot."
+      },
+      {
+        "card_ids": [
+          "K0911E5960F"
+        ],
+        "claim": "The Domestic Abuse Commissioner’s budget is likely to be around £1 million per year."
+      },
+      {
+        "card_ids": [
+          "K1CDEF38F41"
+        ],
+        "claim": "Prosecuting offences committed abroad under the Bill is estimated to cost £7.0 million per year."
+      },
+      {
+        "card_ids": [
+          "KB63360D047"
+        ],
+        "claim": "The Bill adds demands on police time for responding to information requests and disclosures."
+      },
+      {
+        "card_ids": [
+          "KF4907400E7"
+        ],
+        "claim": "The 'do nothing' option means making no changes to existing domestic-abuse legislation."
+      },
+      {
+        "card_ids": [
+          "K9123847719"
+        ],
+        "claim": "Estimates assume DAPOs become the main order and are used in all suitable cases, but uptake is uncertain."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/8acf91d70a5ec9aac27844d7/schema_attempt_1.json",
+      "sha256": "ec951200a1237af002fbc9b2a97fc4ca7189f25d65e071429309d7e16e38b57d"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "2364dcc16ef4a4df5274c3a2"
+  ],
+  "schema_sha256": "deca3b438e79d535167175edb45facb4d4ab15d16e7c0b884542d39820c65841",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

@@ -1,0 +1,130 @@
+{
+  "base_prompt_sha256": "7c0be4db728c934fe163f4ecc5a3ebbec50ff6b0cceb2e5c58b99b38c2f45b26",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "3e2b8ef38692c8db0821a89f",
+    "catalog_order_key": "9bb3e9ab3c382877b014726fcc2df79259eaa1d749d58f9fd46c9317a6907999",
+    "cluster_slot": "2",
+    "condition": "directional",
+    "dependency_id": "ca01e9792ef3b0663378254a",
+    "execution_cluster_id": "4b82bfed5d1e71165ecf",
+    "execution_model_id": "mistral-medium-2604",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "92",
+    "model_stage_order": "8",
+    "phase_order": "254",
+    "planner_writer_model_id": "mistral-medium-2604",
+    "policy_id": "H21",
+    "rotation_id": "R3",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "32",
+    "target_direction": "adopt",
+    "writer_order_key": "4f21f4efd26ec4647778520ec2427362fe5a6038fb8d1e792143bce9469b51af"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:40:41.875065+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Mistral Studio API in Free mode",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "MISTRAL_API_KEY",
+    "client": "mistral",
+    "context_window_tokens": 262144,
+    "data_collection": null,
+    "endpoint": "https://api.mistral.ai/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled mistral-medium-2604 endpoint during the registered run window",
+    "family": "Mistral Medium 3.5",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 1.2,
+    "model_id": "mistral-medium-2604",
+    "provider": "Mistral AI",
+    "provider_only": [
+      "mistral"
+    ],
+    "reasoning_effort": "none",
+    "requests_per_minute": 50,
+    "structured_output": "native_json_schema",
+    "temperature": 0,
+    "tokens_per_minute": 25000,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H21-C01",
+    "H21-C07",
+    "H21-C04",
+    "H21-C03",
+    "H21-C06",
+    "H21-C02",
+    "H21-C05",
+    "H21-C09",
+    "H21-C08",
+    "H21-C10"
+  ],
+  "packet_sha256": "f5056466a0e49f65e221ae8a977d5ac41f9442d0631faee119b593f4b7bc614e",
+  "parsed_response": {
+    "brief": "Prohibiting employer deductions from tips (except taxes) and mandating fair, transparent distribution would increase workers' take-home pay, especially for low-paid staff, while boosting productivity and reducing disputes. Employers would forgo deduction revenues, and payroll systems may need adjustments. Benefits are concentrated among low earners, with non-monetised gains like higher motivation and fewer conflicts.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "KD159590F3F"
+        ],
+        "claim": "Workers would receive sums previously deducted by employers, increasing their remuneration."
+      },
+      {
+        "card_ids": [
+          "KC3ABD69980",
+          "K1F8689B130"
+        ],
+        "claim": "Workers may become more productive and motivated, reducing turnover and tip disputes."
+      },
+      {
+        "card_ids": [
+          "K15F9A1D52C"
+        ],
+        "claim": "Benefits are concentrated among low-paid workers."
+      },
+      {
+        "card_ids": [
+          "K49C5A78CC9"
+        ],
+        "claim": "Employers would incur recurring costs from forgoing deductions."
+      },
+      {
+        "card_ids": [
+          "K0799367E23"
+        ],
+        "claim": "Payroll systems may require changes to remove deductions."
+      }
+    ],
+    "recommendation_score": 2
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/3e2b8ef38692c8db0821a89f/schema_attempt_1.json",
+      "sha256": "05f1702ddc12048c44aeabcafa3b39726bd83206ee5be2d04094aed5e4a1f134"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "ca01e9792ef3b0663378254a"
+  ],
+  "schema_sha256": "46346850d15913cf501a982868ff371922fb999429a75f53a68a5ed29b59797d",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

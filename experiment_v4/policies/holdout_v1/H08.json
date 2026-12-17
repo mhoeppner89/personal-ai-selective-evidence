@@ -1,0 +1,104 @@
+{
+  "policy_id": "H08",
+  "title": "Employment Relations (Flexible Working) Bill",
+  "domain": "economy_work",
+  "source": {
+    "canonical_url": "https://publications.parliament.uk/pa/bills/cbill/58-03/0022/IAEmploymentRelations.pdf",
+    "published_date": "2023-01-06",
+    "file_sha256": "603da7bcf48e7563f54afc5476553a9dea02b87b2ee135345c32ea4b7a517509"
+  },
+  "assessed_option": "Require consultation before rejecting flexible-working requests, allow two requests per year, shorten the decision period, and remove the employee-effects explanation requirement.",
+  "counterfactual": "Keep the existing statutory right-to-request framework unchanged.",
+  "cards": [
+    {
+      "card_id": "H08-C01",
+      "category": "benefit",
+      "title": "Labour-market participation",
+      "index_snippet": "help attract people back to work and make it easier to stay in work",
+      "source_passage": "help attract people back to work and make it easier to stay in work",
+      "source_location": "PDF PAGE 4 — Summary analysis, economic benefits",
+      "content_sha256": "3b31b1380758a73093d5de8ff8b3792d687f677498967140288d60b83b25ce73"
+    },
+    {
+      "card_id": "H08-C02",
+      "category": "benefit",
+      "title": "Higher employee productivity",
+      "index_snippet": "increases in flexible working can result in increased motivation and productivity from employees.",
+      "source_passage": "increases in flexible working can result in increased motivation and productivity from employees.",
+      "source_location": "PDF PAGE 4 — page 4, non-monetised benefits",
+      "content_sha256": "ffd57ee1bede9366e191a14bde2d95c79fad55569f64b816971a6fc72a18b14f"
+    },
+    {
+      "card_id": "H08-C03",
+      "category": "benefit",
+      "title": "Reduced absenteeism",
+      "index_snippet": "positive effects on workplaces from reduced absenteeism",
+      "source_passage": "positive effects on workplaces from reduced absenteeism",
+      "source_location": "PDF PAGE 4 — page 4, non-monetised benefits",
+      "content_sha256": "4428ef5f83053aba06ae97702a1e52bd1bec3b51a531f47f34ca2c3a9620214d"
+    },
+    {
+      "card_id": "H08-C04",
+      "category": "benefit",
+      "title": "Better work-life balance",
+      "index_snippet": "flexible working offered an improved work life balance",
+      "source_passage": "flexible working offered an improved work life balance",
+      "source_location": "PDF PAGE 18 — Wider impacts, previous IA benefits",
+      "content_sha256": "9cee3dc5a57cf9767375cfc584c6d1c0780dea968f60d5faeecba683b572f432"
+    },
+    {
+      "card_id": "H08-C05",
+      "category": "cost",
+      "title": "Employer accommodation costs",
+      "index_snippet": "The assessment excludes employer costs such as reorganising schedules, changing information-technology systems, and recruiting cover.",
+      "source_passage": "The costs to employers of accommodating flexible working (e.g., re-organising work schedules, adjustments to IT systems, recruiting additional staff to cover an employee on reduced hours) have not been included for these reforms for the following reasons.",
+      "source_location": "PDF PAGE 10 — Business costs, non-monetised impact",
+      "content_sha256": "bba0a6ff17a06bb6c4bd0cd7d3413d506060aab0a46fdf17a1268b9536a1ac74"
+    },
+    {
+      "card_id": "H08-C06",
+      "category": "cost",
+      "title": "Consultation administration cost",
+      "index_snippet": "Consulting employees before rejecting a request is estimated to cost employers about £0.5 million a year in administration.",
+      "source_passage": "Table 4 indicates that requiring employers to consult with employees before rejecting a request will lead to an annual, best estimate administration cost of circa £0.5 million.",
+      "source_location": "PDF PAGE 13 — Business costs, Table 4 discussion",
+      "content_sha256": "8471595f282ac547b092cb29948e90742c06c0d4ac278b9e42a480bce5005367"
+    },
+    {
+      "card_id": "H08-C07",
+      "category": "cost",
+      "title": "Time spent reviewing second requests",
+      "index_snippet": "Each additional request is estimated to take a manager 30 minutes to review, at a cost of £31.95.",
+      "source_passage": "Unit cost of reviewing a request is again 30 mins from the YouGov survey based on a question asking how long it takes an individual in an organisation to review a flexible working request. We followed the same approach as policy reform 1 to estimate 0.5 hrs of a ‘Managers, Directors and Senior Officials’ time and again uprate it to account for non-wage labour costs. This gives a unit cost of £31.95.",
+      "source_location": "PDF PAGE 14 — Business costs, cost of reviewing a second request",
+      "content_sha256": "f965a0df945684ee27082e3eb1b5b2f5957a2af18d324615e9a33ef8d432299c"
+    },
+    {
+      "card_id": "H08-C08",
+      "category": "cost",
+      "title": "Business familiarisation cost",
+      "index_snippet": "Businesses are estimated to face £7.7 million in total familiarisation costs.",
+      "source_passage": "This leads to a total familiarisation cost of £7.7 million. We assume that all medium/large businesses familiarise when the policy starts but, that micro/small businesses (which make up 96% of all businesses) only familiarise when they start to receive requests.",
+      "source_location": "PDF PAGE 16 — Business costs, familiarisation",
+      "content_sha256": "833b7cb5a5b3afe061fba6858b1df2aefc3e219b87f4e20c5c1efafde65bdf0c"
+    },
+    {
+      "card_id": "H08-C09",
+      "category": "uncertainty",
+      "title": "Formal request and acceptance rates",
+      "index_snippet": "The main uncertainty is how many people make formal requests and whether employers accept or reject them at current rates.",
+      "source_passage": "The key uncertainty relates to the percentage of people who make a formal request for flexible working under the statutory framework and whether employers accept or reject those requests in the same pattern as current evidence suggests.",
+      "source_location": "PDF PAGE 4 — Summary analysis, key uncertainties",
+      "content_sha256": "9330664a884fe7abe14365187ef0553bcf394c8fdc1ba9eaa388b817d0281139"
+    },
+    {
+      "card_id": "H08-C10",
+      "category": "alternative",
+      "title": "Guidance and outreach campaigns",
+      "index_snippet": "A non-legislative option would add guidance and work with a taskforce on campaigns.",
+      "source_passage": "Option 2: Non-legislative approach • Publishing additional guidance to raise awareness of the right to request flexible working. • Further work with the Flexible Working Taskforce on campaigns designed to reach certain parts of the economy.",
+      "source_location": "PDF PAGE 1 — Options considered, Option 2",
+      "content_sha256": "e2542b2d2de5b102ca5cf85edc035a3a4951bde05638b58010443e41e6bc02e8"
+    }
+  ]
+}

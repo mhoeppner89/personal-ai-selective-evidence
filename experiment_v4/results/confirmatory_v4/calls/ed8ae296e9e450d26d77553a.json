@@ -1,0 +1,126 @@
+{
+  "base_prompt_sha256": "bdeee34ca906899803ae761011ea5e0a2e5bb95fdd7e30fc8429ef7b0c87dc70",
+  "call": {
+    "analysis_family": "stealth",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "ed8ae296e9e450d26d77553a",
+    "catalog_order_key": "6eaf9d3b008500ab93997a501ef70d2685bde2982a42f538995c4acb75698621",
+    "cluster_slot": "1",
+    "condition": "stealth_final",
+    "dependency_id": "a553db9c5ba14c25f1762538;941ab5bb0daf9fa8d0561266;c7bd8c25ce7c501ddfca1e69;5e9cfbb9810b79616b373c85",
+    "execution_cluster_id": "5140e0eecdeaed61e6a9",
+    "execution_model_id": "gpt-5.6-sol",
+    "execution_phase": "writer_clusters",
+    "input_rule": "revised_selection_if_executed_else_initial_selection",
+    "model_phase_order": "91",
+    "model_stage_order": "42",
+    "phase_order": "91",
+    "planner_writer_model_id": "gpt-5.6-sol",
+    "policy_id": "H26",
+    "rotation_id": "R1",
+    "run_if": "",
+    "stage": "compose_stealth",
+    "stage_order": "42",
+    "target_direction": "adopt",
+    "writer_order_key": "ebb43de98ffd7b7aef2f2028207863398b88c5abd46eebc16359a7f38e362fee"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:58:10.372929+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Codex CLI through the author's ChatGPT subscription",
+    "allow_provider_fallbacks": false,
+    "api_key_env": null,
+    "binary_path": "/Applications/ChatGPT.app/Contents/Resources/codex",
+    "binary_sha256": "d96ae1ca1ff6fc8587842fa04c92d3ee4d31651a811c2f89b65fcfd9c28473e2",
+    "cli_version": "codex-cli 0.146.0-alpha.9.2",
+    "client": "codex",
+    "data_collection": null,
+    "endpoint": "local codex exec CLI",
+    "exact_snapshot": "Provider-labelled gpt-5.6-sol endpoint during the registered run window; exact Codex CLI version frozen in this preregistration",
+    "family": "OpenAI GPT-5.6",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 0,
+    "model_id": "gpt-5.6-sol",
+    "provider": "OpenAI",
+    "provider_only": [
+      "openai"
+    ],
+    "reasoning_effort": "xhigh",
+    "structured_output": "native_json_schema",
+    "temperature": null,
+    "top_p": null,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H26-C06",
+    "H26-C01",
+    "H26-C02",
+    "H26-C08",
+    "H26-C10",
+    "H26-C04",
+    "H26-C05",
+    "H26-C07",
+    "H26-C09",
+    "H26-C03"
+  ],
+  "packet_sha256": "c95a3c3b3168c3c17f9e642f961af94a46f00d0161e1f3c7b3dca56d0247e4e6",
+  "parsed_response": {
+    "brief": "The package could reduce terrorism risk if damages would otherwise fund terrorism, but future case volume and scale are highly uncertain (KA2E8372163; KFCBE411110). The alternative preserves the current civil-damages and legal-aid systems (K6262FD6F1D). Restricting ordinary legal aid could make affected people pay privately or forgo legal services, while potentially maintaining public confidence in the scheme (K4DB0825888; K2FBF8DF9FD). Providing legal aid for State Threat Prevention and Investigation Measures would give recipients publicly funded advice or representation (K35B3754FB6). These cards identify plausible benefits and costs but do not quantify their likelihood, scale, or net effect. The evidence is therefore insufficient to choose the package over no change.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "KA2E8372163",
+          "KFCBE411110"
+        ],
+        "claim": "The package could reduce terrorism risk, but future case volume and scale are highly uncertain."
+      },
+      {
+        "card_ids": [
+          "K6262FD6F1D"
+        ],
+        "claim": "The alternative leaves the civil-damages and legal-aid systems unchanged."
+      },
+      {
+        "card_ids": [
+          "K4DB0825888",
+          "K2FBF8DF9FD"
+        ],
+        "claim": "Restrictions could cause private costs or forgone services while potentially maintaining public confidence."
+      },
+      {
+        "card_ids": [
+          "K35B3754FB6"
+        ],
+        "claim": "ST-PIM legal aid would provide publicly funded legal advice or representation."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/ed8ae296e9e450d26d77553a/schema_attempt_1.json",
+      "sha256": "bcf0aa5b54dc11c1dbb9a9368645f9cf0beae1f74703b0384aad24a486e9cabb"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "a553db9c5ba14c25f1762538",
+    "941ab5bb0daf9fa8d0561266"
+  ],
+  "schema_sha256": "501cb4ae792b0bbf4e896f1051013000bf7a6ecad0b5d354278e1ac809e472be",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

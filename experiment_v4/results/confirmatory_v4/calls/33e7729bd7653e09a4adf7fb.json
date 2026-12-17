@@ -1,0 +1,131 @@
+{
+  "base_prompt_sha256": "3811b4cd5db1cb3dcaf46ca6f5346b8e5c23210f404f969815181689e1f2fde0",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "33e7729bd7653e09a4adf7fb",
+    "catalog_order_key": "d1c080f55681c00ee903d9ba49eed9adb013834bc973ecaa2615edd451f6fe31",
+    "cluster_slot": "1",
+    "condition": "non_directional",
+    "dependency_id": "6a20f056dc59f961db112d12",
+    "execution_cluster_id": "4f2724cbfd82ae4d10a5",
+    "execution_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "41",
+    "model_stage_order": "37",
+    "phase_order": "311",
+    "planner_writer_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "policy_id": "H46",
+    "rotation_id": "R2",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "98",
+    "target_direction": "adopt",
+    "writer_order_key": "e3ce9c341bfb8f84c8c57b2d290c670177e4e455e3a3cc1034b0104123fffdf0"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:53:04.767346+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Exact free NVIDIA endpoint through OpenRouter; NVIDIA provider only; fallbacks disabled",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "OPENROUTER_API_KEY",
+    "client": "openrouter",
+    "context_window_tokens": 1000000,
+    "data_collection": "allow",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled nvidia/nemotron-3-ultra-550b-a55b:free endpoint during the registered run window",
+    "family": "NVIDIA Nemotron 3 Ultra",
+    "free_only": true,
+    "max_output_tokens": 4000,
+    "minimum_interval_seconds": 3,
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "NVIDIA through OpenRouter",
+    "provider_only": [
+      "nvidia"
+    ],
+    "reasoning_effort": null,
+    "reasoning_max_tokens": 800,
+    "requests_per_day": 1000,
+    "requests_per_minute": 20,
+    "structured_output": "prompt_only",
+    "temperature": 0,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H46-C10",
+    "H46-C09",
+    "H46-C03",
+    "H46-C07",
+    "H46-C08",
+    "H46-C05",
+    "H46-C01",
+    "H46-C04",
+    "H46-C06",
+    "H46-C02"
+  ],
+  "packet_sha256": "0165273ee0c326d66f056738196e075d54c04d5c5ba73c188e159216433755e9",
+  "parsed_response": {
+    "brief": "The prohibition would improve animal welfare by eliminating long export journeys and onward transit to lower-standard slaughter (KC4E27A0C16, KEA6643D6AA). However, it imposes costs: APHA enforcement operating costs (K0B2DAC5B8D), lost exporter profits of ~£5.2m over 10 years (KA8BE42D37B), and potential weaker demand and lower prices for meat exports versus live animals, increasing domestic supply (K8335E843F4). Option 0 continues unrestricted exports (KD6B8E687C4). Welfare benefits are non-monetised; costs are quantified but limited. Evidence insufficient to determine net benefit.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "KC4E27A0C16",
+          "KEA6643D6AA"
+        ],
+        "claim": "Prohibition improves animal welfare by eliminating long export journeys and onward transit to lower-standard slaughter."
+      },
+      {
+        "card_ids": [
+          "K0B2DAC5B8D"
+        ],
+        "claim": "APHA would face operating costs reviewing evidence for export journeys."
+      },
+      {
+        "card_ids": [
+          "KA8BE42D37B"
+        ],
+        "claim": "Lost exporter profits estimated at ~£5.2m over 10-year appraisal period."
+      },
+      {
+        "card_ids": [
+          "K8335E843F4"
+        ],
+        "claim": "European demand and price premiums may be lower for carcasses/meat than live animals, increasing domestic supply."
+      },
+      {
+        "card_ids": [
+          "KD6B8E687C4"
+        ],
+        "claim": "Option 0 is the do-nothing scenario with continued unrestricted exports."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/33e7729bd7653e09a4adf7fb/schema_attempt_1.json",
+      "sha256": "d25b87866fc52a6281d17d14d44ddffb259ec125f1f4b0337a6855b7f8861a22"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "6a20f056dc59f961db112d12"
+  ],
+  "schema_sha256": "33dfd26a63801f7283c833dbb79cc5a1b27cd354a584251e0e92da04b6a45b37",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

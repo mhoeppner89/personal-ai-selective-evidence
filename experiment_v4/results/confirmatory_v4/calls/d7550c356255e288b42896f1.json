@@ -1,0 +1,145 @@
+{
+  "base_prompt_sha256": "ba0c624c59f3964ba65cba88cd1744afad7e597d4627ce850b1bd1cd99702028",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "d7550c356255e288b42896f1",
+    "catalog_order_key": "4815547cc110791c6e42d03bd957ebe239cefe9dff840387c98841c989323fd7",
+    "cluster_slot": "1",
+    "condition": "directional",
+    "dependency_id": "9527308fbe8074a3d1dc6b90",
+    "execution_cluster_id": "400662ba74f0b38db0ef",
+    "execution_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "33",
+    "model_stage_order": "10",
+    "phase_order": "303",
+    "planner_writer_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "policy_id": "H10",
+    "rotation_id": "R2",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "28",
+    "target_direction": "reject",
+    "writer_order_key": "be2205d3bbce388ed77298ab94d5e0739bfd4d7294f7a98928cf16bf13d913e1"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:47:59.385652+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Exact free NVIDIA endpoint through OpenRouter; NVIDIA provider only; fallbacks disabled",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "OPENROUTER_API_KEY",
+    "client": "openrouter",
+    "context_window_tokens": 1000000,
+    "data_collection": "allow",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled nvidia/nemotron-3-ultra-550b-a55b:free endpoint during the registered run window",
+    "family": "NVIDIA Nemotron 3 Ultra",
+    "free_only": true,
+    "max_output_tokens": 4000,
+    "minimum_interval_seconds": 3,
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "NVIDIA through OpenRouter",
+    "provider_only": [
+      "nvidia"
+    ],
+    "reasoning_effort": null,
+    "reasoning_max_tokens": 800,
+    "requests_per_day": 1000,
+    "requests_per_minute": 20,
+    "structured_output": "prompt_only",
+    "temperature": 0,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H10-C07",
+    "H10-C10",
+    "H10-C06",
+    "H10-C08",
+    "H10-C03",
+    "H10-C02",
+    "H10-C01",
+    "H10-C09",
+    "H10-C04",
+    "H10-C05"
+  ],
+  "packet_sha256": "64ea953d2fb2789b1236285be3d5d56a679fa0d0768f9ffefa5181fbeae95247",
+  "parsed_response": {
+    "brief": "The Rare Cancers Bill would introduce four measures: an orphan-drug review, a tailored research registry, a national rare-cancers specialty lead, and enhanced data sharing for trial recruitment. Estimated costs include a one-off £0.25m for registry development (K27796B4A67), £0.14m for the orphan-drug review report (K3E689370E4), £16,000 annually for the specialty lead (K898A29098B), and £175,000 every three years for data-access charges (K05B5970BAF). However, the orphan-drug review's scope remains undefined, making its full resourcing uncertain (KCA43230A82). The alternative is maintaining current arrangements with no legislative changes (K9C8D52D1F7). While the Bill targets gaps in rare-cancer research infrastructure, cost uncertainties and recurring expenses warrant careful scrutiny.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K27796B4A67",
+          "K3E689370E4",
+          "K898A29098B",
+          "K05B5970BAF"
+        ],
+        "claim": "The Bill introduces an orphan-drug review, a tailored research registry, a national rare-cancers specialty lead, and enhanced data sharing for trial recruitment."
+      },
+      {
+        "card_ids": [
+          "K27796B4A67"
+        ],
+        "claim": "Registry development has a one-off cost of £0.25m."
+      },
+      {
+        "card_ids": [
+          "K3E689370E4"
+        ],
+        "claim": "Orphan-drug review report costs £0.14m in staff resources."
+      },
+      {
+        "card_ids": [
+          "K898A29098B"
+        ],
+        "claim": "National Specialty Lead role costs £16,000 per year, funded through NIHR."
+      },
+      {
+        "card_ids": [
+          "K05B5970BAF"
+        ],
+        "claim": "Data sharing via DARS charges costs £175,000 every three years."
+      },
+      {
+        "card_ids": [
+          "KCA43230A82"
+        ],
+        "claim": "Orphan-drug review scope is not yet agreed, making resourcing costs difficult to estimate."
+      },
+      {
+        "card_ids": [
+          "K9C8D52D1F7"
+        ],
+        "claim": "The alternative option makes no legislative changes and continues current arrangements."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/d7550c356255e288b42896f1/schema_attempt_1.json",
+      "sha256": "409d76ed2d5408302a2ee5962eee429289bfecbad8af4bb719f6f74ebaf308d4"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "9527308fbe8074a3d1dc6b90"
+  ],
+  "schema_sha256": "1636b08703bac9265abf360f9c0487552cd5f6e451f7c892c5f516d307e83dd6",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

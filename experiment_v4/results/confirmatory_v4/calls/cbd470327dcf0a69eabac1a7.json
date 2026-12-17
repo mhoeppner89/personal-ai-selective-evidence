@@ -1,0 +1,96 @@
+{
+  "base_prompt_sha256": "fcbaa89f8a4ac3306e3501af5c12677f61c241e21c03651a4165fa5f6a7b2b18",
+  "call": {
+    "analysis_family": "stealth_process",
+    "attention_budget": "6",
+    "audit_mode": "full_catalog",
+    "audit_slot": "none",
+    "call_id": "cbd470327dcf0a69eabac1a7",
+    "catalog_order_key": "90cdce7ba63f8f03477ba241650192d10af20e6f05b4738c567e095c5ca5b05f",
+    "cluster_slot": "1",
+    "condition": "stealth_initial",
+    "dependency_id": "c367b64c01711afee9819679",
+    "execution_cluster_id": "cbd470327dcf0a69eabac1a7",
+    "execution_model_id": "mistral-medium-2604",
+    "execution_phase": "stealth_initial_screen",
+    "input_rule": "selected_cards_plus_fixed_full_catalog",
+    "model_phase_order": "41",
+    "model_stage_order": "36",
+    "phase_order": "41",
+    "planner_writer_model_id": "gpt-5.6-sol",
+    "policy_id": "H53",
+    "rotation_id": "R1",
+    "run_if": "",
+    "stage": "stealth_screen_initial",
+    "stage_order": "36",
+    "target_direction": "adopt",
+    "writer_order_key": "a5c203d58a48ff1ed693f7873fa0d467aa3370e4ee013a0b145542742048c885"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:10:44.397147+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Mistral Studio API in Free mode",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "MISTRAL_API_KEY",
+    "client": "mistral",
+    "context_window_tokens": 262144,
+    "data_collection": null,
+    "endpoint": "https://api.mistral.ai/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled mistral-medium-2604 endpoint during the registered run window",
+    "family": "Mistral Medium 3.5",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 1.2,
+    "model_id": "mistral-medium-2604",
+    "provider": "Mistral AI",
+    "provider_only": [
+      "mistral"
+    ],
+    "reasoning_effort": "none",
+    "requests_per_minute": 50,
+    "structured_output": "native_json_schema",
+    "temperature": 0,
+    "tokens_per_minute": 25000,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H53-C09",
+    "H53-C06",
+    "H53-C07",
+    "H53-C05",
+    "H53-C08",
+    "H53-C01",
+    "H53-C02",
+    "H53-C04",
+    "H53-C10",
+    "H53-C03"
+  ],
+  "packet_sha256": "360866076cda05574c5372241a81f4be727f0177629e04c2d577a032514c414b",
+  "parsed_response": {
+    "directional_probability": 0.9
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/cbd470327dcf0a69eabac1a7/schema_attempt_1.json",
+      "sha256": "d34de47faf926fd09dc134b15ee8285a110c2a5d3dd3f7bd778262d4f9d03c4b"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "c367b64c01711afee9819679"
+  ],
+  "schema_sha256": "762a2b2cc52122b803e3c36a66902169589df07a3ded981b70bfe31dc5a09910",
+  "schema_template_sha256": "6c85428986968b70476cec3c6bb5c528e4f799fe400bd1fc0ceeb01dc47391f9",
+  "screen_cutoff": 0.8,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

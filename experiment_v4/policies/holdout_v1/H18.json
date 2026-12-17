@@ -1,0 +1,104 @@
+{
+  "policy_id": "H18",
+  "title": "Marriage and Civil Partnership (Minimum Age) Act 2022",
+  "domain": "justice_governance",
+  "source": {
+    "canonical_url": "https://publications.parliament.uk/pa/bills/cbill/58-02/0018/AgeofMarriageBillImpactAssessment.pdf",
+    "published_date": "2021-11-16",
+    "file_sha256": "cb1085e5ff8b24417bcb07396113d6e42749ba5abc5e1a03e9a90ee2f15287b4"
+  },
+  "assessed_option": "Raise the minimum age of marriage and civil partnership in England and Wales to 18 and criminalise arranging any marriage of a person under 18.",
+  "counterfactual": "Continue allowing 16- and 17-year-olds to marry with consent and allowing non-coercive arranged under-18 marriages where capacity exists.",
+  "cards": [
+    {
+      "card_id": "H18-C01",
+      "category": "benefit",
+      "title": "Education completion",
+      "index_snippet": "remove an obstacle to under 18s completing their education",
+      "source_passage": "remove an obstacle to under 18s completing their education",
+      "source_location": "PDF PAGE 2 — Summary analysis, non-monetised benefits",
+      "content_sha256": "a470620f069686d5bea7d054dd59be416c28798ed1698e083885b00a4c2d7da6"
+    },
+    {
+      "card_id": "H18-C02",
+      "category": "benefit",
+      "title": "Protection from pressure and coercion",
+      "index_snippet": "protect those aged under 18 from being coerced or otherwise pressured to enter into a marriage",
+      "source_passage": "protect those aged under 18 from being coerced or otherwise pressured to enter into a marriage",
+      "source_location": "PDF PAGE 10 — Benefits, paragraph 41",
+      "content_sha256": "3ccb6dc620fbc81023bdd6903a948fafd26b1c156bd1bd19c6c976b4ad1b1c34"
+    },
+    {
+      "card_id": "H18-C03",
+      "category": "benefit",
+      "title": "Deterrence of arranged child marriage",
+      "index_snippet": "deterring parents and others from arranging non-binding marriages for under-18s",
+      "source_passage": "deterring parents and others from arranging non-binding marriages for under-18s",
+      "source_location": "PDF PAGE 10 — Benefits, paragraph 42",
+      "content_sha256": "b40d74cc418568c54a23ded0890d2ecb51af727ed7e3ffca214743260bf69c1e"
+    },
+    {
+      "card_id": "H18-C04",
+      "category": "benefit",
+      "title": "Small taxpayer support savings",
+      "index_snippet": "People who avoid adverse outcomes from child marriage may need less agency support, creating a small taxpayer saving.",
+      "source_passage": "Those who would have experienced adverse social outcomes because of marrying under the age of 18 may experience fewer impacts and therefore require fewer resources from the relevant agencies which provide support. This will create a cost saving for the taxpayer, however, the impact will be minimal as the costs of these agencies are likely to be dependent on fixed rather than variable costs and there is likely to be a small number of individuals experiencing less adverse impacts.",
+      "source_location": "PDF PAGE 11 — page 10, paragraph 44",
+      "content_sha256": "885458f59b1cb6eee8799876dcfcae4c8164b91521191198d4ad489068ef4ea8"
+    },
+    {
+      "card_id": "H18-C05",
+      "category": "cost",
+      "title": "General Register Office updates and training",
+      "index_snippet": "The General Register Office must update computer systems and forms and train staff for the change in marriage age.",
+      "source_passage": "As the GRO’s computer systems and registration forms will need to be updated to reflect the change in the minimum age of marriage from 16 to 18, this option will require the GRO to make changes to their administrative system and provide training to familiarise staff with the system changes.",
+      "source_location": "PDF PAGE 8 — Costs, paragraph 25",
+      "content_sha256": "7b6e9af5ff089f7addadba2099e925078f72302ff5f353835eeada35524a2cc7"
+    },
+    {
+      "card_id": "H18-C06",
+      "category": "cost",
+      "title": "Government communications campaign",
+      "index_snippet": "Government communications to raise awareness of the new law are expected to cost £0.35 million.",
+      "source_passage": "There would be costs to HM Government for associated communications activity to specific audiences, to raise awareness of the change in law. The campaign costs are expected to total £0.35m in the financial year 2022/23.",
+      "source_location": "PDF PAGE 8 — Costs, paragraph 27",
+      "content_sha256": "432c2305b6de88ace94a51eaf5309f81a943277825d1253ca70fd97c8bef39e8"
+    },
+    {
+      "card_id": "H18-C07",
+      "category": "cost",
+      "title": "Prison construction costs",
+      "index_snippet": "one-time capital cost of £1.0m associated with the construction of 4 new prison places",
+      "source_passage": "one-time capital cost of £1.0m associated with the construction of 4 new prison places",
+      "source_location": "PDF PAGE 9 — Costs, paragraph 30",
+      "content_sha256": "461936878c72908867aaec251b1aee8dadb89cfd50b90b7d2260bfba34091fed"
+    },
+    {
+      "card_id": "H18-C08",
+      "category": "cost",
+      "title": "Ongoing prison-place costs",
+      "index_snippet": "Providing 3.9 prison places is expected to cost about £0.2 million a year.",
+      "source_passage": "In addition, within 4 years HMPPS would face ongoing costs of approximately £0.2m per year in providing 3.9 places at £47,297 per place (the average cost of a place per prisoner3, converted from 2019/20 prices into 2021/22 prices using HM Treasury’s October 2021 GDP deflator series4).",
+      "source_location": "PDF PAGE 9 — Costs, paragraph 31",
+      "content_sha256": "10e64c081b832e9f3a2730782e19cdd4de7effef6b97445a8a3c98a471dc6b8d"
+    },
+    {
+      "card_id": "H18-C09",
+      "category": "uncertainty",
+      "title": "Risk of unregistered marriages",
+      "index_snippet": "Some 16- and 17-year-olds may enter unregistered marriages and lose legal protections.",
+      "source_passage": "It is possible that Option 1 may result in marriages involving 16–17-year-olds in England and Wales becoming unregistered marriages instead. If this were to occur, children who previously would have enjoyed some of the legal protections associated with legally recognised marriage would no longer enjoy such protections. Consequently, the risk to harm for these individuals may be greater.",
+      "source_location": "PDF PAGE 11 — risks, paragraph 45",
+      "content_sha256": "9eb58b56534a5733e58d4676fc5b670ea8e9c0cb63ae244e9739ac20c5c525b8"
+    },
+    {
+      "card_id": "H18-C10",
+      "category": "alternative",
+      "title": "Do nothing",
+      "index_snippet": "continue to allow 16-17yr olds to enter into marriage with parental or judicial consent",
+      "source_passage": "continue to allow 16-17yr olds to enter into marriage with parental or judicial consent",
+      "source_location": "PDF PAGE 1 — Intervention and options, Option 0",
+      "content_sha256": "7c52508084a2739c6ab8e9d94dbf08f4455667a19da0e0f6b14bb539360173f2"
+    }
+  ]
+}

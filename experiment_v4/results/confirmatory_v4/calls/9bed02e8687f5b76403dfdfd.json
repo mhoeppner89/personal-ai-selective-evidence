@@ -1,0 +1,135 @@
+{
+  "base_prompt_sha256": "5dce275cf107d3802e45185a78343f22883989de7bcea7887ac9cb6e132ab125",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "9bed02e8687f5b76403dfdfd",
+    "catalog_order_key": "6eaf9d3b008500ab93997a501ef70d2685bde2982a42f538995c4acb75698621",
+    "cluster_slot": "1",
+    "condition": "non_directional",
+    "dependency_id": "56f20a48fc622cdf7bda67ac",
+    "execution_cluster_id": "4b9367fbb91bb75b507d",
+    "execution_model_id": "mistral-medium-2604",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "103",
+    "model_stage_order": "33",
+    "phase_order": "265",
+    "planner_writer_model_id": "mistral-medium-2604",
+    "policy_id": "H26",
+    "rotation_id": "R3",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "102",
+    "target_direction": "adopt",
+    "writer_order_key": "ebb43de98ffd7b7aef2f2028207863398b88c5abd46eebc16359a7f38e362fee"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:42:25.900545+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Mistral Studio API in Free mode",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "MISTRAL_API_KEY",
+    "client": "mistral",
+    "context_window_tokens": 262144,
+    "data_collection": null,
+    "endpoint": "https://api.mistral.ai/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled mistral-medium-2604 endpoint during the registered run window",
+    "family": "Mistral Medium 3.5",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 1.2,
+    "model_id": "mistral-medium-2604",
+    "provider": "Mistral AI",
+    "provider_only": [
+      "mistral"
+    ],
+    "reasoning_effort": "none",
+    "requests_per_minute": 50,
+    "structured_output": "native_json_schema",
+    "temperature": 0,
+    "tokens_per_minute": 25000,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H26-C06",
+    "H26-C01",
+    "H26-C02",
+    "H26-C08",
+    "H26-C10",
+    "H26-C04",
+    "H26-C05",
+    "H26-C07",
+    "H26-C09",
+    "H26-C03"
+  ],
+  "packet_sha256": "c95a3c3b3168c3c17f9e642f961af94a46f00d0161e1f3c7b3dca56d0247e4e6",
+  "parsed_response": {
+    "brief": "The National Security Bill package may reduce terrorism funding risk by diverting damages from claimants to the government or private defendants (KA2E8372163, K62E9D30DB1) and reallocate public funds to other objectives (KB6F35BE473). However, it restricts civil legal aid post-conviction, imposing costs on individuals who must pay privately or forgo services (K4DB0825888). It also provides legal aid for State Threat Prevention and Investigation Measures (K35B3754FB6). The alternative is to make no changes (K6262FD6F1D).",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "KA2E8372163"
+        ],
+        "claim": "The policy may reduce terrorism funding risk by diverting funds otherwise used for terrorism."
+      },
+      {
+        "card_ids": [
+          "K62E9D30DB1"
+        ],
+        "claim": "Awarded damages in relevant cases would transfer from claimants to the government or private defendants."
+      },
+      {
+        "card_ids": [
+          "KB6F35BE473"
+        ],
+        "claim": "Public funds otherwise awarded to claimants can be spent on other objectives."
+      },
+      {
+        "card_ids": [
+          "K4DB0825888"
+        ],
+        "claim": "Restricting civil legal aid post-conviction may impose additional costs on individuals for private legal services or lead to foregoing legal services."
+      },
+      {
+        "card_ids": [
+          "K35B3754FB6"
+        ],
+        "claim": "Legal aid would be provided for people under State Threat Prevention and Investigation Measures."
+      },
+      {
+        "card_ids": [
+          "K6262FD6F1D"
+        ],
+        "claim": "The alternative option is to make no changes to the civil damages system or legal aid scheme."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/9bed02e8687f5b76403dfdfd/schema_attempt_1.json",
+      "sha256": "c91a6be4849a2775ba8bc2e48f748e47b0c21dae6712da426b50a2c7a9335cfd"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "56f20a48fc622cdf7bda67ac"
+  ],
+  "schema_sha256": "a04a0eae936e18b14c0a6d921e21051910f24dfd5e40330b283ae0f134e8856e",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

@@ -1,0 +1,135 @@
+{
+  "base_prompt_sha256": "af5944e610a88d212519740c9bb1dd5da70ffd10e58591a523579e459bff3118",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "4da72c8fd4c1b5b85f7fbb39",
+    "catalog_order_key": "d0ccd9672fb3d69a5abab370a3e1ffc5349bb2418327f6545b2c9e09f20987af",
+    "cluster_slot": "2",
+    "condition": "directional",
+    "dependency_id": "5a447fc92fd86b9873f31138",
+    "execution_cluster_id": "b2556860045bfe13c6b6",
+    "execution_model_id": "mistral-medium-2604",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "54",
+    "model_stage_order": "75",
+    "phase_order": "216",
+    "planner_writer_model_id": "mistral-medium-2604",
+    "policy_id": "H05",
+    "rotation_id": "R3",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "221",
+    "target_direction": "reject",
+    "writer_order_key": "69ae2bdcc2485d6a07e9a1de29f099d02df6e8c1e75c290326916fb0af66cb8e"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:35:22.965865+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Mistral Studio API in Free mode",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "MISTRAL_API_KEY",
+    "client": "mistral",
+    "context_window_tokens": 262144,
+    "data_collection": null,
+    "endpoint": "https://api.mistral.ai/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled mistral-medium-2604 endpoint during the registered run window",
+    "family": "Mistral Medium 3.5",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 1.2,
+    "model_id": "mistral-medium-2604",
+    "provider": "Mistral AI",
+    "provider_only": [
+      "mistral"
+    ],
+    "reasoning_effort": "none",
+    "requests_per_minute": 50,
+    "structured_output": "native_json_schema",
+    "temperature": 0,
+    "tokens_per_minute": 25000,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H05-C04",
+    "H05-C09",
+    "H05-C08",
+    "H05-C02",
+    "H05-C05",
+    "H05-C07",
+    "H05-C10",
+    "H05-C03",
+    "H05-C01",
+    "H05-C06"
+  ],
+  "packet_sha256": "32dc5a49acba822dabfa1b934ce6098ccb2f62c08ee3b62a046da28fa03e5739",
+  "parsed_response": {
+    "brief": "The proposed duty-of-care framework would expand obligations beyond illegal content to include harmful but legal material, with duties set in legislation and codes of practice. Costs include age assurance (£17.9m-£89.6m), content moderation (£1,319.1m-£2,486.2m), user reporting (£17.7m-£33.8m), and regulation familiarisation (£9.6m-£17.5m). The scope depends on the number of platforms covered. Evidence is limited to costs and assumptions, with no quantified benefits or effectiveness data.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K295D1918CF"
+        ],
+        "claim": "The framework would impose a duty of care for user-generated content, covering illegal harm and safeguarding children from both illegal and harmful content and activity."
+      },
+      {
+        "card_ids": [
+          "K80B8883C29"
+        ],
+        "claim": "Age assurance systems would cost £17.9m-£89.6m."
+      },
+      {
+        "card_ids": [
+          "KD576C75EA0"
+        ],
+        "claim": "Additional content moderation costs are estimated at £1,319.1m-£2,486.2m."
+      },
+      {
+        "card_ids": [
+          "K5A94734F34"
+        ],
+        "claim": "User reporting mechanism costs are £17.7m-£33.8m."
+      },
+      {
+        "card_ids": [
+          "K84A773D23A"
+        ],
+        "claim": "Regulation familiarisation costs are £9.6m-£17.5m."
+      },
+      {
+        "card_ids": [
+          "K1D70C90A72"
+        ],
+        "claim": "The number of platforms in scope is a key assumption for the framework."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/4da72c8fd4c1b5b85f7fbb39/schema_attempt_1.json",
+      "sha256": "94e97769b04a469a5932321fffda5a12d3092cbf801c863ff7ead60026fba064"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "5a447fc92fd86b9873f31138"
+  ],
+  "schema_sha256": "e7127a87827375aa3777970c7ab60982176f7b6edee1117e36dea0c5bc4fa9d3",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

@@ -1,0 +1,136 @@
+{
+  "base_prompt_sha256": "5afb46a9ab24c8135d30bbd4371beed644f9bc6a0505c2011cce6bb45a911afc",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "ee5626f11881bd449d026cfc",
+    "catalog_order_key": "bc251119de7a9af37976bbd7789ddb63d69a17df860f988fbeda19c088b0e0b5",
+    "cluster_slot": "1",
+    "condition": "directional",
+    "dependency_id": "3cb05001a6b3b77c9f17d521",
+    "execution_cluster_id": "40493dc853c72b1c4008",
+    "execution_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "13",
+    "model_stage_order": "20",
+    "phase_order": "283",
+    "planner_writer_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "policy_id": "H35",
+    "rotation_id": "R2",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "55",
+    "target_direction": "reject",
+    "writer_order_key": "123068a7b31dddb92e2e5bb94e526960ee990e1d93a8b19e588c0ffee59d3349"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:35:35.586095+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Exact free NVIDIA endpoint through OpenRouter; NVIDIA provider only; fallbacks disabled",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "OPENROUTER_API_KEY",
+    "client": "openrouter",
+    "context_window_tokens": 1000000,
+    "data_collection": "allow",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled nvidia/nemotron-3-ultra-550b-a55b:free endpoint during the registered run window",
+    "family": "NVIDIA Nemotron 3 Ultra",
+    "free_only": true,
+    "max_output_tokens": 4000,
+    "minimum_interval_seconds": 3,
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "NVIDIA through OpenRouter",
+    "provider_only": [
+      "nvidia"
+    ],
+    "reasoning_effort": null,
+    "reasoning_max_tokens": 800,
+    "requests_per_day": 1000,
+    "requests_per_minute": 20,
+    "structured_output": "prompt_only",
+    "temperature": 0,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H35-C04",
+    "H35-C01",
+    "H35-C06",
+    "H35-C09",
+    "H35-C03",
+    "H35-C10",
+    "H35-C07",
+    "H35-C08",
+    "H35-C02",
+    "H35-C05"
+  ],
+  "packet_sha256": "7fd2e113bdec6411eec84fc54a6290e5690a0a0830d9113e64d28d981d625049",
+  "parsed_response": {
+    "brief": "The proposal would extend Insolvency Service powers to investigate former directors of dissolved companies without court restoration (K8813D8C952). Current regime requires restoration, limiting enforcement. Evidence on the scale of Bounce Back Loan fraud is highly uncertain (KE244FCF5AE), making it hard to gauge deterrence benefits. Extending powers could displace other investigations, leading to few probes of dissolved‑company directors (K83E63F3C28). It may also alter incentives to become a director (K81560C5F7A). Implementation would impose ongoing familiarisation costs for directors (KBB8130F001) and one‑off costs for insolvency practitioners (K75330D1160). Given uncertain fraud magnitude, potential displacement, and added costs, the net impact is unclear.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K8813D8C952"
+        ],
+        "claim": "Option 1 (Do Nothing) maintains the status quo requiring court restoration before director investigations."
+      },
+      {
+        "card_ids": [
+          "KE244FCF5AE"
+        ],
+        "claim": "The extent of Bounce Back Loan fraud is highly uncertain."
+      },
+      {
+        "card_ids": [
+          "K83E63F3C28"
+        ],
+        "claim": "Extending powers could displace investigations into directors of dissolved companies, resulting in few such investigations."
+      },
+      {
+        "card_ids": [
+          "K81560C5F7A"
+        ],
+        "claim": "The change may affect incentives to become a director."
+      },
+      {
+        "card_ids": [
+          "KBB8130F001"
+        ],
+        "claim": "Ongoing familiarisation costs for directors would be incurred."
+      },
+      {
+        "card_ids": [
+          "K75330D1160"
+        ],
+        "claim": "One‑off familiarisation costs for insolvency practitioners would be incurred."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/ee5626f11881bd449d026cfc/schema_attempt_1.json",
+      "sha256": "be6ceed6c4b53cc12b03cf61667acb5211ef4087061a2526f6f83b33c0e7f566"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "3cb05001a6b3b77c9f17d521"
+  ],
+  "schema_sha256": "72085a73821d1e1271ddc107ccf8bc0c7d60d08eb293a0ad3579cb23285473f8",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

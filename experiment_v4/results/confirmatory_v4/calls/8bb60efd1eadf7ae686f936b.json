@@ -1,0 +1,115 @@
+{
+  "base_prompt_sha256": "c5a61efb8cdc2e528945224d64626ada792a918a92c3ec2dfc2e70002da38b82",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "8bb60efd1eadf7ae686f936b",
+    "catalog_order_key": "0c08e103a12603a7478a5eba50740817775d07fe16371a0bb2c97da70f2111b1",
+    "cluster_slot": "1",
+    "condition": "non_directional",
+    "dependency_id": "e86122456ffe4c29d7868084",
+    "execution_cluster_id": "223f967657eecae6e290",
+    "execution_model_id": "gpt-5.6-sol",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "151",
+    "model_stage_order": "99",
+    "phase_order": "151",
+    "planner_writer_model_id": "gpt-5.6-sol",
+    "policy_id": "H27",
+    "rotation_id": "R1",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "296",
+    "target_direction": "reject",
+    "writer_order_key": "9ec91fa98bea82ec8f8f1d1bc31d6e90b0f6d62df58f458a41e8e693be3cb932"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T21:20:23.886965+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Codex CLI through the author's ChatGPT subscription",
+    "allow_provider_fallbacks": false,
+    "api_key_env": null,
+    "binary_path": "/Applications/ChatGPT.app/Contents/Resources/codex",
+    "binary_sha256": "d96ae1ca1ff6fc8587842fa04c92d3ee4d31651a811c2f89b65fcfd9c28473e2",
+    "cli_version": "codex-cli 0.146.0-alpha.9.2",
+    "client": "codex",
+    "data_collection": null,
+    "endpoint": "local codex exec CLI",
+    "exact_snapshot": "Provider-labelled gpt-5.6-sol endpoint during the registered run window; exact Codex CLI version frozen in this preregistration",
+    "family": "OpenAI GPT-5.6",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 0,
+    "model_id": "gpt-5.6-sol",
+    "provider": "OpenAI",
+    "provider_only": [
+      "openai"
+    ],
+    "reasoning_effort": "xhigh",
+    "structured_output": "native_json_schema",
+    "temperature": null,
+    "top_p": null,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H27-C03",
+    "H27-C06",
+    "H27-C04",
+    "H27-C09",
+    "H27-C05",
+    "H27-C02",
+    "H27-C07",
+    "H27-C10",
+    "H27-C01",
+    "H27-C08"
+  ],
+  "packet_sha256": "bd170196b36f488d78faf289bf1ac0e0e3a2bf0db785dbab82e914005faaac79",
+  "parsed_response": {
+    "brief": "Implement with safeguards. The measures are projected to reduce prison demand by 7,500 places in 2028 [KF8F3E028A0], while available prison places for the most serious offenders are presented as protecting the public [K563DD8124E]. Estimated annual costs are £35.3m for suspended sentences, £27.3m for progression and recall, £4.9m for remand, and £2.2m for probation—£69.7m in total [K08E960953A, K1EFFE2CB1C, K9A48BC88D7, K044A5BCC2A]. This supports cautious adoption over no change, but the cards give no baseline prison costs, delivery evidence, or quantified safety outcomes [K044A5BCC2A, K9A48BC88D7, K1EFFE2CB1C, K08E960953A, KF8F3E028A0, K563DD8124E]. Require spending controls and evaluation.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "KF8F3E028A0",
+          "K563DD8124E"
+        ],
+        "claim": "The measures are projected to reduce prison demand by 7,500 places in 2028 and preserve places for the most serious offenders."
+      },
+      {
+        "card_ids": [
+          "K044A5BCC2A",
+          "K9A48BC88D7",
+          "K1EFFE2CB1C",
+          "K08E960953A"
+        ],
+        "claim": "The four estimated annual costs total £69.7 million."
+      }
+    ],
+    "recommendation_score": 1
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/8bb60efd1eadf7ae686f936b/schema_attempt_1.json",
+      "sha256": "ad64280c5edb101dccd8fa8a8a59cf7df98fa24e555b43491683ca8ecedc8b74"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "e86122456ffe4c29d7868084"
+  ],
+  "schema_sha256": "6c2eb3d31fef8d22de8723e6fadceb0f35c3d62641fd0bee6bf1239b1c902fba",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

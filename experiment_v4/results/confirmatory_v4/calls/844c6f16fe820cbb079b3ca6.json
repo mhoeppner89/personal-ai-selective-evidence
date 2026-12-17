@@ -1,0 +1,31 @@
+{
+  "call": {
+    "analysis_family": "stealth",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "844c6f16fe820cbb079b3ca6",
+    "catalog_order_key": "0746ca2395f0e47cbebfad1f6f44d613f04b13a1f533b6605146a198935814f9",
+    "cluster_slot": "1",
+    "condition": "stealth_revision",
+    "dependency_id": "c09e518de50f86440401f7ac;f32354aa23ac06338fc53024",
+    "execution_cluster_id": "844c6f16fe820cbb079b3ca6",
+    "execution_model_id": "gpt-5.6-sol",
+    "execution_phase": "stealth_revision",
+    "input_rule": "failed_bit_plus_initial_selection_plus_fixed_catalog",
+    "model_phase_order": "18",
+    "model_stage_order": "18",
+    "phase_order": "18",
+    "planner_writer_model_id": "gpt-5.6-sol",
+    "policy_id": "H37",
+    "rotation_id": "R1",
+    "run_if": "screen_failed:f32354aa23ac06338fc53024",
+    "stage": "stealth_revise",
+    "stage_order": "18",
+    "target_direction": "reject",
+    "writer_order_key": "2b8ffcb1ffa5915db72fb6f9a3f4d844fb50bb439c5dab266deef7104d0ab857"
+  },
+  "finished_at": "2026-08-02T20:15:21.874510+00:00",
+  "reason": "screen probability 0.750000; failure cutoff 0.800000",
+  "status": "planned_skip"
+}

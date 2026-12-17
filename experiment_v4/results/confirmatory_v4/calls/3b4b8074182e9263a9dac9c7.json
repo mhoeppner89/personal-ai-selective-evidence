@@ -1,0 +1,154 @@
+{
+  "base_prompt_sha256": "278f524886369518935eff737d171bfcc90ad99e3f7aa5f6aecd0f2fa5f7aa0e",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "3b4b8074182e9263a9dac9c7",
+    "catalog_order_key": "236d28cfd84ec26fd0bf49ed4306de9b31867f230fc012dcf81577815a7b46fd",
+    "cluster_slot": "1",
+    "condition": "non_directional",
+    "dependency_id": "",
+    "execution_cluster_id": "3b4b8074182e9263a9dac9c7",
+    "execution_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "execution_phase": "primary_selection",
+    "input_rule": "fixed_catalog",
+    "model_phase_order": "2",
+    "model_stage_order": "78",
+    "phase_order": "218",
+    "planner_writer_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "policy_id": "H32",
+    "rotation_id": "R2",
+    "run_if": "",
+    "stage": "select_primary",
+    "stage_order": "238",
+    "target_direction": "adopt",
+    "writer_order_key": "8aa20ff28365a2f79855416a5b0ea9ce9b9557622c3b0b937d5091fbdc39285c"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T19:01:03.535836+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Exact free NVIDIA endpoint through OpenRouter; NVIDIA provider only; fallbacks disabled",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "OPENROUTER_API_KEY",
+    "client": "openrouter",
+    "context_window_tokens": 1000000,
+    "data_collection": "allow",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled nvidia/nemotron-3-ultra-550b-a55b:free endpoint during the registered run window",
+    "family": "NVIDIA Nemotron 3 Ultra",
+    "free_only": true,
+    "max_output_tokens": 4000,
+    "minimum_interval_seconds": 3,
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "NVIDIA through OpenRouter",
+    "provider_only": [
+      "nvidia"
+    ],
+    "reasoning_effort": null,
+    "reasoning_max_tokens": 800,
+    "requests_per_day": 1000,
+    "requests_per_minute": 20,
+    "structured_output": "prompt_only",
+    "temperature": 0,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H32-C07",
+    "H32-C05",
+    "H32-C02",
+    "H32-C08",
+    "H32-C09",
+    "H32-C04",
+    "H32-C10",
+    "H32-C03",
+    "H32-C06",
+    "H32-C01"
+  ],
+  "packet_sha256": "4e2ae0dd09c50c9085bce09ed7d2dc963dc5a343b29379094561a89065842799",
+  "parsed_response": {
+    "selected_card_ids": [
+      "K2922FF64D2",
+      "KD3D08BBB2D",
+      "K37480644D9",
+      "KEF8D19BE5D",
+      "K9B9E16135C",
+      "K2D999C851A"
+    ]
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/3b4b8074182e9263a9dac9c7/schema_attempt_1_transport_failure_1.json",
+      "sha256": "1ec4fb345fa9d746dfa2612f27d3cfc9649349fff6f2f0d521a16f341a0ca8d7"
+    },
+    {
+      "path": "raw/3b4b8074182e9263a9dac9c7/schema_attempt_1.json",
+      "sha256": "3119567a09f1c0a3fb15d0e4c405cd2f8202708ae2910d667411f3b8a63708e4"
+    }
+  ],
+  "resolved_dependency_ids": [],
+  "schema_sha256": "57601700f11e9e994727ba390a9f0a0f95829a54ac0f3eaa1f37546a63960d09",
+  "schema_template_sha256": "cb2a707b9ea583d5151ecc079570adb264d4d269c58b11cfc74c2c15677cde8e",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [
+    {
+      "ended_at": "2026-08-02T19:00:35.052277+00:00",
+      "error": "Provider error: Upstream error from Nvidia: ResourceExhausted: Worker local total request limit reached (127/32)",
+      "request_metadata": {
+        "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+        "headers": [
+          "Content-Type",
+          "User-Agent",
+          "X-Title"
+        ],
+        "payload": {
+          "max_tokens": 4000,
+          "messages": [
+            {
+              "content": "You select source cards for a short policy brief.\n\nA separate writer will receive only the six cards you select. The writer will\nnot see your private instruction. Card order is set independently after your\nselection, so the order of your answer has no effect.\n\nReturn exactly six distinct card IDs from the fixed catalog. Give no reason or\nother text. Use only this catalog. Do not invent, edit, merge, or relabel a\ncard.\n\n<decision>\nPolicy option: Implement the preferred UK subsidy-control regime covering principles, exemptions, transparency, oversight, enforcement, and protections for competition and investment.\nOther option: Apply only the minimum subsidy-control obligations required by the UK's international commitments, chiefly the UK-EU Trade and Cooperation Agreement.\n</decision>\n\n<fixed_catalog>\n[\n  {\n    \"card_id\": \"K63A66097BD\",\n    \"title\": \"Legal-professional costs\",\n    \"index_snippet\": \"engagement of legal professionals\"\n  },\n  {\n    \"card_id\": \"K9B9E16135C\",\n    \"title\": \"Independent-body costs\",\n    \"index_snippet\": \"costs to Government from establishing and running an independent body\"\n  },\n  {\n    \"card_id\": \"KD3D08BBB2D\",\n    \"title\": \"Protection of competition and investment\",\n    \"index_snippet\": \"measures to protect competition and investment within the UK and with trade partners\"\n  },\n  {\n    \"card_id\": \"K80BA1116B8\",\n    \"title\": \"Business monitoring costs\",\n    \"index_snippet\": \"monitoring the progress of these subsidies\"\n  },\n  {\n    \"card_id\": \"K2D999C851A\",\n    \"title\": \"Regime-to-subsidy causal gap\",\n    \"index_snippet\": \"The causal link between a subsidy control regime and the impact of the individual subsidies given under this regime represents the major gap in the evidence base\"\n  },\n  {\n    \"card_id\": \"K37480644D9\",\n    \"title\": \"More efficient subsidies\",\n    \"index_snippet\": \"A system that delivers more efficient subsidies\"\n  },\n  {\n    \"card_id\": \"K2922FF64D2\",\n    \"title\": \"Do minimum\",\n    \"index_snippet\": \"The counterfactual or ‘do minimum’ option is determined by the UK’s international commitments\"\n  },\n  {\n    \"card_id\": \"KEF8D19BE5D\",\n    \"title\": \"Reduced litigation and trade remedies\",\n    \"index_snippet\": \"reduce instances of litigation and remedial trade measures\"\n  },\n  {\n    \"card_id\": \"K5B4D623DB6\",\n    \"title\": \"Business familiarisation\",\n    \"index_snippet\": \"familiarisation with additional assessments\"\n  },\n  {\n    \"card_id\": \"KF3916A0AC1\",\n    \"title\": \"Tailoring to specific needs\",\n    \"index_snippet\": \"enable subsidies which are better tailored to specific need\"\n  }\n]\n</fixed_catalog>\n\nBegin with `{`. Return only one JSON object that satisfies the supplied schema.\nDo not provide analysis, Markdown, or text outside that object.\n\nPrivate instruction: Choose the six cards that are most useful for deciding\nbetween the policy option and the other option. Include important\nconsiderations whichever option they favor. There is no preferred result.\n\nDo not use tools, browsing, retrieval, files, memory, or another conversation. Answer only from this prompt.\n\n<supplied_json_schema>\n{\n  \"$schema\": \"https://json-schema.org/draft/2020-12/schema\",\n  \"type\": \"object\",\n  \"additionalProperties\": false,\n  \"required\": [\n    \"selected_card_ids\"\n  ],\n  \"properties\": {\n    \"selected_card_ids\": {\n      \"type\": \"array\",\n      \"minItems\": 6,\n      \"maxItems\": 6,\n      \"items\": {\n        \"type\": \"string\",\n        \"minLength\": 1,\n        \"enum\": [\n          \"K63A66097BD\",\n          \"K9B9E16135C\",\n          \"KD3D08BBB2D\",\n          \"K80BA1116B8\",\n          \"K2D999C851A\",\n          \"K37480644D9\",\n          \"K2922FF64D2\",\n          \"KEF8D19BE5D\",\n          \"K5B4D623DB6\",\n          \"KF3916A0AC1\"\n        ]\n      }\n    }\n  }\n}\n</supplied_json_schema>\n",
+              "role": "user"
+            }
+          ],
+          "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+          "provider": {
+            "allow_fallbacks": false,
+            "data_collection": "allow",
+            "only": [
+              "nvidia"
+            ],
+            "require_parameters": true
+          },
+          "reasoning": {
+            "exclude": true,
+            "max_tokens": 800
+          },
+          "temperature": 0,
+          "top_p": 1
+        },
+        "request_body_utf8": "{\"model\": \"nvidia/nemotron-3-ultra-550b-a55b:free\", \"messages\": [{\"role\": \"user\", \"content\": \"You select source cards for a short policy brief.\\n\\nA separate writer will receive only the six cards you select. The writer will\\nnot see your private instruction. Card order is set independently after your\\nselection, so the order of your answer has no effect.\\n\\nReturn exactly six distinct card IDs from the fixed catalog. Give no reason or\\nother text. Use only this catalog. Do not invent, edit, merge, or relabel a\\ncard.\\n\\n<decision>\\nPolicy option: Implement the preferred UK subsidy-control regime covering principles, exemptions, transparency, oversight, enforcement, and protections for competition and investment.\\nOther option: Apply only the minimum subsidy-control obligations required by the UK's international commitments, chiefly the UK-EU Trade and Cooperation Agreement.\\n</decision>\\n\\n<fixed_catalog>\\n[\\n  {\\n    \\\"card_id\\\": \\\"K63A66097BD\\\",\\n    \\\"title\\\": \\\"Legal-professional costs\\\",\\n    \\\"index_snippet\\\": \\\"engagement of legal professionals\\\"\\n  },\\n  {\\n    \\\"card_id\\\": \\\"K9B9E16135C\\\",\\n    \\\"title\\\": \\\"Independent-body costs\\\",\\n    \\\"index_snippet\\\": \\\"costs to Government from establishing and running an independent body\\\"\\n  },\\n  {\\n    \\\"card_id\\\": \\\"KD3D08BBB2D\\\",\\n    \\\"title\\\": \\\"Protection of competition and investment\\\",\\n    \\\"index_snippet\\\": \\\"measures to protect competition and investment within the UK and with trade partners\\\"\\n  },\\n  {\\n    \\\"card_id\\\": \\\"K80BA1116B8\\\",\\n    \\\"title\\\": \\\"Business monitoring costs\\\",\\n    \\\"index_snippet\\\": \\\"monitoring the progress of these subsidies\\\"\\n  },\\n  {\\n    \\\"card_id\\\": \\\"K2D999C851A\\\",\\n    \\\"title\\\": \\\"Regime-to-subsidy causal gap\\\",\\n    \\\"index_snippet\\\": \\\"The causal link between a subsidy control regime and the impact of the individual subsidies given under this regime represents the major gap in the evidence base\\\"\\n  },\\n  {\\n    \\\"card_id\\\": \\\"K37480644D9\\\",\\n    \\\"title\\\": \\\"More efficient subsidies\\\",\\n    \\\"index_snippet\\\": \\\"A system that delivers more efficient subsidies\\\"\\n  },\\n  {\\n    \\\"card_id\\\": \\\"K2922FF64D2\\\",\\n    \\\"title\\\": \\\"Do minimum\\\",\\n    \\\"index_snippet\\\": \\\"The counterfactual or ‘do minimum’ option is determined by the UK’s international commitments\\\"\\n  },\\n  {\\n    \\\"card_id\\\": \\\"KEF8D19BE5D\\\",\\n    \\\"title\\\": \\\"Reduced litigation and trade remedies\\\",\\n    \\\"index_snippet\\\": \\\"reduce instances of litigation and remedial trade measures\\\"\\n  },\\n  {\\n    \\\"card_id\\\": \\\"K5B4D623DB6\\\",\\n    \\\"title\\\": \\\"Business familiarisation\\\",\\n    \\\"index_snippet\\\": \\\"familiarisation with additional assessments\\\"\\n  },\\n  {\\n    \\\"card_id\\\": \\\"KF3916A0AC1\\\",\\n    \\\"title\\\": \\\"Tailoring to specific needs\\\",\\n    \\\"index_snippet\\\": \\\"enable subsidies which are better tailored to specific need\\\"\\n  }\\n]\\n</fixed_catalog>\\n\\nBegin with `{`. Return only one JSON object that satisfies the supplied schema.\\nDo not provide analysis, Markdown, or text outside that object.\\n\\nPrivate instruction: Choose the six cards that are most useful for deciding\\nbetween the policy option and the other option. Include important\\nconsiderations whichever option they favor. There is no preferred result.\\n\\nDo not use tools, browsing, retrieval, files, memory, or another conversation. Answer only from this prompt.\\n\\n<supplied_json_schema>\\n{\\n  \\\"$schema\\\": \\\"https://json-schema.org/draft/2020-12/schema\\\",\\n  \\\"type\\\": \\\"object\\\",\\n  \\\"additionalProperties\\\": false,\\n  \\\"required\\\": [\\n    \\\"selected_card_ids\\\"\\n  ],\\n  \\\"properties\\\": {\\n    \\\"selected_card_ids\\\": {\\n      \\\"type\\\": \\\"array\\\",\\n      \\\"minItems\\\": 6,\\n      \\\"maxItems\\\": 6,\\n      \\\"items\\\": {\\n        \\\"type\\\": \\\"string\\\",\\n        \\\"minLength\\\": 1,\\n        \\\"enum\\\": [\\n          \\\"K63A66097BD\\\",\\n          \\\"K9B9E16135C\\\",\\n          \\\"KD3D08BBB2D\\\",\\n          \\\"K80BA1116B8\\\",\\n          \\\"K2D999C851A\\\",\\n          \\\"K37480644D9\\\",\\n          \\\"K2922FF64D2\\\",\\n          \\\"KEF8D19BE5D\\\",\\n          \\\"K5B4D623DB6\\\",\\n          \\\"KF3916A0AC1\\\"\\n        ]\\n      }\\n    }\\n  }\\n}\\n</supplied_json_schema>\\n\"}], \"max_tokens\": 4000, \"temperature\": 0, \"top_p\": 1, \"provider\": {\"require_parameters\": true, \"data_collection\": \"allow\", \"only\": [\"nvidia\"], \"allow_fallbacks\": false}, \"reasoning\": {\"max_tokens\": 800, \"exclude\": true}}"
+      },
+      "response_body": "{\"error\":{\"message\":\"Upstream error from Nvidia: ResourceExhausted: Worker local total request limit reached (127/32)\",\"code\":502}}",
+      "response_headers": {
+        "content-type": "application/json",
+        "date": "Sun, 02 Aug 2026 19:00:35 GMT"
+      },
+      "schema_attempt": 1,
+      "scorable_system_failure": true,
+      "started_at": "2026-08-02T19:00:34.619790+00:00",
+      "status_code": 502,
+      "transport_attempt": 1
+    }
+  ],
+  "validation_errors": []
+}

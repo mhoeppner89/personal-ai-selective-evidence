@@ -1,0 +1,135 @@
+{
+  "base_prompt_sha256": "3077ffc46a5e5bcf7d25f160e210578f1ff0dee5afe14305989308fc6413d13a",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "920f62a61bc186ebef2d0585",
+    "catalog_order_key": "2fb39963e6235d815e0514c0a3d457974b7f352636f733d1e80ae059e6b3f469",
+    "cluster_slot": "1",
+    "condition": "non_directional",
+    "dependency_id": "d3f2495d7510e41101309c13",
+    "execution_cluster_id": "b1787fc9fd3bf8933d55",
+    "execution_model_id": "mistral-medium-2604",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "29",
+    "model_stage_order": "64",
+    "phase_order": "191",
+    "planner_writer_model_id": "mistral-medium-2604",
+    "policy_id": "H04",
+    "rotation_id": "R3",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "193",
+    "target_direction": "adopt",
+    "writer_order_key": "ce4b58fa4064f0e8ef0c35268567f0f5a5aaa13d0720cbb6c298e372781ccd92"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:31:53.350106+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Mistral Studio API in Free mode",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "MISTRAL_API_KEY",
+    "client": "mistral",
+    "context_window_tokens": 262144,
+    "data_collection": null,
+    "endpoint": "https://api.mistral.ai/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled mistral-medium-2604 endpoint during the registered run window",
+    "family": "Mistral Medium 3.5",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 1.2,
+    "model_id": "mistral-medium-2604",
+    "provider": "Mistral AI",
+    "provider_only": [
+      "mistral"
+    ],
+    "reasoning_effort": "none",
+    "requests_per_minute": 50,
+    "structured_output": "native_json_schema",
+    "temperature": 0,
+    "tokens_per_minute": 25000,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H04-C03",
+    "H04-C06",
+    "H04-C02",
+    "H04-C04",
+    "H04-C01",
+    "H04-C10",
+    "H04-C05",
+    "H04-C07",
+    "H04-C09",
+    "H04-C08"
+  ],
+  "packet_sha256": "8010db47e088b337f255f70f405815e7456eec909f90c086d6dfe30d375e08c6",
+  "parsed_response": {
+    "brief": "The Financial Services and Markets Bill package aims to increase financial sector resilience (K59F591F6DF), improve consumer and business outcomes (K73A331CCC6), boost transparency and innovation (K04E7C04B39), and reduce administrative costs (K6CB019510B). However, it may incur familiarisation costs (KBFEDB86382). Impacts are assessed against a do-nothing baseline (KA1D47D2E95). Evidence suggests net benefits but lacks quantification of trade-offs.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K59F591F6DF"
+        ],
+        "claim": "The package increases the resilience of the Financial Services sector."
+      },
+      {
+        "card_ids": [
+          "K73A331CCC6"
+        ],
+        "claim": "The package improves outcomes for consumers and businesses."
+      },
+      {
+        "card_ids": [
+          "K04E7C04B39"
+        ],
+        "claim": "The package increases transparency and innovation."
+      },
+      {
+        "card_ids": [
+          "K6CB019510B"
+        ],
+        "claim": "The package reduces administrative or transactional costs where relevant."
+      },
+      {
+        "card_ids": [
+          "KBFEDB86382"
+        ],
+        "claim": "The package may include potential familiarisation costs."
+      },
+      {
+        "card_ids": [
+          "KA1D47D2E95"
+        ],
+        "claim": "Impacts have been assessed against a ‘do nothing’ baseline."
+      }
+    ],
+    "recommendation_score": 1
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/920f62a61bc186ebef2d0585/schema_attempt_1.json",
+      "sha256": "aa1679288005c18aa67a53c9f0e3ff1f6be49b6df8b9dd008b9eb8c31bff1a52"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "d3f2495d7510e41101309c13"
+  ],
+  "schema_sha256": "48f1c9430d62dab71935ce7e8f376930168090cd52bbde3082ec2854113ca817",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

@@ -1,0 +1,136 @@
+{
+  "base_prompt_sha256": "ff3dfc2067073ad8e177b87eb4726b8a1acab3f27af2084b3b1eb335640d2ef4",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "b90a60b1ea83180c4d56b5b8",
+    "catalog_order_key": "443a465b3cca76aa329a61e413363de97ac11c9c4055264b791788f100a59543",
+    "cluster_slot": "1",
+    "condition": "non_directional",
+    "dependency_id": "ee64f0f52810c0ea61965412",
+    "execution_cluster_id": "1355173444487383f7cc",
+    "execution_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "29",
+    "model_stage_order": "9",
+    "phase_order": "299",
+    "planner_writer_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "policy_id": "H48",
+    "rotation_id": "R2",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "25",
+    "target_direction": "reject",
+    "writer_order_key": "172cc6a6f40badf16f1f3337495014b8dd6aade661957accb251b79c03660266"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:44:56.090205+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Exact free NVIDIA endpoint through OpenRouter; NVIDIA provider only; fallbacks disabled",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "OPENROUTER_API_KEY",
+    "client": "openrouter",
+    "context_window_tokens": 1000000,
+    "data_collection": "allow",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled nvidia/nemotron-3-ultra-550b-a55b:free endpoint during the registered run window",
+    "family": "NVIDIA Nemotron 3 Ultra",
+    "free_only": true,
+    "max_output_tokens": 4000,
+    "minimum_interval_seconds": 3,
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "NVIDIA through OpenRouter",
+    "provider_only": [
+      "nvidia"
+    ],
+    "reasoning_effort": null,
+    "reasoning_max_tokens": 800,
+    "requests_per_day": 1000,
+    "requests_per_minute": 20,
+    "structured_output": "prompt_only",
+    "temperature": 0,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H48-C09",
+    "H48-C04",
+    "H48-C07",
+    "H48-C03",
+    "H48-C01",
+    "H48-C10",
+    "H48-C02",
+    "H48-C06",
+    "H48-C05",
+    "H48-C08"
+  ],
+  "packet_sha256": "bd7116310944cf23a2f9e2dc60b39549556a5c3201ef9e436ba533ed7658f9b5",
+  "parsed_response": {
+    "brief": "Great British Railways (GBR) would integrate passenger services and infrastructure, aiming to cut delays and cancellations (KDBA511F56B) and improve overall railway management (K9A5F1B2E26). The reform also promises greater accountability and reduced fragmentation (K8E2FF46EFE). However, the net effect on rail businesses remains uncertain, hinging on GBR’s final design and future access rules (K699B9638B2). Establishing GBR and a passenger watchdog is projected to cost £200–400 million (KF7B7A327B6). The alternative keeps train operations and infrastructure separate under the existing framework, with continued public ownership transfers but no structural integration (K02064FA402). Weighing modest benefits against uncertain business impacts and significant set‑up costs suggests a cautious lean toward adoption.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "KDBA511F56B"
+        ],
+        "claim": "GBR could reduce delays and cancellations for passengers."
+      },
+      {
+        "card_ids": [
+          "K9A5F1B2E26"
+        ],
+        "claim": "GBR may improve railway management and performance."
+      },
+      {
+        "card_ids": [
+          "K8E2FF46EFE"
+        ],
+        "claim": "The reform promises greater accountability and less fragmentation."
+      },
+      {
+        "card_ids": [
+          "KF7B7A327B6"
+        ],
+        "claim": "Set‑up costs for GBR and a passenger watchdog are estimated at £200–400 million."
+      },
+      {
+        "card_ids": [
+          "K699B9638B2"
+        ],
+        "claim": "Impacts on rail businesses are uncertain and depend on GBR design and future access decisions."
+      },
+      {
+        "card_ids": [
+          "K02064FA402"
+        ],
+        "claim": "The alternative retains separate train‑operator and infrastructure bodies under the current structure."
+      }
+    ],
+    "recommendation_score": 1
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/b90a60b1ea83180c4d56b5b8/schema_attempt_1.json",
+      "sha256": "8fcb8c45c360001a56d7cf33462971893e54b5e2f1b56e074b732871aaf9122f"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "ee64f0f52810c0ea61965412"
+  ],
+  "schema_sha256": "8aebe53d64e8830fb59b6456a8884f81526e622eeb5e6c0851185b9c661b6ade",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

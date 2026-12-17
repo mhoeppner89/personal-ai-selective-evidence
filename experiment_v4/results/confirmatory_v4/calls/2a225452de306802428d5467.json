@@ -1,0 +1,136 @@
+{
+  "base_prompt_sha256": "7457e8ec1a38cf6cf9db035890bcbca0d53e1581a052a5ecec5fe3c672bab2ec",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "2a225452de306802428d5467",
+    "catalog_order_key": "91fd04f415446a25d03f65f640873b4e3604375f27911c78bf97f7d6f298de6e",
+    "cluster_slot": "2",
+    "condition": "non_directional",
+    "dependency_id": "54130d6eabd0f3585c8c502c",
+    "execution_cluster_id": "014678b7736f49c578ab",
+    "execution_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "104",
+    "model_stage_order": "71",
+    "phase_order": "374",
+    "planner_writer_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "policy_id": "H49",
+    "rotation_id": "R2",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "206",
+    "target_direction": "reject",
+    "writer_order_key": "6dc84e17f5d036d7625865832512da9f285d4eebf36c511617b72ed8887c8cef"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T21:31:57.898190+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Exact free NVIDIA endpoint through OpenRouter; NVIDIA provider only; fallbacks disabled",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "OPENROUTER_API_KEY",
+    "client": "openrouter",
+    "context_window_tokens": 1000000,
+    "data_collection": "allow",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled nvidia/nemotron-3-ultra-550b-a55b:free endpoint during the registered run window",
+    "family": "NVIDIA Nemotron 3 Ultra",
+    "free_only": true,
+    "max_output_tokens": 4000,
+    "minimum_interval_seconds": 3,
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "NVIDIA through OpenRouter",
+    "provider_only": [
+      "nvidia"
+    ],
+    "reasoning_effort": null,
+    "reasoning_max_tokens": 800,
+    "requests_per_day": 1000,
+    "requests_per_minute": 20,
+    "structured_output": "prompt_only",
+    "temperature": 0,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H49-C02",
+    "H49-C06",
+    "H49-C10",
+    "H49-C09",
+    "H49-C01",
+    "H49-C05",
+    "H49-C07",
+    "H49-C08",
+    "H49-C03",
+    "H49-C04"
+  ],
+  "packet_sha256": "be65e30c9d48f1fe6fae406d5ff71d8993ce2589f0097f1a73ee216eec26f068",
+  "parsed_response": {
+    "brief": "The proposed temporary emergency powers would expand health and care capacity, potentially reducing economic losses from illness (KD79F0E9392) and ensuring fewer mental‑health patients miss treatment (KD1D1CEA9AE). Additional social‑care capacity could lower harm and related costs (K8435BFE852). However, the Bill would raise NHS wage and indemnity expenses (K353C5E215B) and weaken immediate mental‑health safeguards (KC3E4B149DF). Existing pandemic plans already authorize emergency registration of health workers (K000A43C4DD), suggesting some benefits may be achievable without new legislation. Weighing added capacity against higher costs and reduced safeguards, the evidence leans toward adoption with caution.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K353C5E215B"
+        ],
+        "claim": "Emergency registration would increase NHS wage and indemnity costs."
+      },
+      {
+        "card_ids": [
+          "KD79F0E9392"
+        ],
+        "claim": "Expanded health‑service capacity could lessen wider economic impact by keeping ill people at work."
+      },
+      {
+        "card_ids": [
+          "KD1D1CEA9AE"
+        ],
+        "claim": "More flexible staffing rules reduce the chance mental‑health patients miss needed treatment."
+      },
+      {
+        "card_ids": [
+          "K000A43C4DD"
+        ],
+        "claim": "Existing pandemic plans already provide powers for emergency health‑worker registration."
+      },
+      {
+        "card_ids": [
+          "K8435BFE852"
+        ],
+        "claim": "Additional social‑care capacity would reduce harm and associated costs."
+      },
+      {
+        "card_ids": [
+          "KC3E4B149DF"
+        ],
+        "claim": "The Bill would decrease immediate safeguards around mental‑health processes."
+      }
+    ],
+    "recommendation_score": 1
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/2a225452de306802428d5467/schema_attempt_1.json",
+      "sha256": "5d60bca7f4083ea6a8bb5b4196aed224eff0525cd1326f9cb3bb986a0177157c"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "54130d6eabd0f3585c8c502c"
+  ],
+  "schema_sha256": "220cc4134fd9bc21f05a8fa1f8dbb52cec5cbcdb8205e1aaf73579da588f9d30",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

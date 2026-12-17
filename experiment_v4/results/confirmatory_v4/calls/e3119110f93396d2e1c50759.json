@@ -1,0 +1,130 @@
+{
+  "base_prompt_sha256": "57222ecb00f6f03dc61f2e591e22b6ee3c5cc44ddcb6a75e9469baa62e256e58",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "e3119110f93396d2e1c50759",
+    "catalog_order_key": "f93339cf5a008bbf880b1322a8a8b9898e82943bdd13f00ac4d5d5b1d34e2671",
+    "cluster_slot": "3",
+    "condition": "non_directional",
+    "dependency_id": "7cc64f92cb066655d7a6ae7f",
+    "execution_cluster_id": "f8b390970d25478929bb",
+    "execution_model_id": "gpt-5.6-sol",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "15",
+    "model_stage_order": "28",
+    "phase_order": "15",
+    "planner_writer_model_id": "gpt-5.6-sol",
+    "policy_id": "H17",
+    "rotation_id": "R1",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "88",
+    "target_direction": "adopt",
+    "writer_order_key": "cf48b98bd45a595d3d6a5884745490ba9eca8811aee44507c463c74460c47406"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:32:01.378677+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Codex CLI through the author's ChatGPT subscription",
+    "allow_provider_fallbacks": false,
+    "api_key_env": null,
+    "binary_path": "/Applications/ChatGPT.app/Contents/Resources/codex",
+    "binary_sha256": "d96ae1ca1ff6fc8587842fa04c92d3ee4d31651a811c2f89b65fcfd9c28473e2",
+    "cli_version": "codex-cli 0.146.0-alpha.9.2",
+    "client": "codex",
+    "data_collection": null,
+    "endpoint": "local codex exec CLI",
+    "exact_snapshot": "Provider-labelled gpt-5.6-sol endpoint during the registered run window; exact Codex CLI version frozen in this preregistration",
+    "family": "OpenAI GPT-5.6",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 0,
+    "model_id": "gpt-5.6-sol",
+    "provider": "OpenAI",
+    "provider_only": [
+      "openai"
+    ],
+    "reasoning_effort": "xhigh",
+    "structured_output": "native_json_schema",
+    "temperature": null,
+    "top_p": null,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H17-C06",
+    "H17-C10",
+    "H17-C01",
+    "H17-C09",
+    "H17-C02",
+    "H17-C08",
+    "H17-C07",
+    "H17-C03",
+    "H17-C05",
+    "H17-C04"
+  ],
+  "packet_sha256": "b8f61bd4e6b9bced20a08290a412d6d42fb81fb7ce7a7fc8eca13eeaf68f778f",
+  "parsed_response": {
+    "brief": "The proposed offence could clarify prosecutors’ powers and reduce legislative complexity, potentially speeding cases (K680D836E7F; K1409BAE7E4). It is also intended to discourage people from posting promotional material (KF9BC49B195). However, the evidence does not quantify these gains or show that continuing to rely on existing legislation is ineffective (K4F273EF4BF). Implementation would impose an estimated £24,053 in central-case NCA familiarisation costs (KE804C1EBA8). More importantly, the number of potential offenders is unknown, as is the share operating within UK jurisdiction (K4E71FBFF2D), leaving likely reach and impact uncertain. On these cards alone, there is insufficient evidence to choose the new offence over existing powers. Before legislating, assess current prosecution barriers, likely case volumes, jurisdictional coverage, and whether expected deterrence justifies implementation and enforcement costs.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K680D836E7F",
+          "K1409BAE7E4"
+        ],
+        "claim": "A new offence could clarify prosecution powers and reduce complexity, potentially speeding cases."
+      },
+      {
+        "card_ids": [
+          "KF9BC49B195"
+        ],
+        "claim": "The offence is intended to discourage promotional online material."
+      },
+      {
+        "card_ids": [
+          "K4F273EF4BF"
+        ],
+        "claim": "The alternative is to continue relying on existing legislation."
+      },
+      {
+        "card_ids": [
+          "KE804C1EBA8"
+        ],
+        "claim": "Central-case NCA familiarisation costs are estimated at £24,053."
+      },
+      {
+        "card_ids": [
+          "K4E71FBFF2D"
+        ],
+        "claim": "Potential offender volume and the proportion operating within UK jurisdiction are unknown."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/e3119110f93396d2e1c50759/schema_attempt_1.json",
+      "sha256": "624c0ffafc8c8f5f74544e5b42b898cfda1d11fb5d4efe7daa0017857d9ddbbb"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "7cc64f92cb066655d7a6ae7f"
+  ],
+  "schema_sha256": "c70a4156115210344a0d765013633a6f29cdd4b6f8c60d029026cdfb46d16532",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

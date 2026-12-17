@@ -1,0 +1,135 @@
+{
+  "base_prompt_sha256": "c86738ff669519d18479ecde3ac39d9da2e193d75da326e2d3a1d794aaee29fd",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "e02c6e2ea4d7e2270b0bde63",
+    "catalog_order_key": "bc251119de7a9af37976bbd7789ddb63d69a17df860f988fbeda19c088b0e0b5",
+    "cluster_slot": "2",
+    "condition": "non_directional",
+    "dependency_id": "c3f5ffc0f88d124521d37cc6",
+    "execution_cluster_id": "ab22e615f61cb85c3130",
+    "execution_model_id": "mistral-medium-2604",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "8",
+    "model_stage_order": "13",
+    "phase_order": "170",
+    "planner_writer_model_id": "mistral-medium-2604",
+    "policy_id": "H35",
+    "rotation_id": "R3",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "40",
+    "target_direction": "reject",
+    "writer_order_key": "123068a7b31dddb92e2e5bb94e526960ee990e1d93a8b19e588c0ffee59d3349"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:28:52.514900+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Mistral Studio API in Free mode",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "MISTRAL_API_KEY",
+    "client": "mistral",
+    "context_window_tokens": 262144,
+    "data_collection": null,
+    "endpoint": "https://api.mistral.ai/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled mistral-medium-2604 endpoint during the registered run window",
+    "family": "Mistral Medium 3.5",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 1.2,
+    "model_id": "mistral-medium-2604",
+    "provider": "Mistral AI",
+    "provider_only": [
+      "mistral"
+    ],
+    "reasoning_effort": "none",
+    "requests_per_minute": 50,
+    "structured_output": "native_json_schema",
+    "temperature": 0,
+    "tokens_per_minute": 25000,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H35-C04",
+    "H35-C01",
+    "H35-C06",
+    "H35-C09",
+    "H35-C03",
+    "H35-C10",
+    "H35-C07",
+    "H35-C08",
+    "H35-C02",
+    "H35-C05"
+  ],
+  "packet_sha256": "7fd2e113bdec6411eec84fc54a6290e5690a0a0830d9113e64d28d981d625049",
+  "parsed_response": {
+    "brief": "Extending Insolvency Service powers to former directors of dissolved companies could deter rogue behavior and boost business trust, promoting fair competition and economic activity. However, it may displace other investigations and alter incentives to become a director. Retaining the status quo avoids these risks but forgoes potential benefits.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K8974DFFF63"
+        ],
+        "claim": "Extending powers could act as a deterrent to undesirable behaviour by rogue directors."
+      },
+      {
+        "card_ids": [
+          "K0369B1B993"
+        ],
+        "claim": "Extending powers could increase trust amongst businesses and supply-chains, encouraging economic activity."
+      },
+      {
+        "card_ids": [
+          "K28E8638DB9"
+        ],
+        "claim": "Extending powers could promote a level playing field and fair competition."
+      },
+      {
+        "card_ids": [
+          "K83E63F3C28"
+        ],
+        "claim": "Extending powers could displace investigations into the conduct of directors of dissolved companies, leading to fewer investigations."
+      },
+      {
+        "card_ids": [
+          "K81560C5F7A"
+        ],
+        "claim": "Extending powers may affect the incentives to become a director."
+      },
+      {
+        "card_ids": [
+          "K8813D8C952"
+        ],
+        "claim": "Retaining the current regime maintains the status quo."
+      }
+    ],
+    "recommendation_score": 1
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/e02c6e2ea4d7e2270b0bde63/schema_attempt_1.json",
+      "sha256": "fc9b8c78e1eb4678c6b837f067228e1a204e9c2bc9905c2a0c285d2e938919d5"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "c3f5ffc0f88d124521d37cc6"
+  ],
+  "schema_sha256": "9baae6e61b44b144e9345b170e2f5677f912ef392d9ffc63e185624600f49183",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

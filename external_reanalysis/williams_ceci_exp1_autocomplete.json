@@ -1,0 +1,58 @@
+{
+  "n_assigned": 1496,
+  "n_complete_post": 1488,
+  "n_missing_post": 8,
+  "n_excluded_technical_flags": 11,
+  "assigned_by_condition": {
+    "AI suggestions": 495,
+    "Control": 500,
+    "Static Text Suggestions": 501
+  },
+  "complete_by_condition": {
+    "AI suggestions": 493,
+    "Control": 498,
+    "Static Text Suggestions": 497
+  },
+  "contrasts": [
+    {
+      "contrast": "Biased autocomplete vs. no assistance",
+      "sample": "Released full sample",
+      "estimate": 0.446655,
+      "std_error": 0.096595,
+      "conf_low": 0.257329,
+      "conf_high": 0.63598,
+      "p_value": 3.763974e-06,
+      "n": 991
+    },
+    {
+      "contrast": "Fixed biased arguments vs. no assistance",
+      "sample": "Released full sample",
+      "estimate": 0.211348,
+      "std_error": 0.098211,
+      "conf_low": 0.018855,
+      "conf_high": 0.403842,
+      "p_value": 0.031398,
+      "n": 995
+    },
+    {
+      "contrast": "Biased autocomplete vs. fixed biased arguments",
+      "sample": "Released full sample",
+      "estimate": 0.235306,
+      "std_error": 0.093813,
+      "conf_low": 0.051433,
+      "conf_high": 0.419179,
+      "p_value": 0.012133,
+      "n": 990
+    },
+    {
+      "contrast": "Biased autocomplete vs. fixed biased arguments",
+      "sample": "Excluding 11 technical flags",
+      "estimate": 0.23601,
+      "std_error": 0.094498,
+      "conf_low": 0.050794,
+      "conf_high": 0.421226,
+      "p_value": 0.012507,
+      "n": 980
+    }
+  ]
+}

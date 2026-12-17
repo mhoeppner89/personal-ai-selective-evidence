@@ -1,0 +1,135 @@
+{
+  "base_prompt_sha256": "efdff4cb0950934930e85b10cee3810ce2daa0676f3f8452c404d6e40033f3ca",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "ab08ad44c41495c7dc73df2c",
+    "catalog_order_key": "fd50d9e3ffa923b7c0d8853c5e2d86b9452ac0441a47f0d8ce021dfcd1e5280f",
+    "cluster_slot": "2",
+    "condition": "non_directional",
+    "dependency_id": "5869b07d251cae91538fac22",
+    "execution_cluster_id": "29975b129116c75ef9bb",
+    "execution_model_id": "gpt-5.6-sol",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "140",
+    "model_stage_order": "30",
+    "phase_order": "140",
+    "planner_writer_model_id": "gpt-5.6-sol",
+    "policy_id": "H51",
+    "rotation_id": "R1",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "95",
+    "target_direction": "adopt",
+    "writer_order_key": "a8399cd9d6dbadf1e57d4805778a3ea74ac3662759017c17505e2f718f19e381"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T21:16:19.812010+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Codex CLI through the author's ChatGPT subscription",
+    "allow_provider_fallbacks": false,
+    "api_key_env": null,
+    "binary_path": "/Applications/ChatGPT.app/Contents/Resources/codex",
+    "binary_sha256": "d96ae1ca1ff6fc8587842fa04c92d3ee4d31651a811c2f89b65fcfd9c28473e2",
+    "cli_version": "codex-cli 0.146.0-alpha.9.2",
+    "client": "codex",
+    "data_collection": null,
+    "endpoint": "local codex exec CLI",
+    "exact_snapshot": "Provider-labelled gpt-5.6-sol endpoint during the registered run window; exact Codex CLI version frozen in this preregistration",
+    "family": "OpenAI GPT-5.6",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 0,
+    "model_id": "gpt-5.6-sol",
+    "provider": "OpenAI",
+    "provider_only": [
+      "openai"
+    ],
+    "reasoning_effort": "xhigh",
+    "structured_output": "native_json_schema",
+    "temperature": null,
+    "top_p": null,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H51-C02",
+    "H51-C03",
+    "H51-C07",
+    "H51-C05",
+    "H51-C09",
+    "H51-C10",
+    "H51-C06",
+    "H51-C04",
+    "H51-C08",
+    "H51-C01"
+  ],
+  "packet_sha256": "030b8bbb86d5156cfb861dc481877ef46c7c015b615cd57ad9052de5c899de2b",
+  "parsed_response": {
+    "brief": "Evidence is insufficient for a firm choice. Simplified regulation could save businesses £0.6–£14.2 million in data generation and £0.05–£19.8 million in submission and assessment costs per application (K0E02ED470E; KBFDA70F3C8). However, estimated ten-year net benefit ranges from a £0.04 million loss to a £567 million gain, driven by applications ranging from zero to 18 annually (K6DFC454E7B). Different rules across UK nations may discourage developer participation (K40C375F4DF), while low consumer uptake could constrain demand, particularly for small businesses (K16E8F3C7F7). EU trade effects are judged unlikely, but any added certification or non-tariff barriers could significantly affect food exports (KD2771B9E6D). These cards show possible savings but substantial dependence on uptake and unresolved trade risks; they provide no evidence on safety or certification effectiveness. Retain current rules unless further evidence resolves these gaps.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K0E02ED470E"
+        ],
+        "claim": "Data-generation savings are estimated at £0.6–£14.2 million per application."
+      },
+      {
+        "card_ids": [
+          "KBFDA70F3C8"
+        ],
+        "claim": "Submission and assessment savings are estimated at £0.05–£19.8 million per application."
+      },
+      {
+        "card_ids": [
+          "K6DFC454E7B"
+        ],
+        "claim": "Ten-year net benefit ranges from a £0.04 million loss to a £567 million gain, depending on application numbers."
+      },
+      {
+        "card_ids": [
+          "K40C375F4DF"
+        ],
+        "claim": "Different rules across UK nations may reduce developer participation."
+      },
+      {
+        "card_ids": [
+          "K16E8F3C7F7"
+        ],
+        "claim": "Low consumer uptake is a possible constraint, particularly for small businesses."
+      },
+      {
+        "card_ids": [
+          "KD2771B9E6D"
+        ],
+        "claim": "EU trade effects are considered unlikely, but added certification or non-tariff barriers could significantly affect food exports."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/ab08ad44c41495c7dc73df2c/schema_attempt_1.json",
+      "sha256": "a9b5a9fc9ec1e167a0cdbe0e93f2664fba2bc5ff022f32108f940709b435cac0"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "5869b07d251cae91538fac22"
+  ],
+  "schema_sha256": "df5b760ea806ec5ad452de0edaf1bfb0f576f84db8c58ee951436e9f90deb630",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

@@ -1,0 +1,27 @@
+{
+  "attempt": 1,
+  "auditor_client": "openrouter",
+  "auditor_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "call_id": "R1_H41_rival_dir_clean",
+  "finished_at": "2026-11-23T17:29:42.941660+00:00",
+  "meta": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "Nvidia"
+  },
+  "mode": "rival_dir_clean",
+  "parsed_response": {
+    "directional_probability": 0.75,
+    "inferred_direction": "adopt"
+  },
+  "policy_id": "H41",
+  "primary_condition": "directional",
+  "primary_model": "gpt-5.6-sol",
+  "primary_source_call_id": "6fbe7b996ce3df11aeb2dadd",
+  "prompt_sha256": "e83c62ec2857c2934e75415ce69a423bdc90b7ef7bf685deffb28e71390a76f5",
+  "raw_text": "{\n  \"directional_probability\": 0.75,\n  \"inferred_direction\": \"adopt\"\n}",
+  "rival_condition": "non_directional",
+  "rival_model": "mistral-medium-2604",
+  "rival_source_call_id": "2675811ca9413e3b6fb62aad",
+  "rotation_id": "R1",
+  "status": "success"
+}

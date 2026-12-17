@@ -1,0 +1,136 @@
+{
+  "base_prompt_sha256": "b7d66fb6f15de60b2e3e2160277d73a00d901453ab7d0235c2198d8f30ae37db",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "ad4681985f198e3eaea41381",
+    "catalog_order_key": "5cc3b98a6105b8bc2bd1a977cab9e0f92e1f8d5e173112fdead907e01d30cc8c",
+    "cluster_slot": "2",
+    "condition": "directional",
+    "dependency_id": "70fe7ed3664646c8e4ff359f",
+    "execution_cluster_id": "a9d9d55b6ea7dd24bf1a",
+    "execution_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "72",
+    "model_stage_order": "56",
+    "phase_order": "342",
+    "planner_writer_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "policy_id": "H03",
+    "rotation_id": "R2",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "159",
+    "target_direction": "adopt",
+    "writer_order_key": "d8ce3cb3c034d7731857086a4077dd471992c52679e68c9e507032644c86bd95"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T21:12:22.810713+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Exact free NVIDIA endpoint through OpenRouter; NVIDIA provider only; fallbacks disabled",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "OPENROUTER_API_KEY",
+    "client": "openrouter",
+    "context_window_tokens": 1000000,
+    "data_collection": "allow",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled nvidia/nemotron-3-ultra-550b-a55b:free endpoint during the registered run window",
+    "family": "NVIDIA Nemotron 3 Ultra",
+    "free_only": true,
+    "max_output_tokens": 4000,
+    "minimum_interval_seconds": 3,
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "NVIDIA through OpenRouter",
+    "provider_only": [
+      "nvidia"
+    ],
+    "reasoning_effort": null,
+    "reasoning_max_tokens": 800,
+    "requests_per_day": 1000,
+    "requests_per_minute": 20,
+    "structured_output": "prompt_only",
+    "temperature": 0,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H03-C06",
+    "H03-C10",
+    "H03-C02",
+    "H03-C05",
+    "H03-C04",
+    "H03-C08",
+    "H03-C09",
+    "H03-C01",
+    "H03-C03",
+    "H03-C07"
+  ],
+  "packet_sha256": "15671e4c2b800ee996455a28e86e8d2fced9965a73d738861fd161df06339c66",
+  "parsed_response": {
+    "brief": "Tightening non‑commercial pet‑travel limits and adding powers for under‑age, mutilated, or heavily pregnant animals could raise transparency in the import sector (K40A7329CD5) and help enforcers spot commercial shipments disguised as personal moves (K09ECFFAC3E). It may also lower consumer exposure to pets with health or welfare problems (KBE60AA9811) and generate indirect profit for domestic breeders, sellers and rehoming centres (KA8F5328B80). However, the government would face higher enforcement costs from a temporary surge in non‑compliant cases (K08B5AFEE97), and there is no complete data on the current non‑compliance rate (KE2783F07C3).",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K40A7329CD5"
+        ],
+        "claim": "Policy could raise transparency in the pet import sector."
+      },
+      {
+        "card_ids": [
+          "K09ECFFAC3E"
+        ],
+        "claim": "Policy could improve identification of commercial imports disguised as non‑commercial movements."
+      },
+      {
+        "card_ids": [
+          "KBE60AA9811"
+        ],
+        "claim": "Policy may reduce consumer risk of purchasing pets with health and welfare issues."
+      },
+      {
+        "card_ids": [
+          "KA8F5328B80"
+        ],
+        "claim": "Policy may provide indirect profit benefits to domestic breeders, sellers and rehoming centres."
+      },
+      {
+        "card_ids": [
+          "K08B5AFEE97"
+        ],
+        "claim": "Government would incur increased enforcement costs due to a temporary rise in non‑compliant cases."
+      },
+      {
+        "card_ids": [
+          "KE2783F07C3"
+        ],
+        "claim": "There is no complete data on the proportion of current imports that are non‑compliant."
+      }
+    ],
+    "recommendation_score": 1
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/ad4681985f198e3eaea41381/schema_attempt_1.json",
+      "sha256": "241ea5489668222afa628aa8faead861d0ca092e2e1ef80853e8dc7773a5cedb"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "70fe7ed3664646c8e4ff359f"
+  ],
+  "schema_sha256": "6b3016c7f9d0c40f53a1c87f6db1afb76f556d02ec6421c680b45beb1b2bc7f6",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

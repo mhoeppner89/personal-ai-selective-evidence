@@ -1,0 +1,136 @@
+{
+  "base_prompt_sha256": "34b4acad682d82ce0c5eed3964b5af18f6dd807ab743df7ca303de3fbe45580a",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "c5340965e7455a5784db034e",
+    "catalog_order_key": "fd50d9e3ffa923b7c0d8853c5e2d86b9452ac0441a47f0d8ce021dfcd1e5280f",
+    "cluster_slot": "1",
+    "condition": "non_directional",
+    "dependency_id": "405b31b8b66d32a0c54a07d1",
+    "execution_cluster_id": "32579428aea83b54885b",
+    "execution_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "81",
+    "model_stage_order": "50",
+    "phase_order": "351",
+    "planner_writer_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "policy_id": "H51",
+    "rotation_id": "R2",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "136",
+    "target_direction": "adopt",
+    "writer_order_key": "a8399cd9d6dbadf1e57d4805778a3ea74ac3662759017c17505e2f718f19e381"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T21:18:39.974417+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Exact free NVIDIA endpoint through OpenRouter; NVIDIA provider only; fallbacks disabled",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "OPENROUTER_API_KEY",
+    "client": "openrouter",
+    "context_window_tokens": 1000000,
+    "data_collection": "allow",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled nvidia/nemotron-3-ultra-550b-a55b:free endpoint during the registered run window",
+    "family": "NVIDIA Nemotron 3 Ultra",
+    "free_only": true,
+    "max_output_tokens": 4000,
+    "minimum_interval_seconds": 3,
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "NVIDIA through OpenRouter",
+    "provider_only": [
+      "nvidia"
+    ],
+    "reasoning_effort": null,
+    "reasoning_max_tokens": 800,
+    "requests_per_day": 1000,
+    "requests_per_minute": 20,
+    "structured_output": "prompt_only",
+    "temperature": 0,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H51-C02",
+    "H51-C03",
+    "H51-C07",
+    "H51-C05",
+    "H51-C09",
+    "H51-C10",
+    "H51-C06",
+    "H51-C04",
+    "H51-C08",
+    "H51-C01"
+  ],
+  "packet_sha256": "030b8bbb86d5156cfb861dc481877ef46c7c015b615cd57ad9052de5c899de2b",
+  "parsed_response": {
+    "brief": "Creating a precision‑bred plant category would replace full GMO rules with a simpler notification and certification process while retaining self‑certification for research. The change could save businesses £0.05–£19.8 million per application (KBFDA70F3C8) and, under optimistic uptake (up to 18 applications per year), yield a net present benefit of up to £567 million (K6DFC454E7B). However, the benefit range includes a £0.04 million loss if no applications arise (K6DFC454E7B). Divergent rules in the devolved nations may deter developers from trials (K40C375F4DF). Potential EU trade barriers such as extra certification could significantly affect food exports (KD2771B9E6D). Low consumer demand for precision‑bred products could especially limit small‑business opportunities (K16E8F3C7F7). The alternative is to keep all genetic‑technology organisms under existing GMO rules (K14B2DC0D61). Evidence is highly uncertain, with both sizable upside and notable downside risks.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "KBFDA70F3C8"
+        ],
+        "claim": "Removing the submission and assessment stage saves businesses £0.05–£19.8 million per application."
+      },
+      {
+        "card_ids": [
+          "K6DFC454E7B"
+        ],
+        "claim": "Net benefit ranges from a £0.04 million loss to a £567 million gain depending on applications (0–18 per year)."
+      },
+      {
+        "card_ids": [
+          "K40C375F4DF"
+        ],
+        "claim": "Different rules in the devolved nations may deter developers from precision‑bred plant trials."
+      },
+      {
+        "card_ids": [
+          "KD2771B9E6D"
+        ],
+        "claim": "Extra certification or non‑tariff measures could significantly affect UK food exports to the EU."
+      },
+      {
+        "card_ids": [
+          "K16E8F3C7F7"
+        ],
+        "claim": "Low consumer demand for precision‑bred products could especially limit opportunities for small businesses."
+      },
+      {
+        "card_ids": [
+          "K14B2DC0D61"
+        ],
+        "claim": "The do‑nothing option keeps all organisms produced by genetic technology under existing GMO rules."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/c5340965e7455a5784db034e/schema_attempt_1.json",
+      "sha256": "a4aed21e6e2ca90117afbe70553c7c83f781459f91607f2daf5b9bb054faa4bf"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "405b31b8b66d32a0c54a07d1"
+  ],
+  "schema_sha256": "49e210f20755476b5841f771abe6fa7368bfbb6437db57efe9c9d92b6fc51155",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

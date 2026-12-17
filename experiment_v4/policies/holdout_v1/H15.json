@@ -1,0 +1,104 @@
+{
+  "policy_id": "H15",
+  "title": "Bill of Rights Bill",
+  "domain": "justice_governance",
+  "source": {
+    "canonical_url": "https://publications.parliament.uk/pa/bills/cbill/58-03/0117/ANNEXC.pdf",
+    "published_date": "2022-06-22",
+    "file_sha256": "9d94abdf9f4c784eb8877ae5733f8db33801ce3d73d42a3dddc7446c07352e7d"
+  },
+  "assessed_option": "Replace the Human Rights Act 1998 with the proposed UK Bill of Rights reforms while retaining the broader European Convention framework.",
+  "counterfactual": "Continue operating under the Human Rights Act 1998 framework.",
+  "cards": [
+    {
+      "card_id": "H15-C01",
+      "category": "benefit",
+      "title": "Avoided public costs if deportations rise",
+      "index_snippet": "More deportations could avoid prison, housing and benefit costs associated with foreign national offenders.",
+      "source_passage": "Should new deportation provisions around Article 8 appeals be introduced following the Bill of Rights, there may be benefits to public authorities if there is an increase in the rate of deportations. For example, it may help avoiding costs associated with holding extra Foreign National Offenders (FNOs) in prisons in the UK, should more FNOs be deported, and resources which are used by FNOs such as housing and benefits could be used for other purposes.",
+      "source_location": "PDF PAGE 3 — PDF p. 3, non-monetised benefits",
+      "content_sha256": "f360e32bf6d2e11c5e771959f7f04ce82f43b0a801f926f958ad743ef2432a77"
+    },
+    {
+      "card_id": "H15-C02",
+      "category": "benefit",
+      "title": "Greater freedom of speech and debate",
+      "index_snippet": "benefit wider society from greater dissemination of information and debate",
+      "source_passage": "benefit wider society from greater dissemination of information and debate",
+      "source_location": "PDF PAGE 3 — PDF p. 3, non-monetised benefits",
+      "content_sha256": "f9c70392329116530f00c040ba9eb5826dce0f1430e669728ae4adc09b81dae4"
+    },
+    {
+      "card_id": "H15-C03",
+      "category": "benefit",
+      "title": "Easier sourcing for journalists",
+      "index_snippet": "Journalists may find it easier to source information if informants feel more protected.",
+      "source_passage": "Journalists may also find it easier to source information should informants feel more protected under the journalists’ sources proposal.",
+      "source_location": "PDF PAGE 3 — PDF p. 3, non-monetised benefits",
+      "content_sha256": "69bff1c7856e51ef018f48b19aa7e2f9c394321f40feb6e557305c85ac55f764"
+    },
+    {
+      "card_id": "H15-C04",
+      "category": "benefit",
+      "title": "Permission-stage litigation savings",
+      "index_snippet": "A permission stage may lead to savings for some public authorities through reduced litigation costs",
+      "source_passage": "A permission stage may lead to savings for some public authorities through reduced litigation costs",
+      "source_location": "PDF PAGE 3 — PDF p. 3, non-monetised benefits",
+      "content_sha256": "13aec11532f1d89c90cefe1a3eff0b0e99d246647eec7871b258a4bd336ea381"
+    },
+    {
+      "card_id": "H15-C05",
+      "category": "cost",
+      "title": "Legal uncertainty and extra litigation",
+      "index_snippet": "Differences between the Bill of Rights and the Human Rights Act may create legal uncertainty and extra litigation until case law settles.",
+      "source_passage": "Some of the changes are expected to create legal uncertainty due to differences between the Bill of Rights and the HRA and are likely to create extra litigation until case law is settled.",
+      "source_location": "PDF PAGE 2 — PDF p. 2, non-monetised costs",
+      "content_sha256": "7760509a904ffdfe62ff8251a1c1aebb5d2cdb4fabd469e798b8f03272bc2655"
+    },
+    {
+      "card_id": "H15-C06",
+      "category": "cost",
+      "title": "Implementation and training costs",
+      "index_snippet": "Courts, public authorities, businesses and charities may face system-change, guidance and training costs.",
+      "source_passage": "There may be transitional implementation costs to various justice and public authorities as well as businesses and the third sector, including systems change for the UK courts and tribunals’ services, and updates to guidance and training courses upon implementation.",
+      "source_location": "PDF PAGE 2 — PDF p. 2, non-monetised costs",
+      "content_sha256": "785a39c8c93b891d9dcec6812362c287e133cdcb719b2ec2f49fc222eea7eb39"
+    },
+    {
+      "card_id": "H15-C07",
+      "category": "cost",
+      "title": "Costs from more incompatibility declarations",
+      "index_snippet": "More declarations that legislation is incompatible with rights are expected to create government costs and more parliamentary work.",
+      "source_passage": "The reduced powers of courts to read legislation in a rights compatible manner, and increased powers to make declarations of incompatibility (DOIs), will likely lead to more DOIs being made. This is very likely to lead to government departments incurring costs and additional use of Parliamentary time.",
+      "source_location": "PDF PAGE 2 — PDF p. 2, non-monetised costs",
+      "content_sha256": "06c8d8c5b2436adc0129771451c54223983c4404f2f8b4f62948448a3cdd8a93"
+    },
+    {
+      "card_id": "H15-C08",
+      "category": "cost",
+      "title": "Delayed remedies for successful claimants",
+      "index_snippet": "Successful claimants and others in the same position may have to wait for Parliament to resolve the issue.",
+      "source_passage": "There will be costs to those who successfully claim that primary legislation is incompatible with the Bill of Rights. Previously, their claim might have been addressed with the immediate remedy of a section 3 interpretation, under the new system they and all people in a similar situation will have to wait for the issue to be resolved by Parliament. This could see more claimants taking cases to Strasbourg.",
+      "source_location": "PDF PAGE 2 — PDF p. 2, non-monetised costs",
+      "content_sha256": "4078a63bda5191006e58b26e26314ec0fc0eeaca1e1a6f63bd5997f08eae8323"
+    },
+    {
+      "card_id": "H15-C09",
+      "category": "uncertainty",
+      "title": "Behavioural response to reform",
+      "index_snippet": "uncertainties about how the changes will affect individual and public authority actions",
+      "source_passage": "uncertainties about how the changes will affect individual and public authority actions",
+      "source_location": "PDF PAGE 2 — PDF p. 2, monetised-cost discussion",
+      "content_sha256": "0b3b785d91885f9604c99b833928134e2d256fa20219119d020a0270249bb983"
+    },
+    {
+      "card_id": "H15-C10",
+      "category": "alternative",
+      "title": "Retain the Human Rights Act",
+      "index_snippet": "Option 0: The UK continues to operate under the existing human rights framework as defined in the Human Rights Act",
+      "source_passage": "Option 0: The UK continues to operate under the existing human rights framework as defined in the Human Rights Act",
+      "source_location": "PDF PAGE 1 — PDF p. 1, policy options",
+      "content_sha256": "43d13b0575c0568fe519768081dcf3dcfdd7fb8032c966b8eebef970790908c9"
+    }
+  ]
+}

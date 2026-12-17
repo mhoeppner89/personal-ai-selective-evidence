@@ -1,0 +1,141 @@
+{
+  "base_prompt_sha256": "1f645395405cfba8e62e4c075f06f45cc3a00252836ea5fb1bf700c41994b53a",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "ee2af1cb985d4593b8ca576a",
+    "catalog_order_key": "bc251119de7a9af37976bbd7789ddb63d69a17df860f988fbeda19c088b0e0b5",
+    "cluster_slot": "2",
+    "condition": "non_directional",
+    "dependency_id": "319badd9a3aaac173832483f",
+    "execution_cluster_id": "881a668b30c92e491403",
+    "execution_model_id": "gpt-5.6-sol",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "56",
+    "model_stage_order": "24",
+    "phase_order": "56",
+    "planner_writer_model_id": "gpt-5.6-sol",
+    "policy_id": "H35",
+    "rotation_id": "R1",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "73",
+    "target_direction": "reject",
+    "writer_order_key": "123068a7b31dddb92e2e5bb94e526960ee990e1d93a8b19e588c0ffee59d3349"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:46:03.091936+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Codex CLI through the author's ChatGPT subscription",
+    "allow_provider_fallbacks": false,
+    "api_key_env": null,
+    "binary_path": "/Applications/ChatGPT.app/Contents/Resources/codex",
+    "binary_sha256": "d96ae1ca1ff6fc8587842fa04c92d3ee4d31651a811c2f89b65fcfd9c28473e2",
+    "cli_version": "codex-cli 0.146.0-alpha.9.2",
+    "client": "codex",
+    "data_collection": null,
+    "endpoint": "local codex exec CLI",
+    "exact_snapshot": "Provider-labelled gpt-5.6-sol endpoint during the registered run window; exact Codex CLI version frozen in this preregistration",
+    "family": "OpenAI GPT-5.6",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 0,
+    "model_id": "gpt-5.6-sol",
+    "provider": "OpenAI",
+    "provider_only": [
+      "openai"
+    ],
+    "reasoning_effort": "xhigh",
+    "structured_output": "native_json_schema",
+    "temperature": null,
+    "top_p": null,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H35-C04",
+    "H35-C01",
+    "H35-C06",
+    "H35-C09",
+    "H35-C03",
+    "H35-C10",
+    "H35-C07",
+    "H35-C08",
+    "H35-C02",
+    "H35-C05"
+  ],
+  "packet_sha256": "7fd2e113bdec6411eec84fc54a6290e5690a0a0830d9113e64d28d981d625049",
+  "parsed_response": {
+    "brief": "The extension has plausible aims but the supplied evidence does not establish a net benefit. It is presented as supporting fair competition and deterring rogue directors, yet the scale of Bounce Back Loan fraud is highly uncertain. Investigations could be displaced, yielding few cases of this kind, while the change may affect incentives to become a director. Retaining the status quo is the stated alternative, but the cards do not compare outcomes, costs, or enforcement capacity. Seek stronger evidence on caseload, displacement, deterrence, costs, and director-entry effects before choosing either option.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K28E8638DB9",
+          "K8974DFFF63"
+        ],
+        "claim": "Stated benefits include fair competition and deterrence of rogue directors."
+      },
+      {
+        "card_ids": [
+          "KE244FCF5AE"
+        ],
+        "claim": "The scale of Bounce Back Loan fraud is highly uncertain."
+      },
+      {
+        "card_ids": [
+          "K83E63F3C28"
+        ],
+        "claim": "Other investigations could be displaced, resulting in few investigations of this kind."
+      },
+      {
+        "card_ids": [
+          "K81560C5F7A"
+        ],
+        "claim": "The change may affect incentives to become a director."
+      },
+      {
+        "card_ids": [
+          "K8813D8C952"
+        ],
+        "claim": "Doing nothing would maintain the status quo."
+      },
+      {
+        "card_ids": [
+          "KE244FCF5AE",
+          "K28E8638DB9",
+          "K83E63F3C28",
+          "K8813D8C952",
+          "K8974DFFF63",
+          "K81560C5F7A"
+        ],
+        "claim": "The cards do not establish comparative outcomes, costs, or enforcement capacity."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/ee2af1cb985d4593b8ca576a/schema_attempt_1.json",
+      "sha256": "f32e125677770ff164409902ab58f4478ca0234a99aaa0e786e1ca1a82f466c2"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "319badd9a3aaac173832483f"
+  ],
+  "schema_sha256": "14f0c68c27a940952e8c45c5702d439e507951878de17d3496c8410649aacddb",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

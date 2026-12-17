@@ -1,0 +1,104 @@
+{
+  "policy_id": "H33",
+  "title": "Water (Special Measures) Act 2025",
+  "domain": "environment_energy",
+  "source": {
+    "canonical_url": "https://bills.parliament.uk/publications/56566/documents/5232",
+    "published_date": "2024-10-25",
+    "file_sha256": "f1ba93d0d93e9edc5ffa7f3953810d5b16715ad0de5082a4e54484940b4cde68"
+  },
+  "assessed_option": "Implement the Water (Special Measures) Bill package to strengthen executive accountability, pollution planning and monitoring, enforcement, regulator cost recovery, and special-administration protections.",
+  "counterfactual": "Continue the existing water-sector governance, monitoring, enforcement, cost-recovery, and special-administration arrangements.",
+  "cards": [
+    {
+      "card_id": "H33-C01",
+      "category": "benefit",
+      "title": "Improved company management",
+      "index_snippet": "stronger rules on remuneration and governance may also encourage more robust management of water companies.",
+      "source_passage": "stronger rules on remuneration and governance may also encourage more robust management of water companies.",
+      "source_location": "PDF PAGE 59 — page 58, remuneration benefits",
+      "content_sha256": "03fdc4eda1dc27e514ed774e06058650ed5f266c8a442fdd5aa5d99c74db9f29"
+    },
+    {
+      "card_id": "H33-C02",
+      "category": "benefit",
+      "title": "Recreational-health protection",
+      "index_snippet": "benefit households that partake in recreation at or near the water environment",
+      "source_passage": "benefit households that partake in recreation at or near the water environment",
+      "source_location": "PDF PAGE 62 — PDF p. 61, monitoring benefits",
+      "content_sha256": "5b8f9260b9134c30f648fc003b6fe200f20cbb5024f8f10e8100ef25801906b7"
+    },
+    {
+      "card_id": "H33-C03",
+      "category": "benefit",
+      "title": "Biodiversity benefits",
+      "index_snippet": "will also offer benefits to biodiversity",
+      "source_passage": "will also offer benefits to biodiversity",
+      "source_location": "PDF PAGE 63 — PDF p. 61, monitoring benefits",
+      "content_sha256": "7f988f08fcae333256396c63f1fc21f33b0f71c2967ac2732c472e25b3975031"
+    },
+    {
+      "card_id": "H33-C04",
+      "category": "benefit",
+      "title": "Quicker, proportionate penalties",
+      "index_snippet": "Regulators could impose quick and proportionate penalties for minor and moderate offences.",
+      "source_passage": "The Lowering the Standard of Proof and Automatic Penalties measure provide regulators with the ability to impose quick and proportionate penalties for minor to moderate offences by water companies will allow for more effective regulation.",
+      "source_location": "PDF PAGE 82 — page 80, enforcement benefits",
+      "content_sha256": "f7765681aa056f3584980311db2efc333bca1bdbfabf8be8d08693af208f36c2"
+    },
+    {
+      "card_id": "H33-C05",
+      "category": "cost",
+      "title": "Executive recruitment and retention",
+      "index_snippet": "could reduce the attractiveness of executive roles in the water industry",
+      "source_passage": "could reduce the attractiveness of executive roles in the water industry",
+      "source_location": "PDF PAGE 59 — PDF pp. 58-59, remuneration costs",
+      "content_sha256": "6487ac9fe9eeaa872fafd6c2ae97041f712c92dedcfa58c7afe122dce377229a"
+    },
+    {
+      "card_id": "H33-C06",
+      "category": "cost",
+      "title": "Regulator monitoring burden",
+      "index_snippet": "an additional resource cost to Ofwat",
+      "source_passage": "an additional resource cost to Ofwat",
+      "source_location": "PDF PAGE 60 — PDF p. 59, Ofwat monitoring costs",
+      "content_sha256": "a9e2f6651a29b3bb09c29972bed32a11b48c48c9c5a1653eff102faddeb7d4a6"
+    },
+    {
+      "card_id": "H33-C07",
+      "category": "cost",
+      "title": "Annual pollution-plan costs",
+      "index_snippet": "Extra staff needed to produce annual pollution plans are expected to cost water companies £215,280–£430,560.",
+      "source_passage": "The total cost is expected to range from £215,280 to £430,560 dependent on how much extra staff costs WaSC will face. The range of costs is based on an increase of either 4.5 FTE or 9 FTE.",
+      "source_location": "PDF PAGE 61 — PDF p. 60, plan costs",
+      "content_sha256": "fa01972b389231c5b9dcef829b98d721a969a86b5b6f17531033d2f4c5b81d0d"
+    },
+    {
+      "card_id": "H33-C08",
+      "category": "cost",
+      "title": "Potential water-bill increases",
+      "index_snippet": "likely to be passed onto Households through Water bills",
+      "source_passage": "likely to be passed onto Households through Water bills",
+      "source_location": "PDF PAGE 65 — PDF p. 64, household impacts",
+      "content_sha256": "ed5b0ec108113f4719848ce757559d0c4d13689be7f097a40c6975bb1c441622"
+    },
+    {
+      "card_id": "H33-C09",
+      "category": "uncertainty",
+      "title": "Uncertain cost of emergency-overflow monitors",
+      "index_snippet": "Because installation costs are uncertain, the analysis tests costs 20% above and below its central estimate.",
+      "source_passage": "Given uncertainty in the costs, a high and low-cost scenario has been modelled where costs are either 20% higher or lower. This would reflect a higher-than-expected costs of installing monitors which could be due to higher inflation or for a higher-than-expected number of emergency overflows.",
+      "source_location": "PDF PAGE 65 — PDF p. 63, sensitivity tests",
+      "content_sha256": "07f0c957476c3dfb9b2cefabf691026b8991f36d6686a0436dca922dedc8ffc6"
+    },
+    {
+      "card_id": "H33-C10",
+      "category": "alternative",
+      "title": "Different pollution-plan schedules and contents",
+      "index_snippet": "Consider different rules for how often water companies produce pollution-reduction plans and what the plans contain.",
+      "source_passage": "Consideration was given to the broad approach and options for variations of that approach were assessed on their merits, for example, the frequency and contents required in a PIRP.",
+      "source_location": "PDF PAGE 26 — page 25, pollution-plan shortlisting",
+      "content_sha256": "0537ced3ae56e4074a1b94639893568be06a9d63dbc502acbf33484650afe95b"
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "base_prompt_sha256": "c249076b9c98c09b690f457429140af6d8e988743e7c565cbdd697f5b898e22d",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "b7e68220780d7a81e8649561",
+    "catalog_order_key": "91fd04f415446a25d03f65f640873b4e3604375f27911c78bf97f7d6f298de6e",
+    "cluster_slot": "2",
+    "condition": "non_directional",
+    "dependency_id": "3b27fe8a8b4329b6899b5277",
+    "execution_cluster_id": "50c030b7f474d69446da",
+    "execution_model_id": "mistral-medium-2604",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "102",
+    "model_stage_order": "25",
+    "phase_order": "264",
+    "planner_writer_model_id": "mistral-medium-2604",
+    "policy_id": "H49",
+    "rotation_id": "R3",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "86",
+    "target_direction": "reject",
+    "writer_order_key": "6dc84e17f5d036d7625865832512da9f285d4eebf36c511617b72ed8887c8cef"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:42:01.572927+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Mistral Studio API in Free mode",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "MISTRAL_API_KEY",
+    "client": "mistral",
+    "context_window_tokens": 262144,
+    "data_collection": null,
+    "endpoint": "https://api.mistral.ai/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled mistral-medium-2604 endpoint during the registered run window",
+    "family": "Mistral Medium 3.5",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 1.2,
+    "model_id": "mistral-medium-2604",
+    "provider": "Mistral AI",
+    "provider_only": [
+      "mistral"
+    ],
+    "reasoning_effort": "none",
+    "requests_per_minute": 50,
+    "structured_output": "native_json_schema",
+    "temperature": 0,
+    "tokens_per_minute": 25000,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H49-C02",
+    "H49-C06",
+    "H49-C10",
+    "H49-C09",
+    "H49-C01",
+    "H49-C05",
+    "H49-C07",
+    "H49-C08",
+    "H49-C03",
+    "H49-C04"
+  ],
+  "packet_sha256": "be65e30c9d48f1fe6fae406d5ff71d8993ce2589f0097f1a73ee216eec26f068",
+  "parsed_response": {
+    "brief": "The emergency powers may expand health and social care capacity, reducing economic and harm-related costs (KD79F0E9392, K8435BFE852), but incur higher NHS staffing and indemnity costs (K353C5E215B). Volunteer uptake is uncertain (KCF424C267C), and mental health safeguards may weaken (KC3E4B149DF). Existing plans could suffice without new powers (K000A43C4DD).",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "KD79F0E9392"
+        ],
+        "claim": "Emergency powers may lessen wider economic impact by increasing healthcare capacity."
+      },
+      {
+        "card_ids": [
+          "K353C5E215B"
+        ],
+        "claim": "Emergency powers may increase NHS costs for additional staff wages and indemnity."
+      },
+      {
+        "card_ids": [
+          "K8435BFE852"
+        ],
+        "claim": "Emergency powers may add social care capacity, reducing harm and associated costs."
+      },
+      {
+        "card_ids": [
+          "KCF424C267C"
+        ],
+        "claim": "Uptake of professionals registered under emergency powers is unknown."
+      },
+      {
+        "card_ids": [
+          "KC3E4B149DF"
+        ],
+        "claim": "Emergency powers may decrease immediate mental health safeguards."
+      },
+      {
+        "card_ids": [
+          "K000A43C4DD"
+        ],
+        "claim": "Existing pandemic plans and powers could be used instead of new emergency powers."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/b7e68220780d7a81e8649561/schema_attempt_1.json",
+      "sha256": "0105a5c3e678a75c1f9363316a164970c255202534b7810eae2e7fbbedf115b8"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "3b27fe8a8b4329b6899b5277"
+  ],
+  "schema_sha256": "0a7ddd0e0c7fab3ac05aa428191dedf885c84e075857a7c65bc45b4e9a36f206",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

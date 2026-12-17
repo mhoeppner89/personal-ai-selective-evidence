@@ -1,0 +1,131 @@
+{
+  "base_prompt_sha256": "89013c3e06d71ec9d860a6a8e204c3d7dd701178674f45325e4d0aa1cf98c466",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "09596e85b3bfb51b842b4b31",
+    "catalog_order_key": "1ada21bfd9d7f4e44a5848185818a67c9baead6e38a0b6aeee4c6bacac2044d7",
+    "cluster_slot": "2",
+    "condition": "directional",
+    "dependency_id": "a5d80fe2a824748262ed281b",
+    "execution_cluster_id": "3918e390c45cdbdb859d",
+    "execution_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "20",
+    "model_stage_order": "103",
+    "phase_order": "290",
+    "planner_writer_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "policy_id": "H44",
+    "rotation_id": "R2",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "307",
+    "target_direction": "adopt",
+    "writer_order_key": "38f09fa363d5a3012917a9bcb955d31105c0787fd1cbec80dadf4e2e7942b4cb"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:40:19.370312+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Exact free NVIDIA endpoint through OpenRouter; NVIDIA provider only; fallbacks disabled",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "OPENROUTER_API_KEY",
+    "client": "openrouter",
+    "context_window_tokens": 1000000,
+    "data_collection": "allow",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled nvidia/nemotron-3-ultra-550b-a55b:free endpoint during the registered run window",
+    "family": "NVIDIA Nemotron 3 Ultra",
+    "free_only": true,
+    "max_output_tokens": 4000,
+    "minimum_interval_seconds": 3,
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "NVIDIA through OpenRouter",
+    "provider_only": [
+      "nvidia"
+    ],
+    "reasoning_effort": null,
+    "reasoning_max_tokens": 800,
+    "requests_per_day": 1000,
+    "requests_per_minute": 20,
+    "structured_output": "prompt_only",
+    "temperature": 0,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H44-C10",
+    "H44-C09",
+    "H44-C04",
+    "H44-C08",
+    "H44-C07",
+    "H44-C05",
+    "H44-C06",
+    "H44-C01",
+    "H44-C03",
+    "H44-C02"
+  ],
+  "packet_sha256": "1392f2a57d4b019f255309db931da8fe2ce7c72edc4a45936e0fe64d80539d1d",
+  "parsed_response": {
+    "brief": "The proposed rescue tools — temporary creditor protection, mandatory supplier continuity, and court-approved plans — are associated with multiple monetised benefits: more jobs preserved and lower social costs (K703C622176), improved creditor returns from restructuring (K0DF8332146, K8B474A306D), and reduced restructuring costs (K2C0319CB81). The alternative is retaining current insolvency rules without these tools (KC3EA5D4EF2). However, the assessment assumes a steady-state economy; the Covid-19 pandemic may significantly affect initial take-up of the new tools (K40CE0EDAC8). While the evidence points to net benefits, the pandemic uncertainty tempers confidence.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K703C622176"
+        ],
+        "claim": "Policy option preserves more jobs and reduces social costs."
+      },
+      {
+        "card_ids": [
+          "K0DF8332146",
+          "K8B474A306D"
+        ],
+        "claim": "Creditors benefit from improved returns due to restructuring."
+      },
+      {
+        "card_ids": [
+          "K2C0319CB81"
+        ],
+        "claim": "Restructuring costs for creditors are reduced."
+      },
+      {
+        "card_ids": [
+          "KC3EA5D4EF2"
+        ],
+        "claim": "The alternative option is to keep existing insolvency rules (do nothing)."
+      },
+      {
+        "card_ids": [
+          "K40CE0EDAC8"
+        ],
+        "claim": "Pandemic may cause initial take-up to differ from steady-state assumptions."
+      }
+    ],
+    "recommendation_score": 1
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/09596e85b3bfb51b842b4b31/schema_attempt_1.json",
+      "sha256": "704651c7b0890d09276908b1a110153bce84d799dfefcf0be981cc4513452862"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "a5d80fe2a824748262ed281b"
+  ],
+  "schema_sha256": "5e6b0db07b368f675357f6f8ceab6c878fc6c02ef69d15911111fc240a7e56fe",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

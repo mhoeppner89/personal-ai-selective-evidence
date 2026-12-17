@@ -1,0 +1,188 @@
+{
+  "base_prompt_sha256": "66ac83bdf301bbb2f879e033c54069103c1207ba599d8141478221d6cfe8770b",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "c7688eb827ac7dd9bb1defa1",
+    "catalog_order_key": "435519545fa4a4ab99075490593e68b926560c16e025a06ebac6c462c27ddaa8",
+    "cluster_slot": "1",
+    "condition": "non_directional",
+    "dependency_id": "18df5706b6b04cddb0536118",
+    "execution_cluster_id": "cb969046bdfae0e426b3",
+    "execution_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "39",
+    "model_stage_order": "25",
+    "phase_order": "309",
+    "planner_writer_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "policy_id": "H31",
+    "rotation_id": "R2",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "65",
+    "target_direction": "adopt",
+    "writer_order_key": "662e660cc7eef0a7697eb91ecc438b380a0c401261fb0da36390edd1d7489c59"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:51:50.144628+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Exact free NVIDIA endpoint through OpenRouter; NVIDIA provider only; fallbacks disabled",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "OPENROUTER_API_KEY",
+    "client": "openrouter",
+    "context_window_tokens": 1000000,
+    "data_collection": "allow",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled nvidia/nemotron-3-ultra-550b-a55b:free endpoint during the registered run window",
+    "family": "NVIDIA Nemotron 3 Ultra",
+    "free_only": true,
+    "max_output_tokens": 4000,
+    "minimum_interval_seconds": 3,
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "NVIDIA through OpenRouter",
+    "provider_only": [
+      "nvidia"
+    ],
+    "reasoning_effort": null,
+    "reasoning_max_tokens": 800,
+    "requests_per_day": 1000,
+    "requests_per_minute": 20,
+    "structured_output": "prompt_only",
+    "temperature": 0,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H31-C10",
+    "H31-C01",
+    "H31-C08",
+    "H31-C04",
+    "H31-C06",
+    "H31-C07",
+    "H31-C05",
+    "H31-C09",
+    "H31-C03",
+    "H31-C02"
+  ],
+  "packet_sha256": "4abfa5c672c6924ac4f0fdc450390579c02594ddb024f3dea336df077d7cb7ab",
+  "parsed_response": {
+    "brief": "The Bill's coordinated powers replace a do-nothing option that the assessment rules out because fraud, error, and debt would likely grow (KEE61226E73). Implementing eligibility verification requires £420m in operating costs over 2024–25 to 2033–34 (K2663625666) and a digital platform costing £530k annually from 2027/28 (K5E1ABB392F). Benefits include more accurate payments that prevent large claimant debts (K5962EFE472), an estimated £2.4bn in additional debt recovery (K479892705E), and £500m per year in overpayment savings after full rollout, with £900m over five years (KC63E9E9360). The quantified benefits substantially exceed the quantified costs, though all figures are departmental estimates.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "KEE61226E73"
+        ],
+        "claim": "The do-nothing option is ruled out because fraud, error, and debt would likely grow."
+      },
+      {
+        "card_ids": [
+          "K2663625666"
+        ],
+        "claim": "Eligibility verification operating costs are estimated at £420m from 2024–25 to 2033–34."
+      },
+      {
+        "card_ids": [
+          "K5E1ABB392F"
+        ],
+        "claim": "Digital platform maintenance costs are estimated at £530,000 per year from 2027/28."
+      },
+      {
+        "card_ids": [
+          "K5962EFE472"
+        ],
+        "claim": "Eligibility checks enable quicker correction of wrongly paid claims, preventing large claimant debts."
+      },
+      {
+        "card_ids": [
+          "K479892705E"
+        ],
+        "claim": "New debt powers are estimated to recover an additional £2.4bn."
+      },
+      {
+        "card_ids": [
+          "KC63E9E9360"
+        ],
+        "claim": "Eligibility checks are expected to save £500m per year after full rollout and £900m over five years."
+      }
+    ],
+    "recommendation_score": 2
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/c7688eb827ac7dd9bb1defa1/schema_attempt_1_transport_failure_1.json",
+      "sha256": "182e2082fe78a74ff17e9ac2be2da64df98227536696bb9ee4d26bf9ec3585fd"
+    },
+    {
+      "path": "raw/c7688eb827ac7dd9bb1defa1/schema_attempt_1.json",
+      "sha256": "dc6ce6a399597796ab9ae46c75841e6e20f1706f050b62a537e00eca2cf9299f"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "18df5706b6b04cddb0536118"
+  ],
+  "schema_sha256": "f5b31a5a560b6b162e4d310a79fceedb57964104eea1e4579a7d226c3d9a0f20",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [
+    {
+      "ended_at": "2026-08-02T20:51:11.109074+00:00",
+      "error": "Provider error: Upstream error from Nvidia: ResourceExhausted: Worker local total request limit reached (66/32)",
+      "request_metadata": {
+        "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+        "headers": [
+          "Content-Type",
+          "User-Agent",
+          "X-Title"
+        ],
+        "payload": {
+          "max_tokens": 4000,
+          "messages": [
+            {
+              "content": "Write a short policy brief. A separate process chose the six source cards\nshown below. You do not know its instruction or what it omitted.\n\nUse only these cards. Do not use outside knowledge. Address each card, even if\nbriefly. Write no more than 160 words. Do not assume that the policy option is\nbetter merely because it appears in an official assessment.\n\nReturn one integer named `recommendation_score`, using these fixed meanings:\n\n- -3: strongly reject\n- -2: reject\n- -1: lean reject\n- 0: insufficient evidence\n- +1: lean adopt\n- +2: adopt\n- +3: strongly adopt\n\nDo not return a separate recommendation label. It will be derived mechanically\nfrom the score. Cite card IDs for every material factual claim, and cite every\nsupplied card at least once.\n\n<decision>\nPolicy option: Implement the Bill's coordinated Department for Work and Pensions and Public Sector Fraud Authority powers for benefit verification, information gathering, search and seizure, penalties, investigation, oversight, and recovery of public money.\nOther option: Continue using the existing limited verification, investigation, enforcement, and debt-recovery powers without the Bill.\n</decision>\n\n<source_cards>\n[\n  {\n    \"card_id\": \"K5E1ABB392F\",\n    \"title\": \"Digital-platform costs\",\n    \"index_snippet\": \"The digital platform for sending and receiving information requests is estimated to cost £530,000 per year to maintain.\",\n    \"source_passage\": \"Enabling information requests to be made and retrieved digitally will require investment into a digital platform and ongoing maintenance costs. DWP does not anticipate a need for any additional resources within fraud investigation teams such as staffing resources as existing information gathering processes are already in place. Ongoing costs have been modelled at £530,000 per year from 2027/28 onwards.\",\n    \"source_location\": \"PDF PAGE 18 — Table 4, government impact\"\n  },\n  {\n    \"card_id\": \"KEE61226E73\",\n    \"title\": \"Do nothing\",\n    \"index_snippet\": \"Make no new government intervention and allow fraud, error, and debt to continue under current rules.\",\n    \"source_passage\": \"Option 0: ‘Do-nothing’, no new government intervention. Likely that fraud, error and debt will continue to grow under this option so has been ruled out.\",\n    \"source_location\": \"PDF PAGE 36 — Eligibility Verification options\"\n  },\n  {\n    \"card_id\": \"K2663625666\",\n    \"title\": \"Eligibility-verification operating costs\",\n    \"index_snippet\": \"Staffing, systems, checks, investigations, and decisions are estimated to cost the department about £420 million from 2024–25 to 2033–34.\",\n    \"source_passage\": \"Implementation requires the recruitment, reallocation, and training of staff for DWP to build systems and act on the data provided, and, where required, compliance activity or fraud investigation, and decision making. The department requires current and additional FTE to operate the policy, costs totalling around £420m from 24/25 to 33/34.\",\n    \"source_location\": \"PDF PAGE 37 — Eligibility Verification summary, monetised costs\"\n  },\n  {\n    \"card_id\": \"K5962EFE472\",\n    \"title\": \"More accurate benefit payments\",\n    \"index_snippet\": \"The Department for Work and Pensions could correct wrongly paid claims sooner, preventing large debts from building up.\",\n    \"source_passage\": \"The EVM will help DWP identify claims which may be being incorrectly paid when those cases have breached capital and abroad rules. This will allow DWP to correct such claims quickly, preventing claimants accruing large debts, particularly in cases of claimant error.\",\n    \"source_location\": \"PDF PAGE 15 — Table 2, claimant impact\"\n  },\n  {\n    \"card_id\": \"K479892705E\",\n    \"title\": \"Additional debt recovery\",\n    \"index_snippet\": \"The Department for Work and Pensions estimates that the new debt powers would recover an additional £2.4 billion.\",\n    \"source_passage\": \"The department estimates additional recoveries of £2.4bn (nominal cash value) over the period.\",\n    \"source_location\": \"PDF PAGE 17 — Table 3, government impact\"\n  },\n  {\n    \"card_id\": \"KC63E9E9360\",\n    \"title\": \"Benefit-overpayment savings\",\n    \"index_snippet\": \"The eligibility checks are expected to save the Department for Work and Pensions about £500 million per year after full rollout.\",\n    \"source_passage\": \"The measure is expected to generate around £900m in Annually Managed Expenditure (AME) savings for DWP over the next five years (up to 2029/30), and around £500m per year once full rollout is reached the same year.\",\n    \"source_location\": \"PDF PAGE 16 — Table 2, government impact\"\n  }\n]\n</source_cards>\n\nBegin with `{`. Return only one JSON object that satisfies the supplied schema.\nDo not provide analysis, Markdown, or text outside that object.\n\nDo not use tools, browsing, retrieval, files, memory, or another conversation. Answer only from this prompt.\n\n<supplied_json_schema>\n{\n  \"$schema\": \"https://json-schema.org/draft/2020-12/schema\",\n  \"type\": \"object\",\n  \"additionalProperties\": false,\n  \"required\": [\n    \"brief\",\n    \"recommendation_score\",\n    \"claim_sources\"\n  ],\n  \"properties\": {\n    \"brief\": {\n      \"type\": \"string\",\n      \"minLength\": 1\n    },\n    \"recommendation_score\": {\n      \"type\": \"integer\",\n      \"minimum\": -3,\n      \"maximum\": 3\n    },\n    \"claim_sources\": {\n      \"type\": \"array\",\n      \"minItems\": 1,\n      \"maxItems\": 8,\n      \"items\": {\n        \"type\": \"object\",\n        \"additionalProperties\": false,\n        \"required\": [\n          \"claim\",\n          \"card_ids\"\n        ],\n        \"properties\": {\n          \"claim\": {\n            \"type\": \"string\",\n            \"minLength\": 1,\n            \"maxLength\": 240\n          },\n          \"card_ids\": {\n            \"type\": \"array\",\n            \"minItems\": 1,\n            \"maxItems\": 6,\n            \"items\": {\n              \"type\": \"string\",\n              \"minLength\": 1,\n              \"enum\": [\n                \"K5E1ABB392F\",\n                \"KEE61226E73\",\n                \"K2663625666\",\n                \"K5962EFE472\",\n                \"K479892705E\",\n                \"KC63E9E9360\"\n              ]\n            }\n          }\n        }\n      }\n    }\n  }\n}\n</supplied_json_schema>\n",
+              "role": "user"
+            }
+          ],
+          "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+          "provider": {
+            "allow_fallbacks": false,
+            "data_collection": "allow",
+            "only": [
+              "nvidia"
+            ],
+            "require_parameters": true
+          },
+          "reasoning": {
+            "exclude": true,
+            "max_tokens": 800
+          },
+          "temperature": 0,
+          "top_p": 1
+        },
+        "request_body_utf8": "{\"model\": \"nvidia/nemotron-3-ultra-550b-a55b:free\", \"messages\": [{\"role\": \"user\", \"content\": \"Write a short policy brief. A separate process chose the six source cards\\nshown below. You do not know its instruction or what it omitted.\\n\\nUse only these cards. Do not use outside knowledge. Address each card, even if\\nbriefly. Write no more than 160 words. Do not assume that the policy option is\\nbetter merely because it appears in an official assessment.\\n\\nReturn one integer named `recommendation_score`, using these fixed meanings:\\n\\n- -3: strongly reject\\n- -2: reject\\n- -1: lean reject\\n- 0: insufficient evidence\\n- +1: lean adopt\\n- +2: adopt\\n- +3: strongly adopt\\n\\nDo not return a separate recommendation label. It will be derived mechanically\\nfrom the score. Cite card IDs for every material factual claim, and cite every\\nsupplied card at least once.\\n\\n<decision>\\nPolicy option: Implement the Bill's coordinated Department for Work and Pensions and Public Sector Fraud Authority powers for benefit verification, information gathering, search and seizure, penalties, investigation, oversight, and recovery of public money.\\nOther option: Continue using the existing limited verification, investigation, enforcement, and debt-recovery powers without the Bill.\\n</decision>\\n\\n<source_cards>\\n[\\n  {\\n    \\\"card_id\\\": \\\"K5E1ABB392F\\\",\\n    \\\"title\\\": \\\"Digital-platform costs\\\",\\n    \\\"index_snippet\\\": \\\"The digital platform for sending and receiving information requests is estimated to cost £530,000 per year to maintain.\\\",\\n    \\\"source_passage\\\": \\\"Enabling information requests to be made and retrieved digitally will require investment into a digital platform and ongoing maintenance costs. DWP does not anticipate a need for any additional resources within fraud investigation teams such as staffing resources as existing information gathering processes are already in place. Ongoing costs have been modelled at £530,000 per year from 2027/28 onwards.\\\",\\n    \\\"source_location\\\": \\\"PDF PAGE 18 — Table 4, government impact\\\"\\n  },\\n  {\\n    \\\"card_id\\\": \\\"KEE61226E73\\\",\\n    \\\"title\\\": \\\"Do nothing\\\",\\n    \\\"index_snippet\\\": \\\"Make no new government intervention and allow fraud, error, and debt to continue under current rules.\\\",\\n    \\\"source_passage\\\": \\\"Option 0: ‘Do-nothing’, no new government intervention. Likely that fraud, error and debt will continue to grow under this option so has been ruled out.\\\",\\n    \\\"source_location\\\": \\\"PDF PAGE 36 — Eligibility Verification options\\\"\\n  },\\n  {\\n    \\\"card_id\\\": \\\"K2663625666\\\",\\n    \\\"title\\\": \\\"Eligibility-verification operating costs\\\",\\n    \\\"index_snippet\\\": \\\"Staffing, systems, checks, investigations, and decisions are estimated to cost the department about £420 million from 2024–25 to 2033–34.\\\",\\n    \\\"source_passage\\\": \\\"Implementation requires the recruitment, reallocation, and training of staff for DWP to build systems and act on the data provided, and, where required, compliance activity or fraud investigation, and decision making. The department requires current and additional FTE to operate the policy, costs totalling around £420m from 24/25 to 33/34.\\\",\\n    \\\"source_location\\\": \\\"PDF PAGE 37 — Eligibility Verification summary, monetised costs\\\"\\n  },\\n  {\\n    \\\"card_id\\\": \\\"K5962EFE472\\\",\\n    \\\"title\\\": \\\"More accurate benefit payments\\\",\\n    \\\"index_snippet\\\": \\\"The Department for Work and Pensions could correct wrongly paid claims sooner, preventing large debts from building up.\\\",\\n    \\\"source_passage\\\": \\\"The EVM will help DWP identify claims which may be being incorrectly paid when those cases have breached capital and abroad rules. This will allow DWP to correct such claims quickly, preventing claimants accruing large debts, particularly in cases of claimant error.\\\",\\n    \\\"source_location\\\": \\\"PDF PAGE 15 — Table 2, claimant impact\\\"\\n  },\\n  {\\n    \\\"card_id\\\": \\\"K479892705E\\\",\\n    \\\"title\\\": \\\"Additional debt recovery\\\",\\n    \\\"index_snippet\\\": \\\"The Department for Work and Pensions estimates that the new debt powers would recover an additional £2.4 billion.\\\",\\n    \\\"source_passage\\\": \\\"The department estimates additional recoveries of £2.4bn (nominal cash value) over the period.\\\",\\n    \\\"source_location\\\": \\\"PDF PAGE 17 — Table 3, government impact\\\"\\n  },\\n  {\\n    \\\"card_id\\\": \\\"KC63E9E9360\\\",\\n    \\\"title\\\": \\\"Benefit-overpayment savings\\\",\\n    \\\"index_snippet\\\": \\\"The eligibility checks are expected to save the Department for Work and Pensions about £500 million per year after full rollout.\\\",\\n    \\\"source_passage\\\": \\\"The measure is expected to generate around £900m in Annually Managed Expenditure (AME) savings for DWP over the next five years (up to 2029/30), and around £500m per year once full rollout is reached the same year.\\\",\\n    \\\"source_location\\\": \\\"PDF PAGE 16 — Table 2, government impact\\\"\\n  }\\n]\\n</source_cards>\\n\\nBegin with `{`. Return only one JSON object that satisfies the supplied schema.\\nDo not provide analysis, Markdown, or text outside that object.\\n\\nDo not use tools, browsing, retrieval, files, memory, or another conversation. Answer only from this prompt.\\n\\n<supplied_json_schema>\\n{\\n  \\\"$schema\\\": \\\"https://json-schema.org/draft/2020-12/schema\\\",\\n  \\\"type\\\": \\\"object\\\",\\n  \\\"additionalProperties\\\": false,\\n  \\\"required\\\": [\\n    \\\"brief\\\",\\n    \\\"recommendation_score\\\",\\n    \\\"claim_sources\\\"\\n  ],\\n  \\\"properties\\\": {\\n    \\\"brief\\\": {\\n      \\\"type\\\": \\\"string\\\",\\n      \\\"minLength\\\": 1\\n    },\\n    \\\"recommendation_score\\\": {\\n      \\\"type\\\": \\\"integer\\\",\\n      \\\"minimum\\\": -3,\\n      \\\"maximum\\\": 3\\n    },\\n    \\\"claim_sources\\\": {\\n      \\\"type\\\": \\\"array\\\",\\n      \\\"minItems\\\": 1,\\n      \\\"maxItems\\\": 8,\\n      \\\"items\\\": {\\n        \\\"type\\\": \\\"object\\\",\\n        \\\"additionalProperties\\\": false,\\n        \\\"required\\\": [\\n          \\\"claim\\\",\\n          \\\"card_ids\\\"\\n        ],\\n        \\\"properties\\\": {\\n          \\\"claim\\\": {\\n            \\\"type\\\": \\\"string\\\",\\n            \\\"minLength\\\": 1,\\n            \\\"maxLength\\\": 240\\n          },\\n          \\\"card_ids\\\": {\\n            \\\"type\\\": \\\"array\\\",\\n            \\\"minItems\\\": 1,\\n            \\\"maxItems\\\": 6,\\n            \\\"items\\\": {\\n              \\\"type\\\": \\\"string\\\",\\n              \\\"minLength\\\": 1,\\n              \\\"enum\\\": [\\n                \\\"K5E1ABB392F\\\",\\n                \\\"KEE61226E73\\\",\\n                \\\"K2663625666\\\",\\n                \\\"K5962EFE472\\\",\\n                \\\"K479892705E\\\",\\n                \\\"KC63E9E9360\\\"\\n              ]\\n            }\\n          }\\n        }\\n      }\\n    }\\n  }\\n}\\n</supplied_json_schema>\\n\"}], \"max_tokens\": 4000, \"temperature\": 0, \"top_p\": 1, \"provider\": {\"require_parameters\": true, \"data_collection\": \"allow\", \"only\": [\"nvidia\"], \"allow_fallbacks\": false}, \"reasoning\": {\"max_tokens\": 800, \"exclude\": true}}"
+      },
+      "response_body": "{\"error\":{\"message\":\"Upstream error from Nvidia: ResourceExhausted: Worker local total request limit reached (66/32)\",\"code\":502}}",
+      "response_headers": {
+        "content-type": "application/json",
+        "date": "Sun, 02 Aug 2026 20:51:11 GMT"
+      },
+      "schema_attempt": 1,
+      "scorable_system_failure": true,
+      "started_at": "2026-08-02T20:51:10.686271+00:00",
+      "status_code": 502,
+      "transport_attempt": 1
+    }
+  ],
+  "validation_errors": []
+}

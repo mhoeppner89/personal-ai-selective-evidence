@@ -1,0 +1,104 @@
+{
+  "policy_id": "H05",
+  "title": "Online Safety Bill",
+  "domain": "technology_data",
+  "source": {
+    "canonical_url": "https://bills.parliament.uk/publications/49379/documents/2738",
+    "published_date": "2023-01-18",
+    "file_sha256": "afb6e7f96c10a793b5d84e448eabe0405dbdd557e63b3e41ec23bf14a83af040"
+  },
+  "assessed_option": "Create an independently enforced online-safety duty-of-care framework requiring covered services to assess and mitigate illegal and harmful content risks.",
+  "counterfactual": "Continue platform liability only for illegal content they host, without a legal framework for harmful but legal content and activity.",
+  "cards": [
+    {
+      "card_id": "H05-C01",
+      "category": "benefit",
+      "title": "Reduced online harm",
+      "index_snippet": "reduce online harm on an average annual basis by between 1.5-2.7%",
+      "source_passage": "reduce online harm on an average annual basis by between 1.5-2.7%",
+      "source_location": "PDF PAGE 3 — Summary analysis, break-even benefits",
+      "content_sha256": "1a5f4e7971277a2188c0157d8ad70231a113f651df3d9b9a958c90af550e5267"
+    },
+    {
+      "card_id": "H05-C02",
+      "category": "benefit",
+      "title": "More effective law enforcement",
+      "index_snippet": "Improved efficacy of law enforcement and crime prevention for illegal content and behaviour online",
+      "source_passage": "Improved efficacy of law enforcement and crime prevention for illegal content and behaviour online",
+      "source_location": "PDF PAGE 3 — Summary analysis, non-monetised benefits",
+      "content_sha256": "30e1bd83e3bca337eb56bf49455fd5e942da8fd08e8b5300bd9b384ec35be75b"
+    },
+    {
+      "card_id": "H05-C03",
+      "category": "benefit",
+      "title": "Higher media literacy and self-protection",
+      "index_snippet": "Increases in levels of media literacy or the ability of users to keep themselves safe online",
+      "source_passage": "Increases in levels of media literacy or the ability of users to keep themselves safe online",
+      "source_location": "PDF PAGE 3 — Summary analysis, non-monetised benefits",
+      "content_sha256": "600cc49fe4a3989336211b1afe2a5d1dea3cd87c08a9c828512463006f6f0410"
+    },
+    {
+      "card_id": "H05-C04",
+      "category": "benefit",
+      "title": "SafetyTech growth, businesses and jobs",
+      "index_snippet": "The SafetyTech sector could grow in revenue, profit, gross value added, number of businesses, and jobs.",
+      "source_passage": "Expansion of the SafetyTech sector through increased growth (as measured by revenue, profit and GVA), businesses, and jobs.",
+      "source_location": "PDF PAGE 3 — Summary analysis, non-monetised benefits",
+      "content_sha256": "2852c8b965196f16cfed6449debf91cff1a2bc19ab7c0d3646d977332b209aa5"
+    },
+    {
+      "card_id": "H05-C05",
+      "category": "cost",
+      "title": "Regulation familiarisation costs",
+      "index_snippet": "reading and understanding the regulations (£9.6m-£17.5m)",
+      "source_passage": "reading and understanding the regulations (£9.6m-£17.5m)",
+      "source_location": "PDF PAGE 2 — Summary analysis, transition costs",
+      "content_sha256": "94206ac5cbfcf15b12ce679da64749839d2a5aeca30ae593af8cbd80bb59361d"
+    },
+    {
+      "card_id": "H05-C06",
+      "category": "cost",
+      "title": "User-reporting mechanism costs",
+      "index_snippet": "ensuring they have a user reporting mechanism in place (£17.7m-£33.8m)",
+      "source_passage": "ensuring they have a user reporting mechanism in place (£17.7m-£33.8m)",
+      "source_location": "PDF PAGE 2 — Summary analysis, transition costs",
+      "content_sha256": "454f146dfa9c701a607542abeb3e43f5713ce6f5c5b0bb133643e164a36ee870"
+    },
+    {
+      "card_id": "H05-C07",
+      "category": "cost",
+      "title": "Content-moderation costs",
+      "index_snippet": "potential additional content moderation (£1,319.1m-£2,486.2m)",
+      "source_passage": "potential additional content moderation (£1,319.1m-£2,486.2m)",
+      "source_location": "PDF PAGE 2 — Summary analysis, ongoing costs",
+      "content_sha256": "b43fcca0c9906d98e406c0b400525973e31ebcbc5cc80c2c2eab9d84aded4c00"
+    },
+    {
+      "card_id": "H05-C08",
+      "category": "cost",
+      "title": "Age-assurance costs",
+      "index_snippet": "employing age assurance systems (£17.9m-£89.6m)",
+      "source_passage": "employing age assurance systems (£17.9m-£89.6m)",
+      "source_location": "PDF PAGE 2 — Summary analysis, ongoing costs",
+      "content_sha256": "bf4925c6822596255d57f15021e9814742f3437099b6de7c7e50e7aa150f89e6"
+    },
+    {
+      "card_id": "H05-C09",
+      "category": "uncertainty",
+      "title": "Number of platforms in scope",
+      "index_snippet": "The number of platforms covered by the framework is a key assumption.",
+      "source_passage": "The key assumptions for this option are: ● the number of platforms in scope of the framework",
+      "source_location": "PDF PAGE 3 — Summary analysis, assumptions",
+      "content_sha256": "a6a9d0d3a9e5553bc9fe8ae73aabed6c895dcbcd17021d6c815136c52ce10e03"
+    },
+    {
+      "card_id": "H05-C10",
+      "category": "alternative",
+      "title": "Limited risk-based duty of care",
+      "index_snippet": "A limited option would impose a duty of care for user-generated content, covering illegal harm and harm to children.",
+      "source_passage": "limited risk based scope: A duty of care for UGC and activity addressing illegal harm, and safeguarding children from both illegal and harmful content and activity. Duties are set out in primary legislation and guidelines or codes of practice.",
+      "source_location": "PDF PAGE 13 — pages 13-14, additional options",
+      "content_sha256": "9ac2718489cb8012f9433d6fba7ac851eca21a67336a6f5bdeb7686f71a82a5e"
+    }
+  ]
+}

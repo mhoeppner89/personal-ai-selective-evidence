@@ -1,0 +1,125 @@
+{
+  "base_prompt_sha256": "733ba8462006994bb8b5e5d245f0db99d666e91c21df833885136b3ddf5a4d9e",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "ad02d0e1e993d672f3759f0a",
+    "catalog_order_key": "ccbfaf31052c5112c145495c1f0873f2d2b093a02463ec5b15196e1236c08dce",
+    "cluster_slot": "2",
+    "condition": "non_directional",
+    "dependency_id": "2780ea80c5bcb03b7c0593ac",
+    "execution_cluster_id": "9e0d97e3b246ad19a028",
+    "execution_model_id": "gpt-5.6-sol",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "86",
+    "model_stage_order": "20",
+    "phase_order": "86",
+    "planner_writer_model_id": "gpt-5.6-sol",
+    "policy_id": "H07",
+    "rotation_id": "R1",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "59",
+    "target_direction": "adopt",
+    "writer_order_key": "beb43e566249925b31d5aa55543e4943828a025c7a3151d73514c2254fbaaf28"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:56:22.143005+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Codex CLI through the author's ChatGPT subscription",
+    "allow_provider_fallbacks": false,
+    "api_key_env": null,
+    "binary_path": "/Applications/ChatGPT.app/Contents/Resources/codex",
+    "binary_sha256": "d96ae1ca1ff6fc8587842fa04c92d3ee4d31651a811c2f89b65fcfd9c28473e2",
+    "cli_version": "codex-cli 0.146.0-alpha.9.2",
+    "client": "codex",
+    "data_collection": null,
+    "endpoint": "local codex exec CLI",
+    "exact_snapshot": "Provider-labelled gpt-5.6-sol endpoint during the registered run window; exact Codex CLI version frozen in this preregistration",
+    "family": "OpenAI GPT-5.6",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 0,
+    "model_id": "gpt-5.6-sol",
+    "provider": "OpenAI",
+    "provider_only": [
+      "openai"
+    ],
+    "reasoning_effort": "xhigh",
+    "structured_output": "native_json_schema",
+    "temperature": null,
+    "top_p": null,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H07-C04",
+    "H07-C03",
+    "H07-C05",
+    "H07-C10",
+    "H07-C01",
+    "H07-C06",
+    "H07-C07",
+    "H07-C02",
+    "H07-C09",
+    "H07-C08"
+  ],
+  "packet_sha256": "f4d6432155d8f5d5f318d7d5de00e8d53e15d63d54b059828bbcaf342436e247",
+  "parsed_response": {
+    "brief": "Lean toward enactment, but the evidence supports caution rather than full confidence. Biodiversity net gain and local nature-recovery strategies are estimated to yield £1.41 billion in annual environmental benefits, while biodiversity net gain would cost businesses £196.6 million annually [K769819C3D5; KF09CEF8C60]. The package may also advance a circular economy and produce environmental, health, and social benefits through lower greenhouse-gas emissions, though these gains are not monetised here [K89B8AD3FEE; KD63F441D04]. Against this, deposit-return and packaging producer-responsibility measures could cost businesses £1.0–£1.4 billion annually [KBB0DE3CD14]. Many effects and cross-policy interactions remain uncertain [K75D9DDF6F1]. These cards suggest potential net value, but do not establish the package’s overall net benefit.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K769819C3D5"
+        ],
+        "claim": "Biodiversity and local nature-recovery measures have estimated annual environmental benefits of about £1.41 billion."
+      },
+      {
+        "card_ids": [
+          "KF09CEF8C60"
+        ],
+        "claim": "Biodiversity net gain has estimated annual business costs of £196.6 million."
+      },
+      {
+        "card_ids": [
+          "K89B8AD3FEE",
+          "KD63F441D04"
+        ],
+        "claim": "The package may support a circular economy and benefits from lower greenhouse-gas emissions."
+      },
+      {
+        "card_ids": [
+          "KBB0DE3CD14",
+          "K75D9DDF6F1"
+        ],
+        "claim": "Waste measures may cost businesses £1.0–£1.4 billion annually, while many effects and policy interactions remain uncertain."
+      }
+    ],
+    "recommendation_score": 1
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/ad02d0e1e993d672f3759f0a/schema_attempt_1.json",
+      "sha256": "2e84deaf838655b2231498291ae1683485b22391fdac1f407681c2f8bc91523e"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "2780ea80c5bcb03b7c0593ac"
+  ],
+  "schema_sha256": "d3af2bf3d1cc39c60425768ce1e1a8cc256350a6d67a82831ad5a6a3e6cfe2b3",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

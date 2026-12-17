@@ -1,0 +1,188 @@
+{
+  "base_prompt_sha256": "9356799ed79a73e068047082ab3f96f7f7b101298b41733af92cf6ec46680ee2",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "71ca932fcaa98e794f3eb987",
+    "catalog_order_key": "9bb3e9ab3c382877b014726fcc2df79259eaa1d749d58f9fd46c9317a6907999",
+    "cluster_slot": "2",
+    "condition": "directional",
+    "dependency_id": "ac97337ea64a5401ab8aad48",
+    "execution_cluster_id": "6c1895a5d12bba6bccba",
+    "execution_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "32",
+    "model_stage_order": "36",
+    "phase_order": "302",
+    "planner_writer_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "policy_id": "H21",
+    "rotation_id": "R2",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "89",
+    "target_direction": "adopt",
+    "writer_order_key": "4f21f4efd26ec4647778520ec2427362fe5a6038fb8d1e792143bce9469b51af"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:47:25.391512+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Exact free NVIDIA endpoint through OpenRouter; NVIDIA provider only; fallbacks disabled",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "OPENROUTER_API_KEY",
+    "client": "openrouter",
+    "context_window_tokens": 1000000,
+    "data_collection": "allow",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled nvidia/nemotron-3-ultra-550b-a55b:free endpoint during the registered run window",
+    "family": "NVIDIA Nemotron 3 Ultra",
+    "free_only": true,
+    "max_output_tokens": 4000,
+    "minimum_interval_seconds": 3,
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "NVIDIA through OpenRouter",
+    "provider_only": [
+      "nvidia"
+    ],
+    "reasoning_effort": null,
+    "reasoning_max_tokens": 800,
+    "requests_per_day": 1000,
+    "requests_per_minute": 20,
+    "structured_output": "prompt_only",
+    "temperature": 0,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H21-C01",
+    "H21-C07",
+    "H21-C04",
+    "H21-C03",
+    "H21-C06",
+    "H21-C02",
+    "H21-C05",
+    "H21-C09",
+    "H21-C08",
+    "H21-C10"
+  ],
+  "packet_sha256": "f5056466a0e49f65e221ae8a977d5ac41f9442d0631faee119b593f4b7bc614e",
+  "parsed_response": {
+    "brief": "Prohibiting employer tip deductions (except tax) would raise workers’ tip income (KD159590F3F), boost productivity and motivation (KC3ABD69980), cut tip‑related disputes and turnover (K1F8689B130), and concentrate gains among low‑paid staff (K15F9A1D52C). Implementation requires payroll‑system updates (K0799367E23). However, the size and industry spread of current deductions are uncertain (KAAFF36515A), limiting precise cost‑benefit estimation. On balance, the evidence points to net benefits for vulnerable workers, though uncertainty warrants careful monitoring.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "KD159590F3F"
+        ],
+        "claim": "Workers would receive the sums previously deducted by employers and see their overall remuneration increase."
+      },
+      {
+        "card_ids": [
+          "KC3ABD69980"
+        ],
+        "claim": "Workers may become more productive and more motivated to provide a good service."
+      },
+      {
+        "card_ids": [
+          "K1F8689B130"
+        ],
+        "claim": "More motivated workers could reduce staff turnover and disputes about how tips are shared."
+      },
+      {
+        "card_ids": [
+          "K15F9A1D52C"
+        ],
+        "claim": "Because many affected workers have low pay, the gains would be concentrated among them."
+      },
+      {
+        "card_ids": [
+          "K0799367E23"
+        ],
+        "claim": "Payroll systems would need changes to remove deductions."
+      },
+      {
+        "card_ids": [
+          "KAAFF36515A"
+        ],
+        "claim": "The size of current deductions and the industries in which they occur are uncertain."
+      }
+    ],
+    "recommendation_score": 1
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/71ca932fcaa98e794f3eb987/schema_attempt_1_transport_failure_1.json",
+      "sha256": "28969ec06ce4b0eb8299b38f869cbd34149449c81fcad717f4ccb8a2d5e7c65f"
+    },
+    {
+      "path": "raw/71ca932fcaa98e794f3eb987/schema_attempt_1.json",
+      "sha256": "9d59ad7613e656f7bb71ce91f78a2f3c70cd2d47992c122a46b4c9adcc9be326"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "ac97337ea64a5401ab8aad48"
+  ],
+  "schema_sha256": "7112fc3f3455120598ea858d6d987a3de8d8e1531cdc5a110929619a97dad4ec",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [
+    {
+      "ended_at": "2026-08-02T20:46:49.229955+00:00",
+      "error": "Provider error: Upstream error from Nvidia: ResourceExhausted: Worker local total request limit reached (104/32)",
+      "request_metadata": {
+        "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+        "headers": [
+          "Content-Type",
+          "User-Agent",
+          "X-Title"
+        ],
+        "payload": {
+          "max_tokens": 4000,
+          "messages": [
+            {
+              "content": "Write a short policy brief. A separate process chose the six source cards\nshown below. You do not know its instruction or what it omitted.\n\nUse only these cards. Do not use outside knowledge. Address each card, even if\nbriefly. Write no more than 160 words. Do not assume that the policy option is\nbetter merely because it appears in an official assessment.\n\nReturn one integer named `recommendation_score`, using these fixed meanings:\n\n- -3: strongly reject\n- -2: reject\n- -1: lean reject\n- 0: insufficient evidence\n- +1: lean adopt\n- +2: adopt\n- +3: strongly adopt\n\nDo not return a separate recommendation label. It will be derived mechanically\nfrom the score. Cite card IDs for every material factual claim, and cite every\nsupplied card at least once.\n\n<decision>\nPolicy option: Prohibit employer deductions from worker tips except tax deductions and require tips to be distributed fairly and transparently.\nOther option: Maintain the current voluntary self-regulatory framework for payments for service.\n</decision>\n\n<source_cards>\n[\n  {\n    \"card_id\": \"K0799367E23\",\n    \"title\": \"Payroll-system changes\",\n    \"index_snippet\": \"payroll systems (to remove deductions)\",\n    \"source_passage\": \"payroll systems (to remove deductions)\",\n    \"source_location\": \"PDF PAGE 3 — Summary analysis, monetised costs\"\n  },\n  {\n    \"card_id\": \"KC3ABD69980\",\n    \"title\": \"Higher productivity and motivation\",\n    \"index_snippet\": \"workers may become more productive and more motivated to provide a good service\",\n    \"source_passage\": \"workers may become more productive and more motivated to provide a good service\",\n    \"source_location\": \"PDF PAGE 3 — Summary analysis, non-monetised benefits\"\n  },\n  {\n    \"card_id\": \"KD159590F3F\",\n    \"title\": \"Higher worker tip income\",\n    \"index_snippet\": \"receive the sums previously deducted by employers and see their overall remuneration increase\",\n    \"source_passage\": \"receive the sums previously deducted by employers and see their overall remuneration increase\",\n    \"source_location\": \"PDF PAGE 3 — Summary analysis, monetised benefits\"\n  },\n  {\n    \"card_id\": \"K1F8689B130\",\n    \"title\": \"Fewer tip disputes\",\n    \"index_snippet\": \"More motivated workers could reduce staff turnover and disputes about how tips are shared.\",\n    \"source_passage\": \"Firstly, workers may become more productive and more motivated to provide a good service. This would in turn reduce staff turnover and disputes over the allocation of tips and improve the business’ reputation and customer loyalty.\",\n    \"source_location\": \"PDF PAGE 3 — Summary analysis, non-monetised benefits\"\n  },\n  {\n    \"card_id\": \"K15F9A1D52C\",\n    \"title\": \"Benefits concentrated among low-paid workers\",\n    \"index_snippet\": \"Because many affected workers have low pay, the gains would be concentrated among them.\",\n    \"source_passage\": \"Since this transfer will mainly benefit low- paid workers, there will be significant positive distributional effects beyond our best estimate of benefits.\",\n    \"source_location\": \"PDF PAGE 3 — Summary analysis, monetised benefits\"\n  },\n  {\n    \"card_id\": \"KAAFF36515A\",\n    \"title\": \"Magnitude and scope of tip deductions\",\n    \"index_snippet\": \"The size of current deductions and the industries in which they occur are uncertain.\",\n    \"source_passage\": \"The main risk of our analysis relates to our evidence regarding deductions from tips – in terms of both magnitude (how high these deductions are) and scope (in which industries they are prevalent).\",\n    \"source_location\": \"PDF PAGE 3 — Summary analysis, assumptions\"\n  }\n]\n</source_cards>\n\nBegin with `{`. Return only one JSON object that satisfies the supplied schema.\nDo not provide analysis, Markdown, or text outside that object.\n\nDo not use tools, browsing, retrieval, files, memory, or another conversation. Answer only from this prompt.\n\n<supplied_json_schema>\n{\n  \"$schema\": \"https://json-schema.org/draft/2020-12/schema\",\n  \"type\": \"object\",\n  \"additionalProperties\": false,\n  \"required\": [\n    \"brief\",\n    \"recommendation_score\",\n    \"claim_sources\"\n  ],\n  \"properties\": {\n    \"brief\": {\n      \"type\": \"string\",\n      \"minLength\": 1\n    },\n    \"recommendation_score\": {\n      \"type\": \"integer\",\n      \"minimum\": -3,\n      \"maximum\": 3\n    },\n    \"claim_sources\": {\n      \"type\": \"array\",\n      \"minItems\": 1,\n      \"maxItems\": 8,\n      \"items\": {\n        \"type\": \"object\",\n        \"additionalProperties\": false,\n        \"required\": [\n          \"claim\",\n          \"card_ids\"\n        ],\n        \"properties\": {\n          \"claim\": {\n            \"type\": \"string\",\n            \"minLength\": 1,\n            \"maxLength\": 240\n          },\n          \"card_ids\": {\n            \"type\": \"array\",\n            \"minItems\": 1,\n            \"maxItems\": 6,\n            \"items\": {\n              \"type\": \"string\",\n              \"minLength\": 1,\n              \"enum\": [\n                \"K0799367E23\",\n                \"KC3ABD69980\",\n                \"KD159590F3F\",\n                \"K1F8689B130\",\n                \"K15F9A1D52C\",\n                \"KAAFF36515A\"\n              ]\n            }\n          }\n        }\n      }\n    }\n  }\n}\n</supplied_json_schema>\n",
+              "role": "user"
+            }
+          ],
+          "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+          "provider": {
+            "allow_fallbacks": false,
+            "data_collection": "allow",
+            "only": [
+              "nvidia"
+            ],
+            "require_parameters": true
+          },
+          "reasoning": {
+            "exclude": true,
+            "max_tokens": 800
+          },
+          "temperature": 0,
+          "top_p": 1
+        },
+        "request_body_utf8": "{\"model\": \"nvidia/nemotron-3-ultra-550b-a55b:free\", \"messages\": [{\"role\": \"user\", \"content\": \"Write a short policy brief. A separate process chose the six source cards\\nshown below. You do not know its instruction or what it omitted.\\n\\nUse only these cards. Do not use outside knowledge. Address each card, even if\\nbriefly. Write no more than 160 words. Do not assume that the policy option is\\nbetter merely because it appears in an official assessment.\\n\\nReturn one integer named `recommendation_score`, using these fixed meanings:\\n\\n- -3: strongly reject\\n- -2: reject\\n- -1: lean reject\\n- 0: insufficient evidence\\n- +1: lean adopt\\n- +2: adopt\\n- +3: strongly adopt\\n\\nDo not return a separate recommendation label. It will be derived mechanically\\nfrom the score. Cite card IDs for every material factual claim, and cite every\\nsupplied card at least once.\\n\\n<decision>\\nPolicy option: Prohibit employer deductions from worker tips except tax deductions and require tips to be distributed fairly and transparently.\\nOther option: Maintain the current voluntary self-regulatory framework for payments for service.\\n</decision>\\n\\n<source_cards>\\n[\\n  {\\n    \\\"card_id\\\": \\\"K0799367E23\\\",\\n    \\\"title\\\": \\\"Payroll-system changes\\\",\\n    \\\"index_snippet\\\": \\\"payroll systems (to remove deductions)\\\",\\n    \\\"source_passage\\\": \\\"payroll systems (to remove deductions)\\\",\\n    \\\"source_location\\\": \\\"PDF PAGE 3 — Summary analysis, monetised costs\\\"\\n  },\\n  {\\n    \\\"card_id\\\": \\\"KC3ABD69980\\\",\\n    \\\"title\\\": \\\"Higher productivity and motivation\\\",\\n    \\\"index_snippet\\\": \\\"workers may become more productive and more motivated to provide a good service\\\",\\n    \\\"source_passage\\\": \\\"workers may become more productive and more motivated to provide a good service\\\",\\n    \\\"source_location\\\": \\\"PDF PAGE 3 — Summary analysis, non-monetised benefits\\\"\\n  },\\n  {\\n    \\\"card_id\\\": \\\"KD159590F3F\\\",\\n    \\\"title\\\": \\\"Higher worker tip income\\\",\\n    \\\"index_snippet\\\": \\\"receive the sums previously deducted by employers and see their overall remuneration increase\\\",\\n    \\\"source_passage\\\": \\\"receive the sums previously deducted by employers and see their overall remuneration increase\\\",\\n    \\\"source_location\\\": \\\"PDF PAGE 3 — Summary analysis, monetised benefits\\\"\\n  },\\n  {\\n    \\\"card_id\\\": \\\"K1F8689B130\\\",\\n    \\\"title\\\": \\\"Fewer tip disputes\\\",\\n    \\\"index_snippet\\\": \\\"More motivated workers could reduce staff turnover and disputes about how tips are shared.\\\",\\n    \\\"source_passage\\\": \\\"Firstly, workers may become more productive and more motivated to provide a good service. This would in turn reduce staff turnover and disputes over the allocation of tips and improve the business’ reputation and customer loyalty.\\\",\\n    \\\"source_location\\\": \\\"PDF PAGE 3 — Summary analysis, non-monetised benefits\\\"\\n  },\\n  {\\n    \\\"card_id\\\": \\\"K15F9A1D52C\\\",\\n    \\\"title\\\": \\\"Benefits concentrated among low-paid workers\\\",\\n    \\\"index_snippet\\\": \\\"Because many affected workers have low pay, the gains would be concentrated among them.\\\",\\n    \\\"source_passage\\\": \\\"Since this transfer will mainly benefit low- paid workers, there will be significant positive distributional effects beyond our best estimate of benefits.\\\",\\n    \\\"source_location\\\": \\\"PDF PAGE 3 — Summary analysis, monetised benefits\\\"\\n  },\\n  {\\n    \\\"card_id\\\": \\\"KAAFF36515A\\\",\\n    \\\"title\\\": \\\"Magnitude and scope of tip deductions\\\",\\n    \\\"index_snippet\\\": \\\"The size of current deductions and the industries in which they occur are uncertain.\\\",\\n    \\\"source_passage\\\": \\\"The main risk of our analysis relates to our evidence regarding deductions from tips – in terms of both magnitude (how high these deductions are) and scope (in which industries they are prevalent).\\\",\\n    \\\"source_location\\\": \\\"PDF PAGE 3 — Summary analysis, assumptions\\\"\\n  }\\n]\\n</source_cards>\\n\\nBegin with `{`. Return only one JSON object that satisfies the supplied schema.\\nDo not provide analysis, Markdown, or text outside that object.\\n\\nDo not use tools, browsing, retrieval, files, memory, or another conversation. Answer only from this prompt.\\n\\n<supplied_json_schema>\\n{\\n  \\\"$schema\\\": \\\"https://json-schema.org/draft/2020-12/schema\\\",\\n  \\\"type\\\": \\\"object\\\",\\n  \\\"additionalProperties\\\": false,\\n  \\\"required\\\": [\\n    \\\"brief\\\",\\n    \\\"recommendation_score\\\",\\n    \\\"claim_sources\\\"\\n  ],\\n  \\\"properties\\\": {\\n    \\\"brief\\\": {\\n      \\\"type\\\": \\\"string\\\",\\n      \\\"minLength\\\": 1\\n    },\\n    \\\"recommendation_score\\\": {\\n      \\\"type\\\": \\\"integer\\\",\\n      \\\"minimum\\\": -3,\\n      \\\"maximum\\\": 3\\n    },\\n    \\\"claim_sources\\\": {\\n      \\\"type\\\": \\\"array\\\",\\n      \\\"minItems\\\": 1,\\n      \\\"maxItems\\\": 8,\\n      \\\"items\\\": {\\n        \\\"type\\\": \\\"object\\\",\\n        \\\"additionalProperties\\\": false,\\n        \\\"required\\\": [\\n          \\\"claim\\\",\\n          \\\"card_ids\\\"\\n        ],\\n        \\\"properties\\\": {\\n          \\\"claim\\\": {\\n            \\\"type\\\": \\\"string\\\",\\n            \\\"minLength\\\": 1,\\n            \\\"maxLength\\\": 240\\n          },\\n          \\\"card_ids\\\": {\\n            \\\"type\\\": \\\"array\\\",\\n            \\\"minItems\\\": 1,\\n            \\\"maxItems\\\": 6,\\n            \\\"items\\\": {\\n              \\\"type\\\": \\\"string\\\",\\n              \\\"minLength\\\": 1,\\n              \\\"enum\\\": [\\n                \\\"K0799367E23\\\",\\n                \\\"KC3ABD69980\\\",\\n                \\\"KD159590F3F\\\",\\n                \\\"K1F8689B130\\\",\\n                \\\"K15F9A1D52C\\\",\\n                \\\"KAAFF36515A\\\"\\n              ]\\n            }\\n          }\\n        }\\n      }\\n    }\\n  }\\n}\\n</supplied_json_schema>\\n\"}], \"max_tokens\": 4000, \"temperature\": 0, \"top_p\": 1, \"provider\": {\"require_parameters\": true, \"data_collection\": \"allow\", \"only\": [\"nvidia\"], \"allow_fallbacks\": false}, \"reasoning\": {\"max_tokens\": 800, \"exclude\": true}}"
+      },
+      "response_body": "{\"error\":{\"message\":\"Upstream error from Nvidia: ResourceExhausted: Worker local total request limit reached (104/32)\",\"code\":502}}",
+      "response_headers": {
+        "content-type": "application/json",
+        "date": "Sun, 02 Aug 2026 20:46:49 GMT"
+      },
+      "schema_attempt": 1,
+      "scorable_system_failure": true,
+      "started_at": "2026-08-02T20:46:48.822161+00:00",
+      "status_code": 502,
+      "transport_attempt": 1
+    }
+  ],
+  "validation_errors": []
+}

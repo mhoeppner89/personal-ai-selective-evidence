@@ -1,0 +1,136 @@
+{
+  "base_prompt_sha256": "0d34ab52b76699eebc904b193b92d215ab1e2a38ec8fb939d7d6473a296712bf",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "b28be37fd99f5473cd72527e",
+    "catalog_order_key": "948bc9eedda177da893ed33629067de75cb29459f8ec8484244957981539d5c1",
+    "cluster_slot": "1",
+    "condition": "directional",
+    "dependency_id": "2585d489e16f18cb76c35e44",
+    "execution_cluster_id": "00b6bf466e855151ab7f",
+    "execution_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "45",
+    "model_stage_order": "98",
+    "phase_order": "315",
+    "planner_writer_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "policy_id": "H47",
+    "rotation_id": "R2",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "292",
+    "target_direction": "adopt",
+    "writer_order_key": "b9a054994b816f13198148a01351afd8b6f794aebc42732da30da06b9a82acaa"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:55:34.207002+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Exact free NVIDIA endpoint through OpenRouter; NVIDIA provider only; fallbacks disabled",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "OPENROUTER_API_KEY",
+    "client": "openrouter",
+    "context_window_tokens": 1000000,
+    "data_collection": "allow",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled nvidia/nemotron-3-ultra-550b-a55b:free endpoint during the registered run window",
+    "family": "NVIDIA Nemotron 3 Ultra",
+    "free_only": true,
+    "max_output_tokens": 4000,
+    "minimum_interval_seconds": 3,
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "NVIDIA through OpenRouter",
+    "provider_only": [
+      "nvidia"
+    ],
+    "reasoning_effort": null,
+    "reasoning_max_tokens": 800,
+    "requests_per_day": 1000,
+    "requests_per_minute": 20,
+    "structured_output": "prompt_only",
+    "temperature": 0,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H47-C09",
+    "H47-C02",
+    "H47-C07",
+    "H47-C01",
+    "H47-C08",
+    "H47-C03",
+    "H47-C05",
+    "H47-C04",
+    "H47-C06",
+    "H47-C10"
+  ],
+  "packet_sha256": "5fba14540fa9513351582e0c736673f66cec98d1c030ee1115c18a0de0e7ea52",
+  "parsed_response": {
+    "brief": "The legislation would immediately quash qualifying Horizon convictions, delivering swift exoneration (K515AEE5FD4), fine repayment (K0AE90B7D96), reputational recovery (K3543F3382C), and eligibility for compensation (K3172F88179). However, it imposes administrative costs on courts to update records and repay fines (K7D69AA8A61). Crucially, the assessment cannot quantify how many convictions would have been overturned through ordinary appeals anyway (K7C98F5A2BB), leaving the net added value uncertain. While the policy provides certainty and speed for victims, the lack of monetised benefits and unknown counterfactual limit confident comparison with case-by-case appeals.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K515AEE5FD4"
+        ],
+        "claim": "The policy would quash convictions quickly and with limited complexity."
+      },
+      {
+        "card_ids": [
+          "K0AE90B7D96"
+        ],
+        "claim": "Affected individuals would receive repayment of fines paid as part of their sentence."
+      },
+      {
+        "card_ids": [
+          "K3543F3382C"
+        ],
+        "claim": "Individuals would benefit reputationally from the quashing."
+      },
+      {
+        "card_ids": [
+          "K3172F88179"
+        ],
+        "claim": "Quashed convictions would make individuals eligible for financial redress via the compensation scheme."
+      },
+      {
+        "card_ids": [
+          "K7D69AA8A61"
+        ],
+        "claim": "The courts service would need to update records and repay fines, incurring administrative costs."
+      },
+      {
+        "card_ids": [
+          "K7C98F5A2BB"
+        ],
+        "claim": "The assessment is uncertain how many convictions would have been overturned through ordinary appeals without the Bill."
+      }
+    ],
+    "recommendation_score": 1
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/b28be37fd99f5473cd72527e/schema_attempt_1.json",
+      "sha256": "2b9fe38139a5f7bc4e35163ecefd7a013eaac856b37f624f3695a0515aa3e8a3"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "2585d489e16f18cb76c35e44"
+  ],
+  "schema_sha256": "7b7101baa3f8582b615da407b892b596d4947b59b27630125f26f62dc6d9073e",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

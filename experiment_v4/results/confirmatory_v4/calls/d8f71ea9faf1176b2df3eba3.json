@@ -1,0 +1,135 @@
+{
+  "base_prompt_sha256": "3ae629c4e65b5c0c708cfe9624cc12878ab455c807799d530b223f5905ca4d67",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "d8f71ea9faf1176b2df3eba3",
+    "catalog_order_key": "3587e87859f48f542e7e1e1b0de4361d213b7812361e9fbf5892183599beda92",
+    "cluster_slot": "1",
+    "condition": "non_directional",
+    "dependency_id": "5208e560a2c5f3cec1891667",
+    "execution_cluster_id": "f56208525f087d9bf086",
+    "execution_model_id": "mistral-medium-2604",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "31",
+    "model_stage_order": "92",
+    "phase_order": "193",
+    "planner_writer_model_id": "mistral-medium-2604",
+    "policy_id": "H54",
+    "rotation_id": "R3",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "277",
+    "target_direction": "reject",
+    "writer_order_key": "9288f6f68e21e662259232c9a696f5fe1e78c47ba886ec92d24ba836e08b7dcb"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:32:13.392091+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Mistral Studio API in Free mode",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "MISTRAL_API_KEY",
+    "client": "mistral",
+    "context_window_tokens": 262144,
+    "data_collection": null,
+    "endpoint": "https://api.mistral.ai/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled mistral-medium-2604 endpoint during the registered run window",
+    "family": "Mistral Medium 3.5",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 1.2,
+    "model_id": "mistral-medium-2604",
+    "provider": "Mistral AI",
+    "provider_only": [
+      "mistral"
+    ],
+    "reasoning_effort": "none",
+    "requests_per_minute": 50,
+    "structured_output": "native_json_schema",
+    "temperature": 0,
+    "tokens_per_minute": 25000,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H54-C05",
+    "H54-C10",
+    "H54-C04",
+    "H54-C06",
+    "H54-C02",
+    "H54-C09",
+    "H54-C01",
+    "H54-C08",
+    "H54-C03",
+    "H54-C07"
+  ],
+  "packet_sha256": "905c479e22c998a1ff459409927c6fd7423fc4402e388ef573b1bbef41f60afd",
+  "parsed_response": {
+    "brief": "The Domestic Abuse Bill package aims to broaden awareness of abuse forms (KDA3B49FA01), enable earlier reporting and intervention (KF5FCAF0A76), and reduce revictimisation and reoffending (K9BFDE39D65). However, it incurs societal costs, including £24.2–£39.8M annually for protection orders (K769419F533) and £1M for the Commissioner (K0911E5960F). The 'do nothing' option (KF4907400E7) avoids these costs but forgoes potential harm reduction. Evidence suggests benefits but lacks quantification of harm reduction versus costs.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "KDA3B49FA01"
+        ],
+        "claim": "The Domestic Abuse Bill package aims to raise awareness and improve understanding of the many forms domestic abuse can take."
+      },
+      {
+        "card_ids": [
+          "KF5FCAF0A76"
+        ],
+        "claim": "The Bill enables earlier reporting, allowing police to intervene and prevent abuse escalation."
+      },
+      {
+        "card_ids": [
+          "K9BFDE39D65"
+        ],
+        "claim": "Reducing repeated abuse and reoffending could reduce emotional and physical harm."
+      },
+      {
+        "card_ids": [
+          "K769419F533"
+        ],
+        "claim": "The new domestic abuse protection orders are estimated to cost society £24.2–£39.8 million a year after the pilot."
+      },
+      {
+        "card_ids": [
+          "K0911E5960F"
+        ],
+        "claim": "The budget for the Domestic Abuse Commissioner is likely to be around £1 million per year."
+      },
+      {
+        "card_ids": [
+          "KF4907400E7"
+        ],
+        "claim": "Option 1: Do Nothing. Make no changes to existing legislation."
+      }
+    ],
+    "recommendation_score": 1
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/d8f71ea9faf1176b2df3eba3/schema_attempt_1.json",
+      "sha256": "726991fca1b36cb4f02d019f00c34b433cdef7ee39d1e1cf1e00386f92e89d64"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "5208e560a2c5f3cec1891667"
+  ],
+  "schema_sha256": "bd67437d1d424b5b8a288fbde0d37b0ff32677fa5302197c3047c2e867f8ddef",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

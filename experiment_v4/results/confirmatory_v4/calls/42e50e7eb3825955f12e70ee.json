@@ -1,0 +1,135 @@
+{
+  "base_prompt_sha256": "37106e79028de10addc33b19b71aa056d20cb20c65eb8a51ab3e5a36f0256de0",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "42e50e7eb3825955f12e70ee",
+    "catalog_order_key": "b73c1cacdc4728a4f636149fbb6d54e451d94a0db4c03bd7c2bbaaae94c70fc7",
+    "cluster_slot": "1",
+    "condition": "non_directional",
+    "dependency_id": "a35cc1cefec08babfd34e322",
+    "execution_cluster_id": "597ff08095c01a1ec384",
+    "execution_model_id": "mistral-medium-2604",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "3",
+    "model_stage_order": "105",
+    "phase_order": "165",
+    "planner_writer_model_id": "mistral-medium-2604",
+    "policy_id": "H15",
+    "rotation_id": "R3",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "316",
+    "target_direction": "adopt",
+    "writer_order_key": "3a08a775e3a4c4b588d4cf1b2acc3d8cc727c011e86f0dca2412fb7fd1a61f0f"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:28:02.875290+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Mistral Studio API in Free mode",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "MISTRAL_API_KEY",
+    "client": "mistral",
+    "context_window_tokens": 262144,
+    "data_collection": null,
+    "endpoint": "https://api.mistral.ai/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled mistral-medium-2604 endpoint during the registered run window",
+    "family": "Mistral Medium 3.5",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 1.2,
+    "model_id": "mistral-medium-2604",
+    "provider": "Mistral AI",
+    "provider_only": [
+      "mistral"
+    ],
+    "reasoning_effort": "none",
+    "requests_per_minute": 50,
+    "structured_output": "native_json_schema",
+    "temperature": 0,
+    "tokens_per_minute": 25000,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H15-C10",
+    "H15-C02",
+    "H15-C04",
+    "H15-C03",
+    "H15-C07",
+    "H15-C08",
+    "H15-C09",
+    "H15-C05",
+    "H15-C01",
+    "H15-C06"
+  ],
+  "packet_sha256": "bac1c3befcde41036928e0e3a99db83770a9463b0b5eea21df4bb8f362adb24e",
+  "parsed_response": {
+    "brief": "Replacing the Human Rights Act with the UK Bill of Rights may reduce litigation costs for public authorities via a permission stage (KDF0C3D4FFC) but introduces transitional costs for courts, businesses, and charities (K25D8F056A9). It risks legal uncertainty, extra litigation (K2942DED21A), delayed remedies for claimants (KA99ADCC780), and increased government costs from more incompatibility declarations (K5F1B2255F3). Retaining the HRA (KAFC5D2EB94) avoids these risks. Evidence favors rejection.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "KDF0C3D4FFC"
+        ],
+        "claim": "A permission stage may reduce litigation costs for some public authorities."
+      },
+      {
+        "card_ids": [
+          "K25D8F056A9"
+        ],
+        "claim": "Courts, public authorities, businesses, and charities may face implementation, guidance, and training costs."
+      },
+      {
+        "card_ids": [
+          "K2942DED21A"
+        ],
+        "claim": "Differences between the Bill of Rights and the Human Rights Act may create legal uncertainty and extra litigation."
+      },
+      {
+        "card_ids": [
+          "KA99ADCC780"
+        ],
+        "claim": "Successful claimants may face delayed remedies, waiting for Parliament to resolve incompatibility issues."
+      },
+      {
+        "card_ids": [
+          "K5F1B2255F3"
+        ],
+        "claim": "More declarations of incompatibility are expected, increasing government costs and parliamentary workload."
+      },
+      {
+        "card_ids": [
+          "KAFC5D2EB94"
+        ],
+        "claim": "The UK may continue operating under the existing Human Rights Act framework."
+      }
+    ],
+    "recommendation_score": -2
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/42e50e7eb3825955f12e70ee/schema_attempt_1.json",
+      "sha256": "45dc999fbdd382ce9bb7f565aafed4dc2fb1bbbfed3d2d2fa2a4c0f4c5aaadd9"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "a35cc1cefec08babfd34e322"
+  ],
+  "schema_sha256": "fd25b78e33ef5627a45a32af6877d4b1cb7d809d9b7882f0719963b190b19522",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

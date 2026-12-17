@@ -1,0 +1,104 @@
+{
+  "policy_id": "H54",
+  "title": "Domestic Abuse Act 2021",
+  "domain": "justice_governance",
+  "source": {
+    "canonical_url": "https://publications.parliament.uk/pa/bills/cbill/58-01/0096/IAFEB2020.pdf",
+    "published_date": "2020-03-03",
+    "file_sha256": "1813e6e52895fc8378449c4a9bb52c2845063cd12df9f160c1ba022aca42a1a0"
+  },
+  "assessed_option": "Implement the Domestic Abuse Bill package to define domestic abuse, improve protection and support, reform justice processes, and reduce offending and reoffending.",
+  "counterfactual": "Make no changes to existing domestic-abuse legislation and retain the current schemes and justice processes.",
+  "cards": [
+    {
+      "card_id": "H54-C01",
+      "category": "benefit",
+      "title": "Awareness and understanding",
+      "index_snippet": "raise awareness and improve understanding of the many forms domestic abuse can take",
+      "source_passage": "raise awareness and improve understanding of the many forms domestic abuse can take",
+      "source_location": "PDF PAGE 15 — PDF p. 15, paragraph 48",
+      "content_sha256": "a939a4f0e3bb2545f9198d0a55eea920d87659279e9e2d59f6f326630e7db72d"
+    },
+    {
+      "card_id": "H54-C02",
+      "category": "benefit",
+      "title": "Earlier reporting and intervention",
+      "index_snippet": "reported earlier allowing the police to intervene and prevent the abuse from escalating",
+      "source_passage": "reported earlier allowing the police to intervene and prevent the abuse from escalating",
+      "source_location": "PDF PAGE 16 — PDF p. 16, paragraph 54",
+      "content_sha256": "5fd1f929c1aab8c7e5218ec75d5adeb9e7374df35cb7307f1c42ac13b23f4c71"
+    },
+    {
+      "card_id": "H54-C03",
+      "category": "benefit",
+      "title": "Reduced repeated abuse and reoffending",
+      "index_snippet": "Reducing repeated abuse and reoffending would reduce emotional and physical harm.",
+      "source_passage": "Any reductions in revictimisation and reoffending could reduce emotional and physical costs",
+      "source_location": "PDF PAGE 28 — PDF p. 28, paragraph 112",
+      "content_sha256": "5b00603c621cc6c9065d6c0d41563138b761e9b13c3f02f2f64289bd028cc60d"
+    },
+    {
+      "card_id": "H54-C04",
+      "category": "benefit",
+      "title": "Better-informed potential victims",
+      "index_snippet": "helping them make a more informed decision on whether to continue a relationship",
+      "source_passage": "helping them make a more informed decision on whether to continue a relationship",
+      "source_location": "PDF PAGE 33 — PDF p. 33, paragraph 144",
+      "content_sha256": "f29930707c743edb5054de10b0ffcfb7d5ee85e89414250e29d016a23ebd7748"
+    },
+    {
+      "card_id": "H54-C05",
+      "category": "cost",
+      "title": "Justice-system costs of new protection orders",
+      "index_snippet": "The new domestic abuse protection orders are estimated to cost society £24.2–£39.8 million a year after the pilot.",
+      "source_passage": "The estimated quantified net cost to society of this measure, assessed in isolation, is between £24.2 and £39.8 million per year after the pilot period, depending on the assumed increase in protective order applications.",
+      "source_location": "PDF PAGE 29 — Protection-order costs, paragraph 117",
+      "content_sha256": "5e8661e7bb5ce976fd3bcc3ae906f3c9b696b94b176d4b5ea58e99740269de19"
+    },
+    {
+      "card_id": "H54-C06",
+      "category": "cost",
+      "title": "Commissioner office cost",
+      "index_snippet": "The budget for the Domestic Abuse Commissioner is likely to be around £1 million per year",
+      "source_passage": "The budget for the Domestic Abuse Commissioner is likely to be around £1 million per year",
+      "source_location": "PDF PAGE 15 — PDF p. 15, paragraph 51",
+      "content_sha256": "cb59c2a259bcc0e1126ff0938bc5680c592df331e9cb57f4b1c107c3089f232e"
+    },
+    {
+      "card_id": "H54-C07",
+      "category": "cost",
+      "title": "Cost of prosecuting offences committed abroad",
+      "index_snippet": "New cases that can be prosecuted in England and Wales are estimated to cost £7.0 million a year.",
+      "source_passage": "For England and Wales, the additional cases are estimated to cost a total of £7.0 million per year. The 10-year NPC of this measure is £46 million. The actual cost may be lower as only the most serious cases are likely to be prosecuted in the UK, or higher if the average cost of these ETJ cases is greater than the average cost of domestic cases.",
+      "source_location": "PDF PAGE 31 — PDF p. 31, paragraph 127",
+      "content_sha256": "d33946b825b76fac4ac0933d4860b4509775c0688c63c6d8bfef4eebc79af51b"
+    },
+    {
+      "card_id": "H54-C08",
+      "category": "cost",
+      "title": "Police disclosure-scheme costs",
+      "index_snippet": "additional demands on police time in responding to information requests and providing information",
+      "source_passage": "additional demands on police time in responding to information requests and providing information",
+      "source_location": "PDF PAGE 32 — PDF p. 32, paragraph 137",
+      "content_sha256": "df1dc1d6f45220d9f6ff64bcd26ef81263600faea82f75e173334ec718b1a205"
+    },
+    {
+      "card_id": "H54-C09",
+      "category": "uncertainty",
+      "title": "Use of the new protection orders",
+      "index_snippet": "Estimated effects assume the new domestic abuse protection orders become the main order and are used in all suitable cases.",
+      "source_passage": "Estimates of the volume of Domestic Abuse Protection Orders (DAPOs) are uncertain due to a lack of evidence. For the purposes of this IA, it is assumed that the volume of orders granted will increase by between 5 and 10 per cent if the DAPO achieves the aim of becoming the main protective order in domestic abuse cases. An important risk is that the estimates rely on the new DAPO framework being used in response to all DA cases for which this intervention has been considered appropriate.",
+      "source_location": "PDF PAGE 3 — PDF p. 3, key assumptions and risks",
+      "content_sha256": "0398f3a33e1d4ddd80a967fef2f72106c972699bfd517e987f3e5fee798b661a"
+    },
+    {
+      "card_id": "H54-C10",
+      "category": "alternative",
+      "title": "Do nothing",
+      "index_snippet": "Option 1: Do Nothing. Make no changes to existing legislation",
+      "source_passage": "Option 1: Do Nothing. Make no changes to existing legislation",
+      "source_location": "PDF PAGE 1 — PDF p. 1, policy options",
+      "content_sha256": "1fcbd656ff52d42a352dc84c657af6824dbc3ab2afa61f3e339d8a3fff2a4dc2"
+    }
+  ]
+}

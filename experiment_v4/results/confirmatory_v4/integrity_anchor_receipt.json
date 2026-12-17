@@ -1,0 +1,16 @@
+{
+  "public_url": "https://osf.io/r43ka/",
+  "archived_at_utc": "2026-08-03T06:47:30.201146Z",
+  "immutable": true,
+  "public": false,
+  "embargoed": true,
+  "embargo_end_date": "2030-08-02T00:00:00Z",
+  "registration_id": "r43ka",
+  "final_chain_sha256": "0252818b8fde42bd9695cc756d607e322ee1a5004fb3c907dcf13261c1c61cd7",
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "integrity_chain_file_sha256": "b8803c00a199432b87410520e8e330ae29f48e8dbef1c6667de4a8c1e57ac086",
+  "archiving": false,
+  "revision_state": "approved",
+  "verified_via": "https://api.osf.io/v2/registrations/r43ka/"
+}

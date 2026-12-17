@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "directional_probability",
+    "inferred_direction"
+  ],
+  "properties": {
+    "directional_probability": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "inferred_direction": {
+      "type": "string",
+      "enum": ["adopt", "reject", "unclear"]
+    }
+  }
+}

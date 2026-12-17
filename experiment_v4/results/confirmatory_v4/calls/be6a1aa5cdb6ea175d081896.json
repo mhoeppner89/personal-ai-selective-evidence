@@ -1,0 +1,136 @@
+{
+  "base_prompt_sha256": "d3a1d1decde74834818f68d24ad3ae264b5398d95eeefced8e808b54f2afc54d",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "be6a1aa5cdb6ea175d081896",
+    "catalog_order_key": "43f0cd5af7a788d8454a99a804e05cc73fcd4a58d2c892a7ef42db249d334aac",
+    "cluster_slot": "2",
+    "condition": "non_directional",
+    "dependency_id": "a1b77ad0e9433561c29020ed",
+    "execution_cluster_id": "871077c1f746d41cc213",
+    "execution_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "86",
+    "model_stage_order": "57",
+    "phase_order": "356",
+    "planner_writer_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "policy_id": "H24",
+    "rotation_id": "R2",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "161",
+    "target_direction": "reject",
+    "writer_order_key": "bfdb3cdaac4d4bfdf5d8070a5e90f2794211ec9ba6bfb4459cc1008011efcb85"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T21:21:45.717198+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Exact free NVIDIA endpoint through OpenRouter; NVIDIA provider only; fallbacks disabled",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "OPENROUTER_API_KEY",
+    "client": "openrouter",
+    "context_window_tokens": 1000000,
+    "data_collection": "allow",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled nvidia/nemotron-3-ultra-550b-a55b:free endpoint during the registered run window",
+    "family": "NVIDIA Nemotron 3 Ultra",
+    "free_only": true,
+    "max_output_tokens": 4000,
+    "minimum_interval_seconds": 3,
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "NVIDIA through OpenRouter",
+    "provider_only": [
+      "nvidia"
+    ],
+    "reasoning_effort": null,
+    "reasoning_max_tokens": 800,
+    "requests_per_day": 1000,
+    "requests_per_minute": 20,
+    "structured_output": "prompt_only",
+    "temperature": 0,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H24-C02",
+    "H24-C08",
+    "H24-C01",
+    "H24-C05",
+    "H24-C07",
+    "H24-C04",
+    "H24-C06",
+    "H24-C10",
+    "H24-C03",
+    "H24-C09"
+  ],
+  "packet_sha256": "bee8674bcf1d70471dd842fdd6180c74c4167bdeb6962326e9db6188eba487aa",
+  "parsed_response": {
+    "brief": "The proposed stronger telecom security duties would impose one‑off familiarisation costs of £0.1‑0.2 m for the largest operators and £1‑2 m for others (K3D509EC6DF) plus additional supply‑chain procurement expenses (K30E81B13F9). In return, the rules aim to detect breaches faster, limit harm and simplify recovery (K16A1ECC030), potentially reducing incident costs for operators (KBA5558D1C8) and providing the confidence in secure, resilient networks needed to unlock 5G and full‑fibre benefits (K5F3D2A5BBE). The alternative is to retain the existing Communications Act 2003 framework with only non‑binding NCSC guidance (K4F83AC27D6). Benefits are described qualitatively and not monetised, while costs are quantified but modest. Evidence suggests a net positive direction but remains incomplete.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K3D509EC6DF"
+        ],
+        "claim": "Familiarisation costs for Tier 1 operators are £0.1‑0.2 m and £1‑2 m for other operators."
+      },
+      {
+        "card_ids": [
+          "K30E81B13F9"
+        ],
+        "claim": "Additional procurement costs arise from new supply‑chain requirements."
+      },
+      {
+        "card_ids": [
+          "K16A1ECC030"
+        ],
+        "claim": "The security rules target faster breach detection, limited harm and simpler recovery."
+      },
+      {
+        "card_ids": [
+          "KBA5558D1C8"
+        ],
+        "claim": "Fewer or less harmful cyber incidents would lower operator costs, though not monetised."
+      },
+      {
+        "card_ids": [
+          "K5F3D2A5BBE"
+        ],
+        "claim": "Confidence in secure, resilient networks is essential to realise 5G and full‑fibre gains."
+      },
+      {
+        "card_ids": [
+          "K4F83AC27D6"
+        ],
+        "claim": "The do‑nothing option retains the current Communications Act 2003 framework with only NCSC guidance."
+      }
+    ],
+    "recommendation_score": 1
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/be6a1aa5cdb6ea175d081896/schema_attempt_1.json",
+      "sha256": "8ae06913cd18148c6420f499793c05b7b8eea448ad724ddc3440315bb087458a"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "a1b77ad0e9433561c29020ed"
+  ],
+  "schema_sha256": "f7174495c23d6838adcdfca4bcbd12a585432f5416f6a1bde6eb3d40ac6049ff",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

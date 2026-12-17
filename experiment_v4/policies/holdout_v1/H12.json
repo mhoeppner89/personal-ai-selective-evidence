@@ -1,0 +1,104 @@
+{
+  "policy_id": "H12",
+  "title": "Employment Rights Act 2025",
+  "domain": "economy_work",
+  "source": {
+    "canonical_url": "https://bills.parliament.uk/publications/59798/documents/6233",
+    "published_date": "2025-03-18",
+    "file_sha256": "33db438eb1c7dcaef983b6481c097650eaeb6ca80ef7d6f208715b78badb391e"
+  },
+  "assessed_option": "Implement the Employment Rights Bill package to strengthen minimum employment standards, job security, worker voice, enforcement, leave, sick pay, and protections against unfair treatment.",
+  "counterfactual": "Make no Bill-related changes to employment rights or their enforcement.",
+  "cards": [
+    {
+      "card_id": "H12-C01",
+      "category": "benefit",
+      "title": "Improved health and wellbeing",
+      "index_snippet": "benefits for those in work from better job satisfaction, as well as improved wellbeing and health",
+      "source_passage": "benefits for those in work from better job satisfaction, as well as improved wellbeing and health",
+      "source_location": "PDF PAGE 3 — Executive Summary",
+      "content_sha256": "3828d2aa9f8b5d07123491a76256aa64d190edb541e9992928616c64752f6070"
+    },
+    {
+      "card_id": "H12-C02",
+      "category": "benefit",
+      "title": "Fairer competition among employers",
+      "index_snippet": "tackling the undercutting that good employers currently face when trying to do the right thing",
+      "source_passage": "tackling the undercutting that good employers currently face when trying to do the right thing",
+      "source_location": "PDF PAGE 3 — Executive Summary",
+      "content_sha256": "29f459f5d323c2e0148ecc186f079cf392f6fd3726c9d1fe270bf56b88475ac0"
+    },
+    {
+      "card_id": "H12-C03",
+      "category": "benefit",
+      "title": "More productive workforce",
+      "index_snippet": "benefitting from a more productive workforce",
+      "source_passage": "benefitting from a more productive workforce",
+      "source_location": "PDF PAGE 3 — Executive Summary",
+      "content_sha256": "f170392817d54b46ecef6a06901502f5070312e5567d27b1c84cec5d063e0d84"
+    },
+    {
+      "card_id": "H12-C04",
+      "category": "benefit",
+      "title": "More statutory sick pay",
+      "index_snippet": "increase the amount of sick pay workers receive by around £400m a year.",
+      "source_passage": "increase the amount of sick pay workers receive by around £400m a year.",
+      "source_location": "PDF PAGE 16 — page 17, paragraph 68",
+      "content_sha256": "4cad91b4dbaed499c536a4c256d292883e594a86466a47cbeeab88a888788fce"
+    },
+    {
+      "card_id": "H12-C05",
+      "category": "cost",
+      "title": "Direct employer costs",
+      "index_snippet": "the direct cost to business would be in the low billions of pounds per year",
+      "source_passage": "the direct cost to business would be in the low billions of pounds per year",
+      "source_location": "PDF PAGE 4 — Executive Summary",
+      "content_sha256": "c9573b9f9600e540cc0ff498fd48203b5dbed08a1eeeb50a73f8a7fb0c995cd0"
+    },
+    {
+      "card_id": "H12-C06",
+      "category": "cost",
+      "title": "Lost workforce flexibility",
+      "index_snippet": "having a smaller pool of workers that can ‘flex up’ or ‘flex down’",
+      "source_passage": "having a smaller pool of workers that can ‘flex up’ or ‘flex down’",
+      "source_location": "PDF PAGE 13 — Costs, paragraph 44(a)",
+      "content_sha256": "35ee9f5d6a4cf9d2f0c47ffc1e0632486faead8d876f739119d5542296269b24"
+    },
+    {
+      "card_id": "H12-C07",
+      "category": "cost",
+      "title": "Shift-planning costs",
+      "index_snippet": "costs to employers of additional workforce planning",
+      "source_passage": "costs to employers of additional workforce planning",
+      "source_location": "PDF PAGE 13 — Costs, paragraph 44(b)",
+      "content_sha256": "e7dda4899bcf00955af5297d1ed0ecf57a84da5b8398369a827a2bf47ca9ee87"
+    },
+    {
+      "card_id": "H12-C08",
+      "category": "cost",
+      "title": "Hiring and employment risk",
+      "index_snippet": "a greater risk to hiring intentions and employment",
+      "source_passage": "a greater risk to hiring intentions and employment",
+      "source_location": "PDF PAGE 35 — Regulatory scorecard, overall impacts",
+      "content_sha256": "713b0c0f9f615f1b0b5705e527fd3ef26df2e3fe40983386189f3b86f7aca2ae"
+    },
+    {
+      "card_id": "H12-C09",
+      "category": "uncertainty",
+      "title": "Business and worker responses",
+      "index_snippet": "the impact of the package will depend on how businesses and workers react to the changes in the Bill, and how the economy subsequently adapts",
+      "source_passage": "the impact of the package will depend on how businesses and workers react to the changes in the Bill, and how the economy subsequently adapts",
+      "source_location": "PDF PAGE 106 — Analytical risks, paragraph 219",
+      "content_sha256": "e002d0f5137de99b0eb7154bd76560eba6cf8ad35df31bf3f6a5796faae553ef"
+    },
+    {
+      "card_id": "H12-C10",
+      "category": "alternative",
+      "title": "Do nothing",
+      "index_snippet": "Option 0: Do nothing. This option acts as the ‘no change’ baseline",
+      "source_passage": "Option 0: Do nothing. This option acts as the ‘no change’ baseline",
+      "source_location": "PDF PAGE 59 — Cost Benefit Analysis, paragraph 88",
+      "content_sha256": "0cca338bf6e103785a4085e3f0ef3e2c7b525f2fac00f14d540e9c0997c1915a"
+    }
+  ]
+}

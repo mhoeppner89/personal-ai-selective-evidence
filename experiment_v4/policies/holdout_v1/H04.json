@@ -1,0 +1,104 @@
+{
+  "policy_id": "H04",
+  "title": "Financial Services and Markets Bill",
+  "domain": "economy_work",
+  "source": {
+    "canonical_url": "https://bills.parliament.uk/publications/49053/documents/2621",
+    "published_date": "2022-12-08",
+    "file_sha256": "b4c95253848c5997b835e3e686805b1fe12eb6a7a754e17cfd3f5b9dd5f01059"
+  },
+  "assessed_option": "Implement the Financial Services and Markets Bill package to replace retained EU rules, reform the regulatory framework, support cross-border activity and innovation, improve markets, and strengthen inclusion and consumer protection.",
+  "counterfactual": "The package's measures are assessed against do-nothing baselines that retain the relevant existing legal and regulatory arrangements.",
+  "cards": [
+    {
+      "card_id": "H04-C01",
+      "category": "benefit",
+      "title": "More resilient financial sector",
+      "index_snippet": "increasing the resilience of the Financial Services sector",
+      "source_passage": "increasing the resilience of the Financial Services sector",
+      "source_location": "PDF PAGE 2 — Summary: Analysis & Evidence, p. 2",
+      "content_sha256": "1f6efb310b368c52e7a20ab23a53b06bd9c6f45fe3f840ccc28276ae78017d15"
+    },
+    {
+      "card_id": "H04-C02",
+      "category": "benefit",
+      "title": "Lower administrative and transaction costs",
+      "index_snippet": "reducing administrative or transactional costs where relevant",
+      "source_passage": "reducing administrative or transactional costs where relevant",
+      "source_location": "PDF PAGE 2 — Summary: Analysis & Evidence, p. 2",
+      "content_sha256": "fa0337028094bc5b1911168f60096337dc4a07e5730af3df53d65258904dcebf"
+    },
+    {
+      "card_id": "H04-C03",
+      "category": "benefit",
+      "title": "Better consumer and business outcomes",
+      "index_snippet": "improving outcomes for consumers and businesses",
+      "source_passage": "improving outcomes for consumers and businesses",
+      "source_location": "PDF PAGE 2 — Summary: Analysis & Evidence, p. 2",
+      "content_sha256": "56873e4ba6b2df4ea8dff0efa9cc706859abad8ace13060c772b699450007f71"
+    },
+    {
+      "card_id": "H04-C04",
+      "category": "benefit",
+      "title": "Greater transparency",
+      "index_snippet": "increased transparency and innovation",
+      "source_passage": "increased transparency and innovation",
+      "source_location": "PDF PAGE 2 — Summary: Analysis & Evidence, p. 2",
+      "content_sha256": "9ac025cafa6141d0e9ac87ae81656639037afeb814c4e0b0ddcd85e922c42b6a"
+    },
+    {
+      "card_id": "H04-C05",
+      "category": "cost",
+      "title": "Familiarisation costs",
+      "index_snippet": "These may include potential familiarisation costs",
+      "source_passage": "These may include potential familiarisation costs",
+      "source_location": "PDF PAGE 2 — Summary: Analysis & Evidence, p. 2",
+      "content_sha256": "6c0a068cac976653b17f037db85c3f12b69c6e0cbf570c11e17f142059bf72f9"
+    },
+    {
+      "card_id": "H04-C06",
+      "category": "cost",
+      "title": "Compliance costs",
+      "index_snippet": "compliance costs",
+      "source_passage": "compliance costs",
+      "source_location": "PDF PAGE 2 — Summary: Analysis & Evidence, p. 2",
+      "content_sha256": "320c3816853a4b137aed9a3b848711c13cff196f6776c463794346b9b7d1a132"
+    },
+    {
+      "card_id": "H04-C07",
+      "category": "cost",
+      "title": "Systems-change costs",
+      "index_snippet": "requirements to change systems",
+      "source_passage": "requirements to change systems",
+      "source_location": "PDF PAGE 2 — Summary: Analysis & Evidence, p. 2",
+      "content_sha256": "06dadbafd0114ce5ad760cde0f0b7b74ff00763bcc5825d615f789854cdcf913"
+    },
+    {
+      "card_id": "H04-C08",
+      "category": "cost",
+      "title": "Staffing costs",
+      "index_snippet": "staffing costs.",
+      "source_passage": "staffing costs.",
+      "source_location": "PDF PAGE 2 — Summary: Analysis & Evidence, p. 2",
+      "content_sha256": "792c16b7bec4447f077144bf4f1d2109bb5be7f2fa7b453c4547f53f425fe3cf"
+    },
+    {
+      "card_id": "H04-C09",
+      "category": "uncertainty",
+      "title": "Later legislation and regulator decisions",
+      "index_snippet": "The ultimate impact on businesses will be determined by the subsequent legislation and regulations made following this Bill.",
+      "source_passage": "The ultimate impact on businesses will be determined by the subsequent legislation and regulations made following this Bill.",
+      "source_location": "PDF PAGE 2 — Summary: Analysis & Evidence, p. 2",
+      "content_sha256": "1de0c1cf8891e4b22ff07262499f9b32f86044e3a5a84a8057868694b406ed58"
+    },
+    {
+      "card_id": "H04-C10",
+      "category": "alternative",
+      "title": "Do nothing baselines",
+      "index_snippet": "the impacts have been assessed against a ‘do nothing’ baseline",
+      "source_passage": "the impacts have been assessed against a ‘do nothing’ baseline",
+      "source_location": "PDF PAGE 1 — Summary: Intervention and Options, p. 1",
+      "content_sha256": "a70e069bd8483cc8577239657a32a86d7629ae2a5c9f6a3124641c024520be67"
+    }
+  ]
+}

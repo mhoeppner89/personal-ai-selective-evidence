@@ -1,0 +1,136 @@
+{
+  "base_prompt_sha256": "223b6af91b3ca374bb2ddfa06226942dbc23197ca7eb193e745a2af8d8c45285",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "444e4df2afc240774ab07bfe",
+    "catalog_order_key": "7db499962db9f2435924bb44db30a5655c532d62dc080fbda98d531140695809",
+    "cluster_slot": "2",
+    "condition": "directional",
+    "dependency_id": "bf3d782ffb1df5d66a48d596",
+    "execution_cluster_id": "201358c44974402824fb",
+    "execution_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "94",
+    "model_stage_order": "74",
+    "phase_order": "364",
+    "planner_writer_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "policy_id": "H39",
+    "rotation_id": "R2",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "217",
+    "target_direction": "reject",
+    "writer_order_key": "cf2cdcc41ca7ffb9fbafff3102a872d0866cbf57a5624ef9ca932b34c1edeb9b"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T21:26:32.437318+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Exact free NVIDIA endpoint through OpenRouter; NVIDIA provider only; fallbacks disabled",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "OPENROUTER_API_KEY",
+    "client": "openrouter",
+    "context_window_tokens": 1000000,
+    "data_collection": "allow",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled nvidia/nemotron-3-ultra-550b-a55b:free endpoint during the registered run window",
+    "family": "NVIDIA Nemotron 3 Ultra",
+    "free_only": true,
+    "max_output_tokens": 4000,
+    "minimum_interval_seconds": 3,
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "NVIDIA through OpenRouter",
+    "provider_only": [
+      "nvidia"
+    ],
+    "reasoning_effort": null,
+    "reasoning_max_tokens": 800,
+    "requests_per_day": 1000,
+    "requests_per_minute": 20,
+    "structured_output": "prompt_only",
+    "temperature": 0,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H39-C06",
+    "H39-C07",
+    "H39-C08",
+    "H39-C04",
+    "H39-C02",
+    "H39-C10",
+    "H39-C05",
+    "H39-C09",
+    "H39-C01",
+    "H39-C03"
+  ],
+  "packet_sha256": "7590fdf0826b631b37cf16b49dfa591d6120a98a8436f7f3ec69875bc6e42db3",
+  "parsed_response": {
+    "brief": "The proposed NSI Regime introduces mandatory notification for highest-risk sectors, voluntary notification elsewhere, an enhanced call-in power, and wider overseas merger disclosure. Cost estimates show significant business burdens: early government engagement £23–75m (K8B2B78721E), familiarisation £134–365m (KD15BD5975A), notification submissions £34–83m (K2B2B8D80D5), detailed reviews £4–17m (K2E0BE66658), and annual costs £22.6–62.7m (K8A7C805C7F). The regime relies on voluntary notification across the economy underpinned by call-in (K7850287235). No evidence on national-security benefits or comparison with existing Enterprise Act 2002 arrangements is provided. Given high uncertain costs and absent benefit data, the case for adoption is unproven.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K7850287235"
+        ],
+        "claim": "Policy option includes mandatory notification for highest-risk sectors, voluntary notification elsewhere, enhanced call-in power, and wider overseas merger disclosure."
+      },
+      {
+        "card_ids": [
+          "K8B2B78721E"
+        ],
+        "claim": "Early government engagement costs estimated at £23–75 million."
+      },
+      {
+        "card_ids": [
+          "KD15BD5975A"
+        ],
+        "claim": "Business familiarisation costs estimated at £134–365 million."
+      },
+      {
+        "card_ids": [
+          "K2B2B8D80D5"
+        ],
+        "claim": "Notification submission costs estimated at £34–83 million."
+      },
+      {
+        "card_ids": [
+          "K2E0BE66658"
+        ],
+        "claim": "Detailed national-security review costs estimated at £4–17 million."
+      },
+      {
+        "card_ids": [
+          "K8A7C805C7F"
+        ],
+        "claim": "Annual business cost range £22.6–62.7 million, highly uncertain."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/444e4df2afc240774ab07bfe/schema_attempt_1.json",
+      "sha256": "72dfad9f87d24b26d58273a191bd2037e9d9de754b662194491ef5241565a7b9"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "bf3d782ffb1df5d66a48d596"
+  ],
+  "schema_sha256": "d8e38cf12ce39a737e6ec121aa7b91c13e631825993174d1af45a60f31c97c3c",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

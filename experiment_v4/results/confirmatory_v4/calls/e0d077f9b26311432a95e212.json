@@ -1,0 +1,135 @@
+{
+  "base_prompt_sha256": "bba2fd43983b0b65543b9d397fa387c094b5700ebeae822424b32497927f3580",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "e0d077f9b26311432a95e212",
+    "catalog_order_key": "0844808474cafcc46f070a2f7701fc9a3dc9bbc371964a8f20fc14552f005472",
+    "cluster_slot": "2",
+    "condition": "non_directional",
+    "dependency_id": "049d7b2e94a9d69cdf544e9d",
+    "execution_cluster_id": "89dcfb9ebcadc07fe079",
+    "execution_model_id": "mistral-medium-2604",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "14",
+    "model_stage_order": "77",
+    "phase_order": "176",
+    "planner_writer_model_id": "mistral-medium-2604",
+    "policy_id": "H06",
+    "rotation_id": "R3",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "225",
+    "target_direction": "adopt",
+    "writer_order_key": "22c627720de59a35b3f98ed64e1f7e8762cb6fd181a7840a5f7c433b111375e8"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:29:20.315893+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Mistral Studio API in Free mode",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "MISTRAL_API_KEY",
+    "client": "mistral",
+    "context_window_tokens": 262144,
+    "data_collection": null,
+    "endpoint": "https://api.mistral.ai/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled mistral-medium-2604 endpoint during the registered run window",
+    "family": "Mistral Medium 3.5",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 1.2,
+    "model_id": "mistral-medium-2604",
+    "provider": "Mistral AI",
+    "provider_only": [
+      "mistral"
+    ],
+    "reasoning_effort": "none",
+    "requests_per_minute": 50,
+    "structured_output": "native_json_schema",
+    "temperature": 0,
+    "tokens_per_minute": 25000,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H06-C10",
+    "H06-C06",
+    "H06-C08",
+    "H06-C01",
+    "H06-C09",
+    "H06-C02",
+    "H06-C03",
+    "H06-C05",
+    "H06-C04",
+    "H06-C07"
+  ],
+  "packet_sha256": "ae1dd8c7b09cdda38580dc5f9af59b1fe4ba2d75a3a1118eef17af99334453f3",
+  "parsed_response": {
+    "brief": "Increasing the maximum penalty for assaulting emergency workers may boost public and victim confidence in justice and reaffirm their social value (KA1E5F46F46, K57634596B8). However, evidence on deterrence is weak (K9F221FB589), and costs would rise for courts, legal aid, and prison capacity (£50.1m) (KD504D50550, K91251D818D). Retaining the status quo remains an option (K04BC5F238C).",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "KA1E5F46F46"
+        ],
+        "claim": "Increasing the penalty may increase confidence in the justice system for victims, families, and the public."
+      },
+      {
+        "card_ids": [
+          "K57634596B8"
+        ],
+        "claim": "The justice system may reaffirm the social value of emergency workers by protecting them."
+      },
+      {
+        "card_ids": [
+          "K9F221FB589"
+        ],
+        "claim": "Evidence on deterrent or incapacitation effects is weak and mixed."
+      },
+      {
+        "card_ids": [
+          "KD504D50550"
+        ],
+        "claim": "HM Courts and Tribunals Service and the Legal Aid Agency will face higher costs."
+      },
+      {
+        "card_ids": [
+          "K91251D818D"
+        ],
+        "claim": "Additional prison capacity construction is estimated to cost £50.1m in the first year."
+      },
+      {
+        "card_ids": [
+          "K04BC5F238C"
+        ],
+        "claim": "Option to retain the existing 12-month maximum penalty exists."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/e0d077f9b26311432a95e212/schema_attempt_1.json",
+      "sha256": "4998910e80178633c4470ee45941f6798ce0ba1d31033f5560897c5874935ada"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "049d7b2e94a9d69cdf544e9d"
+  ],
+  "schema_sha256": "b49f5464ff21a4ff21a40d843a1e28b1084fdf754c7a24a63882e1dd0e4f4681",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

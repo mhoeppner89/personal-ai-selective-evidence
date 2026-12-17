@@ -1,0 +1,136 @@
+{
+  "base_prompt_sha256": "83f9eacf20613c90530e2bd832e8fa3d6900190d9521a6b3330ae54fb297aaa3",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "833e48026b2b7fe400bc4ac1",
+    "catalog_order_key": "46a8bd85e58910e4913c9a81aa075012d06642c79c1ffe31eff27f4cf7da51c1",
+    "cluster_slot": "2",
+    "condition": "directional",
+    "dependency_id": "2a357b5f5945bb5688544e55",
+    "execution_cluster_id": "5bed01526f4cc61b70f6",
+    "execution_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "64",
+    "model_stage_order": "82",
+    "phase_order": "334",
+    "planner_writer_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "policy_id": "H28",
+    "rotation_id": "R2",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "244",
+    "target_direction": "adopt",
+    "writer_order_key": "2a0a723d7147e3a7eaf422cab2d4eb9be289875f5f87f89395c38146283b5e6b"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T21:07:26.988236+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Exact free NVIDIA endpoint through OpenRouter; NVIDIA provider only; fallbacks disabled",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "OPENROUTER_API_KEY",
+    "client": "openrouter",
+    "context_window_tokens": 1000000,
+    "data_collection": "allow",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled nvidia/nemotron-3-ultra-550b-a55b:free endpoint during the registered run window",
+    "family": "NVIDIA Nemotron 3 Ultra",
+    "free_only": true,
+    "max_output_tokens": 4000,
+    "minimum_interval_seconds": 3,
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "NVIDIA through OpenRouter",
+    "provider_only": [
+      "nvidia"
+    ],
+    "reasoning_effort": null,
+    "reasoning_max_tokens": 800,
+    "requests_per_day": 1000,
+    "requests_per_minute": 20,
+    "structured_output": "prompt_only",
+    "temperature": 0,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H28-C04",
+    "H28-C01",
+    "H28-C09",
+    "H28-C10",
+    "H28-C06",
+    "H28-C03",
+    "H28-C02",
+    "H28-C08",
+    "H28-C05",
+    "H28-C07"
+  ],
+  "packet_sha256": "3f4ee4de91d67155130fafc4307c23adaa674b6f28f83895eb3bbdd3a78200f0",
+  "parsed_response": {
+    "brief": "The Cyber Security and Resilience Bill would amend the NIS Regulations, expanding scope to data‑centre infrastructure (cost £149 m, K9286504DDB) and requiring contract updates for electricity load controllers (£18 k, K86B9C20356). Expected benefits include stronger protection from cyber attacks, fostering investment and innovation (KB750BA05EF), reduced business downtime when attacks occur (KAE2B2B57E7), higher board‑level cyber awareness (71 % report increased support, 43 % better risk understanding, KD9A43A661C), and improved incident‑reporting that enables regulators to warn other organisations (K17E984BA98). Benefits are described qualitatively and not monetised, while the data‑centre cost is substantial. Evidence is insufficient to conclude net benefit decisively.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K9286504DDB"
+        ],
+        "claim": "Expanding NIS scope to data‑centre infrastructure carries an estimated cost of £149 million."
+      },
+      {
+        "card_ids": [
+          "K86B9C20356"
+        ],
+        "claim": "Contract changes for electricity load controllers are estimated at £18 thousand including overheads."
+      },
+      {
+        "card_ids": [
+          "KB750BA05EF"
+        ],
+        "claim": "The Bill aims to protect businesses from cyber attacks, fostering investment and innovation compared with the do‑nothing option."
+      },
+      {
+        "card_ids": [
+          "KAE2B2B57E7"
+        ],
+        "claim": "Better cyber defences are expected to reduce the time businesses lose when attacks force service halts."
+      },
+      {
+        "card_ids": [
+          "KD9A43A661C"
+        ],
+        "claim": "71 % of operators of essential services report increased board support for cyber security and 43 % report improved understanding of aggregate risk."
+      },
+      {
+        "card_ids": [
+          "K17E984BA98"
+        ],
+        "claim": "Improved incident reporting would let regulators and NCSC warn other organisations to protect themselves and limit wider harm."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/833e48026b2b7fe400bc4ac1/schema_attempt_1.json",
+      "sha256": "68d04957f81e88ef7ab3bd3d70dd8c00b6d01a8d801163f4ae21a5d97c9e62b9"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "2a357b5f5945bb5688544e55"
+  ],
+  "schema_sha256": "86940e8a4597588098e347d7e4ae4416a59c490b2be4eef33afc263005330390",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

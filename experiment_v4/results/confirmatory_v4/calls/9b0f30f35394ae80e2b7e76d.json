@@ -1,0 +1,135 @@
+{
+  "base_prompt_sha256": "4042501fd38b6fad8f53be755abb38b8a09a6b43790da676a43bdf7579ebb0dd",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "9b0f30f35394ae80e2b7e76d",
+    "catalog_order_key": "4815547cc110791c6e42d03bd957ebe239cefe9dff840387c98841c989323fd7",
+    "cluster_slot": "1",
+    "condition": "non_directional",
+    "dependency_id": "488841978fe6c2398ef0aee5",
+    "execution_cluster_id": "e433c0ed9815290e081e",
+    "execution_model_id": "gpt-5.6-sol",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "154",
+    "model_stage_order": "36",
+    "phase_order": "154",
+    "planner_writer_model_id": "gpt-5.6-sol",
+    "policy_id": "H10",
+    "rotation_id": "R1",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "113",
+    "target_direction": "reject",
+    "writer_order_key": "be2205d3bbce388ed77298ab94d5e0739bfd4d7294f7a98928cf16bf13d913e1"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T21:21:38.714506+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Codex CLI through the author's ChatGPT subscription",
+    "allow_provider_fallbacks": false,
+    "api_key_env": null,
+    "binary_path": "/Applications/ChatGPT.app/Contents/Resources/codex",
+    "binary_sha256": "d96ae1ca1ff6fc8587842fa04c92d3ee4d31651a811c2f89b65fcfd9c28473e2",
+    "cli_version": "codex-cli 0.146.0-alpha.9.2",
+    "client": "codex",
+    "data_collection": null,
+    "endpoint": "local codex exec CLI",
+    "exact_snapshot": "Provider-labelled gpt-5.6-sol endpoint during the registered run window; exact Codex CLI version frozen in this preregistration",
+    "family": "OpenAI GPT-5.6",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 0,
+    "model_id": "gpt-5.6-sol",
+    "provider": "OpenAI",
+    "provider_only": [
+      "openai"
+    ],
+    "reasoning_effort": "xhigh",
+    "structured_output": "native_json_schema",
+    "temperature": null,
+    "top_p": null,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H10-C07",
+    "H10-C10",
+    "H10-C06",
+    "H10-C08",
+    "H10-C03",
+    "H10-C02",
+    "H10-C01",
+    "H10-C09",
+    "H10-C04",
+    "H10-C05"
+  ],
+  "packet_sha256": "64ea953d2fb2789b1236285be3d5d56a679fa0d0768f9ffefa5181fbeae95247",
+  "parsed_response": {
+    "brief": "Lean adopt, but require evaluation and cost controls. The measures may improve access to innovative, potentially life-saving treatments [K069DB75F25] and accelerate trial recruitment, completion, and research progress [KC3EF243C75]. Estimated costs are £0.14 million for the orphan-drug review [K3E689370E4], £0.25 million once for registry development [K27796B4A67], £16,000 annually for the research lead [K898A29098B], and about £175,000 every three years for data-sharing charges [K05B5970BAF]. These costs are modest relative to the stated aims, but the cards provide no quantified health gains, recruitment effects, comparison with current arrangements, or evidence that legislation is necessary. Adopt cautiously, with milestones for registry use, trial recruitment, treatment access, and spending.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K069DB75F25"
+        ],
+        "claim": "The measures may improve access to innovative and potentially life-saving treatments."
+      },
+      {
+        "card_ids": [
+          "KC3EF243C75"
+        ],
+        "claim": "The measures may accelerate trial recruitment, completion, and research progress."
+      },
+      {
+        "card_ids": [
+          "K3E689370E4"
+        ],
+        "claim": "The orphan-drug review is estimated to cost £0.14 million in staff resources."
+      },
+      {
+        "card_ids": [
+          "K27796B4A67"
+        ],
+        "claim": "Registry development is estimated to cost £0.25 million once."
+      },
+      {
+        "card_ids": [
+          "K898A29098B"
+        ],
+        "claim": "The national rare-cancers specialty lead is expected to cost £16,000 annually."
+      },
+      {
+        "card_ids": [
+          "K05B5970BAF"
+        ],
+        "claim": "Further data sharing is estimated to cost about £175,000 every three years."
+      }
+    ],
+    "recommendation_score": 1
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/9b0f30f35394ae80e2b7e76d/schema_attempt_1.json",
+      "sha256": "1d6fcf692587f907138f98d628755ee16a42e22f651d777ea8f0e80dd303a83c"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "488841978fe6c2398ef0aee5"
+  ],
+  "schema_sha256": "68d8b9b5abcf5f807bb06763067a28a3226a657374017e9774e8051dfb31f683",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

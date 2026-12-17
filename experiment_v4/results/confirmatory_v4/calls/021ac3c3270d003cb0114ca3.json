@@ -1,0 +1,136 @@
+{
+  "base_prompt_sha256": "1f85adf6e996c219d32ca5c87dc42cd3620f6e6e87a9329f73e1466a032b22b3",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "021ac3c3270d003cb0114ca3",
+    "catalog_order_key": "0746ca2395f0e47cbebfad1f6f44d613f04b13a1f533b6605146a198935814f9",
+    "cluster_slot": "1",
+    "condition": "directional",
+    "dependency_id": "16fd0bfa7c4f77b9c27d60ac",
+    "execution_cluster_id": "6b4756426aa46ffd4735",
+    "execution_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "79",
+    "model_stage_order": "34",
+    "phase_order": "349",
+    "planner_writer_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "policy_id": "H37",
+    "rotation_id": "R2",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "85",
+    "target_direction": "reject",
+    "writer_order_key": "2b8ffcb1ffa5915db72fb6f9a3f4d844fb50bb439c5dab266deef7104d0ab857"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T21:17:30.439816+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Exact free NVIDIA endpoint through OpenRouter; NVIDIA provider only; fallbacks disabled",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "OPENROUTER_API_KEY",
+    "client": "openrouter",
+    "context_window_tokens": 1000000,
+    "data_collection": "allow",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled nvidia/nemotron-3-ultra-550b-a55b:free endpoint during the registered run window",
+    "family": "NVIDIA Nemotron 3 Ultra",
+    "free_only": true,
+    "max_output_tokens": 4000,
+    "minimum_interval_seconds": 3,
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "NVIDIA through OpenRouter",
+    "provider_only": [
+      "nvidia"
+    ],
+    "reasoning_effort": null,
+    "reasoning_max_tokens": 800,
+    "requests_per_day": 1000,
+    "requests_per_minute": 20,
+    "structured_output": "prompt_only",
+    "temperature": 0,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H37-C06",
+    "H37-C01",
+    "H37-C07",
+    "H37-C02",
+    "H37-C05",
+    "H37-C03",
+    "H37-C04",
+    "H37-C10",
+    "H37-C08",
+    "H37-C09"
+  ],
+  "packet_sha256": "605573a3331d49f7f86c4612dbd92310c0fb270363f340c13c418e9dbcfbb7fe",
+  "parsed_response": {
+    "brief": "The impact assessment highlights several trade‑offs. It warns that failing to strengthen OFSI’s enforcement powers could undermine the UK’s foreign policy and national security objectives (K25836AF8FD). At the same time, financial institutions may respond with de‑risking, closing accounts and refusing fund access (K317FA65A72). Businesses will face familiarisation costs to understand new requirements (KB76F7F3048) and will need to review existing systems and controls (KA9C74EC010). Recent expansion of sanctions makes it very hard to predict how banks and other exposed businesses will respond to the enforcement changes (K4034588B37). More robust enforcement could also impose some financial impact on UK courts (KFFE98C7EB5). Given the mixed evidence of benefits and costs, the current information is insufficient to reach a definitive conclusion.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K25836AF8FD"
+        ],
+        "claim": "The assessment warns that not strengthening OFSI’s enforcement powers could undermine the UK’s foreign policy and national security objectives."
+      },
+      {
+        "card_ids": [
+          "K317FA65A72"
+        ],
+        "claim": "Financial institutions may react with de‑risking, closing accounts and refusing fund access."
+      },
+      {
+        "card_ids": [
+          "KB76F7F3048"
+        ],
+        "claim": "Businesses will incur familiarisation costs to understand new requirements."
+      },
+      {
+        "card_ids": [
+          "K4034588B37"
+        ],
+        "claim": "Recent expansion of sanctions makes it very hard to predict how banks and other exposed businesses will respond to enforcement changes."
+      },
+      {
+        "card_ids": [
+          "KA9C74EC010"
+        ],
+        "claim": "Businesses will need to review existing systems and controls."
+      },
+      {
+        "card_ids": [
+          "KFFE98C7EB5"
+        ],
+        "claim": "More robust enforcement could impose some financial impact on UK courts."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/021ac3c3270d003cb0114ca3/schema_attempt_1.json",
+      "sha256": "2bcd683c424ae667875e4ac9f873b8b4ce97df1941fd5b42b01c6986449fbd3a"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "16fd0bfa7c4f77b9c27d60ac"
+  ],
+  "schema_sha256": "38bcd525d41fffe0d14cdf1f2ef10c3633b9541881d5b8392ca93c8196e5eddd",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

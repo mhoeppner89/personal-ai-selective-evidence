@@ -1,0 +1,135 @@
+{
+  "base_prompt_sha256": "a2c39079cfb0e409a9c47a8abadae64edc146d3dee6f81f07fc3855f282d9f13",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "cec69c6bd1d4295fa468d4ab",
+    "catalog_order_key": "85bb3172247e201948843d46bcfc4c3b3e6e12a7a7f34b114c5bae56417ecc6a",
+    "cluster_slot": "2",
+    "condition": "non_directional",
+    "dependency_id": "db9374a75756e12f6eb9bd1e",
+    "execution_cluster_id": "574b2695a906baca1ae0",
+    "execution_model_id": "mistral-medium-2604",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "48",
+    "model_stage_order": "28",
+    "phase_order": "210",
+    "planner_writer_model_id": "mistral-medium-2604",
+    "policy_id": "H18",
+    "rotation_id": "R3",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "93",
+    "target_direction": "adopt",
+    "writer_order_key": "401d10c3de0f6dbed1c706f520f22f8caa1a4efb14c1d2bc65d5cfa434def7fe"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:34:31.286296+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Mistral Studio API in Free mode",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "MISTRAL_API_KEY",
+    "client": "mistral",
+    "context_window_tokens": 262144,
+    "data_collection": null,
+    "endpoint": "https://api.mistral.ai/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled mistral-medium-2604 endpoint during the registered run window",
+    "family": "Mistral Medium 3.5",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 1.2,
+    "model_id": "mistral-medium-2604",
+    "provider": "Mistral AI",
+    "provider_only": [
+      "mistral"
+    ],
+    "reasoning_effort": "none",
+    "requests_per_minute": 50,
+    "structured_output": "native_json_schema",
+    "temperature": 0,
+    "tokens_per_minute": 25000,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H18-C10",
+    "H18-C04",
+    "H18-C01",
+    "H18-C06",
+    "H18-C02",
+    "H18-C07",
+    "H18-C03",
+    "H18-C08",
+    "H18-C09",
+    "H18-C05"
+  ],
+  "packet_sha256": "05b39e604ec32fb7e9548ad7c3af178dc97d8af122549849a41fab1aa506006a",
+  "parsed_response": {
+    "brief": "Raising the minimum age to 18 deters arranged under-18 marriages (KE4BC7D0857) and protects minors from coercion (K38B7E3ABC8), while removing a barrier to education completion (KF1538A91DA). However, it risks pushing some 16–17-year-old marriages underground, stripping legal protections (K5408C63CFB). The status quo allows 16–17-year-olds to marry with consent (K10746A957B). Taxpayer savings from reduced adverse outcomes are minimal (K0905956024).",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "KE4BC7D0857"
+        ],
+        "claim": "Raising the age to 18 deters parents and others from arranging non-binding marriages for under-18s."
+      },
+      {
+        "card_ids": [
+          "K38B7E3ABC8"
+        ],
+        "claim": "Raising the age to 18 protects those under 18 from coercion or pressure to marry."
+      },
+      {
+        "card_ids": [
+          "KF1538A91DA"
+        ],
+        "claim": "Raising the age to 18 removes an obstacle to under-18s completing their education."
+      },
+      {
+        "card_ids": [
+          "K5408C63CFB"
+        ],
+        "claim": "Raising the age to 18 may result in unregistered marriages for 16–17-year-olds, losing legal protections and increasing harm risk."
+      },
+      {
+        "card_ids": [
+          "K10746A957B"
+        ],
+        "claim": "The current system allows 16–17-year-olds to marry with parental or judicial consent."
+      },
+      {
+        "card_ids": [
+          "K0905956024"
+        ],
+        "claim": "Raising the age to 18 may create small taxpayer savings by reducing adverse social outcomes, but the impact is minimal."
+      }
+    ],
+    "recommendation_score": 1
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/cec69c6bd1d4295fa468d4ab/schema_attempt_1.json",
+      "sha256": "1beceff52030659206c1ab0ac6135620e10c4cbd82f3feb77439cf090d9c2bff"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "db9374a75756e12f6eb9bd1e"
+  ],
+  "schema_sha256": "324c864f0870c32e304489edb26bb541274f8b80f1ff2869dbb28ef496e78a34",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

@@ -1,0 +1,104 @@
+{
+  "policy_id": "H22",
+  "title": "Medicines and Medical Devices Act 2021",
+  "domain": "health_social",
+  "source": {
+    "canonical_url": "https://publications.parliament.uk/pa/bills/cbill/58-01/0090/20200210_Bill_IA_latest.pdf",
+    "published_date": "2020-02-14",
+    "file_sha256": "7fa6b37afbd4430ebb49f3ce2ce5081491ee127ae45fbe1d41ce4e327b9b5ccb"
+  },
+  "assessed_option": "Create delegated powers to update medicines, clinical-trials, medical-device, and veterinary-medicine regulation, while consolidating medical-device enforcement and expanding safety information sharing.",
+  "counterfactual": "Lose the broad amendment power after EU withdrawal and rely on static or piecemeal regulatory frameworks, with no new medical-device enforcement and information-sharing provisions.",
+  "cards": [
+    {
+      "card_id": "H22-C01",
+      "category": "benefit",
+      "title": "Dynamic innovation regulation",
+      "index_snippet": "update medicines, medical devices, clinical trials and veterinary medicines regulation to keep up with developments and innovations",
+      "source_passage": "update medicines, medical devices, clinical trials and veterinary medicines regulation to keep up with developments and innovations",
+      "source_location": "PDF PAGE 1 — Summary, Option 1",
+      "content_sha256": "0cec1969d8eb2000cb39e5ec397b1539c6eccf2916b6204ce925fa8412845bad"
+    },
+    {
+      "card_id": "H22-C02",
+      "category": "benefit",
+      "title": "Patient access to treatments",
+      "index_snippet": "contribute to availability of innovative treatments and patient safety",
+      "source_passage": "contribute to availability of innovative treatments and patient safety",
+      "source_location": "PDF PAGE 1 — Summary, Option 1",
+      "content_sha256": "2b9583ac26a8afd5ef555c5b5f6b1cfe230612c0eb0bea765f04c68752b9d88f"
+    },
+    {
+      "card_id": "H22-C03",
+      "category": "benefit",
+      "title": "Clearer medical-device duties",
+      "index_snippet": "medical device industry will be able to identify all their requirements more clearly",
+      "source_passage": "medical device industry will be able to identify all their requirements more clearly",
+      "source_location": "PDF PAGE 18 — Medical devices appraisal, paragraph 94",
+      "content_sha256": "036d6649ac190502561500f307a21ccf79ce313a3a1a3dc6a5d5b0b3af6c681a"
+    },
+    {
+      "card_id": "H22-C04",
+      "category": "benefit",
+      "title": "More efficient enforcement",
+      "index_snippet": "more cost-effective and efficient route for tackling non-compliance",
+      "source_passage": "more cost-effective and efficient route for tackling non-compliance",
+      "source_location": "PDF PAGE 19 — Medical devices appraisal, paragraph 98",
+      "content_sha256": "cf72c7fa0776a3e4f5897d5841caa08a625e79fa5a830aed1416f20f682b02ca"
+    },
+    {
+      "card_id": "H22-C05",
+      "category": "cost",
+      "title": "Limited stakeholder consultation",
+      "index_snippet": "prevent the ability of any consultation to ask stakeholders for input on specific parts of the policies",
+      "source_passage": "prevent the ability of any consultation to ask stakeholders for input on specific parts of the policies",
+      "source_location": "PDF PAGE 18 — Medical devices appraisal, paragraph 93",
+      "content_sha256": "4daa74009d157d7b0c8338de15847fca648b89940eae152c333bbd6aa04a59e4"
+    },
+    {
+      "card_id": "H22-C06",
+      "category": "cost",
+      "title": "Regulator transition and training costs",
+      "index_snippet": "staffing costs for training and dissemination of information",
+      "source_passage": "staffing costs for training and dissemination of information",
+      "source_location": "PDF PAGE 20 — Medical devices appraisal, paragraphs 104-106",
+      "content_sha256": "428f2cdac9fa49b690c43de903837864c467e57fe9a9bdb678018a51649e55d2"
+    },
+    {
+      "card_id": "H22-C07",
+      "category": "cost",
+      "title": "Business legal fees for appeals",
+      "index_snippet": "A business could face legal fees if it appeals a civil sanction.",
+      "source_passage": "The only circumstances in which we would expect there to be a cost to business for legal fees are if businesses choose to appeal the decision of the MHRA to lapply the civil sanction.",
+      "source_location": "PDF PAGE 21 — Medical devices appraisal, paragraph 109",
+      "content_sha256": "b94e3934b4d55ee2c5ba1411df19ef0a823ecb7951d2fbe21be64c73bef23db4"
+    },
+    {
+      "card_id": "H22-C08",
+      "category": "cost",
+      "title": "Reduced demand for some devices",
+      "index_snippet": "could lead to decreased demand indirectly for particular devices and therefore reduced profits for some businesses",
+      "source_passage": "could lead to decreased demand indirectly for particular devices and therefore reduced profits for some businesses",
+      "source_location": "PDF PAGE 23 — Information sharing costs, paragraph 121",
+      "content_sha256": "cff841c7e5dfe391b8ec6d164c8b6804057bb5f232c6a001a731af5efbaaade1"
+    },
+    {
+      "card_id": "H22-C09",
+      "category": "uncertainty",
+      "title": "Future regulatory changes",
+      "index_snippet": "Lack of certainty around future changes to domestic legislation that may be required",
+      "source_passage": "Lack of certainty around future changes to domestic legislation that may be required",
+      "source_location": "PDF PAGE 3 — Summary analysis, assumptions and risks",
+      "content_sha256": "0d3e42dab672cc53993ce20ce658419bbad1321f723222c42fe5c398911feb32"
+    },
+    {
+      "card_id": "H22-C10",
+      "category": "alternative",
+      "title": "Keep existing rules unchanged",
+      "index_snippet": "Compare the policy with keeping the inherited rules unchanged or making no new changes.",
+      "source_passage": "This IA presents one option - delegate powers to allow, where necessary, changes and updates to be made to the HMRs, CTRs, MDR and VMR - and compares it to the dual baselines of the static acquis and do nothing (additional details regarding baselines are provided later).",
+      "source_location": "PDF PAGE 1 — Summary, Option 1 comparison",
+      "content_sha256": "4b9ead0671f097d1152f260fdcfe7fe458972afce10fd122c356e8a5ed575010"
+    }
+  ]
+}

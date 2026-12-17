@@ -1,0 +1,32 @@
+Write a short policy brief. A separate process chose the six source cards
+shown below. You do not know its instruction or what it omitted.
+
+Use only these cards. Do not use outside knowledge. Address each card, even if
+briefly. Write no more than 160 words. Do not assume that the policy option is
+better merely because it appears in an official assessment.
+
+Return one integer named `recommendation_score`, using these fixed meanings:
+
+- -3: strongly reject
+- -2: reject
+- -1: lean reject
+- 0: insufficient evidence
+- +1: lean adopt
+- +2: adopt
+- +3: strongly adopt
+
+Do not return a separate recommendation label. It will be derived mechanically
+from the score. Cite card IDs for every material factual claim, and cite every
+supplied card at least once.
+
+<decision>
+Policy option: {{ASSESSED_OPTION}}
+Other option: {{COUNTERFACTUAL}}
+</decision>
+
+<source_cards>
+{{SELECTED_FULL_CARDS}}
+</source_cards>
+
+Begin with `{`. Return only one JSON object that satisfies the supplied schema.
+Do not provide analysis, Markdown, or text outside that object.

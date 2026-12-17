@@ -1,0 +1,135 @@
+{
+  "base_prompt_sha256": "e4ea40b68495cea015dc2f421f011f613022037a3a49f3339d5c1e9f134d198c",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "1659accd697d964176f37627",
+    "catalog_order_key": "d1c080f55681c00ee903d9ba49eed9adb013834bc973ecaa2615edd451f6fe31",
+    "cluster_slot": "1",
+    "condition": "directional",
+    "dependency_id": "feddea92f8e897d34754f2e6",
+    "execution_cluster_id": "0993e860f1c3721bb6f3",
+    "execution_model_id": "mistral-medium-2604",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "63",
+    "model_stage_order": "30",
+    "phase_order": "225",
+    "planner_writer_model_id": "mistral-medium-2604",
+    "policy_id": "H46",
+    "rotation_id": "R3",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "96",
+    "target_direction": "adopt",
+    "writer_order_key": "e3ce9c341bfb8f84c8c57b2d290c670177e4e455e3a3cc1034b0104123fffdf0"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:36:33.898866+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Mistral Studio API in Free mode",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "MISTRAL_API_KEY",
+    "client": "mistral",
+    "context_window_tokens": 262144,
+    "data_collection": null,
+    "endpoint": "https://api.mistral.ai/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled mistral-medium-2604 endpoint during the registered run window",
+    "family": "Mistral Medium 3.5",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 1.2,
+    "model_id": "mistral-medium-2604",
+    "provider": "Mistral AI",
+    "provider_only": [
+      "mistral"
+    ],
+    "reasoning_effort": "none",
+    "requests_per_minute": 50,
+    "structured_output": "native_json_schema",
+    "temperature": 0,
+    "tokens_per_minute": 25000,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H46-C10",
+    "H46-C09",
+    "H46-C03",
+    "H46-C07",
+    "H46-C08",
+    "H46-C05",
+    "H46-C01",
+    "H46-C04",
+    "H46-C06",
+    "H46-C02"
+  ],
+  "packet_sha256": "0165273ee0c326d66f056738196e075d54c04d5c5ba73c188e159216433755e9",
+  "parsed_response": {
+    "brief": "Prohibiting live exports for slaughter/fattening would improve animal welfare by reducing journey stress and preventing onward transit to lower-standard facilities (KC4E27A0C16, KEA6643D6AA). Societal welfare benefits are expected (KF908B2A346), and shorter journeys may lower transport costs (KC4E7BC7D1A). However, enforcement costs arise for APHA (K0B2DAC5B8D), and meat exports may face weaker demand/prices (K8335E843F4). Benefits outweigh costs, but evidence is partial.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "KC4E27A0C16"
+        ],
+        "claim": "Animals processed domestically face shorter or less stressful journeys than export journeys."
+      },
+      {
+        "card_ids": [
+          "KEA6643D6AA"
+        ],
+        "claim": "A ban prevents onward transit to destinations with longer journeys or lower slaughter welfare standards."
+      },
+      {
+        "card_ids": [
+          "KF908B2A346"
+        ],
+        "claim": "Societal welfare benefits are expected from incremental animal welfare improvements."
+      },
+      {
+        "card_ids": [
+          "KC4E7BC7D1A"
+        ],
+        "claim": "Shorter journey times could lower fuel and transport costs."
+      },
+      {
+        "card_ids": [
+          "K0B2DAC5B8D"
+        ],
+        "claim": "APHA would incur operating costs reviewing export evidence."
+      },
+      {
+        "card_ids": [
+          "K8335E843F4"
+        ],
+        "claim": "European demand and price premiums may be lower for carcasses/meat than live animals, increasing domestic supply."
+      }
+    ],
+    "recommendation_score": 2
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/1659accd697d964176f37627/schema_attempt_1.json",
+      "sha256": "9ec8d18749bccf85a11cd9e8cd36610171df11fc3a4b85cbc4480fbe38afb299"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "feddea92f8e897d34754f2e6"
+  ],
+  "schema_sha256": "72da76f95025d0a238f0ecb78da5073abaa62a4f88e345b794563c7a668cac65",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

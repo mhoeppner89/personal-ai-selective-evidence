@@ -1,0 +1,104 @@
+{
+  "policy_id": "H53",
+  "title": "Building Safety Act 2022",
+  "domain": "transport_infrastructure",
+  "source": {
+    "canonical_url": "https://publications.parliament.uk/pa/bills/cbill/58-02/0139/BuildingSafetyBillImpactAssessment.pdf",
+    "published_date": "2021-07-05",
+    "file_sha256": "a4e22318fb4bc85be12c65e161486b73b7e64ad444ec494272b8f0532cd33746"
+  },
+  "assessed_option": "Strengthen building-safety rules from design through occupation, give residents a voice and routes for redress, regulate construction products, and strengthen oversight, enforcement and penalties.",
+  "counterfactual": "Keep the current building-safety system without the new rules for design, construction, occupation, products, residents and redress.",
+  "cards": [
+    {
+      "card_id": "H53-C01",
+      "category": "benefit",
+      "title": "Lower loss-of-life and health risk",
+      "index_snippet": "will reduce risks to life and health (including mental health)",
+      "source_passage": "will reduce risks to life and health (including mental health)",
+      "source_location": "PDF PAGE 4 — Summary analysis, monetised benefits",
+      "content_sha256": "bced23eff327eb3e3471dfc19cb52e0b0a0bfd6b24cfc1a939c888aef1d24ee2"
+    },
+    {
+      "card_id": "H53-C02",
+      "category": "benefit",
+      "title": "Avoided property and incident costs",
+      "index_snippet": "Reducing the risk of fires spreading would avoid property losses and other incident costs.",
+      "source_passage": "The primary monetised benefit is reducing the risk of fires spreading across or within buildings. This will reduce risks to life and health (including mental health) and avoid losses of property and other costs related to such incidents.",
+      "source_location": "PDF PAGE 4 — Summary analysis, monetised benefits",
+      "content_sha256": "b2fb765ddec1bb7745a9f663da82d8bd94db256a6ba9d15ae7dfa04d97fb422e"
+    },
+    {
+      "card_id": "H53-C03",
+      "category": "benefit",
+      "title": "Lower risk of widespread repair costs",
+      "index_snippet": "Stronger rules reduce the chance that widespread safety problems require costly repairs.",
+      "source_passage": "likelihood of systemic risks arising and requiring expenditure to mitigate and remedy will also be reduced",
+      "source_location": "PDF PAGE 4 — Summary analysis, monetised benefits",
+      "content_sha256": "d135ba1e5ef15237e6ea26419bffc30652558185d7ddaec6d24ad45c1b481682"
+    },
+    {
+      "card_id": "H53-C04",
+      "category": "benefit",
+      "title": "Fewer construction defects",
+      "index_snippet": "cost savings, in part due to the avoidance of defects arising in the construction process",
+      "source_passage": "cost savings, in part due to the avoidance of defects arising in the construction process",
+      "source_location": "PDF PAGE 4 — Summary analysis, monetised benefits",
+      "content_sha256": "71d8ff1748794f59d3b923f0cfe034af19a4448966ff3f206916095fba628a20"
+    },
+    {
+      "card_id": "H53-C05",
+      "category": "cost",
+      "title": "Existing-building transition costs",
+      "index_snippet": "Transitional costs required to ensure that the management of existing buildings is in compliance with the new regulatory regime",
+      "source_passage": "Transitional costs required to ensure that the management of existing buildings is in compliance with the new regulatory regime",
+      "source_location": "PDF PAGE 4 — Summary analysis, monetised costs",
+      "content_sha256": "24b49cad15be64d158bf5521f51ed3c049a00f73a8e8227be512ef7b4acad4f8"
+    },
+    {
+      "card_id": "H53-C06",
+      "category": "cost",
+      "title": "Familiarisation and training costs",
+      "index_snippet": "familiarisation and training costs",
+      "source_passage": "familiarisation and training costs",
+      "source_location": "PDF PAGE 4 — Summary analysis, monetised costs",
+      "content_sha256": "7dc51c4fbdfb4ec78ef6ee3b64b221a00cd73066c4d0d340ba817156ce06a561"
+    },
+    {
+      "card_id": "H53-C07",
+      "category": "cost",
+      "title": "Risk assessments for new construction products",
+      "index_snippet": "Recurring risk assessments for new construction products are estimated to cost businesses £5.0 million each year.",
+      "source_passage": "Firms will also face a recurring cost, as they will have to continue to undertake risk assessments for new construction products that are produced. This will impact over 23,000 firms (over 30,000 products), with an overall equivalent annual cost to business of £5.0m.",
+      "source_location": "PDF PAGE 69 — Construction-product risk assessments, paragraph 370",
+      "content_sha256": "6e1146196c3ae668e6fc79ec93128fb7edde23932ab277763ff498f6315a418c"
+    },
+    {
+      "card_id": "H53-C08",
+      "category": "cost",
+      "title": "Recurring building administration costs",
+      "index_snippet": "recurring annual admin costs on all buildings",
+      "source_passage": "recurring annual admin costs on all buildings",
+      "source_location": "PDF PAGE 4 — Summary analysis, monetised costs",
+      "content_sha256": "e67b2bec0e3a265a131c587cdf87e36d0b04ed4d182a44ec5c4b1ddf2454f461"
+    },
+    {
+      "card_id": "H53-C09",
+      "category": "uncertainty",
+      "title": "Detailed regime design",
+      "index_snippet": "rely on high-level or provisional working assumptions about the precise nature of the regime in operation",
+      "source_passage": "rely on high-level or provisional working assumptions about the precise nature of the regime in operation",
+      "source_location": "PDF PAGE 12 — Approach to evidence, paragraph 27",
+      "content_sha256": "3b8a9b08e74a35551ace88d0d8072b386e041736cdb928c4b6f77c2fdd266536"
+    },
+    {
+      "card_id": "H53-C10",
+      "category": "alternative",
+      "title": "Continue current regulation",
+      "index_snippet": "continuing with the current regulatory system for design and construction, with no additional regulation or oversight in occupation",
+      "source_passage": "continuing with the current regulatory system for design and construction, with no additional regulation or oversight in occupation",
+      "source_location": "PDF PAGE 2 — Options considered",
+      "content_sha256": "d1772a7568b48e2b6e6fa1f6ba71cce9b9629d9f1a0ceed04fbf921f23c14208"
+    }
+  ]
+}

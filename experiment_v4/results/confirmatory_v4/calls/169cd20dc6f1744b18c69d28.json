@@ -1,0 +1,135 @@
+{
+  "base_prompt_sha256": "12f094552ed5bced7b2765fd52cd658125128da1fe52b493942d3dff799eddbf",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "169cd20dc6f1744b18c69d28",
+    "catalog_order_key": "c7785fe20e632865844e55a9ec3948ef94d5da95a56247e1dce732055dca2a9b",
+    "cluster_slot": "2",
+    "condition": "non_directional",
+    "dependency_id": "73a1b64e79b82ed55fb02c78",
+    "execution_cluster_id": "70694971f38ae19bedc2",
+    "execution_model_id": "mistral-medium-2604",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "74",
+    "model_stage_order": "52",
+    "phase_order": "236",
+    "planner_writer_model_id": "mistral-medium-2604",
+    "policy_id": "H12",
+    "rotation_id": "R3",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "163",
+    "target_direction": "reject",
+    "writer_order_key": "7753837a743437a39cbb6cedc6c524dd6a4e72103f542244a13214d0139430df"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:38:20.744635+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Mistral Studio API in Free mode",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "MISTRAL_API_KEY",
+    "client": "mistral",
+    "context_window_tokens": 262144,
+    "data_collection": null,
+    "endpoint": "https://api.mistral.ai/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled mistral-medium-2604 endpoint during the registered run window",
+    "family": "Mistral Medium 3.5",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 1.2,
+    "model_id": "mistral-medium-2604",
+    "provider": "Mistral AI",
+    "provider_only": [
+      "mistral"
+    ],
+    "reasoning_effort": "none",
+    "requests_per_minute": 50,
+    "structured_output": "native_json_schema",
+    "temperature": 0,
+    "tokens_per_minute": 25000,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H12-C05",
+    "H12-C04",
+    "H12-C02",
+    "H12-C03",
+    "H12-C10",
+    "H12-C01",
+    "H12-C06",
+    "H12-C07",
+    "H12-C09",
+    "H12-C08"
+  ],
+  "packet_sha256": "836fe10643593cf355da6cce7baad2392a9ed96725c365e06acbef1d2af2f4ee",
+  "parsed_response": {
+    "brief": "The Employment Rights Bill may improve worker wellbeing, job satisfaction, and productivity (KF4D4A6A0EF, K84E5223353), while increasing sick pay by £400m/year (KE43D673F93) and fostering fairer employer competition (KB32FF1C3FD). However, it risks higher business costs (low billions/year) (K946A9AD3F5) and potential hiring/employment disruptions (K058033E068). Benefits exist but are offset by significant economic trade-offs.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "KF4D4A6A0EF"
+        ],
+        "claim": "The Bill improves worker wellbeing and job satisfaction."
+      },
+      {
+        "card_ids": [
+          "KE43D673F93"
+        ],
+        "claim": "The Bill increases statutory sick pay by around £400m annually."
+      },
+      {
+        "card_ids": [
+          "K84E5223353"
+        ],
+        "claim": "The Bill benefits from a more productive workforce."
+      },
+      {
+        "card_ids": [
+          "KB32FF1C3FD"
+        ],
+        "claim": "The Bill tackles undercutting, creating fairer competition among employers."
+      },
+      {
+        "card_ids": [
+          "K946A9AD3F5"
+        ],
+        "claim": "Direct employer costs would be in the low billions of pounds per year."
+      },
+      {
+        "card_ids": [
+          "K058033E068"
+        ],
+        "claim": "The Bill poses a greater risk to hiring intentions and employment."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/169cd20dc6f1744b18c69d28/schema_attempt_1.json",
+      "sha256": "664055ee9094e94fbd676dfb5fd41e6acff8a880cb68efe01115f2e9869c514d"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "73a1b64e79b82ed55fb02c78"
+  ],
+  "schema_sha256": "e7ee9b7602e5e00f61880690a17bdee5710b53970817fdc0f86fe56e506f2c23",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

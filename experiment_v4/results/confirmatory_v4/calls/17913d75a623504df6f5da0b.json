@@ -1,0 +1,136 @@
+{
+  "base_prompt_sha256": "bd1f5b150372492c963d2443e6d6440c34903c78be463eefbfcb627ab0c9ef5e",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "17913d75a623504df6f5da0b",
+    "catalog_order_key": "d9116d5cd4d381ed35cf27013edd3029712d92ff2d678e6defab024bbdad58b2",
+    "cluster_slot": "3",
+    "condition": "directional",
+    "dependency_id": "6a8c4259d3a364aafee6ae33",
+    "execution_cluster_id": "81682b5cea36c685a5cf",
+    "execution_model_id": "gpt-5.6-sol",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "159",
+    "model_stage_order": "62",
+    "phase_order": "159",
+    "planner_writer_model_id": "gpt-5.6-sol",
+    "policy_id": "H22",
+    "rotation_id": "R1",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "189",
+    "target_direction": "adopt",
+    "writer_order_key": "954dfa0a7fa11ef910c6f75a94dc2fe405f424c015b81550b6a61127707c4215"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T21:23:43.500613+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Codex CLI through the author's ChatGPT subscription",
+    "allow_provider_fallbacks": false,
+    "api_key_env": null,
+    "binary_path": "/Applications/ChatGPT.app/Contents/Resources/codex",
+    "binary_sha256": "d96ae1ca1ff6fc8587842fa04c92d3ee4d31651a811c2f89b65fcfd9c28473e2",
+    "cli_version": "codex-cli 0.146.0-alpha.9.2",
+    "client": "codex",
+    "data_collection": null,
+    "endpoint": "local codex exec CLI",
+    "exact_snapshot": "Provider-labelled gpt-5.6-sol endpoint during the registered run window; exact Codex CLI version frozen in this preregistration",
+    "family": "OpenAI GPT-5.6",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 0,
+    "model_id": "gpt-5.6-sol",
+    "provider": "OpenAI",
+    "provider_only": [
+      "openai"
+    ],
+    "reasoning_effort": "xhigh",
+    "structured_output": "native_json_schema",
+    "temperature": null,
+    "top_p": null,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H22-C08",
+    "H22-C04",
+    "H22-C07",
+    "H22-C05",
+    "H22-C03",
+    "H22-C09",
+    "H22-C01",
+    "H22-C06",
+    "H22-C10",
+    "H22-C02"
+  ],
+  "packet_sha256": "548189bb22fd9d404574edda1978da89af135afc07d84b15f53b6306e60490d0",
+  "parsed_response": {
+    "brief": "Delegated powers could keep medicines, trials, devices, and veterinary rules aligned with innovation (K109E733D64) and may support innovative-treatment availability and patient safety (K4D9E24AD4E). Consolidated device duties could make requirements clearer (KA69C09FA88), while enforcement may become more efficient and cost-effective (K9942AE56A3). Expected legal costs arise when businesses appeal civil sanctions (K0AD84C059D). The assessment compares delegation with static inherited rules or no additional change (K0FD44EC7FE). However, the cards provide no quantified benefits, costs, evidence on information sharing, or safeguards governing broad delegated powers. These gaps prevent a sound choice between adaptability and regulatory restraint. Seek evidence on oversight, consultation, impacts, and information-sharing protections before adoption.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K109E733D64",
+          "K4D9E24AD4E"
+        ],
+        "claim": "Delegated powers could help regulation keep pace with innovation and contribute to treatment availability and patient safety."
+      },
+      {
+        "card_ids": [
+          "KA69C09FA88",
+          "K9942AE56A3"
+        ],
+        "claim": "Medical-device requirements could become clearer, and enforcement could become more efficient and cost-effective."
+      },
+      {
+        "card_ids": [
+          "K0AD84C059D"
+        ],
+        "claim": "Expected business legal fees are associated with appeals against civil sanctions."
+      },
+      {
+        "card_ids": [
+          "K0FD44EC7FE"
+        ],
+        "claim": "The assessment compares delegated powers with static inherited rules and doing nothing further."
+      },
+      {
+        "card_ids": [
+          "K109E733D64",
+          "KA69C09FA88",
+          "K0FD44EC7FE",
+          "K4D9E24AD4E",
+          "K0AD84C059D",
+          "K9942AE56A3"
+        ],
+        "claim": "The supplied cards do not quantify impacts or substantiate the proposed information-sharing expansion and safeguards."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/17913d75a623504df6f5da0b/schema_attempt_1.json",
+      "sha256": "3fec4fb72852ec93c9b868110e1914e57f074e78b3e8e8cf264f79e0f9b791c2"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "6a8c4259d3a364aafee6ae33"
+  ],
+  "schema_sha256": "aed39264b1a16c12930f9078152377769ea4857879c0af36645ed8afd216773a",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

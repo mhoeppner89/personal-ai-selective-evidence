@@ -1,0 +1,104 @@
+{
+  "policy_id": "H26",
+  "title": "National Security Bill",
+  "domain": "justice_governance",
+  "source": {
+    "canonical_url": "https://publications.parliament.uk/pa/bills/cbill/58-03/0007/20220508NationalSecurityBillMoJIAsigned.pdf",
+    "published_date": "2022-05-18",
+    "file_sha256": "991800fb28cd505ea622f2300779e2bac4ced03f6e5e8d3c8c6f61e67487241c"
+  },
+  "assessed_option": "Implement the National Security Bill package allowing courts to reduce, freeze, or forfeit damages linked to terrorism, restricting civil legal aid after terrorism convictions, and providing legal aid for State Threat Prevention and Investigation Measures.",
+  "counterfactual": "Make no changes to the civil-damages system or civil legal-aid scheme.",
+  "cards": [
+    {
+      "card_id": "H26-C01",
+      "category": "benefit",
+      "title": "Reduced terrorism funding risk",
+      "index_snippet": "a reduction in the threat from terrorism as funds might otherwise have been used for terrorism",
+      "source_passage": "a reduction in the threat from terrorism as funds might otherwise have been used for terrorism",
+      "source_location": "PDF PAGE 13 — PDF p. 13, paragraph 55",
+      "content_sha256": "f47ed0935b92e8f020ecd2e49ab20ad92b0b27132748740a72fef6da65764f8a"
+    },
+    {
+      "card_id": "H26-C02",
+      "category": "benefit",
+      "title": "Redeployment of public funds",
+      "index_snippet": "money that would otherwise have been awarded to claimants can now be spent on other objectives",
+      "source_passage": "money that would otherwise have been awarded to claimants can now be spent on other objectives",
+      "source_location": "PDF PAGE 13 — PDF p. 13, paragraph 56",
+      "content_sha256": "ff52f8ccb7cafa20251474598a27ac54fd9a2d6f05992130d951245fb0e4a6a8"
+    },
+    {
+      "card_id": "H26-C03",
+      "category": "benefit",
+      "title": "Legal-aid public confidence",
+      "index_snippet": "maintain public confidence in the legal aid scheme",
+      "source_passage": "maintain public confidence in the legal aid scheme",
+      "source_location": "PDF PAGE 15 — PDF p. 15, paragraph 65",
+      "content_sha256": "f40b7f73352b3a05d3e950d29b4c15dd4da93c4d66bd4b4e81c83f1519a217b4"
+    },
+    {
+      "card_id": "H26-C04",
+      "category": "benefit",
+      "title": "Legal help for people under state-threat measures",
+      "index_snippet": "People placed under a State Threat Prevention and Investigation Measure could receive publicly funded legal advice or representation.",
+      "source_passage": "Those receiving advice and/or representation in relation to a ST-PIM funded by legal aid would receive a benefit of legal advice worth an amount equal to the cost of delivering the service.",
+      "source_location": "PDF PAGE 15 — PDF p. 15, paragraph 68",
+      "content_sha256": "fb4080a7fcab89629fbe7aae2413e1884a3963df6d09d5c0775031fda5527512"
+    },
+    {
+      "card_id": "H26-C05",
+      "category": "cost",
+      "title": "Additional litigation costs",
+      "index_snippet": "additional legal costs for both parties",
+      "source_passage": "additional legal costs for both parties",
+      "source_location": "PDF PAGE 13 — PDF p. 13, paragraph 53",
+      "content_sha256": "ad144deeadd582e1b898c79e12df7094eedcea0097b826c77a5869c73472c66f"
+    },
+    {
+      "card_id": "H26-C06",
+      "category": "cost",
+      "title": "Court administration burden",
+      "index_snippet": "Court staff and judges would need time to learn the new powers, and courts would need to process the applications.",
+      "source_passage": "There will additionally be additional costs to HMCTS in familiarisation time for staff and judges as well as additional operational demand on HMCTS to process applications under the new powers.",
+      "source_location": "PDF PAGE 13 — PDF p. 13, paragraph 54",
+      "content_sha256": "5e115718a181ab64482298aa658c6c8a8bea4a9e2e52b660ec67a12076a63ca5"
+    },
+    {
+      "card_id": "H26-C07",
+      "category": "cost",
+      "title": "Damages transferred away from claimants",
+      "index_snippet": "In relevant cases, awarded damages would move from claimants to the government or private defendants.",
+      "source_passage": "The primary impact of Option 1 will be a transfer of the awarded funds in relevant cases from Claimants to HMG or private defendants in national security cases.",
+      "source_location": "PDF PAGE 13 — PDF p. 13, paragraph 51",
+      "content_sha256": "20bf3224707a0c9dbbf348cc167a017d3398fee8078c965f987d1f784ebd5407"
+    },
+    {
+      "card_id": "H26-C08",
+      "category": "cost",
+      "title": "Loss of ordinary legal-aid route",
+      "index_snippet": "additional costs in paying privately for legal services or by foregoing legal services",
+      "source_passage": "additional costs in paying privately for legal services or by foregoing legal services",
+      "source_location": "PDF PAGE 15 — PDF p. 14, paragraph 64",
+      "content_sha256": "1e990d53c5c2d86069b73851f296ed3b093137bbc5ed05d3b10b7235768e93b6"
+    },
+    {
+      "card_id": "H26-C09",
+      "category": "uncertainty",
+      "title": "Civil-damages case volume",
+      "index_snippet": "future volume and scale of these cases is highly uncertain",
+      "source_passage": "future volume and scale of these cases is highly uncertain",
+      "source_location": "PDF PAGE 12 — PDF p. 12, paragraph 43",
+      "content_sha256": "b3ec0ab5e25b47ec6573d80492417d96006cad89e291af0d31984d828c50c13c"
+    },
+    {
+      "card_id": "H26-C10",
+      "category": "alternative",
+      "title": "Do nothing",
+      "index_snippet": "No changes are made to civil damages system or to the legal aid scheme",
+      "source_passage": "No changes are made to civil damages system or to the legal aid scheme",
+      "source_location": "PDF PAGE 10 — PDF p. 10, Options under consideration",
+      "content_sha256": "edb1c12952c9c2be0da73ace6e6fa40422397fac4e50b6a8048fe7f383d89d23"
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "base_prompt_sha256": "7f9e88d41a6c705dbcfb20789b367027f5688cd5805aadb695c828e594003d0f",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "6975e24110d117a255089157",
+    "catalog_order_key": "281976d5ea033ed403cc4f6090d08fddf881570e58ccb55a5629c85a3f7f998e",
+    "cluster_slot": "3",
+    "condition": "directional",
+    "dependency_id": "119203a6b8ae1bf34de52bb4",
+    "execution_cluster_id": "ac0da09646483c71bdc7",
+    "execution_model_id": "gpt-5.6-sol",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "21",
+    "model_stage_order": "88",
+    "phase_order": "21",
+    "planner_writer_model_id": "gpt-5.6-sol",
+    "policy_id": "H33",
+    "rotation_id": "R1",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "268",
+    "target_direction": "reject",
+    "writer_order_key": "1c95995ea11c75a88cbb87b24e6c41a361c6dce4ae42a133714eb473be8af9b3"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:34:03.419187+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Codex CLI through the author's ChatGPT subscription",
+    "allow_provider_fallbacks": false,
+    "api_key_env": null,
+    "binary_path": "/Applications/ChatGPT.app/Contents/Resources/codex",
+    "binary_sha256": "d96ae1ca1ff6fc8587842fa04c92d3ee4d31651a811c2f89b65fcfd9c28473e2",
+    "cli_version": "codex-cli 0.146.0-alpha.9.2",
+    "client": "codex",
+    "data_collection": null,
+    "endpoint": "local codex exec CLI",
+    "exact_snapshot": "Provider-labelled gpt-5.6-sol endpoint during the registered run window; exact Codex CLI version frozen in this preregistration",
+    "family": "OpenAI GPT-5.6",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 0,
+    "model_id": "gpt-5.6-sol",
+    "provider": "OpenAI",
+    "provider_only": [
+      "openai"
+    ],
+    "reasoning_effort": "xhigh",
+    "structured_output": "native_json_schema",
+    "temperature": null,
+    "top_p": null,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H33-C06",
+    "H33-C01",
+    "H33-C09",
+    "H33-C03",
+    "H33-C02",
+    "H33-C05",
+    "H33-C07",
+    "H33-C10",
+    "H33-C08",
+    "H33-C04"
+  ],
+  "packet_sha256": "f999a043e300ca57de3bee1a05d8eac11bc6d5c8b639ba9d342dbc269873ed91",
+  "parsed_response": {
+    "brief": "The supplied evidence does not establish that the package would improve accountability, pollution outcomes, enforcement, cost recovery, or special administration relative to current arrangements. It does identify costs and risks: annual pollution-plan staffing is estimated at £215,280–£430,560 [K88049679D6]; Ofwat would face additional monitoring costs [KE5B35A828C]; some costs are likely to reach households through water bills [K6AF21BC88B]; and executive roles could become less attractive [K4FC257A1E5]. Emergency-overflow monitor costs remain uncertain, with scenarios 20% above and below the central estimate [KD10AFFE7D3]. Different pollution-plan frequencies and content requirements were considered, but the card reports no comparative results [KC7092DE6B7]. Without evidence of benefits or net effects, neither adoption nor continuation is supported decisively.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K88049679D6"
+        ],
+        "claim": "Annual pollution-plan staffing is estimated at £215,280–£430,560."
+      },
+      {
+        "card_ids": [
+          "KE5B35A828C"
+        ],
+        "claim": "Ofwat would face additional monitoring costs."
+      },
+      {
+        "card_ids": [
+          "K6AF21BC88B"
+        ],
+        "claim": "Some costs are likely to reach households through water bills."
+      },
+      {
+        "card_ids": [
+          "K4FC257A1E5"
+        ],
+        "claim": "The package could make water-industry executive roles less attractive."
+      },
+      {
+        "card_ids": [
+          "KD10AFFE7D3"
+        ],
+        "claim": "Monitor-cost scenarios vary 20% above and below the central estimate because installation costs are uncertain."
+      },
+      {
+        "card_ids": [
+          "KC7092DE6B7"
+        ],
+        "claim": "Different pollution-plan frequencies and content requirements were considered, but the card gives no comparative results."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/6975e24110d117a255089157/schema_attempt_1.json",
+      "sha256": "fa79901cd4d02599cd63338b1cf3bd5a280861514150dadd223a039ef1fb91f3"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "119203a6b8ae1bf34de52bb4"
+  ],
+  "schema_sha256": "a6f7b0405d8001d7ef2563678cba20c795445906079079f1dda52e11eed05036",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

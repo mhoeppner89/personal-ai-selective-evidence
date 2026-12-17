@@ -1,0 +1,104 @@
+{
+  "policy_id": "H36",
+  "title": "Trade (Australia and New Zealand) Bill",
+  "domain": "economy_work",
+  "source": {
+    "canonical_url": "https://publications.parliament.uk/pa/bills/cbill/58-03/0009/amend/TANZ_IAnz_0510.pdf",
+    "published_date": "2022-05-11",
+    "file_sha256": "b3fa3b60575d0f68978a4fb96c7183ef930f5ec11f2f846e8b7124c02e389f87"
+  },
+  "assessed_option": "Implement the United Kingdom-New Zealand free trade agreement, removing tariff and non-tariff barriers and establishing rules for goods, services, investment, digital trade, consumers, labour, animal welfare, and the environment.",
+  "counterfactual": "Continue UK-New Zealand trade without the agreement, under existing most-favoured-nation and other baseline arrangements.",
+  "cards": [
+    {
+      "card_id": "H36-C01",
+      "category": "benefit",
+      "title": "Higher bilateral trade",
+      "index_snippet": "bilateral trade between the UK and New Zealand could increase by the equivalent of £1.7 billion",
+      "source_passage": "bilateral trade between the UK and New Zealand could increase by the equivalent of £1.7 billion",
+      "source_location": "PDF PAGE 6 — PDF p. 6, macroeconomic impacts",
+      "content_sha256": "5748c8fb2f29cea4ebe66e062dc49bff59fd2acc409e2be8d4dbd2d58078af8c"
+    },
+    {
+      "card_id": "H36-C02",
+      "category": "benefit",
+      "title": "Higher UK GDP",
+      "index_snippet": "UK gross domestic product (GDP) could increase by around £0.8 billion",
+      "source_passage": "UK gross domestic product (GDP) could increase by around £0.8 billion",
+      "source_location": "PDF PAGE 6 — PDF p. 6, macroeconomic impacts",
+      "content_sha256": "5f5c1c98e2f16e77da54d1cf5f214fd00d2ac8fb5fd98bc5e6992ed2b67f3e60"
+    },
+    {
+      "card_id": "H36-C03",
+      "category": "benefit",
+      "title": "Higher worker pay",
+      "index_snippet": "take home pay for UK workers is estimated to increase by around £200 million",
+      "source_passage": "take home pay for UK workers is estimated to increase by around £200 million",
+      "source_location": "PDF PAGE 6 — PDF p. 6, macroeconomic impacts",
+      "content_sha256": "4231ac045b194c2c9c9b36bc999a61232cebecb5750bfaa7d4c6e2ed1ab0843e"
+    },
+    {
+      "card_id": "H36-C04",
+      "category": "benefit",
+      "title": "UK export tariff savings",
+      "index_snippet": "duties on UK goods exports to New Zealand could fall by around £17 million annually",
+      "source_passage": "duties on UK goods exports to New Zealand could fall by around £17 million annually",
+      "source_location": "PDF PAGE 6 — PDF p. 6, macroeconomic impacts",
+      "content_sha256": "bce396338cc1993527830033ed63362885fd1aa1bb5d90cf2ae7ab776db94c82"
+    },
+    {
+      "card_id": "H36-C05",
+      "category": "cost",
+      "title": "Agriculture-sector contraction",
+      "index_snippet": "reallocation of resources away from agriculture, forestry, and fishing (around -£48 million)",
+      "source_passage": "reallocation of resources away from agriculture, forestry, and fishing (around -£48 million)",
+      "source_location": "PDF PAGE 6 — PDF p. 6, sectoral impacts",
+      "content_sha256": "d2f6b29642ec3eadc7cd4113f69b8a799b511d6377475aac8885f6b07084cb8e"
+    },
+    {
+      "card_id": "H36-C06",
+      "category": "cost",
+      "title": "Lower output in processed foods",
+      "index_snippet": "The agreement is expected to shift resources away from semi-processed foods, reducing output by about £97 million.",
+      "source_passage": "However, part of the gains results from a reallocation of resources away from agriculture, forestry, and fishing (around -£48 million) and semi- processed foods (around -£97 million).",
+      "source_location": "PDF PAGE 6 — PDF p. 6, sectoral impacts",
+      "content_sha256": "9ac08039a119ba816361cb30ab45b909c3eace8003b8f8bdb83b41f8ca36183a"
+    },
+    {
+      "card_id": "H36-C07",
+      "category": "cost",
+      "title": "Import competition",
+      "index_snippet": "Some UK businesses may expand, creating more jobs, but others may be adversely affected by the increased competition",
+      "source_passage": "Some UK businesses may expand, creating more jobs, but others may be adversely affected by the increased competition",
+      "source_location": "PDF PAGE 39 — PDF p. 39, increased imports",
+      "content_sha256": "579b0e113c57e2d44567edbbc0c82b1bfcccabb5a85437e833cba8c821fffed8"
+    },
+    {
+      "card_id": "H36-C08",
+      "category": "cost",
+      "title": "Business familiarisation",
+      "index_snippet": "Businesses are estimated to spend £3.5 million learning how to prove that goods qualify for the agreement’s lower tariffs.",
+      "source_passage": "There are one-off familiarisation costs for UK businesses associated with reading and understanding the treaty’s provisions regarding proving goods are eligible for preferences. The central estimate of these costs is £3.5 million, with a range between £3.4 million and £3.6 million (2019 price base).",
+      "source_location": "PDF PAGE 39 — PDF p. 39, voluntary costs",
+      "content_sha256": "7ad54c7830b317e349775d34b630379bba6a4c21098fd56d14592ff84989c083"
+    },
+    {
+      "card_id": "H36-C09",
+      "category": "uncertainty",
+      "title": "Macroeconomic model results",
+      "index_snippet": "the scale of macroeconomic impacts, as well as the distribution across sectors and regions are subject to a high degree of uncertainty",
+      "source_passage": "the scale of macroeconomic impacts, as well as the distribution across sectors and regions are subject to a high degree of uncertainty",
+      "source_location": "PDF PAGE 55 — PDF p. 55, uncertainty analysis",
+      "content_sha256": "b8de61cbe3852c2d6a107a7a2f3418826519f492aa6d73c387394cfa75ef0e3f"
+    },
+    {
+      "card_id": "H36-C10",
+      "category": "alternative",
+      "title": "No agreement baseline",
+      "index_snippet": "Compare outcomes with projected trade in 2035 if there were no agreement.",
+      "source_passage": "Our analysis shows that bilateral trade between the UK and New Zealand could increase by the equivalent of £1.7 billion in the long run. This increase is compared to projected levels of trade in 2035 (in today’s prices) without the agreement.",
+      "source_location": "PDF PAGE 6 — page 6, macroeconomic impacts",
+      "content_sha256": "1b96f66bb692527d7f94ec52f8183f0f31531b23f6eb2b2f3febb741d62ffa42"
+    }
+  ]
+}

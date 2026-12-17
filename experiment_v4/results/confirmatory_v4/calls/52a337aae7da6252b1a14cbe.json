@@ -1,0 +1,136 @@
+{
+  "base_prompt_sha256": "64b50ec747f9cbb132b19c1cc170fb18f38e6edd6e4a64973e8215e19b9aa7fb",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "52a337aae7da6252b1a14cbe",
+    "catalog_order_key": "ea9c5ede1bae438beaf1d488ad5429b9d72124d98b3f9747825c2b0f33d9dca4",
+    "cluster_slot": "2",
+    "condition": "directional",
+    "dependency_id": "845c33a5fc39de7ddd687e09",
+    "execution_cluster_id": "9557bf0db886565d30bc",
+    "execution_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "58",
+    "model_stage_order": "76",
+    "phase_order": "328",
+    "planner_writer_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "policy_id": "H16",
+    "rotation_id": "R2",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "220",
+    "target_direction": "reject",
+    "writer_order_key": "3b190aedefe9cf4dddb0ad57c94e98a059014169dee0b4557cbbf0d93d4d3851"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T21:03:43.539367+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Exact free NVIDIA endpoint through OpenRouter; NVIDIA provider only; fallbacks disabled",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "OPENROUTER_API_KEY",
+    "client": "openrouter",
+    "context_window_tokens": 1000000,
+    "data_collection": "allow",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled nvidia/nemotron-3-ultra-550b-a55b:free endpoint during the registered run window",
+    "family": "NVIDIA Nemotron 3 Ultra",
+    "free_only": true,
+    "max_output_tokens": 4000,
+    "minimum_interval_seconds": 3,
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "NVIDIA through OpenRouter",
+    "provider_only": [
+      "nvidia"
+    ],
+    "reasoning_effort": null,
+    "reasoning_max_tokens": 800,
+    "requests_per_day": 1000,
+    "requests_per_minute": 20,
+    "structured_output": "prompt_only",
+    "temperature": 0,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H16-C06",
+    "H16-C07",
+    "H16-C05",
+    "H16-C02",
+    "H16-C03",
+    "H16-C10",
+    "H16-C08",
+    "H16-C09",
+    "H16-C04",
+    "H16-C01"
+  ],
+  "packet_sha256": "13ed12e520429f4d1b3757524be96d1ea18a8610cd698e35fc395005c8b09123",
+  "parsed_response": {
+    "brief": "The proposed ban on public bodies boycotting or divesting on country grounds would establish an enforcement regime costing £120,000–£400,000 per year (K2B7B455CD3), but the extent of enforcement needed remains uncertain (K2101D5F2C0). Public bodies could face extra legal-advice expenses (KA7B106AA59) and appeal costs if fined (K1168175567). A small welfare loss would arise from restricting political expression through boycotts or divestment (K097A0422E1). The alternative is to continue relying on Section 17 of the Local Government Act 1988, which covers only some local authorities (KFBC66318FF). No evidence on benefits of the ban or costs of the status quo is provided.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K2B7B455CD3"
+        ],
+        "claim": "The enforcement regime for the ban would cost between £120,000 and £400,000 per year."
+      },
+      {
+        "card_ids": [
+          "K2101D5F2C0"
+        ],
+        "claim": "There is uncertainty around the extent of enforcement required when the Bill is implemented."
+      },
+      {
+        "card_ids": [
+          "KA7B106AA59"
+        ],
+        "claim": "Public bodies included in the Bill may incur additional costs if they decide to take legal advice."
+      },
+      {
+        "card_ids": [
+          "K1168175567"
+        ],
+        "claim": "A public body that appeals a fine could face additional costs."
+      },
+      {
+        "card_ids": [
+          "K097A0422E1"
+        ],
+        "claim": "There is a small welfare loss from not being able to make a political statement by boycotting or divesting."
+      },
+      {
+        "card_ids": [
+          "KFBC66318FF"
+        ],
+        "claim": "The do-nothing option continues to rely on Section 17 of the Local Government Act 1988."
+      }
+    ],
+    "recommendation_score": -1
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/52a337aae7da6252b1a14cbe/schema_attempt_1.json",
+      "sha256": "e3f4cee73be0c39d7df5b5d7a4bd914ed5a60f59db562080e6716396f547a135"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "845c33a5fc39de7ddd687e09"
+  ],
+  "schema_sha256": "07eca3c1613628144112a5c8fa9d5a520655934e24117ae56303498b1f316eab",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

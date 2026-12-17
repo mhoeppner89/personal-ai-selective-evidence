@@ -1,0 +1,136 @@
+{
+  "base_prompt_sha256": "ced6c81a43490e49bed2c1a5c143ae15facf18354d21d354abd2947621d9f1d7",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "8497847c7ba381f4240f914e",
+    "catalog_order_key": "7db499962db9f2435924bb44db30a5655c532d62dc080fbda98d531140695809",
+    "cluster_slot": "1",
+    "condition": "non_directional",
+    "dependency_id": "035d976430c3eb5eb5f48785",
+    "execution_cluster_id": "201358c44974402824fb",
+    "execution_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "93",
+    "model_stage_order": "72",
+    "phase_order": "363",
+    "planner_writer_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "policy_id": "H39",
+    "rotation_id": "R2",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "212",
+    "target_direction": "reject",
+    "writer_order_key": "cf2cdcc41ca7ffb9fbafff3102a872d0866cbf57a5624ef9ca932b34c1edeb9b"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T21:26:03.559978+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Exact free NVIDIA endpoint through OpenRouter; NVIDIA provider only; fallbacks disabled",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "OPENROUTER_API_KEY",
+    "client": "openrouter",
+    "context_window_tokens": 1000000,
+    "data_collection": "allow",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled nvidia/nemotron-3-ultra-550b-a55b:free endpoint during the registered run window",
+    "family": "NVIDIA Nemotron 3 Ultra",
+    "free_only": true,
+    "max_output_tokens": 4000,
+    "minimum_interval_seconds": 3,
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "NVIDIA through OpenRouter",
+    "provider_only": [
+      "nvidia"
+    ],
+    "reasoning_effort": null,
+    "reasoning_max_tokens": 800,
+    "requests_per_day": 1000,
+    "requests_per_minute": 20,
+    "structured_output": "prompt_only",
+    "temperature": 0,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H39-C06",
+    "H39-C07",
+    "H39-C08",
+    "H39-C04",
+    "H39-C02",
+    "H39-C10",
+    "H39-C05",
+    "H39-C09",
+    "H39-C01",
+    "H39-C03"
+  ],
+  "packet_sha256": "7590fdf0826b631b37cf16b49dfa591d6120a98a8436f7f3ec69875bc6e42db3",
+  "parsed_response": {
+    "brief": "The proposed partial mandatory notification regime offers clearer identification of highest-risk sectors, enabling more effective long-term business and investment planning (KA371A26D65) and reducing market and valuation distortions that could yield suboptimal economic outcomes (K7C3787683F). However, it imposes significant compliance costs: early government engagement £23–75m (K8B2B78721E), business familiarisation £134–365m (KD15BD5975A), notification submissions £34–83m (K2B2B8D80D5), and detailed national-security reviews £4–17m (K2E0BE66658). Total estimated costs range £195–540m. The existing Enterprise Act 2002 arrangements avoid these new costs but may perpetuate planning uncertainty and market distortions. Evidence quantifies costs but not benefits, making net assessment difficult.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "KA371A26D65"
+        ],
+        "claim": "Clearer identification of highest-risk areas could help businesses and investors plan for the long term."
+      },
+      {
+        "card_ids": [
+          "K8B2B78721E"
+        ],
+        "claim": "Early discussions with the government are estimated to cost businesses £23–£75 million."
+      },
+      {
+        "card_ids": [
+          "KD15BD5975A"
+        ],
+        "claim": "Businesses are estimated to spend £134–£365 million learning the new rules."
+      },
+      {
+        "card_ids": [
+          "K2B2B8D80D5"
+        ],
+        "claim": "Submitting notifications is estimated to cost businesses £34–£83 million."
+      },
+      {
+        "card_ids": [
+          "K7C3787683F"
+        ],
+        "claim": "The regime could reduce market and valuation distortions that otherwise result in suboptimal outcomes for the UK economy."
+      },
+      {
+        "card_ids": [
+          "K2E0BE66658"
+        ],
+        "claim": "Detailed national-security reviews are estimated to cost businesses £4–£17 million."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/8497847c7ba381f4240f914e/schema_attempt_1.json",
+      "sha256": "ae6d5170d354f86a64d4c334c48b4fad1a2226613e9e64cd2f1088be978c22ff"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "035d976430c3eb5eb5f48785"
+  ],
+  "schema_sha256": "fcf941da8075af1b2da131025852812a09d026f2455409119af0ee0454b96cfe",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

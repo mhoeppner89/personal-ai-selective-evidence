@@ -1,0 +1,135 @@
+{
+  "base_prompt_sha256": "b9f34ab55d09ee9f61ee082020b75a4b5619d0dde5706f57d3098294a3cb2ce0",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "c1e84b8b7ff0011802e03fa2",
+    "catalog_order_key": "435519545fa4a4ab99075490593e68b926560c16e025a06ebac6c462c27ddaa8",
+    "cluster_slot": "3",
+    "condition": "non_directional",
+    "dependency_id": "a11649ee43794b502dfde939",
+    "execution_cluster_id": "21e30f006db79656cdad",
+    "execution_model_id": "gpt-5.6-sol",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "72",
+    "model_stage_order": "51",
+    "phase_order": "72",
+    "planner_writer_model_id": "gpt-5.6-sol",
+    "policy_id": "H31",
+    "rotation_id": "R1",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "153",
+    "target_direction": "adopt",
+    "writer_order_key": "662e660cc7eef0a7697eb91ecc438b380a0c401261fb0da36390edd1d7489c59"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:51:07.627461+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Codex CLI through the author's ChatGPT subscription",
+    "allow_provider_fallbacks": false,
+    "api_key_env": null,
+    "binary_path": "/Applications/ChatGPT.app/Contents/Resources/codex",
+    "binary_sha256": "d96ae1ca1ff6fc8587842fa04c92d3ee4d31651a811c2f89b65fcfd9c28473e2",
+    "cli_version": "codex-cli 0.146.0-alpha.9.2",
+    "client": "codex",
+    "data_collection": null,
+    "endpoint": "local codex exec CLI",
+    "exact_snapshot": "Provider-labelled gpt-5.6-sol endpoint during the registered run window; exact Codex CLI version frozen in this preregistration",
+    "family": "OpenAI GPT-5.6",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 0,
+    "model_id": "gpt-5.6-sol",
+    "provider": "OpenAI",
+    "provider_only": [
+      "openai"
+    ],
+    "reasoning_effort": "xhigh",
+    "structured_output": "native_json_schema",
+    "temperature": null,
+    "top_p": null,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H31-C10",
+    "H31-C01",
+    "H31-C08",
+    "H31-C04",
+    "H31-C06",
+    "H31-C07",
+    "H31-C05",
+    "H31-C09",
+    "H31-C03",
+    "H31-C02"
+  ],
+  "packet_sha256": "4abfa5c672c6924ac4f0fdc450390579c02594ddb024f3dea336df077d7cb7ab",
+  "parsed_response": {
+    "brief": "Lean toward implementation, with staged rollout and cost review. The assessment projects about £500 million in annual overpayment savings after full rollout and £2.4 billion in additional recoveries (KC63E9E9360; K479892705E). Information powers could add £4 million in yearly savings (KAA9F1ACD43), while faster correction may prevent claimants building large debts (K5962EFE472). Against this, DWP operating costs are estimated at about £420 million over 2024–25 to 2033–34 (K2663625666), and financial institutions’ costs remain unquantified because the process is still being tested (KB9FE8C415B). These official projections suggest substantial potential gains, but uncertainty over third-party costs—and limited evidence here on the full package of search, seizure, penalty, investigation, and oversight powers—precludes a stronger recommendation.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "KC63E9E9360"
+        ],
+        "claim": "Annual overpayment savings could reach about £500 million after full rollout."
+      },
+      {
+        "card_ids": [
+          "K479892705E"
+        ],
+        "claim": "New debt powers are estimated to recover an additional £2.4 billion."
+      },
+      {
+        "card_ids": [
+          "KAA9F1ACD43"
+        ],
+        "claim": "Information powers could generate £4 million in annual departmental savings."
+      },
+      {
+        "card_ids": [
+          "K5962EFE472"
+        ],
+        "claim": "Faster corrections may prevent claimants accumulating large debts."
+      },
+      {
+        "card_ids": [
+          "K2663625666"
+        ],
+        "claim": "DWP operating costs are estimated at about £420 million over 2024–25 to 2033–34."
+      },
+      {
+        "card_ids": [
+          "KB9FE8C415B"
+        ],
+        "claim": "Financial-institution costs cannot yet be estimated robustly."
+      }
+    ],
+    "recommendation_score": 1
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/c1e84b8b7ff0011802e03fa2/schema_attempt_1.json",
+      "sha256": "afe47d500cfdbdb44e9eccd7a06557ad3900b01d0c1421425a5e1c9bed29a40d"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "a11649ee43794b502dfde939"
+  ],
+  "schema_sha256": "baac8d2182ea54efd08a74617245fae11a6cd3698a2db9f462774b6b0df7db2d",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

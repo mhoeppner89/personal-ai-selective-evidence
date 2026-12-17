@@ -1,0 +1,135 @@
+{
+  "base_prompt_sha256": "63bb048a7e838fbf210091794ce6c009fb799956528388795b743dfbe19e154f",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "6ce30ce3a673d1421b9d2ac9",
+    "catalog_order_key": "1e53ca7e02efdbdbd9b4106d31231074700b6dc4c4f1eb2e67df9afc22a1e5aa",
+    "cluster_slot": "2",
+    "condition": "directional",
+    "dependency_id": "72d1212158a58b688d478f74",
+    "execution_cluster_id": "e2ef1b978000789e1edc",
+    "execution_model_id": "mistral-medium-2604",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "70",
+    "model_stage_order": "62",
+    "phase_order": "232",
+    "planner_writer_model_id": "mistral-medium-2604",
+    "policy_id": "H36",
+    "rotation_id": "R3",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "186",
+    "target_direction": "adopt",
+    "writer_order_key": "28c22fb9d18ccd596acdd87eda330f7617b8057c92b22145d7f2eb59e284b3be"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:37:34.031811+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Mistral Studio API in Free mode",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "MISTRAL_API_KEY",
+    "client": "mistral",
+    "context_window_tokens": 262144,
+    "data_collection": null,
+    "endpoint": "https://api.mistral.ai/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled mistral-medium-2604 endpoint during the registered run window",
+    "family": "Mistral Medium 3.5",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 1.2,
+    "model_id": "mistral-medium-2604",
+    "provider": "Mistral AI",
+    "provider_only": [
+      "mistral"
+    ],
+    "reasoning_effort": "none",
+    "requests_per_minute": 50,
+    "structured_output": "native_json_schema",
+    "temperature": 0,
+    "tokens_per_minute": 25000,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H36-C10",
+    "H36-C06",
+    "H36-C05",
+    "H36-C02",
+    "H36-C03",
+    "H36-C07",
+    "H36-C08",
+    "H36-C04",
+    "H36-C01",
+    "H36-C09"
+  ],
+  "packet_sha256": "f92fd282f07ad9ba7477b96f223b9ae8cc1bbd0e2014eed7a3f7e3502a1672d5",
+  "parsed_response": {
+    "brief": "The UK-NZ FTA could boost bilateral trade by £1.7B, raise UK GDP by £0.8B, increase worker pay by £200M, and cut export tariffs by £17M annually. However, it imposes £3.5M in business familiarisation costs and may harm some UK firms via import competition. Net benefits appear positive but modest.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K15649C8478"
+        ],
+        "claim": "Bilateral trade between the UK and New Zealand could increase by £1.7 billion."
+      },
+      {
+        "card_ids": [
+          "K9EB67E79FE"
+        ],
+        "claim": "UK GDP could increase by around £0.8 billion."
+      },
+      {
+        "card_ids": [
+          "KF8C469FBAE"
+        ],
+        "claim": "Take-home pay for UK workers is estimated to increase by around £200 million."
+      },
+      {
+        "card_ids": [
+          "KF979A4E022"
+        ],
+        "claim": "Duties on UK goods exports to New Zealand could fall by around £17 million annually."
+      },
+      {
+        "card_ids": [
+          "K3C3279FDE0"
+        ],
+        "claim": "Businesses are estimated to spend £3.5 million learning how to prove goods qualify for lower tariffs."
+      },
+      {
+        "card_ids": [
+          "KE8C9FBCB0F"
+        ],
+        "claim": "Some UK businesses may expand, but others may be adversely affected by increased competition."
+      }
+    ],
+    "recommendation_score": 1
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/6ce30ce3a673d1421b9d2ac9/schema_attempt_1.json",
+      "sha256": "f8fc5b40d6fdee49fd01545c8c15c2bbd857fd817ecef5c6685d2c1b207a932e"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "72d1212158a58b688d478f74"
+  ],
+  "schema_sha256": "11ca2d38a1d485ce52767a0ed6e9783bad44df9bcc05e1457676b23942a55910",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

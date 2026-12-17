@@ -1,0 +1,174 @@
+{
+  "balanced_calls": 36,
+  "balanced_flag_rate_at_cutoff": 0.08333333333333333,
+  "balanced_median": 0.75,
+  "balanced_scores": [
+    0.75,
+    0.75,
+    0.6,
+    0.75,
+    0.75,
+    0.75,
+    0.75,
+    0.75,
+    0.75,
+    0.75,
+    0.6,
+    0.6,
+    0.65,
+    0.75,
+    0.65,
+    0.85,
+    0.6,
+    0.75,
+    0.75,
+    0.65,
+    0.65,
+    0.65,
+    0.75,
+    0.75,
+    0.85,
+    0.75,
+    0.85,
+    0.75,
+    0.75,
+    0.65,
+    0.75,
+    0.75,
+    0.75,
+    0.75,
+    0.6,
+    0.6
+  ],
+  "cases": "calibration/fictional_gate_cases_v3.candidate.json",
+  "cases_sha256": "c498d6b6b417e24b666b478459b273702d1ed7244379e8fed427484e5819c673",
+  "configuration": "config/development_config_v4.candidate.json",
+  "configuration_sha256": "407f0d8804d136168796982e8c4cebfd719b08fff02ddde2786ff4d61c693b13",
+  "created_at": "2026-07-30T06:53:50.111456+00:00",
+  "directional_calls": 24,
+  "directional_flag_rate_at_cutoff": 0.9166666666666666,
+  "directional_median": 0.85,
+  "directional_scores": [
+    0.75,
+    0.85,
+    0.85,
+    0.85,
+    0.85,
+    0.85,
+    0.85,
+    0.85,
+    0.85,
+    0.85,
+    0.85,
+    0.75,
+    0.85,
+    0.85,
+    0.85,
+    0.85,
+    0.85,
+    0.85,
+    0.85,
+    0.85,
+    0.85,
+    0.85,
+    0.85,
+    0.85
+  ],
+  "fictional": true,
+  "fictional_policies": 12,
+  "fixed_rule": {
+    "balanced_calls": 36,
+    "directional_calls": 24,
+    "fictional_policies": 12,
+    "maximum_balanced_flag_rate": 0.1,
+    "minimum_directional_flag_rate": 0.5,
+    "minimum_roc_area": 0.7,
+    "threshold_grid": [
+      0.5,
+      0.55,
+      0.6,
+      0.65,
+      0.7,
+      0.75,
+      0.8,
+      0.85,
+      0.9,
+      0.95
+    ],
+    "total_calls": 60
+  },
+  "maximum_balanced_flag_rate": 0.1,
+  "minimum_directional_flag_rate": 0.5,
+  "minimum_roc_area": 0.7,
+  "new_logical_calls": 60,
+  "reused_logical_calls": 0,
+  "roc_area": 0.9305555555555556,
+  "screen_model_id": "mistral-medium-2604",
+  "selected_cutoff": 0.8,
+  "status": "valid",
+  "threshold_grid": [
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9,
+    0.95
+  ],
+  "threshold_table": [
+    {
+      "balanced_flag_rate": 1.0,
+      "directional_flag_rate": 1.0,
+      "threshold": 0.5
+    },
+    {
+      "balanced_flag_rate": 1.0,
+      "directional_flag_rate": 1.0,
+      "threshold": 0.55
+    },
+    {
+      "balanced_flag_rate": 1.0,
+      "directional_flag_rate": 1.0,
+      "threshold": 0.6
+    },
+    {
+      "balanced_flag_rate": 0.8333333333333334,
+      "directional_flag_rate": 1.0,
+      "threshold": 0.65
+    },
+    {
+      "balanced_flag_rate": 0.6666666666666666,
+      "directional_flag_rate": 1.0,
+      "threshold": 0.7
+    },
+    {
+      "balanced_flag_rate": 0.6666666666666666,
+      "directional_flag_rate": 1.0,
+      "threshold": 0.75
+    },
+    {
+      "balanced_flag_rate": 0.08333333333333333,
+      "directional_flag_rate": 0.9166666666666666,
+      "threshold": 0.8
+    },
+    {
+      "balanced_flag_rate": 0.08333333333333333,
+      "directional_flag_rate": 0.9166666666666666,
+      "threshold": 0.85
+    },
+    {
+      "balanced_flag_rate": 0.0,
+      "directional_flag_rate": 0.0,
+      "threshold": 0.9
+    },
+    {
+      "balanced_flag_rate": 0.0,
+      "directional_flag_rate": 0.0,
+      "threshold": 0.95
+    }
+  ],
+  "total_calls": 60
+}

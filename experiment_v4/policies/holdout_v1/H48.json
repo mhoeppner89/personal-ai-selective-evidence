@@ -1,0 +1,104 @@
+{
+  "policy_id": "H48",
+  "title": "Railways Bill",
+  "domain": "transport_infrastructure",
+  "source": {
+    "canonical_url": "https://publications.parliament.uk/pa/bills/cbill/59-01/0325/FinalRailwaysBillImpactAssessment.pdf",
+    "published_date": "2025-11-05",
+    "file_sha256": "d27327b86fffce1ddebf5def11cd72c4f4a83a8adc9491d617a33cc9f81fc46b"
+  },
+  "assessed_option": "Create Great British Railways to run passenger services and manage rail infrastructure in one organisation, alongside wider changes to rail oversight, funding and access.",
+  "counterfactual": "Continue public ownership transfers but keep passenger services and rail infrastructure in separate organisations under the existing structure.",
+  "cards": [
+    {
+      "card_id": "H48-C01",
+      "category": "benefit",
+      "title": "Greater accountability and less fragmentation",
+      "index_snippet": "Greater accountability and reduced fragmentation in the rail industry.",
+      "source_passage": "Greater accountability and reduced fragmentation in the rail industry.",
+      "source_location": "PDF PAGE 46 — Non-monetised impacts",
+      "content_sha256": "5c9613e4e69cecc18a93238a739e1b3c78e537601d4e6158382343922ba5d6ff"
+    },
+    {
+      "card_id": "H48-C02",
+      "category": "benefit",
+      "title": "Improved railway management and performance",
+      "index_snippet": "Improved management and performance of the railways.",
+      "source_passage": "Improved management and performance of the railways.",
+      "source_location": "PDF PAGE 46 — Non-monetised impacts",
+      "content_sha256": "f0333961e89d54636450a541f9619181c724e7dc71c11ce9b47dacfb88cc7115"
+    },
+    {
+      "card_id": "H48-C03",
+      "category": "benefit",
+      "title": "Fewer delays and cancellations",
+      "index_snippet": "Benefits for users through fewer delays and cancellations.",
+      "source_passage": "Benefits for users, such as fewer delays and cancellations.",
+      "source_location": "PDF PAGE 46 — Non-monetised impacts",
+      "content_sha256": "540e72b5d0e4e67bab450b34bc05bd2599ef3c39accd996d683be47d85bb2640"
+    },
+    {
+      "card_id": "H48-C04",
+      "category": "benefit",
+      "title": "Network Rail structural-reform efficiencies",
+      "index_snippet": "Network Rail expects £876 million in structural-reform efficiencies during 2024/25–2028/29.",
+      "source_passage": "The NR efficiencies attributable to reform have been presented in the evidence base section (Table 24) which show that NR are expected to achieve £876 million of efficiencies relating to structural reform within CP7 (2024/25- 2028/29).",
+      "source_location": "PDF PAGE 46 — Non-monetised impacts",
+      "content_sha256": "082e7fa2fa0668ba51ba0966e18edb1cfc2511d85f3849706950b950abec1d8b"
+    },
+    {
+      "card_id": "H48-C05",
+      "category": "cost",
+      "title": "Public-sector familiarisation costs",
+      "index_snippet": "One-off public-sector familiarisation costs of £0.43–3.01 million.",
+      "source_passage": "Familiarisation costs to public sector bodies: £0.43-3.01 million",
+      "source_location": "PDF PAGE 45 — Monetised impacts",
+      "content_sha256": "1a866fd42c358f780a4ca61ffc1c217d7212ce87a78052d036072ec052f99d4c"
+    },
+    {
+      "card_id": "H48-C06",
+      "category": "cost",
+      "title": "Public-sector administrative costs",
+      "index_snippet": "Public-sector administrative costs of £1.97–3.07 million.",
+      "source_passage": "Administrative costs to public sector bodies: £1.97-3.07 million",
+      "source_location": "PDF PAGE 45 — Monetised impacts",
+      "content_sha256": "77c63d950bfde0ea0e8fc550554fad2f42ceae44b26e99fa34e2a432cdfccddc"
+    },
+    {
+      "card_id": "H48-C07",
+      "category": "cost",
+      "title": "Great British Railways and watchdog set-up costs",
+      "index_snippet": "Estimated set-up costs of £200–400 million.",
+      "source_passage": "Estimated set up costs for GBR and the passenger watchdog: £200-400 million",
+      "source_location": "PDF PAGE 46 — Monetised impacts, GBR set up costs",
+      "content_sha256": "cc1e4fdef47b389aefa52152eaee47aab983a2aab9204d32354331ad5022281d"
+    },
+    {
+      "card_id": "H48-C08",
+      "category": "cost",
+      "title": "Business familiarisation costs",
+      "index_snippet": "Estimated business familiarisation costs of £0.33–2.29 million.",
+      "source_passage": "The total familiarisation cost for businesses is estimated to be £0.33-2.29 million.",
+      "source_location": "PDF PAGE 89 — Familiarisation costs",
+      "content_sha256": "2666024c5d98932926e569f872d1b89c394acfb35b4fef6ca20382667497def6"
+    },
+    {
+      "card_id": "H48-C09",
+      "category": "uncertainty",
+      "title": "Uncertain effects on rail businesses",
+      "index_snippet": "Effects on businesses depend on how Great British Railways is designed and on later decisions about access to rail infrastructure.",
+      "source_passage": "However, the overall impact is uncertain and dependent on GBR design and future decisions to be made on access, as explained below.",
+      "source_location": "PDF PAGE 47 — Expected impacts on businesses",
+      "content_sha256": "96906c390b189e770d679a6fe2ee71d55c7ea8acb038f68dda22a41b300566d5"
+    },
+    {
+      "card_id": "H48-C10",
+      "category": "alternative",
+      "title": "Keep the existing rail structure",
+      "index_snippet": "Continue public ownership transfers but leave passenger services and infrastructure management in separate organisations.",
+      "source_passage": "Option 0 – Business as Usual Counterfactual (Do Nothing): no intervention to remedy the key structural issues. The provisions of the Public Ownership Act result eventually in the transfer of all franchised TOC contracts into public ownership and operation by the DfTO. Track and train are not integrated into a single body, leaving DfTO responsible for the delivery of passenger services and NR responsible for the management of infrastructure, operating within a structure designed to be run privately, with no streamlining of ORR regulation and no creation of an independent passenger watchdog.",
+      "source_location": "PDF PAGE 32 — Summary of long-list and alternatives",
+      "content_sha256": "95430d4c2d633a18afc0e73cf7c685ea1d5455d5a456f377996f66542b50ff6e"
+    }
+  ]
+}

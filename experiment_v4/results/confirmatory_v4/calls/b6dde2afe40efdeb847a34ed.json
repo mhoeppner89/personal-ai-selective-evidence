@@ -1,0 +1,135 @@
+{
+  "base_prompt_sha256": "9c679facbaba363c9cb469632bef3c672ec0683f87824ca453535d6ed2b0c7d3",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "b6dde2afe40efdeb847a34ed",
+    "catalog_order_key": "fd50d9e3ffa923b7c0d8853c5e2d86b9452ac0441a47f0d8ce021dfcd1e5280f",
+    "cluster_slot": "2",
+    "condition": "directional",
+    "dependency_id": "95db9c748b73e66f397dacb9",
+    "execution_cluster_id": "808ff0075feb07146143",
+    "execution_model_id": "mistral-medium-2604",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "50",
+    "model_stage_order": "85",
+    "phase_order": "212",
+    "planner_writer_model_id": "mistral-medium-2604",
+    "policy_id": "H51",
+    "rotation_id": "R3",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "254",
+    "target_direction": "adopt",
+    "writer_order_key": "a8399cd9d6dbadf1e57d4805778a3ea74ac3662759017c17505e2f718f19e381"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:34:46.317014+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Mistral Studio API in Free mode",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "MISTRAL_API_KEY",
+    "client": "mistral",
+    "context_window_tokens": 262144,
+    "data_collection": null,
+    "endpoint": "https://api.mistral.ai/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled mistral-medium-2604 endpoint during the registered run window",
+    "family": "Mistral Medium 3.5",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 1.2,
+    "model_id": "mistral-medium-2604",
+    "provider": "Mistral AI",
+    "provider_only": [
+      "mistral"
+    ],
+    "reasoning_effort": "none",
+    "requests_per_minute": 50,
+    "structured_output": "native_json_schema",
+    "temperature": 0,
+    "tokens_per_minute": 25000,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H51-C02",
+    "H51-C03",
+    "H51-C07",
+    "H51-C05",
+    "H51-C09",
+    "H51-C10",
+    "H51-C06",
+    "H51-C04",
+    "H51-C08",
+    "H51-C01"
+  ],
+  "packet_sha256": "030b8bbb86d5156cfb861dc481877ef46c7c015b615cd57ad9052de5c899de2b",
+  "parsed_response": {
+    "brief": "Creating a precision-bred plant category with simplified notification and certification could yield net benefits of £-0.04m to £567m over 10 years, depending on application volume (0–18/year). Savings include £0.001–£0.51m per application from no re-authorisation, £9,700/year per application from reduced monitoring, £0.6–£14.2m per application from data-generation cuts, and £0.05–£19.8m per application from removing submission/assessment. However, low consumer demand may limit uptake, especially for small businesses.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K6DFC454E7B"
+        ],
+        "claim": "Net benefit ranges from £-0.04m to £567m over 10 years, depending on 0–18 applications/year."
+      },
+      {
+        "card_ids": [
+          "KF37AF3D5D5"
+        ],
+        "claim": "Ending 10-year re-authorisation saves £0.001–£0.51m per application."
+      },
+      {
+        "card_ids": [
+          "K1328B08C21"
+        ],
+        "claim": "Removing annual environmental-monitoring reports saves £9,700/year per application."
+      },
+      {
+        "card_ids": [
+          "K0E02ED470E"
+        ],
+        "claim": "Data-generation savings are £0.6–£14.2m per application."
+      },
+      {
+        "card_ids": [
+          "KBFDA70F3C8"
+        ],
+        "claim": "Submission/assessment removal saves £0.05–£19.8m per application."
+      },
+      {
+        "card_ids": [
+          "K16E8F3C7F7"
+        ],
+        "claim": "Low consumer demand for precision-bred products may limit opportunities, especially for small businesses."
+      }
+    ],
+    "recommendation_score": 1
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/b6dde2afe40efdeb847a34ed/schema_attempt_1.json",
+      "sha256": "b7a1093a43541aac09ca48f0df6acc617d98f974c6aaefe23b67197eb4a06ee4"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "95db9c748b73e66f397dacb9"
+  ],
+  "schema_sha256": "a4df3e6babe6d57a4c749a138b248bd349d20120dc95765efb3e07f5189d1dfb",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

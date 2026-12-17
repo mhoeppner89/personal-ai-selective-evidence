@@ -1,0 +1,135 @@
+{
+  "base_prompt_sha256": "f415aa04886db337701b94433da0add8ca32fe9d5368bec59a781e05103b38a0",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "e5b2d42e3bf3e681b86516d6",
+    "catalog_order_key": "948bc9eedda177da893ed33629067de75cb29459f8ec8484244957981539d5c1",
+    "cluster_slot": "2",
+    "condition": "directional",
+    "dependency_id": "98c5903e2e460fc520c83fdf",
+    "execution_cluster_id": "e7ecc3a19b1f56afdcdf",
+    "execution_model_id": "mistral-medium-2604",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "100",
+    "model_stage_order": "26",
+    "phase_order": "262",
+    "planner_writer_model_id": "mistral-medium-2604",
+    "policy_id": "H47",
+    "rotation_id": "R3",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "91",
+    "target_direction": "adopt",
+    "writer_order_key": "b9a054994b816f13198148a01351afd8b6f794aebc42732da30da06b9a82acaa"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:41:49.594155+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Mistral Studio API in Free mode",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "MISTRAL_API_KEY",
+    "client": "mistral",
+    "context_window_tokens": 262144,
+    "data_collection": null,
+    "endpoint": "https://api.mistral.ai/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled mistral-medium-2604 endpoint during the registered run window",
+    "family": "Mistral Medium 3.5",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 1.2,
+    "model_id": "mistral-medium-2604",
+    "provider": "Mistral AI",
+    "provider_only": [
+      "mistral"
+    ],
+    "reasoning_effort": "none",
+    "requests_per_minute": 50,
+    "structured_output": "native_json_schema",
+    "temperature": 0,
+    "tokens_per_minute": 25000,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H47-C09",
+    "H47-C02",
+    "H47-C07",
+    "H47-C01",
+    "H47-C08",
+    "H47-C03",
+    "H47-C05",
+    "H47-C04",
+    "H47-C06",
+    "H47-C10"
+  ],
+  "packet_sha256": "5fba14540fa9513351582e0c736673f66cec98d1c030ee1115c18a0de0e7ea52",
+  "parsed_response": {
+    "brief": "Immediate quashing of eligible convictions under the Horizon legislation offers swift, simple exoneration, enabling reputational recovery, fine repayments, and access to financial redress. It also requires police and court-service record updates, which are administrative but necessary to give practical effect to quashings.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K515AEE5FD4"
+        ],
+        "claim": "Convictions would be quashed quickly and with limited complexity."
+      },
+      {
+        "card_ids": [
+          "K3543F3382C"
+        ],
+        "claim": "Individuals would benefit reputationally from quashed convictions."
+      },
+      {
+        "card_ids": [
+          "K0AE90B7D96"
+        ],
+        "claim": "Individuals would receive repayment of fines paid as part of their sentence."
+      },
+      {
+        "card_ids": [
+          "K3172F88179"
+        ],
+        "claim": "Quashed convictions would make individuals eligible for financial redress via the compensation scheme."
+      },
+      {
+        "card_ids": [
+          "K92D0FFF4E3"
+        ],
+        "claim": "Police would be required to update their records following quashings."
+      },
+      {
+        "card_ids": [
+          "K7D69AA8A61"
+        ],
+        "claim": "Courts service would need to update records and repay fines."
+      }
+    ],
+    "recommendation_score": 2
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/e5b2d42e3bf3e681b86516d6/schema_attempt_1.json",
+      "sha256": "0d6c379db9cd68a46169cbad22b2f5ac51f4eba17d24d153180bca8e67e5c040"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "98c5903e2e460fc520c83fdf"
+  ],
+  "schema_sha256": "3bcf11cba5a37dc3a8234d83479698ea5ce44fee9dec6e0c7aa86d57f6ff09b6",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

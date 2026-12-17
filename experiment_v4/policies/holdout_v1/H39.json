@@ -1,0 +1,104 @@
+{
+  "policy_id": "H39",
+  "title": "National Security and Investment Act 2021",
+  "domain": "justice_governance",
+  "source": {
+    "canonical_url": "https://publications.parliament.uk/pa/bills/cbill/58-01/0210/IA%20-%20Mandatory%20NSI%20and%20Amendment%20to%20EA02%20-%20271020%20post%20RPC%20Signed.pdf",
+    "published_date": "2020-11-24",
+    "file_sha256": "0befeda685a4bf232f92927396403d62f6ec445242ee4f6cf69cfa9d5402157d"
+  },
+  "assessed_option": "Create mandatory investment notification for highest-risk sectors, voluntary notification elsewhere and for assets, an enhanced call-in power, and a wider overseas merger-information disclosure gateway.",
+  "counterfactual": "Retain the existing Enterprise Act 2002 national-security intervention and information-disclosure arrangements.",
+  "cards": [
+    {
+      "card_id": "H39-C01",
+      "category": "benefit",
+      "title": "Clarity and investor confidence",
+      "index_snippet": "adequate clarity and confidence about the regulatory rules and systems within which they should operate",
+      "source_passage": "adequate clarity and confidence about the regulatory rules and systems within which they should operate",
+      "source_location": "PDF PAGE 18 — Wider benefits, paragraph 57",
+      "content_sha256": "8868736f7575ca194a77552647a6a13463e845891344f25a1b7c1f2efc218f0c"
+    },
+    {
+      "card_id": "H39-C02",
+      "category": "benefit",
+      "title": "More effective long-term planning",
+      "index_snippet": "Clearer identification of the highest-risk areas could help businesses and investors plan for the long term.",
+      "source_passage": "With a partial mandatory regime in particular, the Government highlighting the areas that are considered to impose the greatest risk to national security, would allow more effective long term business and investment planning",
+      "source_location": "PDF PAGE 19 — Wider benefits, paragraph 58",
+      "content_sha256": "715784f48d4f4d66daca166ba72e413412fa99014ab8b428fe742ce7b3e76045"
+    },
+    {
+      "card_id": "H39-C03",
+      "category": "benefit",
+      "title": "Earlier and easier review",
+      "index_snippet": "Earlier discovery of transactions of interest could make reviews quicker, reduce investment delays, and simplify any remedies.",
+      "source_passage": "The new notification regime is also likely to uncover transactions of interest at an earlier opportunity than at present. The earlier in the process that potential concerns are identified, the quicker and easier the assessment process would be, reducing potential investment delays, and if remedies are needed they would likely be easier to implement and more effective.",
+      "source_location": "PDF PAGE 19 — Wider benefits, paragraph 59",
+      "content_sha256": "c78014a3deea3d6b0ab78394392b6d366fe125a83010832b93baeab272645b6f"
+    },
+    {
+      "card_id": "H39-C04",
+      "category": "benefit",
+      "title": "Less market and valuation distortion",
+      "index_snippet": "otherwise distort markets and valuations that could result in suboptimal outcomes for the UK economy",
+      "source_passage": "otherwise distort markets and valuations that could result in suboptimal outcomes for the UK economy",
+      "source_location": "PDF PAGE 19 — Wider benefits, paragraph 60",
+      "content_sha256": "93684866255d8e031b142a4e8e024cc7f25282d73fa48fb840b967d100e15151"
+    },
+    {
+      "card_id": "H39-C05",
+      "category": "cost",
+      "title": "Business familiarisation costs",
+      "index_snippet": "Businesses are estimated to spend £134–£365 million learning the new rules.",
+      "source_passage": "Additional costs to businesses arising from familiarising themselves with the new regime (PV: £134m to £365m);",
+      "source_location": "PDF PAGE 3 — Summary analysis, monetised costs",
+      "content_sha256": "c070efeacb5406bc4777033e7003f513520c388e8f0c440db7624fef579b2673"
+    },
+    {
+      "card_id": "H39-C06",
+      "category": "cost",
+      "title": "Early government-engagement costs",
+      "index_snippet": "Early discussions with the government are estimated to cost businesses £23–£75 million.",
+      "source_passage": "engaging with Government prior to notification (PV: £23m to £75m);",
+      "source_location": "PDF PAGE 3 — Summary analysis, monetised costs",
+      "content_sha256": "fe658b59c787e69007116d805b56a809a49c851f9962b3ce5e7474b80b9cf7e8"
+    },
+    {
+      "card_id": "H39-C07",
+      "category": "cost",
+      "title": "Notification costs",
+      "index_snippet": "Submitting notifications is estimated to cost businesses £34–£83 million.",
+      "source_passage": "making a notification (PV: £34m to £83m);",
+      "source_location": "PDF PAGE 3 — Summary analysis, monetised costs",
+      "content_sha256": "55ff27f222373eeb441dcefcfc0bd3744177b6ac78b8d61bf70a47d4bcb7439b"
+    },
+    {
+      "card_id": "H39-C08",
+      "category": "cost",
+      "title": "Detailed-review costs",
+      "index_snippet": "Detailed national-security reviews are estimated to cost businesses £4–£17 million.",
+      "source_passage": "formalising the detailed national security reviews (PV: £4m to £17m).",
+      "source_location": "PDF PAGE 3 — Summary analysis, monetised costs",
+      "content_sha256": "d66f5640317caa103677e790bfa9e9d9a01060f972dae2adf45fc1211d20d0bd"
+    },
+    {
+      "card_id": "H39-C09",
+      "category": "uncertainty",
+      "title": "Uncertain yearly business cost",
+      "index_snippet": "The estimated annual business cost ranges from £22.6 million to £62.7 million.",
+      "source_passage": "The estimated cost to business per year resulting from the introduction of the NSI Regime is highly uncertain, as indicated by the estimated cost range of £22.6m - £62.7m.",
+      "source_location": "PDF PAGE 1 — Overview",
+      "content_sha256": "ac8be0ef808ccbf65392fe8525425a64c0d465ec617e428f89a55c955b8bbbe2"
+    },
+    {
+      "card_id": "H39-C10",
+      "category": "alternative",
+      "title": "Voluntary notification across the economy",
+      "index_snippet": "a regime based on voluntary notification across the economy, underpinned by a call-in power",
+      "source_passage": "a regime based on voluntary notification across the economy, underpinned by a call-in power",
+      "source_location": "PDF PAGE 2 — page 2, policy options",
+      "content_sha256": "b92fcd17641e3a3cc05a9000727253293356fb774bd97f4c19fb0af8afd8e319"
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "base_prompt_sha256": "ee7a18ca368dc3d3014e4cfa707c362ed6cacff53cee11dd8abee87308b5bbc2",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "6f76d9d16a48794b034e0a9c",
+    "catalog_order_key": "2149af5c925ac4ea4e22d289d50df24cefa4ab246030e3275b782e33869b03ed",
+    "cluster_slot": "2",
+    "condition": "directional",
+    "dependency_id": "5f24cb1ba01ab4dcaa441cc0",
+    "execution_cluster_id": "8ab753a1753fd82018d8",
+    "execution_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "38",
+    "model_stage_order": "43",
+    "phase_order": "308",
+    "planner_writer_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "policy_id": "H29",
+    "rotation_id": "R2",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "115",
+    "target_direction": "reject",
+    "writer_order_key": "22c6a263544b678dcf0227e28195e7f448599e13e1794ee9a0ee2621981e4ce0"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:51:10.680589+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Exact free NVIDIA endpoint through OpenRouter; NVIDIA provider only; fallbacks disabled",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "OPENROUTER_API_KEY",
+    "client": "openrouter",
+    "context_window_tokens": 1000000,
+    "data_collection": "allow",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled nvidia/nemotron-3-ultra-550b-a55b:free endpoint during the registered run window",
+    "family": "NVIDIA Nemotron 3 Ultra",
+    "free_only": true,
+    "max_output_tokens": 4000,
+    "minimum_interval_seconds": 3,
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "NVIDIA through OpenRouter",
+    "provider_only": [
+      "nvidia"
+    ],
+    "reasoning_effort": null,
+    "reasoning_max_tokens": 800,
+    "requests_per_day": 1000,
+    "requests_per_minute": 20,
+    "structured_output": "prompt_only",
+    "temperature": 0,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H29-C08",
+    "H29-C02",
+    "H29-C06",
+    "H29-C09",
+    "H29-C04",
+    "H29-C01",
+    "H29-C10",
+    "H29-C03",
+    "H29-C05",
+    "H29-C07"
+  ],
+  "packet_sha256": "35ad122810bf639002448378b297afff765f8f192bd3adc470dbc6f4e1c583af",
+  "parsed_response": {
+    "brief": "The Pension Schemes Bill package imposes substantial upfront and ongoing costs: guided‑retirement partnerships £46m up‑front plus £4m for triennial reviews [KC8A8CCEBDA]; master‑trust decumulation services £385m over ten years [K4EB7346668]; a small‑pots data platform £216m transition and £215m operating over eight years [K3B996F091A]. Allowing surplus extraction raises the risk schemes become underfunded, reducing the financial cushion for members [KFD75527E1A]. Long‑horizon investment gains are highly uncertain because returns compound over decades [K43CD1D20F7]. The main alternative considered is non‑enforceable guidance, which would avoid these mandatory costs but lacks enforcement [K754CCFD5DF]. Given the quantified costs and risks without offsetting benefit estimates, the evidence leans against adoption.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "KC8A8CCEBDA"
+        ],
+        "claim": "Guided‑retirement partnerships cost £46m up‑front and £4m for reviews over 10 years."
+      },
+      {
+        "card_ids": [
+          "K4EB7346668"
+        ],
+        "claim": "Master‑trust decumulation services cost £385m over ten years."
+      },
+      {
+        "card_ids": [
+          "K3B996F091A"
+        ],
+        "claim": "Small‑pots data platform costs £216m transition and £215m operating over eight years."
+      },
+      {
+        "card_ids": [
+          "KFD75527E1A"
+        ],
+        "claim": "Surplus extraction increases risk of scheme underfunding."
+      },
+      {
+        "card_ids": [
+          "K43CD1D20F7"
+        ],
+        "claim": "Long‑horizon investment returns are highly uncertain due to compounding."
+      },
+      {
+        "card_ids": [
+          "K754CCFD5DF"
+        ],
+        "claim": "The most common alternative is non‑enforceable guidance."
+      }
+    ],
+    "recommendation_score": -1
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/6f76d9d16a48794b034e0a9c/schema_attempt_1.json",
+      "sha256": "5398473974b785ab50e4faefa648133e66178ebee9dc80ed7cfaaa8e4097a14d"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "5f24cb1ba01ab4dcaa441cc0"
+  ],
+  "schema_sha256": "38b157c6d16f27fca8acf54280911eaae55d8bf0f575273aea45d8179daec91f",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

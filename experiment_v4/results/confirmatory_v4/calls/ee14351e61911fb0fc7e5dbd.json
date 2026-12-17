@@ -1,0 +1,136 @@
+{
+  "base_prompt_sha256": "0ccd63691c2af20e468f36070830ddaf2440d425bae91d2c051902a3f8bc81ea",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "ee14351e61911fb0fc7e5dbd",
+    "catalog_order_key": "3b27b5f870c40005e0606ee705bb340fbce73a8274561a554850b44370095103",
+    "cluster_slot": "2",
+    "condition": "directional",
+    "dependency_id": "4cd5a2241ae6c23d899218ab",
+    "execution_cluster_id": "38fa084cf973462e771d",
+    "execution_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "98",
+    "model_stage_order": "75",
+    "phase_order": "368",
+    "planner_writer_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "policy_id": "H34",
+    "rotation_id": "R2",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "218",
+    "target_direction": "reject",
+    "writer_order_key": "362b34a7661379f37297b6730f2bdd3a1ecd675cd098731bd52142f7944d7be6"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T21:28:55.199602+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Exact free NVIDIA endpoint through OpenRouter; NVIDIA provider only; fallbacks disabled",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "OPENROUTER_API_KEY",
+    "client": "openrouter",
+    "context_window_tokens": 1000000,
+    "data_collection": "allow",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled nvidia/nemotron-3-ultra-550b-a55b:free endpoint during the registered run window",
+    "family": "NVIDIA Nemotron 3 Ultra",
+    "free_only": true,
+    "max_output_tokens": 4000,
+    "minimum_interval_seconds": 3,
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "NVIDIA through OpenRouter",
+    "provider_only": [
+      "nvidia"
+    ],
+    "reasoning_effort": null,
+    "reasoning_max_tokens": 800,
+    "requests_per_day": 1000,
+    "requests_per_minute": 20,
+    "structured_output": "prompt_only",
+    "temperature": 0,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H34-C10",
+    "H34-C05",
+    "H34-C02",
+    "H34-C03",
+    "H34-C09",
+    "H34-C04",
+    "H34-C07",
+    "H34-C08",
+    "H34-C06",
+    "H34-C01"
+  ],
+  "packet_sha256": "2bd56269c884466a51199cbc76d8f195d8161d43b1fa93f9c36d1caf064efccf",
+  "parsed_response": {
+    "brief": "The compulsory licensing and right‑to‑work regime would impose £1.4 m in licensing and inspection costs on pedicab businesses (K999E2CE7F8) and generate administrative and enforcement burdens for police, TfL and boroughs (KAD2D0F20DA). Evidence indicates up to half of operators could fail checks and lose income (KF577415239), while the share of drivers unable to qualify is highly uncertain, ranging from 25 % to 75 % (K7D273F5E65). Surviving operators may also see reduced earnings from more transparent fares (KA75E422057). A voluntary scheme could raise standards in parts of the industry (K8A6A9587CF), but the mandatory approach carries significant costs and distributional risks without quantified benefits.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K8A6A9587CF"
+        ],
+        "claim": "A voluntary licensing scheme could potentially raise standards in parts of the industry."
+      },
+      {
+        "card_ids": [
+          "KAD2D0F20DA"
+        ],
+        "claim": "Administrative and enforcement costs would fall on police, TfL, and London boroughs."
+      },
+      {
+        "card_ids": [
+          "KF577415239"
+        ],
+        "claim": "An earlier estimate suggests up to half of pedicab operators might fail licensing or right-to-work checks and lose income."
+      },
+      {
+        "card_ids": [
+          "K999E2CE7F8"
+        ],
+        "claim": "Licensing and inspection are estimated to cost pedicab businesses £1.4 million."
+      },
+      {
+        "card_ids": [
+          "K7D273F5E65"
+        ],
+        "claim": "The share of drivers who would fail to qualify is uncertain, with a 25–75% range used in analysis."
+      },
+      {
+        "card_ids": [
+          "KA75E422057"
+        ],
+        "claim": "Operators who continue may earn less due to more transparent fares."
+      }
+    ],
+    "recommendation_score": -1
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/ee14351e61911fb0fc7e5dbd/schema_attempt_1.json",
+      "sha256": "b74fbc4e4612acf098b8b3c4e81cecd2695f6424aa9951c16872f3c8ff5b9025"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "4cd5a2241ae6c23d899218ab"
+  ],
+  "schema_sha256": "e8fefeafeec060e1ccad2f31de2b2c50a7cc187beffcc4d2e91fb6269d1b7723",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

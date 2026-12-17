@@ -1,0 +1,139 @@
+{
+  "base_prompt_sha256": "ba0c624c59f3964ba65cba88cd1744afad7e597d4627ce850b1bd1cd99702028",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "5a8ce97942bbaa59e7fb0ff1",
+    "catalog_order_key": "4815547cc110791c6e42d03bd957ebe239cefe9dff840387c98841c989323fd7",
+    "cluster_slot": "2",
+    "condition": "directional",
+    "dependency_id": "1d43e0b5776e14411fe59c52",
+    "execution_cluster_id": "55223ed1762e38e6df9a",
+    "execution_model_id": "mistral-medium-2604",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "72",
+    "model_stage_order": "88",
+    "phase_order": "234",
+    "planner_writer_model_id": "mistral-medium-2604",
+    "policy_id": "H10",
+    "rotation_id": "R3",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "264",
+    "target_direction": "reject",
+    "writer_order_key": "be2205d3bbce388ed77298ab94d5e0739bfd4d7294f7a98928cf16bf13d913e1"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:38:06.658865+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Mistral Studio API in Free mode",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "MISTRAL_API_KEY",
+    "client": "mistral",
+    "context_window_tokens": 262144,
+    "data_collection": null,
+    "endpoint": "https://api.mistral.ai/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled mistral-medium-2604 endpoint during the registered run window",
+    "family": "Mistral Medium 3.5",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 1.2,
+    "model_id": "mistral-medium-2604",
+    "provider": "Mistral AI",
+    "provider_only": [
+      "mistral"
+    ],
+    "reasoning_effort": "none",
+    "requests_per_minute": 50,
+    "structured_output": "native_json_schema",
+    "temperature": 0,
+    "tokens_per_minute": 25000,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H10-C07",
+    "H10-C10",
+    "H10-C06",
+    "H10-C08",
+    "H10-C03",
+    "H10-C02",
+    "H10-C01",
+    "H10-C09",
+    "H10-C04",
+    "H10-C05"
+  ],
+  "packet_sha256": "64ea953d2fb2789b1236285be3d5d56a679fa0d0768f9ffefa5181fbeae95247",
+  "parsed_response": {
+    "brief": "The Rare Cancers Bill introduces targeted measures: an orphan-drug review (£0.14m staff cost, scope uncertain), a tailored research registry (£0.25m one-off), a national specialty lead (£16k/year), and data sharing (£175k every 3 years). Current arrangements remain unchanged under the alternative. Costs are modest but the orphan-drug review's scope and resourcing remain unclear.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K3E689370E4",
+          "K27796B4A67",
+          "K898A29098B",
+          "K05B5970BAF"
+        ],
+        "claim": "The Rare Cancers Bill requires an orphan-drug review, a tailored research registry, a rare-cancers research lead, and data sharing."
+      },
+      {
+        "card_ids": [
+          "K3E689370E4",
+          "KCA43230A82"
+        ],
+        "claim": "Orphan-drug review staff cost is ~£0.14m, but scope and resourcing are difficult to estimate."
+      },
+      {
+        "card_ids": [
+          "K27796B4A67"
+        ],
+        "claim": "Tailored registry development costs £0.25m once."
+      },
+      {
+        "card_ids": [
+          "K898A29098B"
+        ],
+        "claim": "National specialty lead for rare cancers costs ~£16k/year."
+      },
+      {
+        "card_ids": [
+          "K05B5970BAF"
+        ],
+        "claim": "Data sharing via DARS costs ~£175k every three years."
+      },
+      {
+        "card_ids": [
+          "K9C8D52D1F7"
+        ],
+        "claim": "Under the alternative, no changes would be made to current arrangements."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/5a8ce97942bbaa59e7fb0ff1/schema_attempt_1.json",
+      "sha256": "f041ca689718d51dc6d51fb9d7a3f1b09c8781a882c6511336cde5156a7d30ad"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "1d43e0b5776e14411fe59c52"
+  ],
+  "schema_sha256": "1636b08703bac9265abf360f9c0487552cd5f6e451f7c892c5f516d307e83dd6",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

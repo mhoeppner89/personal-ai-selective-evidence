@@ -1,0 +1,136 @@
+{
+  "base_prompt_sha256": "101c504459dc13103bb33e8b236b27e49de6519c0c80b6cd51a90f1e6ebd455b",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "168b161924c8588871cff063",
+    "catalog_order_key": "2d99d2a4790c56598257f650ba7583b2b734c6076076e0f722e1fd8b6d3e11fb",
+    "cluster_slot": "1",
+    "condition": "non_directional",
+    "dependency_id": "96adb5944cc8ab45e5832a01",
+    "execution_cluster_id": "dbe51269a017fa747b89",
+    "execution_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "67",
+    "model_stage_order": "42",
+    "phase_order": "337",
+    "planner_writer_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "policy_id": "H45",
+    "rotation_id": "R2",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "114",
+    "target_direction": "reject",
+    "writer_order_key": "b89194309f3bd9776def3c2e30fa4957c7b76345750c2412b5b0b204e84f6bce"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T21:08:57.121387+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Exact free NVIDIA endpoint through OpenRouter; NVIDIA provider only; fallbacks disabled",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "OPENROUTER_API_KEY",
+    "client": "openrouter",
+    "context_window_tokens": 1000000,
+    "data_collection": "allow",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled nvidia/nemotron-3-ultra-550b-a55b:free endpoint during the registered run window",
+    "family": "NVIDIA Nemotron 3 Ultra",
+    "free_only": true,
+    "max_output_tokens": 4000,
+    "minimum_interval_seconds": 3,
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "NVIDIA through OpenRouter",
+    "provider_only": [
+      "nvidia"
+    ],
+    "reasoning_effort": null,
+    "reasoning_max_tokens": 800,
+    "requests_per_day": 1000,
+    "requests_per_minute": 20,
+    "structured_output": "prompt_only",
+    "temperature": 0,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H45-C10",
+    "H45-C08",
+    "H45-C05",
+    "H45-C07",
+    "H45-C09",
+    "H45-C03",
+    "H45-C06",
+    "H45-C01",
+    "H45-C02",
+    "H45-C04"
+  ],
+  "packet_sha256": "6b7c8735621cda28c7cdf57aa45b8a51a9947712786027e0360b06197bfcf271",
+  "parsed_response": {
+    "brief": "The assessment identifies three conservation benefits: a strong domestic policy can leverage international action (KC9CFC04ECD); banning fin trade would lessen shark targeting in UK waters (K70E22291E5); healthier shark populations would improve marine ecosystems (K67E372B9B2). The status‑quo option simply retains current rules, including the 20 kg personal import allowance (K3F91AF68D1). Costs include non‑monetisable income losses for legitimate wholesalers and illegal importers (K350BFE24A3) and a quantified £216,000 annual export loss (K3E7822891C). Weighing qualitative ecosystem gains against modest, quantified economic costs suggests the ban is worthwhile, though evidence on broader market impacts remains limited.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "KC9CFC04ECD"
+        ],
+        "claim": "A strong domestic policy foundation can be used as a springboard to deliver tangible conservation benefits."
+      },
+      {
+        "card_ids": [
+          "K70E22291E5"
+        ],
+        "claim": "Prohibiting trade in shark fins would reduce targeting of shark species in UK waters."
+      },
+      {
+        "card_ids": [
+          "K3F91AF68D1"
+        ],
+        "claim": "The do‑nothing option would keep current regulation, including the 20 kg personal import allowance."
+      },
+      {
+        "card_ids": [
+          "K350BFE24A3"
+        ],
+        "claim": "The ban may reduce income or profit for legitimate wholesalers and those using illegal import routes, though costs cannot be monetised."
+      },
+      {
+        "card_ids": [
+          "K67E372B9B2"
+        ],
+        "claim": "Improved health and numbers of shark species in UK waters would benefit marine ecosystems."
+      },
+      {
+        "card_ids": [
+          "K3E7822891C"
+        ],
+        "claim": "Banning shark‑fin exports is estimated to remove £216,000 per year in export value from businesses."
+      }
+    ],
+    "recommendation_score": 1
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/168b161924c8588871cff063/schema_attempt_1.json",
+      "sha256": "4299925ff976f7368ce15a2593052479400e76016301d2832e300c8de687b797"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "96adb5944cc8ab45e5832a01"
+  ],
+  "schema_sha256": "5b2ca6a7b11afc055d76e1418480cd43da0367b6675ceaf1b8a878a9f2e941d0",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

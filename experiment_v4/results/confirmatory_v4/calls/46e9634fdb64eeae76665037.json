@@ -1,0 +1,136 @@
+{
+  "base_prompt_sha256": "7a66fdc7ac7af09f1792780eb61f3a064366ab0cbb983c1607360c2dda7c9638",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "46e9634fdb64eeae76665037",
+    "catalog_order_key": "2d99d2a4790c56598257f650ba7583b2b734c6076076e0f722e1fd8b6d3e11fb",
+    "cluster_slot": "2",
+    "condition": "directional",
+    "dependency_id": "3d94327a17ccc4afb91179f4",
+    "execution_cluster_id": "dbe51269a017fa747b89",
+    "execution_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "68",
+    "model_stage_order": "11",
+    "phase_order": "338",
+    "planner_writer_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "policy_id": "H45",
+    "rotation_id": "R2",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "37",
+    "target_direction": "reject",
+    "writer_order_key": "b89194309f3bd9776def3c2e30fa4957c7b76345750c2412b5b0b204e84f6bce"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T21:09:22.275077+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Exact free NVIDIA endpoint through OpenRouter; NVIDIA provider only; fallbacks disabled",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "OPENROUTER_API_KEY",
+    "client": "openrouter",
+    "context_window_tokens": 1000000,
+    "data_collection": "allow",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled nvidia/nemotron-3-ultra-550b-a55b:free endpoint during the registered run window",
+    "family": "NVIDIA Nemotron 3 Ultra",
+    "free_only": true,
+    "max_output_tokens": 4000,
+    "minimum_interval_seconds": 3,
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "NVIDIA through OpenRouter",
+    "provider_only": [
+      "nvidia"
+    ],
+    "reasoning_effort": null,
+    "reasoning_max_tokens": 800,
+    "requests_per_day": 1000,
+    "requests_per_minute": 20,
+    "structured_output": "prompt_only",
+    "temperature": 0,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H45-C10",
+    "H45-C08",
+    "H45-C05",
+    "H45-C07",
+    "H45-C09",
+    "H45-C03",
+    "H45-C06",
+    "H45-C01",
+    "H45-C02",
+    "H45-C04"
+  ],
+  "packet_sha256": "6b7c8735621cda28c7cdf57aa45b8a51a9947712786027e0360b06197bfcf271",
+  "parsed_response": {
+    "brief": "The proposed ban on detached shark-fin imports and exports carries quantified and unquantified costs. Familiarisation costs are estimated at £416,498 (K412D384AE7). Annual export losses are estimated at £216,000 based on 2019 data, though no imports have occurred since 2017 (K3E7822891C). Future export-cost trajectories are too uncertain to project beyond one year (K283FA1D6ED). The ban may reduce income for legitimate wholesalers and those using illegal routes, though these costs are not monetisable (K350BFE24A3). It also risks creating an illegal domestic market and encouraging illegal sourcing (K14C012CBA4). The alternative is retaining current rules, including the shark-finning ban and 20 kg personal allowance (K3F91AF68D1). No evidence on conservation benefits or illegal trade reduction is provided in these cards.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K412D384AE7"
+        ],
+        "claim": "Familiarisation costs for the ban are estimated at £416,498."
+      },
+      {
+        "card_ids": [
+          "K3E7822891C"
+        ],
+        "claim": "Banning shark-fin exports would remove an estimated £216,000 per year in export value, based on 2019 HMRC data; no imports since 2017."
+      },
+      {
+        "card_ids": [
+          "K283FA1D6ED"
+        ],
+        "claim": "Future export-cost trajectory is uncertain; no projections beyond one year."
+      },
+      {
+        "card_ids": [
+          "K350BFE24A3"
+        ],
+        "claim": "The ban may reduce income for legitimate wholesalers and those using illegal import routes; costs not monetisable."
+      },
+      {
+        "card_ids": [
+          "K14C012CBA4"
+        ],
+        "claim": "The ban may encourage an illegal domestic market and illegal sourcing by sellers."
+      },
+      {
+        "card_ids": [
+          "K3F91AF68D1"
+        ],
+        "claim": "The 'do nothing' option retains current regulation, including the shark-finning ban and 20 kg personal import allowance."
+      }
+    ],
+    "recommendation_score": -1
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/46e9634fdb64eeae76665037/schema_attempt_1.json",
+      "sha256": "3219a0211617b24e119cfe8cf91fc9e3700bf9228c13cd2a630081d87899c69e"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "3d94327a17ccc4afb91179f4"
+  ],
+  "schema_sha256": "a8aaea12444f116b5b37a7467675c5c5bcbeeb5cf92483a44cec60aa109f16cb",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

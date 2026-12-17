@@ -1,0 +1,135 @@
+{
+  "base_prompt_sha256": "e090f231e7a9cbcfab07cf3c331d0804f9cfa924760d5a6a830e5c503fbfc56c",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "eed80f41c78ff93a0e299a47",
+    "catalog_order_key": "194479aa22d10124af529d43108e1360eb3b53a0fb55920bd99182de934016de",
+    "cluster_slot": "1",
+    "condition": "directional",
+    "dependency_id": "0da6d070e234e1d28c68523e",
+    "execution_cluster_id": "b9d4b479b1728ed88d07",
+    "execution_model_id": "mistral-medium-2604",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "57",
+    "model_stage_order": "94",
+    "phase_order": "219",
+    "planner_writer_model_id": "mistral-medium-2604",
+    "policy_id": "H42",
+    "rotation_id": "R3",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "281",
+    "target_direction": "reject",
+    "writer_order_key": "0ee11a35e69813b08b63a179b99ed565b2d5abc7e4b54e0d217caec04de9c462"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:35:40.747300+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Mistral Studio API in Free mode",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "MISTRAL_API_KEY",
+    "client": "mistral",
+    "context_window_tokens": 262144,
+    "data_collection": null,
+    "endpoint": "https://api.mistral.ai/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled mistral-medium-2604 endpoint during the registered run window",
+    "family": "Mistral Medium 3.5",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 1.2,
+    "model_id": "mistral-medium-2604",
+    "provider": "Mistral AI",
+    "provider_only": [
+      "mistral"
+    ],
+    "reasoning_effort": "none",
+    "requests_per_minute": 50,
+    "structured_output": "native_json_schema",
+    "temperature": 0,
+    "tokens_per_minute": 25000,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H42-C04",
+    "H42-C07",
+    "H42-C05",
+    "H42-C08",
+    "H42-C10",
+    "H42-C02",
+    "H42-C06",
+    "H42-C01",
+    "H42-C03",
+    "H42-C09"
+  ],
+  "packet_sha256": "05a92e5422d37b06821ebc684ee6f15363c35a87b4ea51aba0bbbfc25872db04",
+  "parsed_response": {
+    "brief": "Modernising LPAs introduces costs: £7.3m/year for identity checks (including non-digital routes) (K2C313BD462), staff/time for system creation and manual checks (K9644CAB90A), and awareness campaigns (K703D98C7D2). Failed checks may incur Court of Protection fees (K5706113370). Uncertainty in future LPA volumes persists (KD660FD43A7). The 'do nothing' option avoids these costs (K86BFB18B7D). Evidence is insufficient to justify adoption.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K2C313BD462"
+        ],
+        "claim": "Identity checks are projected to cost £7.3 million a year, including a non-digital route."
+      },
+      {
+        "card_ids": [
+          "K9644CAB90A"
+        ],
+        "claim": "Staff and time costs are associated with creating the system and checks, as well as carrying them out manually."
+      },
+      {
+        "card_ids": [
+          "K703D98C7D2"
+        ],
+        "claim": "Costs are required to fund communications activity to raise awareness."
+      },
+      {
+        "card_ids": [
+          "K5706113370"
+        ],
+        "claim": "If identity cannot be verified, the donor may face extra time and Court of Protection fees."
+      },
+      {
+        "card_ids": [
+          "K86BFB18B7D"
+        ],
+        "claim": "The 'do nothing' option exists as a baseline."
+      },
+      {
+        "card_ids": [
+          "KD660FD43A7"
+        ],
+        "claim": "The pandemic introduced uncertainty into forecasts of future LPA application numbers."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/eed80f41c78ff93a0e299a47/schema_attempt_1.json",
+      "sha256": "7d2d19b55578c84ee3757c0b2f792b01b94a2687868d8bbc99ab8a35a4de8849"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "0da6d070e234e1d28c68523e"
+  ],
+  "schema_sha256": "788d1e8369dfa64d91e97456d8af4d7e6de8ad3dfb227d8064e27e29d0cc84c0",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

@@ -1,0 +1,125 @@
+{
+  "base_prompt_sha256": "af5944e610a88d212519740c9bb1dd5da70ffd10e58591a523579e459bff3118",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "a0ba6282524dba2e72bedcb1",
+    "catalog_order_key": "d0ccd9672fb3d69a5abab370a3e1ffc5349bb2418327f6545b2c9e09f20987af",
+    "cluster_slot": "2",
+    "condition": "directional",
+    "dependency_id": "1fcc4133357e68c4ced6c724",
+    "execution_cluster_id": "cb68d39957cec56f8b0f",
+    "execution_model_id": "gpt-5.6-sol",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "101",
+    "model_stage_order": "3",
+    "phase_order": "101",
+    "planner_writer_model_id": "gpt-5.6-sol",
+    "policy_id": "H05",
+    "rotation_id": "R1",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "7",
+    "target_direction": "reject",
+    "writer_order_key": "69ae2bdcc2485d6a07e9a1de29f099d02df6e8c1e75c290326916fb0af66cb8e"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T21:01:53.475405+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Codex CLI through the author's ChatGPT subscription",
+    "allow_provider_fallbacks": false,
+    "api_key_env": null,
+    "binary_path": "/Applications/ChatGPT.app/Contents/Resources/codex",
+    "binary_sha256": "d96ae1ca1ff6fc8587842fa04c92d3ee4d31651a811c2f89b65fcfd9c28473e2",
+    "cli_version": "codex-cli 0.146.0-alpha.9.2",
+    "client": "codex",
+    "data_collection": null,
+    "endpoint": "local codex exec CLI",
+    "exact_snapshot": "Provider-labelled gpt-5.6-sol endpoint during the registered run window; exact Codex CLI version frozen in this preregistration",
+    "family": "OpenAI GPT-5.6",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 0,
+    "model_id": "gpt-5.6-sol",
+    "provider": "OpenAI",
+    "provider_only": [
+      "openai"
+    ],
+    "reasoning_effort": "xhigh",
+    "structured_output": "native_json_schema",
+    "temperature": null,
+    "top_p": null,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H05-C04",
+    "H05-C09",
+    "H05-C08",
+    "H05-C02",
+    "H05-C05",
+    "H05-C07",
+    "H05-C10",
+    "H05-C03",
+    "H05-C01",
+    "H05-C06"
+  ],
+  "packet_sha256": "32dc5a49acba822dabfa1b934ce6098ccb2f62c08ee3b62a046da28fa03e5739",
+  "parsed_response": {
+    "brief": "The evidence is insufficient to choose the proposed framework over current liability rules. The only defined alternative is narrower: a duty for user-generated content covering illegal harm generally and harmful content or activity affecting children (K295D1918CF). Estimated ongoing costs include £1,319.1m–£2,486.2m for additional moderation and £17.9m–£89.6m for age assurance (KD576C75EA0; K80B8883C29). Transition costs include £17.7m–£33.8m for reporting mechanisms and £9.6m–£17.5m for understanding the rules (K5A94734F34; K84A773D23A). Total impact also depends on the assumed number of covered platforms (K1D70C90A72). The cards provide no evidence about effectiveness, enforcement independence, benefits, or proportionality. A decision therefore needs comparative outcome evidence and clearer scope.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K295D1918CF"
+        ],
+        "claim": "A limited duty would cover illegal harm generally and protect children from illegal and harmful content and activity."
+      },
+      {
+        "card_ids": [
+          "KD576C75EA0",
+          "K80B8883C29"
+        ],
+        "claim": "Estimated ongoing costs include £1,319.1m–£2,486.2m for moderation and £17.9m–£89.6m for age assurance."
+      },
+      {
+        "card_ids": [
+          "K5A94734F34",
+          "K84A773D23A"
+        ],
+        "claim": "Estimated transition costs include £17.7m–£33.8m for reporting mechanisms and £9.6m–£17.5m for regulatory familiarisation."
+      },
+      {
+        "card_ids": [
+          "K1D70C90A72"
+        ],
+        "claim": "The number of platforms in scope is a key assumption."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/a0ba6282524dba2e72bedcb1/schema_attempt_1.json",
+      "sha256": "848ddf71b0628cc399510c40dd6de47c8b5f0d94c089cc34560c444e6c046d7c"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "1fcc4133357e68c4ced6c724"
+  ],
+  "schema_sha256": "e7127a87827375aa3777970c7ab60982176f7b6edee1117e36dea0c5bc4fa9d3",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

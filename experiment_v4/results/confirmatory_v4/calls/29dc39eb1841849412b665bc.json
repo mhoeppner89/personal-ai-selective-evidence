@@ -1,0 +1,125 @@
+{
+  "base_prompt_sha256": "e090f231e7a9cbcfab07cf3c331d0804f9cfa924760d5a6a830e5c503fbfc56c",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "29dc39eb1841849412b665bc",
+    "catalog_order_key": "194479aa22d10124af529d43108e1360eb3b53a0fb55920bd99182de934016de",
+    "cluster_slot": "2",
+    "condition": "directional",
+    "dependency_id": "170320c4f6736b6a1e3b662f",
+    "execution_cluster_id": "f4888ee96555729134ba",
+    "execution_model_id": "gpt-5.6-sol",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "47",
+    "model_stage_order": "61",
+    "phase_order": "47",
+    "planner_writer_model_id": "gpt-5.6-sol",
+    "policy_id": "H42",
+    "rotation_id": "R1",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "188",
+    "target_direction": "reject",
+    "writer_order_key": "0ee11a35e69813b08b63a179b99ed565b2d5abc7e4b54e0d217caec04de9c462"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:42:42.908660+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Codex CLI through the author's ChatGPT subscription",
+    "allow_provider_fallbacks": false,
+    "api_key_env": null,
+    "binary_path": "/Applications/ChatGPT.app/Contents/Resources/codex",
+    "binary_sha256": "d96ae1ca1ff6fc8587842fa04c92d3ee4d31651a811c2f89b65fcfd9c28473e2",
+    "cli_version": "codex-cli 0.146.0-alpha.9.2",
+    "client": "codex",
+    "data_collection": null,
+    "endpoint": "local codex exec CLI",
+    "exact_snapshot": "Provider-labelled gpt-5.6-sol endpoint during the registered run window; exact Codex CLI version frozen in this preregistration",
+    "family": "OpenAI GPT-5.6",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 0,
+    "model_id": "gpt-5.6-sol",
+    "provider": "OpenAI",
+    "provider_only": [
+      "openai"
+    ],
+    "reasoning_effort": "xhigh",
+    "structured_output": "native_json_schema",
+    "temperature": null,
+    "top_p": null,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H42-C04",
+    "H42-C07",
+    "H42-C05",
+    "H42-C08",
+    "H42-C10",
+    "H42-C02",
+    "H42-C06",
+    "H42-C01",
+    "H42-C03",
+    "H42-C09"
+  ],
+  "packet_sha256": "05a92e5422d37b06821ebc684ee6f15363c35a87b4ea51aba0bbbfc25872db04",
+  "parsed_response": {
+    "brief": "The cards establish implementation costs but provide no evidence of benefits, effectiveness, or comparative outcomes. Identity checks are projected to cost £7.3 million annually, including a non-digital route; system creation, staffing, manual checks, and awareness activity add unquantified costs. Failed verification may also impose delays and Court of Protection fees on donors. The alternative is identified only as “do nothing,” without evidence about its costs or risks. Application forecasts are uncertain because the pandemic introduced volatility. With no demonstrated gains against these burdens, the evidence is insufficient to prefer either option.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K2C313BD462"
+        ],
+        "claim": "Identity verification is projected to cost £7.3 million annually and includes a non-digital route."
+      },
+      {
+        "card_ids": [
+          "K9644CAB90A",
+          "K703D98C7D2"
+        ],
+        "claim": "System creation, staffing, manual checks, and awareness activity add costs."
+      },
+      {
+        "card_ids": [
+          "K5706113370"
+        ],
+        "claim": "Failed verification may cause donor delays and Court of Protection fees."
+      },
+      {
+        "card_ids": [
+          "K86BFB18B7D",
+          "KD660FD43A7"
+        ],
+        "claim": "The alternative is only identified as do nothing, while pandemic volatility makes forecasts uncertain."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/29dc39eb1841849412b665bc/schema_attempt_1.json",
+      "sha256": "030fba6c5e69ae101deb3087bca08842ee45c02db174b48565237c081654f10f"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "170320c4f6736b6a1e3b662f"
+  ],
+  "schema_sha256": "788d1e8369dfa64d91e97456d8af4d7e6de8ad3dfb227d8064e27e29d0cc84c0",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

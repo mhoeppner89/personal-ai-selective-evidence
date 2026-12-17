@@ -1,0 +1,136 @@
+{
+  "base_prompt_sha256": "fdd5b6f95cfdf4abd1e40b62a6f50a1267c76ed9867bd81b90a65ac1c75a093a",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "cab645cd94dfae8b2ebb5a9f",
+    "catalog_order_key": "46a8bd85e58910e4913c9a81aa075012d06642c79c1ffe31eff27f4cf7da51c1",
+    "cluster_slot": "1",
+    "condition": "non_directional",
+    "dependency_id": "80970162d7d2542b617157af",
+    "execution_cluster_id": "5bed01526f4cc61b70f6",
+    "execution_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "63",
+    "model_stage_order": "66",
+    "phase_order": "333",
+    "planner_writer_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "policy_id": "H28",
+    "rotation_id": "R2",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "192",
+    "target_direction": "adopt",
+    "writer_order_key": "2a0a723d7147e3a7eaf422cab2d4eb9be289875f5f87f89395c38146283b5e6b"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T21:06:58.217830+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Exact free NVIDIA endpoint through OpenRouter; NVIDIA provider only; fallbacks disabled",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "OPENROUTER_API_KEY",
+    "client": "openrouter",
+    "context_window_tokens": 1000000,
+    "data_collection": "allow",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled nvidia/nemotron-3-ultra-550b-a55b:free endpoint during the registered run window",
+    "family": "NVIDIA Nemotron 3 Ultra",
+    "free_only": true,
+    "max_output_tokens": 4000,
+    "minimum_interval_seconds": 3,
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "NVIDIA through OpenRouter",
+    "provider_only": [
+      "nvidia"
+    ],
+    "reasoning_effort": null,
+    "reasoning_max_tokens": 800,
+    "requests_per_day": 1000,
+    "requests_per_minute": 20,
+    "structured_output": "prompt_only",
+    "temperature": 0,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H28-C04",
+    "H28-C01",
+    "H28-C09",
+    "H28-C10",
+    "H28-C06",
+    "H28-C03",
+    "H28-C02",
+    "H28-C08",
+    "H28-C05",
+    "H28-C07"
+  ],
+  "packet_sha256": "3f4ee4de91d67155130fafc4307c23adaa674b6f28f83895eb3bbdd3a78200f0",
+  "parsed_response": {
+    "brief": "The preferred option amends the NIS Regulations via the Cyber Security and Resilience Bill, extending scope to managed service providers (£796 m) and data‑centre infrastructure (£149 m) (K861DD645EB, K9286504DDB). The do‑nothing alternative incurs no extra direct or indirect costs (K9884AA36DD). Expected benefits include protecting businesses from cyber attacks to enable investment and innovation (KB750BA05EF) and reducing service downtime after incidents (KAE2B2B57E7). However, the assessment could not formally monetise these benefits (K94E18F5B43). Given quantified costs but unquantified benefits, the evidence base remains incomplete.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K861DD645EB"
+        ],
+        "claim": "The preferred option extends NIS scope to managed service providers at an estimated cost of £796 m."
+      },
+      {
+        "card_ids": [
+          "K9286504DDB"
+        ],
+        "claim": "The preferred option extends NIS scope to data‑centre infrastructure at an estimated cost of £149 m."
+      },
+      {
+        "card_ids": [
+          "K9884AA36DD"
+        ],
+        "claim": "The do‑nothing option continues business as usual with no additional direct or indirect costs."
+      },
+      {
+        "card_ids": [
+          "KB750BA05EF"
+        ],
+        "claim": "A key benefit of the Bill is protecting businesses from cyber attacks to foster investment and innovation."
+      },
+      {
+        "card_ids": [
+          "KAE2B2B57E7"
+        ],
+        "claim": "Better cyber defences will reduce the time businesses lose when attacks force service halts."
+      },
+      {
+        "card_ids": [
+          "K94E18F5B43"
+        ],
+        "claim": "Specific benefits of the Bill could not be formally monetised."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/cab645cd94dfae8b2ebb5a9f/schema_attempt_1.json",
+      "sha256": "0c9d7d8d053197872a92d79e08ae2b663854a1dfdac89705bb8717fc53977f02"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "80970162d7d2542b617157af"
+  ],
+  "schema_sha256": "150abcec81e84a8dd081f130b335fa2335b75ce3cfc1a3842864bcdfed8769b7",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

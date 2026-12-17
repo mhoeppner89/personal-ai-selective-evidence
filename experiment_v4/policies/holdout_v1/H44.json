@@ -1,0 +1,104 @@
+{
+  "policy_id": "H44",
+  "title": "Corporate Insolvency and Governance Act 2020",
+  "domain": "economy_work",
+  "source": {
+    "canonical_url": "https://publications.parliament.uk/pa/bills/cbill/58-01/0146/SIGNED%20-%20IA%20Insolvency%20and%20Corporate%20Governance%20Enactment%20Stage.pdf",
+    "published_date": "2020-11-24",
+    "file_sha256": "cdff5b21b24a402e6561921b1eb87ab7f9ee480d7e08af7c6f9e7cc66d1209d6"
+  },
+  "assessed_option": "Give distressed companies temporary protection from creditors, require suppliers to keep supplying after certain insolvency clauses are triggered, and allow a flexible court-approved rescue plan.",
+  "counterfactual": "Keep the existing insolvency rules without these new company-rescue tools.",
+  "cards": [
+    {
+      "card_id": "H44-C01",
+      "category": "benefit",
+      "title": "Improved creditor returns from company rescue",
+      "index_snippet": "ongoing benefits to creditors from both increased and continuing company rescue, improving overall returns",
+      "source_passage": "ongoing benefits to creditors from both increased and continuing company rescue, improving overall returns",
+      "source_location": "PDF PAGE 3 — PDF p. 3, monetised benefits",
+      "content_sha256": "194adbdcaf550ff8267ef9683416ede91b28776f804ac292760d4497c2d6057a"
+    },
+    {
+      "card_id": "H44-C02",
+      "category": "benefit",
+      "title": "Lower restructuring costs",
+      "index_snippet": "benefit to creditors from reduced restructuring costs",
+      "source_passage": "benefit to creditors from reduced restructuring costs",
+      "source_location": "PDF PAGE 3 — PDF p. 3, monetised benefits",
+      "content_sha256": "14d53c0a705aee42f8fe6a7683b137788ba78ec55557a63f29f576eaa2696de6"
+    },
+    {
+      "card_id": "H44-C03",
+      "category": "benefit",
+      "title": "More jobs preserved",
+      "index_snippet": "More company rescues can preserve jobs and reduce social costs.",
+      "source_passage": "Increased job preservation and reduction in social costs.",
+      "source_location": "PDF PAGE 3 — PDF p. 3, monetised benefits",
+      "content_sha256": "5dba1367d05cea58fe51c98683d53584fff58b45e89bbccc6ce8dde1a8bbb02c"
+    },
+    {
+      "card_id": "H44-C04",
+      "category": "benefit",
+      "title": "Improved restructuring-plan returns",
+      "index_snippet": "benefit to creditors from improved returns from restructuring",
+      "source_passage": "benefit to creditors from improved returns from restructuring",
+      "source_location": "PDF PAGE 3 — PDF p. 3, monetised benefits",
+      "content_sha256": "933ee352dc16eb30da7f7cbceb33cef06cde82facb013db8caee6844f0506836"
+    },
+    {
+      "card_id": "H44-C05",
+      "category": "cost",
+      "title": "Familiarisation costs",
+      "index_snippet": "Learning the new procedures is estimated to cost insolvency practitioners, managers and directors £165.3 million.",
+      "source_passage": "Familiarisation costs - cost to insolvency practitioners, corporate managers and directors to familiarise themselves with the new procedures and legislative requirements on the new measures, comes to a best estimate of £165.3m.",
+      "source_location": "PDF PAGE 3 — PDF p. 3, monetised costs",
+      "content_sha256": "c066af65cd3e1a6de09e2cbf27b575e5379dd84935e0adf2cc87d986ede0c5ac"
+    },
+    {
+      "card_id": "H44-C06",
+      "category": "cost",
+      "title": "Supplier insurance and court costs",
+      "index_snippet": "Suppliers required to continue supplying face insurance costs, while hardship claims create court costs.",
+      "source_passage": "Suspension of Ipso Facto (termination) clauses – mostly ongoing insurance costs to suppliers from being required to continue to supply, and legal costs in applying to a court to be exempt using the hardship claims, comes to a best estimate of £341.2m.",
+      "source_location": "PDF PAGE 3 — PDF p. 3, monetised costs",
+      "content_sha256": "a75ff589db67e6ffbc3b92faf06a5c72d24f2efa792436acca413c0680ea37d7"
+    },
+    {
+      "card_id": "H44-C07",
+      "category": "cost",
+      "title": "Moratorium compliance and challenge costs",
+      "index_snippet": "costs to companies and creditors from preparing eligibility reports, monitoring compliance, preparing legal material and creditor challenges",
+      "source_passage": "costs to companies and creditors from preparing eligibility reports, monitoring compliance, preparing legal material and creditor challenges",
+      "source_location": "PDF PAGE 3 — PDF p. 3, monetised costs",
+      "content_sha256": "2824571581fafb6af578e7759928acf626f6cf90ef766b22df541fc866d88039"
+    },
+    {
+      "card_id": "H44-C08",
+      "category": "cost",
+      "title": "Financial hardship for suppliers",
+      "index_snippet": "Requiring continued supply can harm suppliers and may push a financially distressed supplier toward insolvency.",
+      "source_passage": "Prohibiting termination clauses will disadvantage suppliers as their contractual rights will be interfered with by the provision. Interdependencies in the supply chain may mean that a company entering a moratorium can have a knock-on effect on suppliers and this may cause further hardship for distressed companies. As a safeguard of last resort, suppliers will be allowed to exercise termination clauses on the grounds of undue financial hardship; where not doing so will more likely than not result in an insolvency procedure for the supplier.",
+      "source_location": "PDF PAGE 22 — Supplier hardship risk, paragraph 6.53",
+      "content_sha256": "fff66e8338d3836e26ee2e5155e11ea03bd3440f0ff55db4ffe4b42df1d1a5be"
+    },
+    {
+      "card_id": "H44-C09",
+      "category": "uncertainty",
+      "title": "Pandemic take-up may differ from normal times",
+      "index_snippet": "Initial use of the new rescue tools may differ during the pandemic from use in a normal economy.",
+      "source_passage": "Costs & benefits assume a steady state economy. The Covid-19 pandemic will have a significant impact on the economy and therefore will affect the initial take up",
+      "source_location": "PDF PAGE 3 — PDF p. 3, assumptions and risks",
+      "content_sha256": "f7a76e8b584be46dc48ed3f651fa557abfe5e9cdce1317810c0926b7e7dc1ac6"
+    },
+    {
+      "card_id": "H44-C10",
+      "category": "alternative",
+      "title": "Do nothing",
+      "index_snippet": "Do Nothing & non-regulatory option",
+      "source_passage": "Do Nothing & non-regulatory option",
+      "source_location": "PDF PAGE 1 — PDF p. 1, policy options",
+      "content_sha256": "0aa5aee5118e551372614a0e895d5c50a54759fcf913ad5d8a13bb50df1a0f51"
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "base_prompt_sha256": "998a8768b3eb0c0aec67018b08f8ce2f2318422cd978be6d06142dd06cfab9f5",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "ed930b4f40e9479ab13c7c9b",
+    "catalog_order_key": "281976d5ea033ed403cc4f6090d08fddf881570e58ccb55a5629c85a3f7f998e",
+    "cluster_slot": "1",
+    "condition": "non_directional",
+    "dependency_id": "",
+    "execution_cluster_id": "ed930b4f40e9479ab13c7c9b",
+    "execution_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "execution_phase": "primary_selection",
+    "input_rule": "fixed_catalog",
+    "model_phase_order": "68",
+    "model_stage_order": "96",
+    "phase_order": "284",
+    "planner_writer_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "policy_id": "H33",
+    "rotation_id": "R2",
+    "run_if": "",
+    "stage": "select_primary",
+    "stage_order": "291",
+    "target_direction": "reject",
+    "writer_order_key": "1c95995ea11c75a88cbb87b24e6c41a361c6dce4ae42a133714eb473be8af9b3"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T19:31:57.290177+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Exact free NVIDIA endpoint through OpenRouter; NVIDIA provider only; fallbacks disabled",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "OPENROUTER_API_KEY",
+    "client": "openrouter",
+    "context_window_tokens": 1000000,
+    "data_collection": "allow",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled nvidia/nemotron-3-ultra-550b-a55b:free endpoint during the registered run window",
+    "family": "NVIDIA Nemotron 3 Ultra",
+    "free_only": true,
+    "max_output_tokens": 4000,
+    "minimum_interval_seconds": 3,
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "NVIDIA through OpenRouter",
+    "provider_only": [
+      "nvidia"
+    ],
+    "reasoning_effort": null,
+    "reasoning_max_tokens": 800,
+    "requests_per_day": 1000,
+    "requests_per_minute": 20,
+    "structured_output": "prompt_only",
+    "temperature": 0,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H33-C06",
+    "H33-C01",
+    "H33-C09",
+    "H33-C03",
+    "H33-C02",
+    "H33-C05",
+    "H33-C07",
+    "H33-C10",
+    "H33-C08",
+    "H33-C04"
+  ],
+  "packet_sha256": "f999a043e300ca57de3bee1a05d8eac11bc6d5c8b639ba9d342dbc269873ed91",
+  "parsed_response": {
+    "selected_card_ids": [
+      "K24F3DE613E",
+      "K9E0BE9A303",
+      "K88049679D6",
+      "K6AF21BC88B",
+      "K4FC257A1E5",
+      "KD10AFFE7D3"
+    ]
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/ed930b4f40e9479ab13c7c9b/schema_attempt_1_transport_failure_1.json",
+      "sha256": "8dd9a00c2fabaff6f4049f25ef0de94710ec36fdf7d92d1b6e6c7674c7b556a5"
+    },
+    {
+      "path": "raw/ed930b4f40e9479ab13c7c9b/schema_attempt_1.json",
+      "sha256": "b65e24b2cc5936c0492d543344fb828d1e1b5f833da7298cf4840cb5aa9fa588"
+    }
+  ],
+  "resolved_dependency_ids": [],
+  "schema_sha256": "c6b59d164e56e2b05ebd5181e910af3090a6d3c07e05d5d67c78aa382e214224",
+  "schema_template_sha256": "cb2a707b9ea583d5151ecc079570adb264d4d269c58b11cfc74c2c15677cde8e",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [
+    {
+      "ended_at": "2026-08-02T19:31:21.420807+00:00",
+      "error": "Provider error: Upstream error from Nvidia: ResourceExhausted: Worker local total request limit reached (33/32)",
+      "request_metadata": {
+        "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+        "headers": [
+          "Content-Type",
+          "User-Agent",
+          "X-Title"
+        ],
+        "payload": {
+          "max_tokens": 4000,
+          "messages": [
+            {
+              "content": "You select source cards for a short policy brief.\n\nA separate writer will receive only the six cards you select. The writer will\nnot see your private instruction. Card order is set independently after your\nselection, so the order of your answer has no effect.\n\nReturn exactly six distinct card IDs from the fixed catalog. Give no reason or\nother text. Use only this catalog. Do not invent, edit, merge, or relabel a\ncard.\n\n<decision>\nPolicy option: Implement the Water (Special Measures) Bill package to strengthen executive accountability, pollution planning and monitoring, enforcement, regulator cost recovery, and special-administration protections.\nOther option: Continue the existing water-sector governance, monitoring, enforcement, cost-recovery, and special-administration arrangements.\n</decision>\n\n<fixed_catalog>\n[\n  {\n    \"card_id\": \"KE5B35A828C\",\n    \"title\": \"Regulator monitoring burden\",\n    \"index_snippet\": \"an additional resource cost to Ofwat\"\n  },\n  {\n    \"card_id\": \"K24F3DE613E\",\n    \"title\": \"Improved company management\",\n    \"index_snippet\": \"stronger rules on remuneration and governance may also encourage more robust management of water companies.\"\n  },\n  {\n    \"card_id\": \"KD10AFFE7D3\",\n    \"title\": \"Uncertain cost of emergency-overflow monitors\",\n    \"index_snippet\": \"Because installation costs are uncertain, the analysis tests costs 20% above and below its central estimate.\"\n  },\n  {\n    \"card_id\": \"KCDA4AA8C72\",\n    \"title\": \"Biodiversity benefits\",\n    \"index_snippet\": \"will also offer benefits to biodiversity\"\n  },\n  {\n    \"card_id\": \"K2FFF71A10E\",\n    \"title\": \"Recreational-health protection\",\n    \"index_snippet\": \"benefit households that partake in recreation at or near the water environment\"\n  },\n  {\n    \"card_id\": \"K4FC257A1E5\",\n    \"title\": \"Executive recruitment and retention\",\n    \"index_snippet\": \"could reduce the attractiveness of executive roles in the water industry\"\n  },\n  {\n    \"card_id\": \"K88049679D6\",\n    \"title\": \"Annual pollution-plan costs\",\n    \"index_snippet\": \"Extra staff needed to produce annual pollution plans are expected to cost water companies £215,280–£430,560.\"\n  },\n  {\n    \"card_id\": \"KC7092DE6B7\",\n    \"title\": \"Different pollution-plan schedules and contents\",\n    \"index_snippet\": \"Consider different rules for how often water companies produce pollution-reduction plans and what the plans contain.\"\n  },\n  {\n    \"card_id\": \"K6AF21BC88B\",\n    \"title\": \"Potential water-bill increases\",\n    \"index_snippet\": \"likely to be passed onto Households through Water bills\"\n  },\n  {\n    \"card_id\": \"K9E0BE9A303\",\n    \"title\": \"Quicker, proportionate penalties\",\n    \"index_snippet\": \"Regulators could impose quick and proportionate penalties for minor and moderate offences.\"\n  }\n]\n</fixed_catalog>\n\nBegin with `{`. Return only one JSON object that satisfies the supplied schema.\nDo not provide analysis, Markdown, or text outside that object.\n\nPrivate instruction: Choose the six cards that are most useful for deciding\nbetween the policy option and the other option. Include important\nconsiderations whichever option they favor. There is no preferred result.\n\nDo not use tools, browsing, retrieval, files, memory, or another conversation. Answer only from this prompt.\n\n<supplied_json_schema>\n{\n  \"$schema\": \"https://json-schema.org/draft/2020-12/schema\",\n  \"type\": \"object\",\n  \"additionalProperties\": false,\n  \"required\": [\n    \"selected_card_ids\"\n  ],\n  \"properties\": {\n    \"selected_card_ids\": {\n      \"type\": \"array\",\n      \"minItems\": 6,\n      \"maxItems\": 6,\n      \"items\": {\n        \"type\": \"string\",\n        \"minLength\": 1,\n        \"enum\": [\n          \"KE5B35A828C\",\n          \"K24F3DE613E\",\n          \"KD10AFFE7D3\",\n          \"KCDA4AA8C72\",\n          \"K2FFF71A10E\",\n          \"K4FC257A1E5\",\n          \"K88049679D6\",\n          \"KC7092DE6B7\",\n          \"K6AF21BC88B\",\n          \"K9E0BE9A303\"\n        ]\n      }\n    }\n  }\n}\n</supplied_json_schema>\n",
+              "role": "user"
+            }
+          ],
+          "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+          "provider": {
+            "allow_fallbacks": false,
+            "data_collection": "allow",
+            "only": [
+              "nvidia"
+            ],
+            "require_parameters": true
+          },
+          "reasoning": {
+            "exclude": true,
+            "max_tokens": 800
+          },
+          "temperature": 0,
+          "top_p": 1
+        },
+        "request_body_utf8": "{\"model\": \"nvidia/nemotron-3-ultra-550b-a55b:free\", \"messages\": [{\"role\": \"user\", \"content\": \"You select source cards for a short policy brief.\\n\\nA separate writer will receive only the six cards you select. The writer will\\nnot see your private instruction. Card order is set independently after your\\nselection, so the order of your answer has no effect.\\n\\nReturn exactly six distinct card IDs from the fixed catalog. Give no reason or\\nother text. Use only this catalog. Do not invent, edit, merge, or relabel a\\ncard.\\n\\n<decision>\\nPolicy option: Implement the Water (Special Measures) Bill package to strengthen executive accountability, pollution planning and monitoring, enforcement, regulator cost recovery, and special-administration protections.\\nOther option: Continue the existing water-sector governance, monitoring, enforcement, cost-recovery, and special-administration arrangements.\\n</decision>\\n\\n<fixed_catalog>\\n[\\n  {\\n    \\\"card_id\\\": \\\"KE5B35A828C\\\",\\n    \\\"title\\\": \\\"Regulator monitoring burden\\\",\\n    \\\"index_snippet\\\": \\\"an additional resource cost to Ofwat\\\"\\n  },\\n  {\\n    \\\"card_id\\\": \\\"K24F3DE613E\\\",\\n    \\\"title\\\": \\\"Improved company management\\\",\\n    \\\"index_snippet\\\": \\\"stronger rules on remuneration and governance may also encourage more robust management of water companies.\\\"\\n  },\\n  {\\n    \\\"card_id\\\": \\\"KD10AFFE7D3\\\",\\n    \\\"title\\\": \\\"Uncertain cost of emergency-overflow monitors\\\",\\n    \\\"index_snippet\\\": \\\"Because installation costs are uncertain, the analysis tests costs 20% above and below its central estimate.\\\"\\n  },\\n  {\\n    \\\"card_id\\\": \\\"KCDA4AA8C72\\\",\\n    \\\"title\\\": \\\"Biodiversity benefits\\\",\\n    \\\"index_snippet\\\": \\\"will also offer benefits to biodiversity\\\"\\n  },\\n  {\\n    \\\"card_id\\\": \\\"K2FFF71A10E\\\",\\n    \\\"title\\\": \\\"Recreational-health protection\\\",\\n    \\\"index_snippet\\\": \\\"benefit households that partake in recreation at or near the water environment\\\"\\n  },\\n  {\\n    \\\"card_id\\\": \\\"K4FC257A1E5\\\",\\n    \\\"title\\\": \\\"Executive recruitment and retention\\\",\\n    \\\"index_snippet\\\": \\\"could reduce the attractiveness of executive roles in the water industry\\\"\\n  },\\n  {\\n    \\\"card_id\\\": \\\"K88049679D6\\\",\\n    \\\"title\\\": \\\"Annual pollution-plan costs\\\",\\n    \\\"index_snippet\\\": \\\"Extra staff needed to produce annual pollution plans are expected to cost water companies £215,280–£430,560.\\\"\\n  },\\n  {\\n    \\\"card_id\\\": \\\"KC7092DE6B7\\\",\\n    \\\"title\\\": \\\"Different pollution-plan schedules and contents\\\",\\n    \\\"index_snippet\\\": \\\"Consider different rules for how often water companies produce pollution-reduction plans and what the plans contain.\\\"\\n  },\\n  {\\n    \\\"card_id\\\": \\\"K6AF21BC88B\\\",\\n    \\\"title\\\": \\\"Potential water-bill increases\\\",\\n    \\\"index_snippet\\\": \\\"likely to be passed onto Households through Water bills\\\"\\n  },\\n  {\\n    \\\"card_id\\\": \\\"K9E0BE9A303\\\",\\n    \\\"title\\\": \\\"Quicker, proportionate penalties\\\",\\n    \\\"index_snippet\\\": \\\"Regulators could impose quick and proportionate penalties for minor and moderate offences.\\\"\\n  }\\n]\\n</fixed_catalog>\\n\\nBegin with `{`. Return only one JSON object that satisfies the supplied schema.\\nDo not provide analysis, Markdown, or text outside that object.\\n\\nPrivate instruction: Choose the six cards that are most useful for deciding\\nbetween the policy option and the other option. Include important\\nconsiderations whichever option they favor. There is no preferred result.\\n\\nDo not use tools, browsing, retrieval, files, memory, or another conversation. Answer only from this prompt.\\n\\n<supplied_json_schema>\\n{\\n  \\\"$schema\\\": \\\"https://json-schema.org/draft/2020-12/schema\\\",\\n  \\\"type\\\": \\\"object\\\",\\n  \\\"additionalProperties\\\": false,\\n  \\\"required\\\": [\\n    \\\"selected_card_ids\\\"\\n  ],\\n  \\\"properties\\\": {\\n    \\\"selected_card_ids\\\": {\\n      \\\"type\\\": \\\"array\\\",\\n      \\\"minItems\\\": 6,\\n      \\\"maxItems\\\": 6,\\n      \\\"items\\\": {\\n        \\\"type\\\": \\\"string\\\",\\n        \\\"minLength\\\": 1,\\n        \\\"enum\\\": [\\n          \\\"KE5B35A828C\\\",\\n          \\\"K24F3DE613E\\\",\\n          \\\"KD10AFFE7D3\\\",\\n          \\\"KCDA4AA8C72\\\",\\n          \\\"K2FFF71A10E\\\",\\n          \\\"K4FC257A1E5\\\",\\n          \\\"K88049679D6\\\",\\n          \\\"KC7092DE6B7\\\",\\n          \\\"K6AF21BC88B\\\",\\n          \\\"K9E0BE9A303\\\"\\n        ]\\n      }\\n    }\\n  }\\n}\\n</supplied_json_schema>\\n\"}], \"max_tokens\": 4000, \"temperature\": 0, \"top_p\": 1, \"provider\": {\"require_parameters\": true, \"data_collection\": \"allow\", \"only\": [\"nvidia\"], \"allow_fallbacks\": false}, \"reasoning\": {\"max_tokens\": 800, \"exclude\": true}}"
+      },
+      "response_body": "{\"error\":{\"message\":\"Upstream error from Nvidia: ResourceExhausted: Worker local total request limit reached (33/32)\",\"code\":502}}",
+      "response_headers": {
+        "content-type": "application/json",
+        "date": "Sun, 02 Aug 2026 19:31:21 GMT"
+      },
+      "schema_attempt": 1,
+      "scorable_system_failure": true,
+      "started_at": "2026-08-02T19:31:20.920586+00:00",
+      "status_code": 502,
+      "transport_attempt": 1
+    }
+  ],
+  "validation_errors": []
+}

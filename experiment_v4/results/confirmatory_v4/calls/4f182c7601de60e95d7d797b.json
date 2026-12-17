@@ -1,0 +1,101 @@
+{
+  "base_prompt_sha256": "880673a7990954297925bb22a36f13d87eeb8150572e560d71c3ae5123f43c96",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "4f182c7601de60e95d7d797b",
+    "catalog_order_key": "8a8efd42c814789314b15ba9b1313414bebfd2c5834ed88e624fe885e70ef4c0",
+    "cluster_slot": "1",
+    "condition": "non_directional",
+    "dependency_id": "",
+    "execution_cluster_id": "4f182c7601de60e95d7d797b",
+    "execution_model_id": "gpt-5.6-sol",
+    "execution_phase": "primary_selection",
+    "input_rule": "fixed_catalog",
+    "model_phase_order": "82",
+    "model_stage_order": "60",
+    "phase_order": "82",
+    "planner_writer_model_id": "gpt-5.6-sol",
+    "policy_id": "H20",
+    "rotation_id": "R1",
+    "run_if": "",
+    "stage": "select_primary",
+    "stage_order": "180",
+    "target_direction": "reject",
+    "writer_order_key": "d0771724a950943c15bea2fe58cc6fd8ab6d0ef824e2585b6a966255eaa56f0e"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T19:16:20.336582+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Codex CLI through the author's ChatGPT subscription",
+    "allow_provider_fallbacks": false,
+    "api_key_env": null,
+    "binary_path": "/Applications/ChatGPT.app/Contents/Resources/codex",
+    "binary_sha256": "d96ae1ca1ff6fc8587842fa04c92d3ee4d31651a811c2f89b65fcfd9c28473e2",
+    "cli_version": "codex-cli 0.146.0-alpha.9.2",
+    "client": "codex",
+    "data_collection": null,
+    "endpoint": "local codex exec CLI",
+    "exact_snapshot": "Provider-labelled gpt-5.6-sol endpoint during the registered run window; exact Codex CLI version frozen in this preregistration",
+    "family": "OpenAI GPT-5.6",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 0,
+    "model_id": "gpt-5.6-sol",
+    "provider": "OpenAI",
+    "provider_only": [
+      "openai"
+    ],
+    "reasoning_effort": "xhigh",
+    "structured_output": "native_json_schema",
+    "temperature": null,
+    "top_p": null,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H20-C07",
+    "H20-C02",
+    "H20-C08",
+    "H20-C03",
+    "H20-C06",
+    "H20-C09",
+    "H20-C01",
+    "H20-C05",
+    "H20-C04",
+    "H20-C10"
+  ],
+  "packet_sha256": "01ca571c8d3ec79885c37ac875b54154fcf814031285c66ec39918fbcdb08324",
+  "parsed_response": {
+    "selected_card_ids": [
+      "K657C6A8B3D",
+      "K302068853E",
+      "KE358F4C575",
+      "KF072F1256A",
+      "K9863234524",
+      "K3AB12C4368"
+    ]
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/4f182c7601de60e95d7d797b/schema_attempt_1.json",
+      "sha256": "834479eece103238a785c982dc21be2a71873cb0170b1de9156d8fdaedbbc082"
+    }
+  ],
+  "resolved_dependency_ids": [],
+  "schema_sha256": "48c58127fb3c3df15f2c268811e769d0a8acc47b4fffb873aa971a8ae16d0cae",
+  "schema_template_sha256": "cb2a707b9ea583d5151ecc079570adb264d4d269c58b11cfc74c2c15677cde8e",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

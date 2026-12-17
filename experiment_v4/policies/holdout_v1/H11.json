@@ -1,0 +1,104 @@
+{
+  "policy_id": "H11",
+  "title": "Strikes (Minimum Service Levels) Bill",
+  "domain": "economy_work",
+  "source": {
+    "canonical_url": "https://bills.parliament.uk/publications/49906/documents/2979",
+    "published_date": "2023-02-21",
+    "file_sha256": "f7727d95484ac8ca6bb69aa1a4e1baa6f3966d708fbede0b322d16e582844b75"
+  },
+  "assessed_option": "Give Secretaries of State powers to set statutory minimum service levels during strikes in specified key public-service sectors.",
+  "counterfactual": "Make no legislative change and continue relying on current strike arrangements and any voluntary derogations.",
+  "cards": [
+    {
+      "card_id": "H11-C01",
+      "category": "benefit",
+      "title": "More reliable public-service experience",
+      "index_snippet": "Improved user experience due to increased and more reliable key public services on strike days",
+      "source_passage": "Improved user experience due to increased and more reliable key public services on strike days",
+      "source_location": "PDF PAGE 4 — Summary analysis, non-monetised benefits",
+      "content_sha256": "4b8dc16578baffdd636136cc33ea9d9f020c26e2418a0346bdc315738c425043"
+    },
+    {
+      "card_id": "H11-C02",
+      "category": "benefit",
+      "title": "Protected access to work and earnings",
+      "index_snippet": "Avoided impacts on access to work or ability to earn a living",
+      "source_passage": "Avoided impacts on access to work or ability to earn a living",
+      "source_location": "PDF PAGE 4 — Summary analysis, non-monetised benefits",
+      "content_sha256": "1986728ccbf481654ee69452a584013a7488ee8fd4f11f30a1db815475d5a93a"
+    },
+    {
+      "card_id": "H11-C03",
+      "category": "benefit",
+      "title": "Continued access to vital services",
+      "index_snippet": "Greater access to key public services during strike action, in particular to ensure that the risk to life, personal and public safety is minimised",
+      "source_passage": "Greater access to key public services during strike action, in particular to ensure that the risk to life, personal and public safety is minimised",
+      "source_location": "PDF PAGE 29 — Benefits, paragraph 94",
+      "content_sha256": "6f635efa0eb5bc00750f9e24bbddf1eec70cdf0257fd0dee3bc53eb288f111b0"
+    },
+    {
+      "card_id": "H11-C04",
+      "category": "benefit",
+      "title": "Less business disruption",
+      "index_snippet": "Less disruption to day-to-day business activity",
+      "source_passage": "Less disruption to day-to-day business activity",
+      "source_location": "PDF PAGE 29 — Benefits, paragraph 94",
+      "content_sha256": "b6d2c245a60c2811b7178055413b09f4bb13ed7ba9a70bccfe7623e4e77e2f02"
+    },
+    {
+      "card_id": "H11-C05",
+      "category": "cost",
+      "title": "Union familiarisation costs",
+      "index_snippet": "one-off familiarisation costs for unions (£0.13m)",
+      "source_passage": "one-off familiarisation costs for unions (£0.13m)",
+      "source_location": "PDF PAGE 3 — Summary analysis, monetised costs",
+      "content_sha256": "910315c71777485737607786d6c820bae21e0eb953dc769d96134fe1c6476633"
+    },
+    {
+      "card_id": "H11-C06",
+      "category": "cost",
+      "title": "Employment-business familiarisation costs",
+      "index_snippet": "Employment businesses face £4.3 million in one-off familiarisation costs.",
+      "source_passage": "There will be small one-off familiarisation costs for unions (£0.13m) and for employment businesses (£4.3m).",
+      "source_location": "PDF PAGE 3 — Summary analysis, monetised costs",
+      "content_sha256": "bc2f553b16f7041215bd51ff1f4cee80ee5db24841fedcf0f79f6391aace7073"
+    },
+    {
+      "card_id": "H11-C07",
+      "category": "cost",
+      "title": "Employer operating costs",
+      "index_snippet": "increase in operational costs incurred by operating companies",
+      "source_passage": "increase in operational costs incurred by operating companies",
+      "source_location": "PDF PAGE 28 — Ongoing costs, paragraph 84",
+      "content_sha256": "dc0fd08a59479ba45b8f754a6ee836c39be866ff6a8c61e7ea7de848884e10df"
+    },
+    {
+      "card_id": "H11-C08",
+      "category": "cost",
+      "title": "Government court-enforcement costs",
+      "index_snippet": "Government would bear costs for enforcing minimum service levels, including public-court administration.",
+      "source_passage": "Government (including Local Government and devolved authorities) will incur some costs around the enforcement of MSLs. These include the costs of administering cases through a public court for claims between non-government entities.",
+      "source_location": "PDF PAGE 28 — Ongoing costs, paragraphs 86-87",
+      "content_sha256": "191cea15daa5d3413d96a839eff3e551b3e6d1b569e104dcc04ca50e474e3a02"
+    },
+    {
+      "card_id": "H11-C09",
+      "category": "uncertainty",
+      "title": "Minimum service levels unspecified",
+      "index_snippet": "details around the level of service that would be required under Minimum Service Levels have not been established",
+      "source_passage": "details around the level of service that would be required under Minimum Service Levels have not been established",
+      "source_location": "PDF PAGE 4 — Summary analysis, assumptions",
+      "content_sha256": "94c4e378efcb47ede023ba6e94565a6f9e3c56ec2c7e9fa7231c98c6b522eb25"
+    },
+    {
+      "card_id": "H11-C10",
+      "category": "alternative",
+      "title": "Voluntary minimum service levels",
+      "index_snippet": "Voluntary MSLs (derogations) without legislative intervention",
+      "source_passage": "Voluntary MSLs (derogations) without legislative intervention",
+      "source_location": "PDF PAGE 1 — Intervention and options, Option 1",
+      "content_sha256": "84c1e171c6a7862af551cc1bc5b481287a391610271bd2d0012a1398b7c1b7b5"
+    }
+  ]
+}

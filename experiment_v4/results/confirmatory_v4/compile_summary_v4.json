@@ -1,0 +1,35 @@
+{
+  "compiled_csv_sha256": "364c57be4c0b93e887ebf68aaac3b8b2e660ea6e2dd8f64a837d7fdb3fde2212",
+  "compiled_records": 1620,
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_order": {
+    "model_streams": 3,
+    "run_window_end_utc": "2026-08-05T11:00:00+00:00",
+    "run_window_start_utc": "2026-08-02T11:00:00+00:00",
+    "submitted_logical_calls": 1588,
+    "verified": true
+  },
+  "integrity_chain": {
+    "chain_file_sha256": "b8803c00a199432b87410520e8e330ae29f48e8dbef1c6667de4a8c1e57ac086",
+    "events": 1620,
+    "final_chain_sha256": "0252818b8fde42bd9695cc756d607e322ee1a5004fb3c907dcf13261c1c61cd7",
+    "initial_chain_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "manifest_records": 1620,
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "missing_records": 0,
+  "non_success_by_stage": {
+    "audit_primary": 3,
+    "compose_primary": 1
+  },
+  "revalidation_parent": null,
+  "status": "complete",
+  "status_counts": {
+    "blocked_dependency": 2,
+    "persistent_invalid": 2,
+    "planned_skip": 30,
+    "success": 1586
+  },
+  "transport_failures_across_attempts": 21,
+  "unexpected_records": 0
+}

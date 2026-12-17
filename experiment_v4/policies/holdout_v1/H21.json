@@ -1,0 +1,104 @@
+{
+  "policy_id": "H21",
+  "title": "Employment (Allocation of Tips) Bill",
+  "domain": "economy_work",
+  "source": {
+    "canonical_url": "https://publications.parliament.uk/pa/bills/cbill/58-03/0021/TippingIA.pdf",
+    "published_date": "2022-07-15",
+    "file_sha256": "bac174d33dfb57309c7aae2dcdb44d778dd54832eb8c4fad67ff5b76dd578391"
+  },
+  "assessed_option": "Prohibit employer deductions from worker tips except tax deductions and require tips to be distributed fairly and transparently.",
+  "counterfactual": "Maintain the current voluntary self-regulatory framework for payments for service.",
+  "cards": [
+    {
+      "card_id": "H21-C01",
+      "category": "benefit",
+      "title": "Higher worker tip income",
+      "index_snippet": "receive the sums previously deducted by employers and see their overall remuneration increase",
+      "source_passage": "receive the sums previously deducted by employers and see their overall remuneration increase",
+      "source_location": "PDF PAGE 3 — Summary analysis, monetised benefits",
+      "content_sha256": "f82ceea17d1cf7e520fd54031fdc248d58ebb4a62edc3a6cf94698de7099c67d"
+    },
+    {
+      "card_id": "H21-C02",
+      "category": "benefit",
+      "title": "Benefits concentrated among low-paid workers",
+      "index_snippet": "Because many affected workers have low pay, the gains would be concentrated among them.",
+      "source_passage": "Since this transfer will mainly benefit low- paid workers, there will be significant positive distributional effects beyond our best estimate of benefits.",
+      "source_location": "PDF PAGE 3 — Summary analysis, monetised benefits",
+      "content_sha256": "5d950de4c661e7fb876cc9580fe77ca3313f51f2526f0e62beea5f2ad7afb6bd"
+    },
+    {
+      "card_id": "H21-C03",
+      "category": "benefit",
+      "title": "Higher productivity and motivation",
+      "index_snippet": "workers may become more productive and more motivated to provide a good service",
+      "source_passage": "workers may become more productive and more motivated to provide a good service",
+      "source_location": "PDF PAGE 3 — Summary analysis, non-monetised benefits",
+      "content_sha256": "4d06dafad452d4e892fa01f7b1eee0cd9d32448fb005d8c5ad4e96a5d1009379"
+    },
+    {
+      "card_id": "H21-C04",
+      "category": "benefit",
+      "title": "Fewer tip disputes",
+      "index_snippet": "More motivated workers could reduce staff turnover and disputes about how tips are shared.",
+      "source_passage": "Firstly, workers may become more productive and more motivated to provide a good service. This would in turn reduce staff turnover and disputes over the allocation of tips and improve the business’ reputation and customer loyalty.",
+      "source_location": "PDF PAGE 3 — Summary analysis, non-monetised benefits",
+      "content_sha256": "7c2248b5692939eda67548c4d8e52ba38c94ec4be3f869567e5305cd92d0e2d8"
+    },
+    {
+      "card_id": "H21-C05",
+      "category": "cost",
+      "title": "Familiarisation costs",
+      "index_snippet": "one-off transitional costs consisting of familiarisation costs",
+      "source_passage": "one-off transitional costs consisting of familiarisation costs",
+      "source_location": "PDF PAGE 3 — Summary analysis, monetised costs",
+      "content_sha256": "39f89a7169b1d0a91151f0d3929231e989d8e1dec01826fe81607675e92ea712"
+    },
+    {
+      "card_id": "H21-C06",
+      "category": "cost",
+      "title": "Payroll-system changes",
+      "index_snippet": "payroll systems (to remove deductions)",
+      "source_passage": "payroll systems (to remove deductions)",
+      "source_location": "PDF PAGE 3 — Summary analysis, monetised costs",
+      "content_sha256": "57f58ede4beef990763732c9fafe61ac489e1088d79e53f032d3144406094dc4"
+    },
+    {
+      "card_id": "H21-C07",
+      "category": "cost",
+      "title": "Forgone employer deductions",
+      "index_snippet": "recurring (annual) costs as they no longer make deductions from payments for service",
+      "source_passage": "recurring (annual) costs as they no longer make deductions from payments for service",
+      "source_location": "PDF PAGE 3 — Summary analysis, monetised costs",
+      "content_sha256": "c51a9d317ecac3b4d94d556d9b8b08eaa6eaae6cc9c62f0c331f920c6d17a9ce"
+    },
+    {
+      "card_id": "H21-C08",
+      "category": "cost",
+      "title": "Lower National Insurance receipts",
+      "index_snippet": "reduce the national insurance contributions paid to the Exchequer",
+      "source_passage": "reduce the national insurance contributions paid to the Exchequer",
+      "source_location": "PDF PAGE 3 — Summary analysis, non-monetised costs",
+      "content_sha256": "5ebee2616b803f502f089264dceafc6ecaddfd9f50a96a6d3fa57bf5c99ebb6a"
+    },
+    {
+      "card_id": "H21-C09",
+      "category": "uncertainty",
+      "title": "Magnitude and scope of tip deductions",
+      "index_snippet": "The size of current deductions and the industries in which they occur are uncertain.",
+      "source_passage": "The main risk of our analysis relates to our evidence regarding deductions from tips – in terms of both magnitude (how high these deductions are) and scope (in which industries they are prevalent).",
+      "source_location": "PDF PAGE 3 — Summary analysis, assumptions",
+      "content_sha256": "65f1f2d93ddb125c0db8cf1a57f294be20ef09a97b2ed2e11e35e282a5c5a536"
+    },
+    {
+      "card_id": "H21-C10",
+      "category": "alternative",
+      "title": "Do nothing",
+      "index_snippet": "maintain the current policy framework (self-regulation) in relation to payments for service",
+      "source_passage": "maintain the current policy framework (self-regulation) in relation to payments for service",
+      "source_location": "PDF PAGE 1 — Intervention and options, Option A",
+      "content_sha256": "352a922df1c44557bf068b38f2e8f420a2a236c8fa81d89cc683cc9b8d8cc690"
+    }
+  ]
+}

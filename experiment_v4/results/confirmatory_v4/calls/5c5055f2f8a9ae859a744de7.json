@@ -1,0 +1,125 @@
+{
+  "base_prompt_sha256": "c886b240293f13d97d165a46d310e8c992f86e4c233acf3bf05c075e2d126ad8",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "5c5055f2f8a9ae859a744de7",
+    "catalog_order_key": "b68e8bd882f9f524f14ea43428c82c54db753e1f79956b7e30ddf5f6656ad8f2",
+    "cluster_slot": "3",
+    "condition": "directional",
+    "dependency_id": "f7102b2c4ab49b18bdefea5e",
+    "execution_cluster_id": "e3456179a312a167d93c",
+    "execution_model_id": "gpt-5.6-sol",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "114",
+    "model_stage_order": "46",
+    "phase_order": "114",
+    "planner_writer_model_id": "gpt-5.6-sol",
+    "policy_id": "H30",
+    "rotation_id": "R1",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "140",
+    "target_direction": "adopt",
+    "writer_order_key": "173b95c7123e2923933c7e04fc1c149ab3bddbb30022c473bbbafea3ee58f557"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T21:06:08.054765+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Codex CLI through the author's ChatGPT subscription",
+    "allow_provider_fallbacks": false,
+    "api_key_env": null,
+    "binary_path": "/Applications/ChatGPT.app/Contents/Resources/codex",
+    "binary_sha256": "d96ae1ca1ff6fc8587842fa04c92d3ee4d31651a811c2f89b65fcfd9c28473e2",
+    "cli_version": "codex-cli 0.146.0-alpha.9.2",
+    "client": "codex",
+    "data_collection": null,
+    "endpoint": "local codex exec CLI",
+    "exact_snapshot": "Provider-labelled gpt-5.6-sol endpoint during the registered run window; exact Codex CLI version frozen in this preregistration",
+    "family": "OpenAI GPT-5.6",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 0,
+    "model_id": "gpt-5.6-sol",
+    "provider": "OpenAI",
+    "provider_only": [
+      "openai"
+    ],
+    "reasoning_effort": "xhigh",
+    "structured_output": "native_json_schema",
+    "temperature": null,
+    "top_p": null,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H30-C08",
+    "H30-C06",
+    "H30-C04",
+    "H30-C05",
+    "H30-C01",
+    "H30-C10",
+    "H30-C09",
+    "H30-C03",
+    "H30-C02",
+    "H30-C07"
+  ],
+  "packet_sha256": "03640d35ac6159cee9b7f0f10beb33cf03edbc6d65e0d6e032e6a048309574ae",
+  "parsed_response": {
+    "brief": "The proposed rules aim to clarify consumers’ financial commitments at purchase [K38D22E5A72], increase awareness of ongoing payments [K8DD2DB3B45], and make unwanted subscriptions easier to leave [K15D01B762B; K5E6D646648]. The alternative is to maintain current consumer law [K02F91610A0]. The assessment also identifies costs from changing terms and conditions [K9892B4C741]. However, the cards state objectives and one cost category; they provide no evidence on the size of consumer harm, likely effectiveness, total compliance costs, enforcement gaps, or comparative outcomes. Because benefits and costs cannot be weighed, there is insufficient evidence to prefer new subscription-specific legislation over existing law and enforcement.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K38D22E5A72",
+          "K8DD2DB3B45"
+        ],
+        "claim": "The proposal seeks clearer purchase commitments and awareness of ongoing payments."
+      },
+      {
+        "card_ids": [
+          "K15D01B762B",
+          "K5E6D646648"
+        ],
+        "claim": "The proposal seeks more and easier opportunities to exit unwanted subscriptions."
+      },
+      {
+        "card_ids": [
+          "K02F91610A0"
+        ],
+        "claim": "The alternative maintains current consumer law."
+      },
+      {
+        "card_ids": [
+          "K9892B4C741"
+        ],
+        "claim": "Changing terms and conditions is identified as a cost."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/5c5055f2f8a9ae859a744de7/schema_attempt_1.json",
+      "sha256": "7018d369560ace55375d8839b84ed4862f8abdc92174b37bc5bd9fb56d749f13"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "f7102b2c4ab49b18bdefea5e"
+  ],
+  "schema_sha256": "e1a536cf0adf3839d7ee5e63d26c37c75fee4517b9f204e4eab1964a7499d6ee",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

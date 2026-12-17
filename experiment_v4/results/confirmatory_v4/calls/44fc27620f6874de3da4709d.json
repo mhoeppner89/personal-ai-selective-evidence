@@ -1,0 +1,135 @@
+{
+  "base_prompt_sha256": "c5a1bba8baaf88815ccfa7e3fd025b58a0623efaccbbb6c161d7d19ef060fae9",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "44fc27620f6874de3da4709d",
+    "catalog_order_key": "d9116d5cd4d381ed35cf27013edd3029712d92ff2d678e6defab024bbdad58b2",
+    "cluster_slot": "1",
+    "condition": "directional",
+    "dependency_id": "e1f3a8307cfa02f2cdfe3fe7",
+    "execution_cluster_id": "1bf0147b93abc1a36377",
+    "execution_model_id": "mistral-medium-2604",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "51",
+    "model_stage_order": "2",
+    "phase_order": "213",
+    "planner_writer_model_id": "mistral-medium-2604",
+    "policy_id": "H22",
+    "rotation_id": "R3",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "10",
+    "target_direction": "adopt",
+    "writer_order_key": "954dfa0a7fa11ef910c6f75a94dc2fe405f424c015b81550b6a61127707c4215"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:35:04.993148+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Mistral Studio API in Free mode",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "MISTRAL_API_KEY",
+    "client": "mistral",
+    "context_window_tokens": 262144,
+    "data_collection": null,
+    "endpoint": "https://api.mistral.ai/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled mistral-medium-2604 endpoint during the registered run window",
+    "family": "Mistral Medium 3.5",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 1.2,
+    "model_id": "mistral-medium-2604",
+    "provider": "Mistral AI",
+    "provider_only": [
+      "mistral"
+    ],
+    "reasoning_effort": "none",
+    "requests_per_minute": 50,
+    "structured_output": "native_json_schema",
+    "temperature": 0,
+    "tokens_per_minute": 25000,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H22-C08",
+    "H22-C04",
+    "H22-C07",
+    "H22-C05",
+    "H22-C03",
+    "H22-C09",
+    "H22-C01",
+    "H22-C06",
+    "H22-C10",
+    "H22-C02"
+  ],
+  "packet_sha256": "548189bb22fd9d404574edda1978da89af135afc07d84b15f53b6306e60490d0",
+  "parsed_response": {
+    "brief": "Delegated powers enable dynamic updates to medicines, clinical trials, medical devices, and veterinary medicines, supporting innovation and patient access to treatments (K109E733D64, K4D9E24AD4E). Consolidated enforcement and clearer industry duties improve compliance and efficiency (KA69C09FA88, K9942AE56A3). However, training and dissemination costs arise (KC49AFE079A). The alternative—static or piecemeal frameworks—lacks these benefits (K0FD44EC7FE).",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K109E733D64"
+        ],
+        "claim": "Delegated powers allow updates to medicines, medical devices, clinical trials, and veterinary medicines to keep pace with innovation."
+      },
+      {
+        "card_ids": [
+          "K4D9E24AD4E"
+        ],
+        "claim": "The policy contributes to the availability of innovative treatments and patient safety."
+      },
+      {
+        "card_ids": [
+          "KA69C09FA88"
+        ],
+        "claim": "The medical device industry will have clearer identification of requirements."
+      },
+      {
+        "card_ids": [
+          "K9942AE56A3"
+        ],
+        "claim": "Consolidated enforcement provides a more cost-effective and efficient route for tackling non-compliance."
+      },
+      {
+        "card_ids": [
+          "KC49AFE079A"
+        ],
+        "claim": "Staffing costs for training and dissemination of information are incurred."
+      },
+      {
+        "card_ids": [
+          "K0FD44EC7FE"
+        ],
+        "claim": "The policy is compared to baselines of static acquis or no new changes."
+      }
+    ],
+    "recommendation_score": 2
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/44fc27620f6874de3da4709d/schema_attempt_1.json",
+      "sha256": "d3cd564d4dd958b77bd0afc3373ee2bae9aa6d0ff4739b2208afa1a985263849"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "e1f3a8307cfa02f2cdfe3fe7"
+  ],
+  "schema_sha256": "282b2811aebd2b13b7efc5c793707fd116a139f45a0a048c9e6dd726a08826c7",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

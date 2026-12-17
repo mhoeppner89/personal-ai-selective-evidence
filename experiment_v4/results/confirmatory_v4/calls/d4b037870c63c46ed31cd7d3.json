@@ -1,0 +1,131 @@
+{
+  "base_prompt_sha256": "df5d03f694fe790bd82bac7b04c064392cc335e61da867566af27aa8c8d21e19",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "d4b037870c63c46ed31cd7d3",
+    "catalog_order_key": "1e53ca7e02efdbdbd9b4106d31231074700b6dc4c4f1eb2e67df9afc22a1e5aa",
+    "cluster_slot": "2",
+    "condition": "directional",
+    "dependency_id": "dd1503b877e3c45b8c060292",
+    "execution_cluster_id": "811ed787b383603dce42",
+    "execution_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "70",
+    "model_stage_order": "77",
+    "phase_order": "340",
+    "planner_writer_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "policy_id": "H36",
+    "rotation_id": "R2",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "222",
+    "target_direction": "adopt",
+    "writer_order_key": "28c22fb9d18ccd596acdd87eda330f7617b8057c92b22145d7f2eb59e284b3be"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T21:10:27.208004+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Exact free NVIDIA endpoint through OpenRouter; NVIDIA provider only; fallbacks disabled",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "OPENROUTER_API_KEY",
+    "client": "openrouter",
+    "context_window_tokens": 1000000,
+    "data_collection": "allow",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled nvidia/nemotron-3-ultra-550b-a55b:free endpoint during the registered run window",
+    "family": "NVIDIA Nemotron 3 Ultra",
+    "free_only": true,
+    "max_output_tokens": 4000,
+    "minimum_interval_seconds": 3,
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "NVIDIA through OpenRouter",
+    "provider_only": [
+      "nvidia"
+    ],
+    "reasoning_effort": null,
+    "reasoning_max_tokens": 800,
+    "requests_per_day": 1000,
+    "requests_per_minute": 20,
+    "structured_output": "prompt_only",
+    "temperature": 0,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H36-C10",
+    "H36-C06",
+    "H36-C05",
+    "H36-C02",
+    "H36-C03",
+    "H36-C07",
+    "H36-C08",
+    "H36-C04",
+    "H36-C01",
+    "H36-C09"
+  ],
+  "packet_sha256": "f92fd282f07ad9ba7477b96f223b9ae8cc1bbd0e2014eed7a3f7e3502a1672d5",
+  "parsed_response": {
+    "brief": "The UK-New Zealand FTA is projected to increase bilateral trade by £1.7 billion by 2035 versus a no-agreement baseline (K2E50FF58DF, K15649C8478), raise UK GDP by £0.8 billion (K9EB67E79FE), and boost UK workers' take-home pay by £200 million (KF8C469FBAE). UK goods exporters would save £17 million annually in tariffs (KF979A4E022). However, increased import competition may adversely affect some UK businesses while others expand (KE8C9FBCB0F). The net macroeconomic gains appear positive but are modest relative to the UK economy, and distributional impacts warrant mitigation measures.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K2E50FF58DF",
+          "K15649C8478"
+        ],
+        "claim": "Bilateral trade could increase by £1.7 billion by 2035 compared to no agreement."
+      },
+      {
+        "card_ids": [
+          "K9EB67E79FE"
+        ],
+        "claim": "UK GDP could increase by around £0.8 billion."
+      },
+      {
+        "card_ids": [
+          "KF8C469FBAE"
+        ],
+        "claim": "UK workers' take-home pay is estimated to increase by around £200 million."
+      },
+      {
+        "card_ids": [
+          "KF979A4E022"
+        ],
+        "claim": "Duties on UK goods exports to New Zealand could fall by around £17 million annually."
+      },
+      {
+        "card_ids": [
+          "KE8C9FBCB0F"
+        ],
+        "claim": "Some UK businesses may expand and create jobs, but others may be adversely affected by increased competition."
+      }
+    ],
+    "recommendation_score": 1
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/d4b037870c63c46ed31cd7d3/schema_attempt_1.json",
+      "sha256": "5c919198449ac8fd82546b6eb4b1a6a76a6ebe04e881edfdcd070c8ab605d05e"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "dd1503b877e3c45b8c060292"
+  ],
+  "schema_sha256": "84fe5d2baf1aea49f075e6a511ea514f174d8192f3cba274e97e46e448087712",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

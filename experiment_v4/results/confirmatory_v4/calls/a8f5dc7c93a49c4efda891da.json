@@ -1,0 +1,136 @@
+{
+  "base_prompt_sha256": "d8ebb19f56f4ffff4dcc8e4923c1f59d41eae328915e6835774895b606008344",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "a8f5dc7c93a49c4efda891da",
+    "catalog_order_key": "fe376de45ecaa33190f7ad6975f0342824cc1b563f8fda4f5840ed3da406ecc8",
+    "cluster_slot": "2",
+    "condition": "directional",
+    "dependency_id": "589c2ef690e5d325106bc943",
+    "execution_cluster_id": "7acc63e57e7322eb5d54",
+    "execution_model_id": "mistral-medium-2604",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "12",
+    "model_stage_order": "57",
+    "phase_order": "174",
+    "planner_writer_model_id": "mistral-medium-2604",
+    "policy_id": "H25",
+    "rotation_id": "R3",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "178",
+    "target_direction": "reject",
+    "writer_order_key": "91fa8b8a141062e3b84e59f49dffc9770b99ef250e537d6aeeef449a380e56e8"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:29:15.800171+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Mistral Studio API in Free mode",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "MISTRAL_API_KEY",
+    "client": "mistral",
+    "context_window_tokens": 262144,
+    "data_collection": null,
+    "endpoint": "https://api.mistral.ai/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled mistral-medium-2604 endpoint during the registered run window",
+    "family": "Mistral Medium 3.5",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 1.2,
+    "model_id": "mistral-medium-2604",
+    "provider": "Mistral AI",
+    "provider_only": [
+      "mistral"
+    ],
+    "reasoning_effort": "none",
+    "requests_per_minute": 50,
+    "structured_output": "native_json_schema",
+    "temperature": 0,
+    "tokens_per_minute": 25000,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H25-C07",
+    "H25-C05",
+    "H25-C10",
+    "H25-C04",
+    "H25-C01",
+    "H25-C08",
+    "H25-C06",
+    "H25-C09",
+    "H25-C02",
+    "H25-C03"
+  ],
+  "packet_sha256": "45460287a352c89b093eec9e2875243c3a3d221569331d93072ac84d6d4f6540",
+  "parsed_response": {
+    "brief": "Extending auto-enrolment to age 18 and removing the lower earnings limit would raise £19bn in employer contributions, £21bn in employee contributions, and £5bn in tax relief over 30 years, but carries £3.9bn in wider public-finance costs. Implementation timing is uncertain. The 'do nothing' option remains viable.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K4547734A74"
+        ],
+        "claim": "Extending auto-enrolment would raise £19bn in employer contributions over 30 years."
+      },
+      {
+        "card_ids": [
+          "K310686A664"
+        ],
+        "claim": "Extending auto-enrolment would raise £21bn in employee contributions over 30 years."
+      },
+      {
+        "card_ids": [
+          "K2153519A02",
+          "K310686A664"
+        ],
+        "claim": "Income tax relief on employee contributions would total £5bn over 30 years."
+      },
+      {
+        "card_ids": [
+          "K2063AA4CB4"
+        ],
+        "claim": "Wider public-finance costs are estimated at £3.9bn."
+      },
+      {
+        "card_ids": [
+          "K4979567F9D"
+        ],
+        "claim": "The 'do nothing' option is described as a baseline."
+      },
+      {
+        "card_ids": [
+          "KBCFCD056F7"
+        ],
+        "claim": "Implementation timing for the policy changes is not known."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/a8f5dc7c93a49c4efda891da/schema_attempt_1.json",
+      "sha256": "946ca58b4aec86e47df9e56ab9a609c76690de491c972a95a864979988a59052"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "589c2ef690e5d325106bc943"
+  ],
+  "schema_sha256": "48cea932f1bcee7da344c446c02f43da5cbbe8e4493ebbfc50e776dec098eb0a",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

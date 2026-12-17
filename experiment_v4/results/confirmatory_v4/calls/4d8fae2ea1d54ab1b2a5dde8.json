@@ -1,0 +1,136 @@
+{
+  "base_prompt_sha256": "c9884217c8c5a19ece092a19569cb84b5af806399aa9a1b0a1c612022702c314",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "4d8fae2ea1d54ab1b2a5dde8",
+    "catalog_order_key": "4af457a57e130964ac25ff21221e30c04253ff96afa479a136189cfe083d297b",
+    "cluster_slot": "2",
+    "condition": "directional",
+    "dependency_id": "a884f011b16dd2a37825efa0",
+    "execution_cluster_id": "1523b4568a77a9e26677",
+    "execution_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "106",
+    "model_stage_order": "78",
+    "phase_order": "376",
+    "planner_writer_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "policy_id": "H11",
+    "rotation_id": "R2",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "226",
+    "target_direction": "reject",
+    "writer_order_key": "9eb9e5c2805018807e06554863f75eba63bc7f70737c0b3362540aa4bf87555a"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T21:32:39.403458+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Exact free NVIDIA endpoint through OpenRouter; NVIDIA provider only; fallbacks disabled",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "OPENROUTER_API_KEY",
+    "client": "openrouter",
+    "context_window_tokens": 1000000,
+    "data_collection": "allow",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled nvidia/nemotron-3-ultra-550b-a55b:free endpoint during the registered run window",
+    "family": "NVIDIA Nemotron 3 Ultra",
+    "free_only": true,
+    "max_output_tokens": 4000,
+    "minimum_interval_seconds": 3,
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "NVIDIA through OpenRouter",
+    "provider_only": [
+      "nvidia"
+    ],
+    "reasoning_effort": null,
+    "reasoning_max_tokens": 800,
+    "requests_per_day": 1000,
+    "requests_per_minute": 20,
+    "structured_output": "prompt_only",
+    "temperature": 0,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H11-C02",
+    "H11-C03",
+    "H11-C10",
+    "H11-C07",
+    "H11-C01",
+    "H11-C06",
+    "H11-C05",
+    "H11-C04",
+    "H11-C08",
+    "H11-C09"
+  ],
+  "packet_sha256": "8dbd93f88657f6113399e55992ea972f78c150d526f3ba243ca3eae4b648c843",
+  "parsed_response": {
+    "brief": "The proposal gives Secretaries of State power to set statutory minimum service levels (MSLs) during strikes in key public services. The alternative is to keep voluntary derogations (K337917E524). The impact assessment notes that MSL details are not yet defined (KBA46819C0D). Costs include government court‑enforcement expenses (K24B945DAEB), higher operating costs for service providers (K24DD1D40E4), one‑off union familiarisation costs of £0.13 m (K6679143BEC) and employment‑business familiarisation costs of £4.3 m (K43DCDAFF72). No evidence is presented on service‑level outcomes or net benefits.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K24B945DAEB"
+        ],
+        "claim": "Government would bear court‑enforcement costs for MSLs."
+      },
+      {
+        "card_ids": [
+          "K24DD1D40E4"
+        ],
+        "claim": "Operating companies would face increased operational costs."
+      },
+      {
+        "card_ids": [
+          "K6679143BEC"
+        ],
+        "claim": "Unions incur one‑off familiarisation costs of £0.13 m."
+      },
+      {
+        "card_ids": [
+          "K43DCDAFF72"
+        ],
+        "claim": "Employment businesses incur one‑off familiarisation costs of £4.3 m."
+      },
+      {
+        "card_ids": [
+          "K337917E524"
+        ],
+        "claim": "Option 1 relies on voluntary MSLs (derogations) without legislation."
+      },
+      {
+        "card_ids": [
+          "KBA46819C0D"
+        ],
+        "claim": "The required service levels under MSLs have not been established."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/4d8fae2ea1d54ab1b2a5dde8/schema_attempt_1.json",
+      "sha256": "b9ed1d8bbb5e1a542d9f5bb46dac51025e9f1832f560b66d3cea308dd17abd8a"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "a884f011b16dd2a37825efa0"
+  ],
+  "schema_sha256": "31948b8515c3eac96a2117ae95484f3eecaad7d8da7ecfba9b40bb1f108ba192",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

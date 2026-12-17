@@ -1,0 +1,135 @@
+{
+  "base_prompt_sha256": "dd2724aa2649d9c1894ac91409278ad2ff3839e2685ed16f79c04ca9de92779a",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "7afa444f7c252531abd04900",
+    "catalog_order_key": "7db499962db9f2435924bb44db30a5655c532d62dc080fbda98d531140695809",
+    "cluster_slot": "2",
+    "condition": "directional",
+    "dependency_id": "4bc4bbeb8d2b79774b711a73",
+    "execution_cluster_id": "c6cd12a3b31a136c41d6",
+    "execution_model_id": "mistral-medium-2604",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "20",
+    "model_stage_order": "55",
+    "phase_order": "182",
+    "planner_writer_model_id": "mistral-medium-2604",
+    "policy_id": "H39",
+    "rotation_id": "R3",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "169",
+    "target_direction": "reject",
+    "writer_order_key": "cf2cdcc41ca7ffb9fbafff3102a872d0866cbf57a5624ef9ca932b34c1edeb9b"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:30:20.974998+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Mistral Studio API in Free mode",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "MISTRAL_API_KEY",
+    "client": "mistral",
+    "context_window_tokens": 262144,
+    "data_collection": null,
+    "endpoint": "https://api.mistral.ai/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled mistral-medium-2604 endpoint during the registered run window",
+    "family": "Mistral Medium 3.5",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 1.2,
+    "model_id": "mistral-medium-2604",
+    "provider": "Mistral AI",
+    "provider_only": [
+      "mistral"
+    ],
+    "reasoning_effort": "none",
+    "requests_per_minute": 50,
+    "structured_output": "native_json_schema",
+    "temperature": 0,
+    "tokens_per_minute": 25000,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H39-C06",
+    "H39-C07",
+    "H39-C08",
+    "H39-C04",
+    "H39-C02",
+    "H39-C10",
+    "H39-C05",
+    "H39-C09",
+    "H39-C01",
+    "H39-C03"
+  ],
+  "packet_sha256": "7590fdf0826b631b37cf16b49dfa591d6120a98a8436f7f3ec69875bc6e42db3",
+  "parsed_response": {
+    "brief": "The proposed policy introduces mandatory notifications for high-risk sectors, voluntary notifications elsewhere, and enhanced call-in powers. Costs include £23–£75m for early government engagement (K8B2B78721E), £134–£365m for familiarisation (KD15BD5975A), £34–£83m for notifications (K2B2B8D80D5), and £4–£17m for detailed reviews (K2E0BE66658). Annual business costs are uncertain, ranging £22.6–£62.7m (K8A7C805C7F). Benefits may include reduced market distortion (K7C3787683F). Evidence on net benefits is insufficient to justify adoption.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K8B2B78721E"
+        ],
+        "claim": "Early discussions with the government are estimated to cost businesses £23–£75 million."
+      },
+      {
+        "card_ids": [
+          "KD15BD5975A"
+        ],
+        "claim": "Businesses are estimated to spend £134–£365 million learning the new rules."
+      },
+      {
+        "card_ids": [
+          "K2B2B8D80D5"
+        ],
+        "claim": "Submitting notifications is estimated to cost businesses £34–£83 million."
+      },
+      {
+        "card_ids": [
+          "K2E0BE66658"
+        ],
+        "claim": "Detailed national-security reviews are estimated to cost businesses £4–£17 million."
+      },
+      {
+        "card_ids": [
+          "K8A7C805C7F"
+        ],
+        "claim": "The estimated annual business cost ranges from £22.6 million to £62.7 million."
+      },
+      {
+        "card_ids": [
+          "K7C3787683F"
+        ],
+        "claim": "The policy may reduce market and valuation distortion, avoiding suboptimal outcomes for the UK economy."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/7afa444f7c252531abd04900/schema_attempt_1.json",
+      "sha256": "48c998dc24509947f227034098114dc4b36c2e2017440fddfaa9e5b433d4b5d5"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "4bc4bbeb8d2b79774b711a73"
+  ],
+  "schema_sha256": "551a22169a63f8f4620b47cb6528cbd251ae4e6133124fb403b4a05a9f30703c",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

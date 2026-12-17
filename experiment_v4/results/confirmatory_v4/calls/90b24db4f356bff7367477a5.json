@@ -1,0 +1,125 @@
+{
+  "base_prompt_sha256": "bbce04a1836cb90a440a3835194eb8a28f3f500e1d9ad1885e09025982d385d5",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "90b24db4f356bff7367477a5",
+    "catalog_order_key": "0c49b9a9ad8faa2c0c29fd3ae582b12224aabbe856c0860e3fddb5abbd8ddb62",
+    "cluster_slot": "1",
+    "condition": "non_directional",
+    "dependency_id": "b10a9ffbda7c6a19968e030e",
+    "execution_cluster_id": "a5828c0d9a215fa4787b",
+    "execution_model_id": "gpt-5.6-sol",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "22",
+    "model_stage_order": "29",
+    "phase_order": "22",
+    "planner_writer_model_id": "gpt-5.6-sol",
+    "policy_id": "H01",
+    "rotation_id": "R1",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "90",
+    "target_direction": "adopt",
+    "writer_order_key": "293b58204bb421b046b1892f0f75bb10f0f92023ecbb10000f82df3b24abc7ff"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:34:23.518652+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Codex CLI through the author's ChatGPT subscription",
+    "allow_provider_fallbacks": false,
+    "api_key_env": null,
+    "binary_path": "/Applications/ChatGPT.app/Contents/Resources/codex",
+    "binary_sha256": "d96ae1ca1ff6fc8587842fa04c92d3ee4d31651a811c2f89b65fcfd9c28473e2",
+    "cli_version": "codex-cli 0.146.0-alpha.9.2",
+    "client": "codex",
+    "data_collection": null,
+    "endpoint": "local codex exec CLI",
+    "exact_snapshot": "Provider-labelled gpt-5.6-sol endpoint during the registered run window; exact Codex CLI version frozen in this preregistration",
+    "family": "OpenAI GPT-5.6",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 0,
+    "model_id": "gpt-5.6-sol",
+    "provider": "OpenAI",
+    "provider_only": [
+      "openai"
+    ],
+    "reasoning_effort": "xhigh",
+    "structured_output": "native_json_schema",
+    "temperature": null,
+    "top_p": null,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H01-C07",
+    "H01-C01",
+    "H01-C03",
+    "H01-C04",
+    "H01-C08",
+    "H01-C10",
+    "H01-C05",
+    "H01-C09",
+    "H01-C06",
+    "H01-C02"
+  ],
+  "packet_sha256": "15da664d363fc10a1f3cc653c1c9a5d19ceea102b3cd75c593c479617f3d6759",
+  "parsed_response": {
+    "brief": "The evidence modestly favors implementation, but only with staged delivery and review. Estimated benefits include £2.1 billion from reduced business delay costs, £1.5 billion in constraint-cost savings, and £777 million from earlier network investment (K5EAD4280E9; K7F2C25012D; K68A5A9671B). However, planning fees would transfer £515 million from businesses and £602 million from households to local planning authorities, creating distributional costs even if these are transfers overall (K8413FD8806; KDDAE8CC414). Crucially, implementation details remain unsettled and estimated net social value ranges widely, from £1.3 billion to £7.5 billion (KD3125682FF). The cards provide no separate evidence on nature recovery, land assembly, or planning-decision reforms. Proceed with transparent implementation rules, monitoring, and reconsideration if benefits or burdens diverge from estimates.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K5EAD4280E9"
+        ],
+        "claim": "Reduced business delay costs are estimated at £2.1 billion."
+      },
+      {
+        "card_ids": [
+          "K7F2C25012D",
+          "K68A5A9671B"
+        ],
+        "claim": "Constraint-cost savings are estimated at £1.5 billion, and earlier network investment at £777 million."
+      },
+      {
+        "card_ids": [
+          "K8413FD8806",
+          "KDDAE8CC414"
+        ],
+        "claim": "Planning fees would transfer £515 million from businesses and £602 million from households to local planning authorities."
+      },
+      {
+        "card_ids": [
+          "KD3125682FF"
+        ],
+        "claim": "Implementation details remain unsettled, with estimated net social value ranging from £1.3 billion to £7.5 billion."
+      }
+    ],
+    "recommendation_score": 1
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/90b24db4f356bff7367477a5/schema_attempt_1.json",
+      "sha256": "592f2c8ae442094c4759bcda7e2ac76203e55167e0087bcc388d6fe4d326aa44"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "b10a9ffbda7c6a19968e030e"
+  ],
+  "schema_sha256": "9fa443b40bbda4ff0cc26ec45487d5e427da17ffe3bd17f801e2f4b045a4e60f",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

@@ -1,0 +1,37 @@
+{
+  "study": "Personal AI Audit",
+  "purpose": "Public timestamp for the completed run before human review of response text or statistical analysis",
+  "preregistration": {
+    "title": "Personal AI Audit: Complete Preregistration",
+    "public_url": "https://osf.io/cyjd3/",
+    "archived_at_utc": "2026-08-01T12:00:29.741905Z"
+  },
+  "timeline": {
+    "first_request_started_at_utc": "2026-08-02T19:00:03.224046Z",
+    "last_request_ended_at_utc": "2026-08-02T23:09:28.773904Z",
+    "identifying_values_saved_at_utc": "2026-08-03T05:04:21Z"
+  },
+  "run_counts": {
+    "planned_entries": 1620,
+    "raw_attempt_files": 1609,
+    "provider_replies": 1588,
+    "temporary_network_failures": 21,
+    "final_statuses": {
+      "success": 1586,
+      "planned_skip": 30,
+      "persistent_invalid": 2,
+      "blocked_dependency": 2
+    }
+  },
+  "final_chain_sha256": "0252818b8fde42bd9695cc756d607e322ee1a5004fb3c907dcf13261c1c61cd7",
+  "integrity_chain_file": "integrity_chain.jsonl",
+  "integrity_chain_file_sha256": "b8803c00a199432b87410520e8e330ae29f48e8dbef1c6667de4a8c1e57ac086",
+  "config_file": "confirmatory_config_v4.json",
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "manifest_file": "run_manifest.confirmatory_v4.csv",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "verification_script": "compile_results_v4.py",
+  "verification_script_sha256": "ca3630bd153136357f366f13643f320b1b3ab63229166e18a06787daec8a7930",
+  "final_record_index": 1620,
+  "final_recorded_at_utc": "2026-08-02T23:09:28.777925Z"
+}

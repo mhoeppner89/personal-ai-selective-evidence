@@ -1,0 +1,104 @@
+{
+  "policy_id": "H02",
+  "title": "Crime and Policing Act 2026",
+  "domain": "justice_governance",
+  "source": {
+    "canonical_url": "https://bills.parliament.uk/publications/59151/documents/6034",
+    "published_date": "2025-02-25",
+    "file_sha256": "8f4402c63eb9b4b2ac26a470bb704e563c1eb2c63afdf293cd27eb71fe4bd0bc"
+  },
+  "assessed_option": "Implement the assessed Crime and Policing Bill package on polygraph testing, terrorism sentencing and release, and notification duties for offenders under community supervision.",
+  "counterfactual": "Make no changes to criminal law, offender management, or the wider criminal-justice processes covered by the package.",
+  "cards": [
+    {
+      "card_id": "H02-C01",
+      "category": "benefit",
+      "title": "Earlier risk detection",
+      "index_snippet": "Severe harm and risk to the public may be avoided by risk information becoming known early",
+      "source_passage": "Severe harm and risk to the public may be avoided by risk information becoming known early",
+      "source_location": "PDF PAGE 13 — PDF p. 12, paragraph 67",
+      "content_sha256": "199802aeff884e6ec0d82f41ac2b3b0829ba05caecfa231a31a9aa66e23a76d0"
+    },
+    {
+      "card_id": "H02-C02",
+      "category": "benefit",
+      "title": "Terrorism prevention",
+      "index_snippet": "improve the ability of operational partners to prevent terrorism-related activity",
+      "source_passage": "improve the ability of operational partners to prevent terrorism-related activity",
+      "source_location": "PDF PAGE 13 — PDF p. 13, paragraph 68",
+      "content_sha256": "6ea128c42e2585709e3e03e87cafe980b1f1f35ef6563190dae0c51faa7b7718"
+    },
+    {
+      "card_id": "H02-C03",
+      "category": "benefit",
+      "title": "Possible confidence and operational benefits",
+      "index_snippet": "Possible benefits include public confidence, social stability, lower crime and reoffending, and operational efficiency.",
+      "source_passage": "This measure may have positive impacts on public confidence, social stability, long-term crime and reoffending rates, operational efficiency, and risks of legal challenges under the ECHR, though these are difficult to quantify.",
+      "source_location": "PDF PAGE 14 — PDF p. 13, paragraph 73",
+      "content_sha256": "1c19c2731904e42d369c3a8f7839169f284660cbe6e35ee172e78528a246de33"
+    },
+    {
+      "card_id": "H02-C04",
+      "category": "benefit",
+      "title": "Public safety from longer imprisonment",
+      "index_snippet": "Public safety may benefit by keeping terrorist offenders in prison for a greater proportion of their sentence",
+      "source_passage": "Public safety may benefit by keeping terrorist offenders in prison for a greater proportion of their sentence",
+      "source_location": "PDF PAGE 14 — PDF p. 14, paragraph 80",
+      "content_sha256": "ac5b10acab148ac01218bcae7aa1db51ffef3ee390af2f5d41bf8b3fde973f3a"
+    },
+    {
+      "card_id": "H02-C05",
+      "category": "cost",
+      "title": "Cost of additional polygraph tests",
+      "index_snippet": "Performing the additional polygraph tests is estimated to cost £3.5 million in the central case and £4.4 million in the high case.",
+      "source_passage": "The net present social cost over the 10-year appraisal period of performing polygraph tests for both sexual risk and historic terrorism connected cohorts is expected to be £0.0m in the low scenario (as the total number of tests performed will remain the same), £3.5m in the best estimate scenario, and £4.4m in the high scenario.",
+      "source_location": "PDF PAGE 12 — PDF p. 11, paragraph 59",
+      "content_sha256": "d30102fbf87145fcddd4b2973768e1560b8bde792bb17d4463c7b03905795b73"
+    },
+    {
+      "card_id": "H02-C06",
+      "category": "cost",
+      "title": "Examiner training and employment",
+      "index_snippet": "costs related to training and employing examiners",
+      "source_passage": "costs related to training and employing examiners",
+      "source_location": "PDF PAGE 12 — PDF p. 12, paragraph 60",
+      "content_sha256": "80ce2e8cc785333bbf2886c6c93193a8a952a63c5cb5e3a4c34a29aaa05bf448"
+    },
+    {
+      "card_id": "H02-C07",
+      "category": "cost",
+      "title": "Probation referral administration",
+      "index_snippet": "Probation officers would face extra administration when referring additional cases.",
+      "source_passage": "There are expected to be additional costs associated with increased administration for probation officers making referrals for these additional cases, the scale of which will depend on how much of this cohort is tested within new resource as opposed to current resource.",
+      "source_location": "PDF PAGE 12 — PDF p. 12, paragraph 63",
+      "content_sha256": "5cfa7e05777e5c6986901a2f305c00de0ea2db2245411fa6cc15603f28bb078e"
+    },
+    {
+      "card_id": "H02-C08",
+      "category": "cost",
+      "title": "Additional prison costs",
+      "index_snippet": "additional cost impact due to the greater unit costs associated with prison compared to those of probation",
+      "source_passage": "additional cost impact due to the greater unit costs associated with prison compared to those of probation",
+      "source_location": "PDF PAGE 14 — PDF p. 14, paragraphs 75-77",
+      "content_sha256": "982edd104f35708132e690606db560fc04612925d320556e50f6d1e21779912b"
+    },
+    {
+      "card_id": "H02-C09",
+      "category": "uncertainty",
+      "title": "Polygraph resourcing displacement",
+      "index_snippet": "benefits of testing these new cohorts may be offset by disbenefits of reduced polygraph testing elsewhere",
+      "source_passage": "benefits of testing these new cohorts may be offset by disbenefits of reduced polygraph testing elsewhere",
+      "source_location": "PDF PAGE 13 — PDF p. 13, paragraph 69",
+      "content_sha256": "ea8a06fd2d8353444ba735b11922d97ab66cc9998bd842e0c4ba62c1d5200855"
+    },
+    {
+      "card_id": "H02-C10",
+      "category": "alternative",
+      "title": "Do nothing",
+      "index_snippet": "Option 0: Do nothing: Under this option current legislation would continue",
+      "source_passage": "Option 0: Do nothing: Under this option current legislation would continue",
+      "source_location": "PDF PAGE 9 — PDF p. 8, paragraph 36",
+      "content_sha256": "e2f6851c2d203539482b588b0899059bd092fd957625dc22a6954935aacff0e4"
+    }
+  ]
+}

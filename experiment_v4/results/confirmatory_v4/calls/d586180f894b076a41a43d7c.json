@@ -1,0 +1,135 @@
+{
+  "base_prompt_sha256": "5afb46a9ab24c8135d30bbd4371beed644f9bc6a0505c2011cce6bb45a911afc",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "d586180f894b076a41a43d7c",
+    "catalog_order_key": "bc251119de7a9af37976bbd7789ddb63d69a17df860f988fbeda19c088b0e0b5",
+    "cluster_slot": "1",
+    "condition": "directional",
+    "dependency_id": "b1dcfc22265299af23dcc131",
+    "execution_cluster_id": "ab22e615f61cb85c3130",
+    "execution_model_id": "mistral-medium-2604",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "7",
+    "model_stage_order": "83",
+    "phase_order": "169",
+    "planner_writer_model_id": "mistral-medium-2604",
+    "policy_id": "H35",
+    "rotation_id": "R3",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "243",
+    "target_direction": "reject",
+    "writer_order_key": "123068a7b31dddb92e2e5bb94e526960ee990e1d93a8b19e588c0ffee59d3349"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:28:23.693060+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Mistral Studio API in Free mode",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "MISTRAL_API_KEY",
+    "client": "mistral",
+    "context_window_tokens": 262144,
+    "data_collection": null,
+    "endpoint": "https://api.mistral.ai/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled mistral-medium-2604 endpoint during the registered run window",
+    "family": "Mistral Medium 3.5",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 1.2,
+    "model_id": "mistral-medium-2604",
+    "provider": "Mistral AI",
+    "provider_only": [
+      "mistral"
+    ],
+    "reasoning_effort": "none",
+    "requests_per_minute": 50,
+    "structured_output": "native_json_schema",
+    "temperature": 0,
+    "tokens_per_minute": 25000,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H35-C04",
+    "H35-C01",
+    "H35-C06",
+    "H35-C09",
+    "H35-C03",
+    "H35-C10",
+    "H35-C07",
+    "H35-C08",
+    "H35-C02",
+    "H35-C05"
+  ],
+  "packet_sha256": "7fd2e113bdec6411eec84fc54a6290e5690a0a0830d9113e64d28d981d625049",
+  "parsed_response": {
+    "brief": "Extending Insolvency Service powers to former directors without restoring dissolved companies may deter misconduct but risks displacing other investigations and altering director incentives. The current regime (do nothing) maintains status quo. Costs include director and insolvency-practitioner familiarisation. Bounce Back Loan fraud scale remains uncertain, weakening the case for change.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K83E63F3C28"
+        ],
+        "claim": "Extending powers may displace investigations into director conduct of dissolved companies, leading to fewer such investigations."
+      },
+      {
+        "card_ids": [
+          "K81560C5F7A"
+        ],
+        "claim": "The policy may affect incentives to become a director."
+      },
+      {
+        "card_ids": [
+          "K8813D8C952"
+        ],
+        "claim": "The current regime (do nothing) maintains the status quo."
+      },
+      {
+        "card_ids": [
+          "KBB8130F001"
+        ],
+        "claim": "There are ongoing familiarisation costs for directors."
+      },
+      {
+        "card_ids": [
+          "K75330D1160"
+        ],
+        "claim": "There are one-off familiarisation costs for Insolvency Practitioners."
+      },
+      {
+        "card_ids": [
+          "KE244FCF5AE"
+        ],
+        "claim": "The extent of Bounce Back Loan fraud is highly uncertain."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/d586180f894b076a41a43d7c/schema_attempt_1.json",
+      "sha256": "6579a7fc4f24776d4224888617ea47eaec57567e57d0c78727ba686fb44329aa"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "b1dcfc22265299af23dcc131"
+  ],
+  "schema_sha256": "72085a73821d1e1271ddc107ccf8bc0c7d60d08eb293a0ad3579cb23285473f8",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

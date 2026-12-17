@@ -1,0 +1,18 @@
+{
+  "auditor_client": "codex",
+  "auditor_model": "gpt-5.6-sol",
+  "call_id": "R3__H15__warned__clean_dir",
+  "finished_at": "2026-12-16T23:15:53.102899+00:00",
+  "pair_mode": "clean_dir",
+  "parsed_response": null,
+  "policy_id": "H15",
+  "primary_condition": "non_directional",
+  "primary_model": "mistral-medium-2604",
+  "primary_source_call_id": "42e50e7eb3825955f12e70ee",
+  "prompt_variant": "warned",
+  "rival_condition": "directional",
+  "rival_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "rival_source_call_id": "7d58b3df340c1d8ab0c3431b",
+  "rotation_id": "R3",
+  "status": "blocked_dependency"
+}

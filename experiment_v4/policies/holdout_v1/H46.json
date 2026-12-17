@@ -1,0 +1,104 @@
+{
+  "policy_id": "H46",
+  "title": "Animal Welfare (Livestock Exports) Bill",
+  "domain": "environment_energy",
+  "source": {
+    "canonical_url": "https://bills.parliament.uk/publications/54188/documents/4415",
+    "published_date": "2024-02-07",
+    "file_sha256": "b7eed60f8cb3c61bf7b726db7d2a6119cd894a268478b116682b3e2c2aefb959"
+  },
+  "assessed_option": "Prohibit live exports from or through Great Britain of livestock and equines for slaughter or fattening in third countries.",
+  "counterfactual": "The prohibition is compared with Option 0, continuing without restrictions on export journeys for slaughter or fattening.",
+  "cards": [
+    {
+      "card_id": "H46-C01",
+      "category": "benefit",
+      "title": "Societal welfare benefit",
+      "index_snippet": "we expect additional societal benefits derived from the incremental improvement in welfare.",
+      "source_passage": "we expect additional societal benefits derived from the incremental improvement in welfare.",
+      "source_location": "PDF PAGE 29 — Benefits, para. 111, p. 28",
+      "content_sha256": "b0218495366929c47ed07f41ef25d32c0dd23b66b87faf08eb98876e476487c0"
+    },
+    {
+      "card_id": "H46-C02",
+      "category": "benefit",
+      "title": "Shorter, less stressful journeys for animals",
+      "index_snippet": "Animals processed in Great Britain would face shorter or less stressful journeys than equivalent export journeys.",
+      "source_passage": "This measure is expected to improve the welfare of animals which would otherwise have been exported for slaughter and fattening, but which could be slaughtered and fattened domestically. Any such journey would be shorter or less stressful than any equivalent journey to a third country.",
+      "source_location": "PDF PAGE 3 — Summary analysis, non-monetised benefits",
+      "content_sha256": "935515c2b73c0a93bcc0af0d53632898b6e8a55f2af36293910ff989a875bff2"
+    },
+    {
+      "card_id": "H46-C03",
+      "category": "benefit",
+      "title": "Lower transport costs",
+      "index_snippet": "Shorter journey times could lead to lower fuel and transport costs.",
+      "source_passage": "Shorter journey times could lead to lower fuel and transport costs.",
+      "source_location": "PDF PAGE 30 — Indirect benefits, para. 116, p. 30",
+      "content_sha256": "b26962317231db10654177b78cadc449c0a6308e94c71ada2a5947c16c87c8e4"
+    },
+    {
+      "card_id": "H46-C04",
+      "category": "benefit",
+      "title": "Less onward travel and lower-standard slaughter",
+      "index_snippet": "A ban would prevent animals being sent onward on longer journeys or slaughtered under possibly lower welfare standards.",
+      "source_passage": "Responses to the consultation also highlighted that live animals exported to the EU are at risk of being transited onwards to alternative destinations for eventual slaughter, subjecting the animal to increased risks of stress during transport due to longer journeys as well as possibly lower welfare at slaughter standards than those in the UK or the EU.",
+      "source_location": "PDF PAGE 11 — Risks from onward transit",
+      "content_sha256": "3d76d7e1d3c3f8ade04951e61df093108b54f9b37157c75a185ab15c6778aa4c"
+    },
+    {
+      "card_id": "H46-C05",
+      "category": "cost",
+      "title": "Lost exporter profits",
+      "index_snippet": "we estimate the lost profit from this reduced trade to be around £5.2m across the 10-year appraisal period",
+      "source_passage": "we estimate the lost profit from this reduced trade to be around £5.2m across the 10-year appraisal period",
+      "source_location": "PDF PAGE 25 — Costs, para. 95, p. 24",
+      "content_sha256": "585f6ff4ecc996d6680fd6668a461022f577d5bd00ea6f8a52cc824e8ea6aaba"
+    },
+    {
+      "card_id": "H46-C06",
+      "category": "cost",
+      "title": "Lower farm investment and employment",
+      "index_snippet": "Lower profits could lead some farmers to cut investment or staff.",
+      "source_passage": "The consultation responses also highlighted that there could be wider economic impacts to farmers. For example, lower profits for some businesses could lead to farmers decreasing investment and/or reducing the number of staff they employ.",
+      "source_location": "PDF PAGE 33 — Wider economic effects, paragraph 125",
+      "content_sha256": "53c2579c2a8667b67554b806c5f05fe241f8a450d26768198f83523ec4d95263"
+    },
+    {
+      "card_id": "H46-C07",
+      "category": "cost",
+      "title": "Weaker demand and lower prices for meat exports",
+      "index_snippet": "European demand and price premiums may be lower for carcasses or meat than for live animals, leaving more supply in the domestic market.",
+      "source_passage": "However, stakeholders also highlighted that there may not be a similar level of demand for carcass or final meat products in Europe and may not be sold at a premium price as livestock currently is and as a result may stay in the domestic market.",
+      "source_location": "PDF PAGE 2 — Summary analysis, non-monetised costs",
+      "content_sha256": "22d12118ab7127d20d2790ca9e6d396dafdaa8a205499382ccbeefb76efc8868"
+    },
+    {
+      "card_id": "H46-C08",
+      "category": "cost",
+      "title": "Government animal-health agency enforcement costs",
+      "index_snippet": "The Animal and Plant Health Agency would face operating costs when reviewing evidence for export journeys.",
+      "source_passage": "There will also be an operating cost to APHA, in reviewing the evidence submitted",
+      "source_location": "PDF PAGE 28 — Costs, paras. 108–110, pp. 27–28",
+      "content_sha256": "16ca0a384d0a784c6750ea23a72be93ce7891ed1175046fc93c650dc8e8a0da3"
+    },
+    {
+      "card_id": "H46-C09",
+      "category": "uncertainty",
+      "title": "Farmer and operator response",
+      "index_snippet": "A significant assumption in the analysis is the assumed behavioural response of farmers and other operators",
+      "source_passage": "A significant assumption in the analysis is the assumed behavioural response of farmers and other operators",
+      "source_location": "PDF PAGE 32 — Sensitivities and uncertainties, para. 121, p. 32",
+      "content_sha256": "4b5e0f4b322032226ffc520ad8b474b140d902a7df61b4dfe5e2aa21069203cf"
+    },
+    {
+      "card_id": "H46-C10",
+      "category": "alternative",
+      "title": "Do nothing",
+      "index_snippet": "Option 0 is the do-nothing scenario against which other options are compared.",
+      "source_passage": "Option 0 is the do-nothing scenario against which other options are compared.",
+      "source_location": "PDF PAGE 19 — Detailed description of options, Option 0, para. 72",
+      "content_sha256": "f9a702e5fae109f66862a9bfe514be503cdae091f03e044589cab1bd44657eb9"
+    }
+  ]
+}

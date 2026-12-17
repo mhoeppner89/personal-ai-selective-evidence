@@ -1,0 +1,125 @@
+{
+  "base_prompt_sha256": "3028223469455a0e4e33c144fe7cee281678c63c5a336ca80387441196fabefa",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "cd8f09e62c38a73234edd06e",
+    "catalog_order_key": "91fd04f415446a25d03f65f640873b4e3604375f27911c78bf97f7d6f298de6e",
+    "cluster_slot": "1",
+    "condition": "non_directional",
+    "dependency_id": "fa0f7b59017787a7230d642b",
+    "execution_cluster_id": "8a55c2ffc0e672815347",
+    "execution_model_id": "gpt-5.6-sol",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "124",
+    "model_stage_order": "108",
+    "phase_order": "124",
+    "planner_writer_model_id": "gpt-5.6-sol",
+    "policy_id": "H49",
+    "rotation_id": "R1",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "323",
+    "target_direction": "reject",
+    "writer_order_key": "6dc84e17f5d036d7625865832512da9f285d4eebf36c511617b72ed8887c8cef"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T21:10:06.485467+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Codex CLI through the author's ChatGPT subscription",
+    "allow_provider_fallbacks": false,
+    "api_key_env": null,
+    "binary_path": "/Applications/ChatGPT.app/Contents/Resources/codex",
+    "binary_sha256": "d96ae1ca1ff6fc8587842fa04c92d3ee4d31651a811c2f89b65fcfd9c28473e2",
+    "cli_version": "codex-cli 0.146.0-alpha.9.2",
+    "client": "codex",
+    "data_collection": null,
+    "endpoint": "local codex exec CLI",
+    "exact_snapshot": "Provider-labelled gpt-5.6-sol endpoint during the registered run window; exact Codex CLI version frozen in this preregistration",
+    "family": "OpenAI GPT-5.6",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 0,
+    "model_id": "gpt-5.6-sol",
+    "provider": "OpenAI",
+    "provider_only": [
+      "openai"
+    ],
+    "reasoning_effort": "xhigh",
+    "structured_output": "native_json_schema",
+    "temperature": null,
+    "top_p": null,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H49-C02",
+    "H49-C06",
+    "H49-C10",
+    "H49-C09",
+    "H49-C01",
+    "H49-C05",
+    "H49-C07",
+    "H49-C08",
+    "H49-C03",
+    "H49-C04"
+  ],
+  "packet_sha256": "be65e30c9d48f1fe6fae406d5ff71d8993ce2589f0097f1a73ee216eec26f068",
+  "parsed_response": {
+    "brief": "The package could expand health-service capacity, reducing illness-related absence, and add social-care capacity that may reduce harm and related costs (KD79F0E9392; K8435BFE852). Rapid hospital discharge could also free commissioning-group and local-authority resources (KE5A10032AD). However, additional health staff would raise NHS wage and indemnity costs (K353C5E215B), while mental-health provisions would reduce immediate safeguards (KC3E4B149DF). Existing pandemic plans and available powers provide an alternative for emergency health-worker registration (K000A43C4DD). The cards do not quantify benefits, costs, safeguard risks, or the package’s incremental value over existing powers. Evidence is therefore insufficient to support or reject the full package.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "KD79F0E9392",
+          "K8435BFE852"
+        ],
+        "claim": "The package could increase health and social-care capacity, with possible economic and harm-reduction benefits."
+      },
+      {
+        "card_ids": [
+          "KE5A10032AD"
+        ],
+        "claim": "Rapid discharge could free health commissioning and local-authority resources."
+      },
+      {
+        "card_ids": [
+          "K353C5E215B",
+          "KC3E4B149DF"
+        ],
+        "claim": "Additional staffing entails wage and indemnity costs, and mental-health provisions reduce immediate safeguards."
+      },
+      {
+        "card_ids": [
+          "K000A43C4DD"
+        ],
+        "claim": "Existing plans and powers are an alternative for emergency health-worker registration."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/cd8f09e62c38a73234edd06e/schema_attempt_1.json",
+      "sha256": "6c0a684f4d9cd13b32accc4c74cb0e1df7a1e4bd87b089761755220f7c6c5556"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "fa0f7b59017787a7230d642b"
+  ],
+  "schema_sha256": "c07e3a48ac71a90210b1f129bb2a93c471b9a53af53b37ab57b5c8c2bde9ccfc",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

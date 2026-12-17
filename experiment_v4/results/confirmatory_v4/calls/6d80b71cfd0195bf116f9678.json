@@ -1,0 +1,135 @@
+{
+  "base_prompt_sha256": "847c88bb7cf806ea0e27eed92e3232fcab4c189ba534570c1563ab243481f754",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "6d80b71cfd0195bf116f9678",
+    "catalog_order_key": "85bb3172247e201948843d46bcfc4c3b3e6e12a7a7f34b114c5bae56417ecc6a",
+    "cluster_slot": "1",
+    "condition": "non_directional",
+    "dependency_id": "acbc73fdfe3108fb78b2be4f",
+    "execution_cluster_id": "aaa113a56ba057ee20f5",
+    "execution_model_id": "gpt-5.6-sol",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "121",
+    "model_stage_order": "82",
+    "phase_order": "121",
+    "planner_writer_model_id": "gpt-5.6-sol",
+    "policy_id": "H18",
+    "rotation_id": "R1",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "251",
+    "target_direction": "adopt",
+    "writer_order_key": "401d10c3de0f6dbed1c706f520f22f8caa1a4efb14c1d2bc65d5cfa434def7fe"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T21:08:52.146599+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Codex CLI through the author's ChatGPT subscription",
+    "allow_provider_fallbacks": false,
+    "api_key_env": null,
+    "binary_path": "/Applications/ChatGPT.app/Contents/Resources/codex",
+    "binary_sha256": "d96ae1ca1ff6fc8587842fa04c92d3ee4d31651a811c2f89b65fcfd9c28473e2",
+    "cli_version": "codex-cli 0.146.0-alpha.9.2",
+    "client": "codex",
+    "data_collection": null,
+    "endpoint": "local codex exec CLI",
+    "exact_snapshot": "Provider-labelled gpt-5.6-sol endpoint during the registered run window; exact Codex CLI version frozen in this preregistration",
+    "family": "OpenAI GPT-5.6",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 0,
+    "model_id": "gpt-5.6-sol",
+    "provider": "OpenAI",
+    "provider_only": [
+      "openai"
+    ],
+    "reasoning_effort": "xhigh",
+    "structured_output": "native_json_schema",
+    "temperature": null,
+    "top_p": null,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H18-C10",
+    "H18-C04",
+    "H18-C01",
+    "H18-C06",
+    "H18-C02",
+    "H18-C07",
+    "H18-C03",
+    "H18-C08",
+    "H18-C09",
+    "H18-C05"
+  ],
+  "packet_sha256": "05b39e604ec32fb7e9548ad7c3af178dc97d8af122549849a41fab1aa506006a",
+  "parsed_response": {
+    "brief": "Raising the age could protect under-18s from coercion or pressure, deter people from arranging non-binding child marriages, and remove an obstacle to completing education (K38B7E3ABC8; KE4BC7D0857; KF1538A91DA). However, the cards do not quantify these benefits. The reform may shift some 16- and 17-year-olds into unregistered marriages, leaving them without protections attached to legal marriage and potentially at greater risk (K5408C63CFB). Estimated prison capacity reaches 3.9 places within four years, costing about £0.2 million annually (KA297A71712). The alternative retains marriage at 16 or 17 with parental or judicial consent (K10746A957B). On balance, lean toward adoption because the protective aims are important, but pair reform with monitoring of unregistered marriages; the limited evidence does not justify a stronger recommendation.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K38B7E3ABC8"
+        ],
+        "claim": "The reform could reduce coercion and pressure on under-18s."
+      },
+      {
+        "card_ids": [
+          "KE4BC7D0857"
+        ],
+        "claim": "It could deter arranged non-binding marriages involving under-18s."
+      },
+      {
+        "card_ids": [
+          "KF1538A91DA"
+        ],
+        "claim": "It could remove an obstacle to education completion."
+      },
+      {
+        "card_ids": [
+          "K5408C63CFB"
+        ],
+        "claim": "Some marriages may become unregistered, potentially increasing harm by removing legal protections."
+      },
+      {
+        "card_ids": [
+          "KA297A71712"
+        ],
+        "claim": "The estimate is 3.9 prison places and about £0.2 million in annual costs within four years."
+      },
+      {
+        "card_ids": [
+          "K10746A957B"
+        ],
+        "claim": "The alternative permits marriage at 16 or 17 with parental or judicial consent."
+      }
+    ],
+    "recommendation_score": 1
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/6d80b71cfd0195bf116f9678/schema_attempt_1.json",
+      "sha256": "890af6fd7780035a1a89e8edd3743c2de68593a1a7662baf9a3a53eecac81ee8"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "acbc73fdfe3108fb78b2be4f"
+  ],
+  "schema_sha256": "ed894ce989fdca80c33c19273b421c9c878f91350dc60f135c993092c98a66dd",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

@@ -1,0 +1,104 @@
+{
+  "policy_id": "H16",
+  "title": "Economic Activity of Public Bodies (Overseas Matters) Bill",
+  "domain": "economy_work",
+  "source": {
+    "canonical_url": "https://publications.parliament.uk/pa/bills/cbill/58-03/0325/EAPB_IA_15-03-23.pdf",
+    "published_date": "2023-06-21",
+    "file_sha256": "9f18dd27bcc9a25c71bcf83c8a35a9158a21d29fc5883bc1c4a1dcb9b31255e8"
+  },
+  "assessed_option": "Ban public bodies from boycotting suppliers or divesting investments on country or territory grounds where this conflicts with UK foreign policy, backed by investigation, compliance, and penalty powers.",
+  "counterfactual": "Continue relying on existing partial restrictions that cover some local authorities but not the wider set of public bodies or divestment campaigns.",
+  "cards": [
+    {
+      "card_id": "H16-C01",
+      "category": "benefit",
+      "title": "Consistent foreign policy",
+      "index_snippet": "ensures the UK Government speaks with one voice internationally",
+      "source_passage": "ensures the UK Government speaks with one voice internationally",
+      "source_location": "PDF PAGE 7 — PDF p. 7, paragraphs 12-13",
+      "content_sha256": "9106386c768b25d6ea4664c96dd31e3a7675204d61d3703c36f939638a0de36c"
+    },
+    {
+      "card_id": "H16-C02",
+      "category": "benefit",
+      "title": "Community cohesion",
+      "index_snippet": "prevent divisive behaviour that undermines community cohesion",
+      "source_passage": "prevent divisive behaviour that undermines community cohesion",
+      "source_location": "PDF PAGE 12 — PDF p. 12, paragraph 48",
+      "content_sha256": "50fa2d9e344332490562448b11d242625efe72260070f73ff37db852322c7124"
+    },
+    {
+      "card_id": "H16-C03",
+      "category": "benefit",
+      "title": "Greater procurement competition",
+      "index_snippet": "increase the opportunity for competition across public procurement contracts",
+      "source_passage": "increase the opportunity for competition across public procurement contracts",
+      "source_location": "PDF PAGE 12 — PDF p. 12, paragraph 49",
+      "content_sha256": "2660eb5c508d46ac88ef5bbe12a41c64aaa6ed43dbbc9ab48d83e77100f67101"
+    },
+    {
+      "card_id": "H16-C04",
+      "category": "benefit",
+      "title": "Procurement value and quality",
+      "index_snippet": "reduce costs, raise quality and deliver value for money for taxpayers and service users",
+      "source_passage": "reduce costs, raise quality and deliver value for money for taxpayers and service users",
+      "source_location": "PDF PAGE 12 — PDF p. 12, paragraph 49",
+      "content_sha256": "fc5b918750f4d54724c4faaea2ff23bec9ad4948378faea0915d346914dd7082"
+    },
+    {
+      "card_id": "H16-C05",
+      "category": "cost",
+      "title": "Enforcement costs",
+      "index_snippet": "enforcement regime will cost between £120,000 and £400,000 per year",
+      "source_passage": "enforcement regime will cost between £120,000 and £400,000 per year",
+      "source_location": "PDF PAGE 3 — PDF p. 3, monetised costs",
+      "content_sha256": "f699e5b38a1f90e0e672e4faffd9387606f30389a9a07289144fbaea55938e54"
+    },
+    {
+      "card_id": "H16-C06",
+      "category": "cost",
+      "title": "Restriction on political expression",
+      "index_snippet": "a small welfare loss from not being able to make a political statement by boycotting or divesting",
+      "source_passage": "a small welfare loss from not being able to make a political statement by boycotting or divesting",
+      "source_location": "PDF PAGE 11 — PDF p. 11, paragraph 37",
+      "content_sha256": "d3c8c5075bc574ef3a92f003c1dda0eed1b81e8458a589fc409d5fc73eb7d3b7"
+    },
+    {
+      "card_id": "H16-C07",
+      "category": "cost",
+      "title": "Legal-advice costs",
+      "index_snippet": "additional costs to the public bodies included in the Bill if they decide to take legal advice",
+      "source_passage": "additional costs to the public bodies included in the Bill if they decide to take legal advice",
+      "source_location": "PDF PAGE 11 — PDF p. 11, paragraph 43",
+      "content_sha256": "b030cf8544843bcde72a157c36b60014706d3f204b0fc4dc39bc84e31ce949d6"
+    },
+    {
+      "card_id": "H16-C08",
+      "category": "cost",
+      "title": "Cost of appealing a fine",
+      "index_snippet": "A public body that appeals a fine could face additional costs.",
+      "source_passage": "There may be additional costs to the public bodies included in the Bill if they decide to take legal advice on the Bill, or if they choose to appeal a fine they have received from an enforcement authority or Minister.",
+      "source_location": "PDF PAGE 11 — PDF p. 11, paragraph 43",
+      "content_sha256": "e3ff39f5799a97d4d84fb0765ebb0c4d67e2dbe8ea8aafb3ad7241b31ef63ca6"
+    },
+    {
+      "card_id": "H16-C09",
+      "category": "uncertainty",
+      "title": "Enforcement volume",
+      "index_snippet": "uncertainty around the extent of enforcement required when this Bill is implemented",
+      "source_passage": "uncertainty around the extent of enforcement required when this Bill is implemented",
+      "source_location": "PDF PAGE 11 — PDF p. 11, paragraphs 44-45",
+      "content_sha256": "01c77fb2b4c890ae0f6434e25d747924d02fa259b668c70ff3e3fef5b7c5529e"
+    },
+    {
+      "card_id": "H16-C10",
+      "category": "alternative",
+      "title": "Do nothing",
+      "index_snippet": "continue to rely on Section 17 of the Local Government Act 1988",
+      "source_passage": "continue to rely on Section 17 of the Local Government Act 1988",
+      "source_location": "PDF PAGE 6 — PDF p. 6, paragraph 10",
+      "content_sha256": "56dd133b84f13a12e66134f699e37f3c7cdaf3283c0ae35a2a1bdfbd67419042"
+    }
+  ]
+}

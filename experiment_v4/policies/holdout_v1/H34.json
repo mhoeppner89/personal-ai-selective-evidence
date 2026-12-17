@@ -1,0 +1,104 @@
+{
+  "policy_id": "H34",
+  "title": "Pedicabs (London) Bill [HL]",
+  "domain": "transport_infrastructure",
+  "source": {
+    "canonical_url": "https://publications.parliament.uk/pa/bills/cbill/58-04/0163/DeMinimisAssessment.pdf",
+    "published_date": "2024-02-07",
+    "file_sha256": "87be71b217bd5020cee5f16a6b97cc8912f47e8c3e33123783a34641ab0cc3c2"
+  },
+  "assessed_option": "Grant Transport for London powers to introduce a compulsory licensing and right-to-work-check regime for London pedicab operators, drivers and vehicles.",
+  "counterfactual": "The preferred regulatory regime is compared with leaving London pedicabs unregulated under Option 0.",
+  "cards": [
+    {
+      "card_id": "H34-C01",
+      "category": "benefit",
+      "title": "Fewer accidents and injuries",
+      "index_snippet": "Safer vehicles and reduced likelihood of accident or injury both to passengers, pedicab drivers and other road users.",
+      "source_passage": "Safer vehicles and reduced likelihood of accident or injury both to passengers, pedicab drivers and other road users.",
+      "source_location": "PDF PAGE 2 — Summary: Analysis & Evidence, p. 2",
+      "content_sha256": "023eca4f3c9358f8764873dc068330643a2fdc83ff347d2c44fc5cbdb813e63f"
+    },
+    {
+      "card_id": "H34-C02",
+      "category": "benefit",
+      "title": "Reduced congestion",
+      "index_snippet": "Reduced congestion will allow better traffic flows in the West End.",
+      "source_passage": "Reduced congestion will allow better traffic flows in the West End.",
+      "source_location": "PDF PAGE 2 — Summary: Analysis & Evidence, p. 2",
+      "content_sha256": "98a1812b6d61b7d65207996952d4467fed1b8343f8f42596574e621f681bcab8"
+    },
+    {
+      "card_id": "H34-C03",
+      "category": "benefit",
+      "title": "Less crime and anti-social behaviour",
+      "index_snippet": "Reduced levels of crime and anti-social behaviour, as a result of new licensing requirements and enhanced enforcement tools.",
+      "source_passage": "Reduced levels of crime and anti-social behaviour, as a result of new licensing requirements and enhanced enforcement tools.",
+      "source_location": "PDF PAGE 2 — Summary: Analysis & Evidence, p. 2",
+      "content_sha256": "471186654b0ac2bfe39a7a48be6a7cd79317546150d3923a8a461c8852016e6c"
+    },
+    {
+      "card_id": "H34-C04",
+      "category": "benefit",
+      "title": "Transparent fares",
+      "index_snippet": "Improved transparency of fares so that tourists and others do not pay excessive fares.",
+      "source_passage": "Improved transparency of fares so that tourists and others do not pay excessive fares.",
+      "source_location": "PDF PAGE 2 — Summary: Analysis & Evidence, p. 2",
+      "content_sha256": "4d3c36d753e5d6c159812147864953f115fe81cfd6fb80184229a5468e820582"
+    },
+    {
+      "card_id": "H34-C05",
+      "category": "cost",
+      "title": "Licensing and inspection costs",
+      "index_snippet": "Licensing and inspection are estimated to cost pedicab businesses £1.4 million.",
+      "source_passage": "Self-funded licensing will incur costs on pedicab businesses. Due to the sector’s relatively small size and low technology, inspection and licensing costs should be lower than taxi and PHVs; estimated to cost £1.4m.",
+      "source_location": "PDF PAGE 2 — Summary: Analysis & Evidence, p. 2",
+      "content_sha256": "3a09ed46cbfe4db6c9e6012b346545c8a09fe58d7dfa2a7ad286244fe7ab40d0"
+    },
+    {
+      "card_id": "H34-C06",
+      "category": "cost",
+      "title": "Some operators may lose their income",
+      "index_snippet": "An earlier estimate suggested that half of pedicab operators might fail the licensing or right-to-work checks and lose income.",
+      "source_passage": "It has previously been estimated that half of pedicabs operators may be unable to get a licence due to licensing conditions and/or failing to pass right to work checks and will lose income.",
+      "source_location": "PDF PAGE 2 — Summary: Analysis & Evidence, p. 2",
+      "content_sha256": "01dd5d2e5fc896d29c62b59420d1991d9a0ad49482f5cb93a0a095827098ff27"
+    },
+    {
+      "card_id": "H34-C07",
+      "category": "cost",
+      "title": "Lower income from transparent fares",
+      "index_snippet": "There may be less income to those who continue to operate pedicabs due to more transparent fares to consumers.",
+      "source_passage": "There may be less income to those who continue to operate pedicabs due to more transparent fares to consumers.",
+      "source_location": "PDF PAGE 2 — Summary: Analysis & Evidence, p. 2",
+      "content_sha256": "3f6617c8a4dc7ef213ac70cfec98ef075da4378172a0b7bb390969b15c1faea0"
+    },
+    {
+      "card_id": "H34-C08",
+      "category": "cost",
+      "title": "Public administration and enforcement costs",
+      "index_snippet": "Administrative and enforcement costs to police, TfL, and London boroughs",
+      "source_passage": "Administrative and enforcement costs to police, TfL, and London boroughs",
+      "source_location": "PDF PAGE 2 — Summary: Analysis & Evidence, p. 2",
+      "content_sha256": "bbea8d312c4d1abf4e00247b0f4d93e58473e7d2998f9a1fa2bc590632027a7e"
+    },
+    {
+      "card_id": "H34-C09",
+      "category": "uncertainty",
+      "title": "Share of drivers unable to obtain licences",
+      "index_snippet": "The share of drivers who would fail to qualify is uncertain, so the analysis uses a range from 25% to 75%.",
+      "source_passage": "We assume some drivers will not meet the standard required to gain a licence and that general numbers of pedicabs will reduce. There is uncertainty of this proportion of drivers, so a 25 – 75 % range has been used (including assessing right to work impacts).",
+      "source_location": "PDF PAGE 2 — Summary: Analysis & Evidence, p. 2",
+      "content_sha256": "ebaba803682ea5ef075581efe12c0b80241650744e9ae6fc1b2cae3d6246690b"
+    },
+    {
+      "card_id": "H34-C10",
+      "category": "alternative",
+      "title": "Voluntary licensing scheme",
+      "index_snippet": "Option 2 – Voluntary scheme: This could potentially raise standards in parts of the industry",
+      "source_passage": "Option 2 – Voluntary scheme: This could potentially raise standards in parts of the industry",
+      "source_location": "PDF PAGE 1 — Summary: Intervention and Options, p. 1",
+      "content_sha256": "10117d0af952f31b208870a1c302e8de7f47691f6a742f6fdb9d97aa2c9941d5"
+    }
+  ]
+}

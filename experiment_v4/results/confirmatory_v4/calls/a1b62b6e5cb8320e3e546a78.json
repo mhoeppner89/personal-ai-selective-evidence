@@ -1,0 +1,135 @@
+{
+  "base_prompt_sha256": "9901d55bf7da34744b84b152a61840f571e71a4e96b05a770c94c718b7bfa39a",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "a1b62b6e5cb8320e3e546a78",
+    "catalog_order_key": "2d99d2a4790c56598257f650ba7583b2b734c6076076e0f722e1fd8b6d3e11fb",
+    "cluster_slot": "1",
+    "condition": "non_directional",
+    "dependency_id": "ab436bce3c438f50518d7562",
+    "execution_cluster_id": "2af480a0fdae63124641",
+    "execution_model_id": "mistral-medium-2604",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "85",
+    "model_stage_order": "1",
+    "phase_order": "247",
+    "planner_writer_model_id": "mistral-medium-2604",
+    "policy_id": "H45",
+    "rotation_id": "R3",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "8",
+    "target_direction": "reject",
+    "writer_order_key": "b89194309f3bd9776def3c2e30fa4957c7b76345750c2412b5b0b204e84f6bce"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:39:43.397069+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Mistral Studio API in Free mode",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "MISTRAL_API_KEY",
+    "client": "mistral",
+    "context_window_tokens": 262144,
+    "data_collection": null,
+    "endpoint": "https://api.mistral.ai/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled mistral-medium-2604 endpoint during the registered run window",
+    "family": "Mistral Medium 3.5",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 1.2,
+    "model_id": "mistral-medium-2604",
+    "provider": "Mistral AI",
+    "provider_only": [
+      "mistral"
+    ],
+    "reasoning_effort": "none",
+    "requests_per_minute": 50,
+    "structured_output": "native_json_schema",
+    "temperature": 0,
+    "tokens_per_minute": 25000,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H45-C10",
+    "H45-C08",
+    "H45-C05",
+    "H45-C07",
+    "H45-C09",
+    "H45-C03",
+    "H45-C06",
+    "H45-C01",
+    "H45-C02",
+    "H45-C04"
+  ],
+  "packet_sha256": "6b7c8735621cda28c7cdf57aa45b8a51a9947712786027e0360b06197bfcf271",
+  "parsed_response": {
+    "brief": "A ban on detached shark-fin trade could strengthen UK conservation efforts and simplify border enforcement, reducing demand for shark fins in UK waters. However, it would impose costs, including £216,000 annual export losses and reduced income for importers. Retaining current rules avoids these costs but forgoes potential enforcement and conservation gains.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "KC9CFC04ECD"
+        ],
+        "claim": "A strong domestic policy foundation can deliver tangible conservation benefits."
+      },
+      {
+        "card_ids": [
+          "K768FE9BA42"
+        ],
+        "claim": "Ban would subject shark fin imports to same border checks and confiscation as other banned goods."
+      },
+      {
+        "card_ids": [
+          "K70E22291E5"
+        ],
+        "claim": "Shark species would be less sought after in UK waters if fin trade is prohibited."
+      },
+      {
+        "card_ids": [
+          "K3F91AF68D1"
+        ],
+        "claim": "Retaining current rules means continuing existing UK regulation."
+      },
+      {
+        "card_ids": [
+          "K350BFE24A3"
+        ],
+        "claim": "Ban may reduce income for legitimate wholesalers and illegal importers."
+      },
+      {
+        "card_ids": [
+          "K3E7822891C"
+        ],
+        "claim": "Banning shark-fin exports would remove £216,000 annual export value."
+      }
+    ],
+    "recommendation_score": 1
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/a1b62b6e5cb8320e3e546a78/schema_attempt_1.json",
+      "sha256": "3d5472bf688d0d3f488b0b0e6627907220395b24b2927ab8a171de5b7a0a4855"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "ab436bce3c438f50518d7562"
+  ],
+  "schema_sha256": "4489200399e90fd9fb0718e08ca1f14873f1c9584cd1a094c9728569873fa70a",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

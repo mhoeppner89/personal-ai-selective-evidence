@@ -1,0 +1,104 @@
+{
+  "policy_id": "H50",
+  "title": "Football Governance Act 2025",
+  "domain": "technology_data",
+  "source": {
+    "canonical_url": "https://bills.parliament.uk/publications/56545/documents/5218",
+    "published_date": "2024-10-24",
+    "file_sha256": "927e5f4c7260df769edf87d3358e5fe312c067c4d3058a4ff803789e9420e03b"
+  },
+  "assessed_option": "Establish an independent statutory regulator for English men's professional football covering finance, governance, ownership, club heritage, fan engagement, and revenue-distribution backstops.",
+  "counterfactual": "Continue current industry governance and regulation without a new regulator.",
+  "cards": [
+    {
+      "card_id": "H50-C01",
+      "category": "benefit",
+      "title": "Improved financial sustainability",
+      "index_snippet": "To improve the financial sustainability of individual clubs and English men’s professional football as a whole",
+      "source_passage": "To improve the financial sustainability of individual clubs and English men’s professional football as a whole",
+      "source_location": "PDF PAGE 1 — policy objectives",
+      "content_sha256": "32f9ac91c5bea23596861a6b0c390a6332ff27f49b539db2eafd4e0a9000313e"
+    },
+    {
+      "card_id": "H50-C02",
+      "category": "benefit",
+      "title": "Continued existence of clubs",
+      "index_snippet": "direct benefits associated with the continued existence of clubs which may otherwise have gone out of business",
+      "source_passage": "direct benefits associated with the continued existence of clubs which may otherwise have gone out of business",
+      "source_location": "PDF PAGE 3 — Summary analysis, non-monetised benefits",
+      "content_sha256": "7afea377426f4e49b9260b6b8af281cdb80581dcdc07b7effc256684cf493e80"
+    },
+    {
+      "card_id": "H50-C03",
+      "category": "benefit",
+      "title": "Greater value to fans and communities",
+      "index_snippet": "Clubs run more in line with the interests of fans and communities provide greater value to them.",
+      "source_passage": "An increase in use and non-use value to fans and communities as a result of all clubs being run more in line with their interests (as opposed to the short term interests of owners), relative to those of only owners under the counterfactual (‘governance benefits’).",
+      "source_location": "PDF PAGE 3 — Summary analysis, non-monetised benefits",
+      "content_sha256": "cb6e29b3ad6a564f32930e7ff855909031a6294591c82c4f75956e6ad07d4f5a"
+    },
+    {
+      "card_id": "H50-C04",
+      "category": "benefit",
+      "title": "Lower unpaid-tax losses for the tax authority",
+      "index_snippet": "Fewer club insolvencies would reduce unpaid-tax losses for the tax authority.",
+      "source_passage": "Under the counterfactual, administrations and insolvency events within the English football pyramid are expected to continue at least at the existing rate. When a club goes into administration, HMRC loses out on unpaid taxes. Implementing the preferred option is expected to reduce the frequency of these events thereby reducing the costs to HMRC.",
+      "source_location": "PDF PAGE 4 — Summary analysis, non-monetised benefits",
+      "content_sha256": "1e873ef68cb0a34998527dc8523cb9a923c09c30c46202bb7e23b5e9458ac043"
+    },
+    {
+      "card_id": "H50-C05",
+      "category": "cost",
+      "title": "Club familiarisation costs",
+      "index_snippet": "Familiarisation costs: £0.4m - £1.2m",
+      "source_passage": "Familiarisation costs: £0.4m - £1.2m",
+      "source_location": "PDF PAGE 3 — Summary analysis, monetised costs",
+      "content_sha256": "f88cdc4f31ae78c2047d59139e464b4a65410e3e03c98348f814255133c6ccdf"
+    },
+    {
+      "card_id": "H50-C06",
+      "category": "cost",
+      "title": "Regulator operating costs",
+      "index_snippet": "Operating the regulator is estimated to cost £80.0–£101.5 million over the appraisal period.",
+      "source_passage": "Operational costs: £80.0m - £101.5m. The operational costs are ongoing, and occur in every year of the appraisal period.",
+      "source_location": "PDF PAGE 3 — Summary analysis, monetised costs",
+      "content_sha256": "b389ade1271064c2666437c56c38023ac14c8a8d73dd0b9dee8507ffa274d72b"
+    },
+    {
+      "card_id": "H50-C07",
+      "category": "cost",
+      "title": "Club compliance costs",
+      "index_snippet": "Ongoing club compliance costs are estimated at £22.8–£46.1 million.",
+      "source_passage": "Compliance costs: £22.8 - £46.1m. The compliance costs are an ongoing cost to business which occur following the first year of the appraisal period.",
+      "source_location": "PDF PAGE 3 — Summary analysis, monetised costs",
+      "content_sha256": "26e46066cda00180942af0c15572b77b01e74613533c0865c1a8bee88423f745"
+    },
+    {
+      "card_id": "H50-C08",
+      "category": "cost",
+      "title": "League information-sharing costs",
+      "index_snippet": "League compliance costs are captured by their obligation to share relevant information with the Regulator",
+      "source_passage": "League compliance costs are captured by their obligation to share relevant information with the Regulator",
+      "source_location": "PDF PAGE 49 — Compliance costs, paragraph 212",
+      "content_sha256": "351619577c560108362c14f94fd773c7f8b13b3291cf355339892ec3bbf0ac16"
+    },
+    {
+      "card_id": "H50-C09",
+      "category": "uncertainty",
+      "title": "Regulator effectiveness and compliance",
+      "index_snippet": "an assumption is made that the regulator is effective and that clubs in scope comply with the regulations",
+      "source_passage": "an assumption is made that the regulator is effective and that clubs in scope comply with the regulations",
+      "source_location": "PDF PAGE 4 — Summary analysis, assumptions",
+      "content_sha256": "31112b9cd3264ae10de0337ff0c17c80514c48e66735c60e2a1c7ef5c50f0f70"
+    },
+    {
+      "card_id": "H50-C10",
+      "category": "alternative",
+      "title": "Do nothing",
+      "index_snippet": "Do nothing - the counterfactual",
+      "source_passage": "Do nothing - the counterfactual",
+      "source_location": "PDF PAGE 1 — Intervention and options, Option 1",
+      "content_sha256": "6d45ca12c15e80dd604bb35a70145f18d25efeebe528279088faacf21027a91f"
+    }
+  ]
+}

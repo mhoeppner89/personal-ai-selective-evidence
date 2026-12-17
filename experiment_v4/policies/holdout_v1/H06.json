@@ -1,0 +1,104 @@
+{
+  "policy_id": "H06",
+  "title": "Police, Crime, Sentencing and Courts Act 2022",
+  "domain": "justice_governance",
+  "source": {
+    "canonical_url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/967767/MOJ_Sentencing_IA_-__Assault_on_Emergency_Workers.pdf",
+    "published_date": "2020-12-11",
+    "file_sha256": "f8a76d56e409f7fe538ee78fc2ca5899cbdea1257f55c430662cf51c27520f8b"
+  },
+  "assessed_option": "Increase the maximum penalty for common assault or battery against an emergency worker from 12 months to two years' imprisonment.",
+  "counterfactual": "The increased maximum is compared with retaining the existing 12-month maximum penalty.",
+  "cards": [
+    {
+      "card_id": "H06-C01",
+      "category": "benefit",
+      "title": "Victim and public confidence in justice",
+      "index_snippet": "may increase the confidence victims and their families, as well as the general public, have in the justice system",
+      "source_passage": "may increase the confidence victims and their families, as well as the general public, have in the justice system",
+      "source_location": "PDF PAGE 8 — Benefits, para. 38, p. 8",
+      "content_sha256": "c54843b36acb3acac3ac8d224e84e71ae4a2002972f3819c447a86b1bdada504"
+    },
+    {
+      "card_id": "H06-C02",
+      "category": "benefit",
+      "title": "Recognition of emergency workers' social value",
+      "index_snippet": "the justice system may be portrayed as reaffirming the social value of emergency workers by aiming to protect them.",
+      "source_passage": "the justice system may be portrayed as reaffirming the social value of emergency workers by aiming to protect them.",
+      "source_location": "PDF PAGE 8 — Benefits, para. 39, p. 8",
+      "content_sha256": "a4c190ddf0284062b48f59e5de5b7b0e03918b18de1cb9fb97189a9353a70e9d"
+    },
+    {
+      "card_id": "H06-C03",
+      "category": "benefit",
+      "title": "Deterrence of assaults",
+      "index_snippet": "reduction in assault of emergency workers offences from increased deterrence.",
+      "source_passage": "reduction in assault of emergency workers offences from increased deterrence.",
+      "source_location": "PDF PAGE 8 — Benefits, para. 40, p. 8",
+      "content_sha256": "2c2c0fdc2bb523fd7af8d1410563eddbf5d847caa06dd53813295ecb32848894"
+    },
+    {
+      "card_id": "H06-C04",
+      "category": "benefit",
+      "title": "Short-term incapacitation effect",
+      "index_snippet": "short-term reductions in assaults on emergency workers due to the increased incarceration of offenders.",
+      "source_passage": "short-term reductions in assaults on emergency workers due to the increased incarceration of offenders.",
+      "source_location": "PDF PAGE 8 — Benefits, para. 40, p. 8",
+      "content_sha256": "be509ce016480eb3fb38192eb493affc60106bab49239bd225b8600459f0a296"
+    },
+    {
+      "card_id": "H06-C05",
+      "category": "cost",
+      "title": "Higher prison operating costs",
+      "index_snippet": "increase in the prison population are estimated at £11.7m per annum",
+      "source_passage": "increase in the prison population are estimated at £11.7m per annum",
+      "source_location": "PDF PAGE 2 — Summary: Analysis & Evidence, p. 2",
+      "content_sha256": "fe05b8c900f8054efa3a57bf610f9e4bb8784b15d649287d64696ddd9884bb9e"
+    },
+    {
+      "card_id": "H06-C06",
+      "category": "cost",
+      "title": "New prison capacity costs",
+      "index_snippet": "construction of additional prison capacity required in the first year is estimated to cost £50.1m.",
+      "source_passage": "construction of additional prison capacity required in the first year is estimated to cost £50.1m.",
+      "source_location": "PDF PAGE 2 — Summary: Analysis & Evidence, p. 2",
+      "content_sha256": "6d3ff3a65cabae8709bd7903b3fb8953287b0e42db9c6bac6f3b333260681ee7"
+    },
+    {
+      "card_id": "H06-C07",
+      "category": "cost",
+      "title": "Probation and monitoring caseload costs",
+      "index_snippet": "Higher caseloads for the Probation Service and Electronic Monitoring Service are estimated to cost £7.6 million and £0.5 million a year.",
+      "source_passage": "The Probation Service and Electronic Monitoring Service will face higher caseloads, resulting in estimated associated costs of £7.6m and £0.5m per annum respectively.",
+      "source_location": "PDF PAGE 2 — Summary: Analysis & Evidence, p. 2",
+      "content_sha256": "93e758152b4be6c07a386bc419b94b9e2a74ae36e839882cac03ef39e1d5517b"
+    },
+    {
+      "card_id": "H06-C08",
+      "category": "cost",
+      "title": "Higher court and legal-aid costs",
+      "index_snippet": "HM Courts and Tribunals Service and the Legal Aid Agency will face higher costs",
+      "source_passage": "HM Courts and Tribunals Service and the Legal Aid Agency will face higher costs",
+      "source_location": "PDF PAGE 2 — Summary: Analysis & Evidence, p. 2",
+      "content_sha256": "095b43250e06df5f849eaf2ae95c79eff839d77375f42c8c41a7c14dc3133728"
+    },
+    {
+      "card_id": "H06-C09",
+      "category": "uncertainty",
+      "title": "Uncertain deterrence and incapacitation effects",
+      "index_snippet": "the evidence of the existence and scale of any deterrent effects or incarceration effects is weak and mixed",
+      "source_passage": "the evidence of the existence and scale of any deterrent effects or incarceration effects is weak and mixed",
+      "source_location": "PDF PAGE 8 — Benefits, para. 40, p. 8",
+      "content_sha256": "eccb0ea7363bd2cecd5fc884e9d7ae372da420a628e74490ad6921bce56f84e6"
+    },
+    {
+      "card_id": "H06-C10",
+      "category": "alternative",
+      "title": "Retain existing penalty",
+      "index_snippet": "Option 0/Do nothing - Continue to rely on existing maximum penalty for the offence",
+      "source_passage": "Option 0/Do nothing - Continue to rely on existing maximum penalty for the offence",
+      "source_location": "PDF PAGE 4 — Options, para. 11, p. 4",
+      "content_sha256": "cb9a6091c12e7b2d00817870089caf5286d560c3978686cb45f1b8e348b28556"
+    }
+  ]
+}

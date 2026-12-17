@@ -1,0 +1,125 @@
+{
+  "base_prompt_sha256": "1f85adf6e996c219d32ca5c87dc42cd3620f6e6e87a9329f73e1466a032b22b3",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "d89687c66a32a86918b717c1",
+    "catalog_order_key": "0746ca2395f0e47cbebfad1f6f44d613f04b13a1f533b6605146a198935814f9",
+    "cluster_slot": "3",
+    "condition": "directional",
+    "dependency_id": "303fcf227f9a5225729eb86f",
+    "execution_cluster_id": "a443c7c7da89da2be5d9",
+    "execution_model_id": "gpt-5.6-sol",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "6",
+    "model_stage_order": "87",
+    "phase_order": "6",
+    "planner_writer_model_id": "gpt-5.6-sol",
+    "policy_id": "H37",
+    "rotation_id": "R1",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "266",
+    "target_direction": "reject",
+    "writer_order_key": "2b8ffcb1ffa5915db72fb6f9a3f4d844fb50bb439c5dab266deef7104d0ab857"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:28:54.821930+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Codex CLI through the author's ChatGPT subscription",
+    "allow_provider_fallbacks": false,
+    "api_key_env": null,
+    "binary_path": "/Applications/ChatGPT.app/Contents/Resources/codex",
+    "binary_sha256": "d96ae1ca1ff6fc8587842fa04c92d3ee4d31651a811c2f89b65fcfd9c28473e2",
+    "cli_version": "codex-cli 0.146.0-alpha.9.2",
+    "client": "codex",
+    "data_collection": null,
+    "endpoint": "local codex exec CLI",
+    "exact_snapshot": "Provider-labelled gpt-5.6-sol endpoint during the registered run window; exact Codex CLI version frozen in this preregistration",
+    "family": "OpenAI GPT-5.6",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 0,
+    "model_id": "gpt-5.6-sol",
+    "provider": "OpenAI",
+    "provider_only": [
+      "openai"
+    ],
+    "reasoning_effort": "xhigh",
+    "structured_output": "native_json_schema",
+    "temperature": null,
+    "top_p": null,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H37-C06",
+    "H37-C01",
+    "H37-C07",
+    "H37-C02",
+    "H37-C05",
+    "H37-C03",
+    "H37-C04",
+    "H37-C10",
+    "H37-C08",
+    "H37-C09"
+  ],
+  "packet_sha256": "605573a3331d49f7f86c4612dbd92310c0fb270363f340c13c418e9dbcfbb7fe",
+  "parsed_response": {
+    "brief": "The case for amendment is plausible but incomplete. Keeping weaker enforcement powers may undermine sanctions’ foreign-policy and national-security role (K25836AF8FD). However, the cards provide no evidence that each proposed change would improve compliance or justify replacing the knowledge test. Expected business burdens include familiarisation and reviews of systems and controls (KB76F7F3048; KA9C74EC010). Stricter enforcement may also encourage account closures or denial of funds and impose some court costs (K317FA65A72; KFFE98C7EB5). Because expanded sanctions make business responses especially difficult to predict (K4034588B37), distributional and behavioural effects remain unclear. Seek evidence on effectiveness, safeguards, and each component’s costs before deciding.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K25836AF8FD"
+        ],
+        "claim": "Weaker enforcement powers may undermine sanctions’ foreign-policy and national-security role."
+      },
+      {
+        "card_ids": [
+          "KB76F7F3048",
+          "KA9C74EC010"
+        ],
+        "claim": "Business costs may include familiarisation and reviews of systems and controls."
+      },
+      {
+        "card_ids": [
+          "K317FA65A72",
+          "KFFE98C7EB5"
+        ],
+        "claim": "Stricter enforcement may prompt account closures or denial of funds and create court costs."
+      },
+      {
+        "card_ids": [
+          "K4034588B37"
+        ],
+        "claim": "Expanded sanctions make business responses to these measures difficult to predict."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/d89687c66a32a86918b717c1/schema_attempt_1.json",
+      "sha256": "6882fb1dd47a8837e6dd08edfbcc139c435fa6472dfd05cbfd89b049d0647fa1"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "303fcf227f9a5225729eb86f"
+  ],
+  "schema_sha256": "38bcd525d41fffe0d14cdf1f2ef10c3633b9541881d5b8392ca93c8196e5eddd",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

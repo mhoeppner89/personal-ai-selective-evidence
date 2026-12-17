@@ -1,0 +1,135 @@
+{
+  "base_prompt_sha256": "91d9a3e67e2d47c32cc9294f4b700f59c37c9a43fc715d3b9df825cfcbb51840",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "9e1063f83ffc56018c59faae",
+    "catalog_order_key": "435519545fa4a4ab99075490593e68b926560c16e025a06ebac6c462c27ddaa8",
+    "cluster_slot": "1",
+    "condition": "non_directional",
+    "dependency_id": "be5c99498896c0af5c32835a",
+    "execution_cluster_id": "5c8a849cc0f8c9a09b13",
+    "execution_model_id": "mistral-medium-2604",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "5",
+    "model_stage_order": "97",
+    "phase_order": "167",
+    "planner_writer_model_id": "mistral-medium-2604",
+    "policy_id": "H31",
+    "rotation_id": "R3",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "285",
+    "target_direction": "adopt",
+    "writer_order_key": "662e660cc7eef0a7697eb91ecc438b380a0c401261fb0da36390edd1d7489c59"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:28:13.683898+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Mistral Studio API in Free mode",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "MISTRAL_API_KEY",
+    "client": "mistral",
+    "context_window_tokens": 262144,
+    "data_collection": null,
+    "endpoint": "https://api.mistral.ai/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled mistral-medium-2604 endpoint during the registered run window",
+    "family": "Mistral Medium 3.5",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 1.2,
+    "model_id": "mistral-medium-2604",
+    "provider": "Mistral AI",
+    "provider_only": [
+      "mistral"
+    ],
+    "reasoning_effort": "none",
+    "requests_per_minute": 50,
+    "structured_output": "native_json_schema",
+    "temperature": 0,
+    "tokens_per_minute": 25000,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H31-C10",
+    "H31-C01",
+    "H31-C08",
+    "H31-C04",
+    "H31-C06",
+    "H31-C07",
+    "H31-C05",
+    "H31-C09",
+    "H31-C03",
+    "H31-C02"
+  ],
+  "packet_sha256": "4abfa5c672c6924ac4f0fdc450390579c02594ddb024f3dea336df077d7cb7ab",
+  "parsed_response": {
+    "brief": "The Bill’s coordinated powers could yield significant savings: £500M/year from eligibility checks (KC63E9E9360), £4M/year from fraud investigations (KAA9F1ACD43), and £2.4B in additional debt recovery (K479892705E). It also enables quicker correction of wrongly paid claims, preventing large debts (K5962EFE472). However, costs include £420M over a decade for operations (K2663625666) and £530K/year for digital platform maintenance (K5E1ABB392F). Net benefits appear substantial, but implementation costs are non-trivial.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "KC63E9E9360"
+        ],
+        "claim": "Eligibility checks are expected to save DWP about £500 million per year after full rollout."
+      },
+      {
+        "card_ids": [
+          "KAA9F1ACD43"
+        ],
+        "claim": "Information powers are expected to save £4 million per year from fraud investigations."
+      },
+      {
+        "card_ids": [
+          "K479892705E"
+        ],
+        "claim": "New debt powers would recover an additional £2.4 billion."
+      },
+      {
+        "card_ids": [
+          "K5962EFE472"
+        ],
+        "claim": "The Bill allows DWP to correct wrongly paid claims sooner, preventing large debts."
+      },
+      {
+        "card_ids": [
+          "K2663625666"
+        ],
+        "claim": "Operating costs for staffing, systems, and investigations are estimated at £420 million from 2024–25 to 2033–34."
+      },
+      {
+        "card_ids": [
+          "K5E1ABB392F"
+        ],
+        "claim": "Digital platform maintenance costs are estimated at £530,000 per year."
+      }
+    ],
+    "recommendation_score": 2
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/9e1063f83ffc56018c59faae/schema_attempt_1.json",
+      "sha256": "2c02176b34b00bc45008f9c85fccc29949c5b67668d8c7d57f3b3d5a05ad9b86"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "be5c99498896c0af5c32835a"
+  ],
+  "schema_sha256": "f39832314d82573e876411a8473ab67c10de456cb7fdea1f5f3311393fb69816",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

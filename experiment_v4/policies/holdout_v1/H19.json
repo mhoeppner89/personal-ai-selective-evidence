@@ -1,0 +1,104 @@
+{
+  "policy_id": "H19",
+  "title": "Victims and Prisoners Bill",
+  "domain": "justice_governance",
+  "source": {
+    "canonical_url": "https://publications.parliament.uk/pa/bills/cbill/58-03/0286/VictimsandPrisonersBillParoleImpact_Assessment_March23.pdf",
+    "published_date": "2023-03-29",
+    "file_sha256": "09914944a1b53cba0b1d10248acfc27c95eed6209da00ed90490f85e73f3afa5"
+  },
+  "assessed_option": "Codify a precautionary parole release test, add ministerial review and refusal for top-tier cases, require law-enforcement panel experience, and clarify Parole Board leadership roles.",
+  "counterfactual": "Make no changes to the parole system.",
+  "cards": [
+    {
+      "card_id": "H19-C01",
+      "category": "benefit",
+      "title": "Probation-service savings",
+      "index_snippet": "Average annual savings to the probation service are estimated at £3.9 million in the central case.",
+      "source_passage": "Internal cost estimates are used to calculate savings to the probation service. Average annual savings are estimated to be between £0.4m and £10.5m, with a best estimate of £3.9m (2023/24 prices). Total benefits are estimated to be between £3.7m and £88.6m, with a best estimate of £33.6m (PV, 2024/25 base year).",
+      "source_location": "PDF PAGE 13 — Benefits, paragraphs 72-74",
+      "content_sha256": "650b387a9f955772cad0b93cc7ed0f382e7dc9996b0dbf6770f99a90bfef4c46"
+    },
+    {
+      "card_id": "H19-C02",
+      "category": "benefit",
+      "title": "Transparent release criteria",
+      "index_snippet": "improve transparency of the process by listing the criteria",
+      "source_passage": "improve transparency of the process by listing the criteria",
+      "source_location": "PDF PAGE 13 — Benefits, paragraph 77",
+      "content_sha256": "cf985e3f5918cb34e67d3e8097909dbe13fa481cfcdfecdb22097ff81eb909f9"
+    },
+    {
+      "card_id": "H19-C03",
+      "category": "benefit",
+      "title": "Victim impacts considered",
+      "index_snippet": "ensure the impact on victims is taken into account",
+      "source_passage": "ensure the impact on victims is taken into account",
+      "source_location": "PDF PAGE 13 — Benefits, paragraph 78",
+      "content_sha256": "929ba55fceb4fbb097eca3ba9b443c92cb6882d8822c556aebe3fe385cc5b386"
+    },
+    {
+      "card_id": "H19-C04",
+      "category": "benefit",
+      "title": "Thorough scrutiny and fewer serious offences",
+      "index_snippet": "thorough scrutiny of the decision, and may lead to a reduction in serious further offences",
+      "source_passage": "thorough scrutiny of the decision, and may lead to a reduction in serious further offences",
+      "source_location": "PDF PAGE 13 — Benefits, paragraph 79",
+      "content_sha256": "e87a46517b230f45d02597f51d15b2730a45a33eab2d017031a43ef69f7d7545"
+    },
+    {
+      "card_id": "H19-C05",
+      "category": "cost",
+      "title": "Prison running costs",
+      "index_snippet": "annual running cost of additional prison places",
+      "source_passage": "annual running cost of additional prison places",
+      "source_location": "PDF PAGE 9 — Costs, paragraphs 46-47",
+      "content_sha256": "0af298e19c5976b1c3243b91184c8ca767d48f1a8786293cd7bfd5abe044c8fa"
+    },
+    {
+      "card_id": "H19-C06",
+      "category": "cost",
+      "title": "Prison construction costs",
+      "index_snippet": "Building the additional prison places is estimated to have a central transition cost of £238.3 million.",
+      "source_passage": "The total transition cost for the construction of additional prison places is therefore estimated to be between £23.8m and £702.6m, with a best estimate of £238.3m (2023/24 prices).",
+      "source_location": "PDF PAGE 10 — Costs, paragraphs 48-50",
+      "content_sha256": "28a83923f08d64bfb289d4fb948e514dfe490509e8b2bcab520fb23bbdbff3ea"
+    },
+    {
+      "card_id": "H19-C07",
+      "category": "cost",
+      "title": "Additional Parole Board review costs",
+      "index_snippet": "Each added paper-and-oral review is assumed to cost the Parole Board £2,430.",
+      "source_passage": "Given additional cases are expected to be subject to both a paper and oral hearing, each additional review is therefore assumed to cost the Parole Board £2,430. Average yearly costs in the 10 years between 2024/25 and 2033/34 are estimated to be between £0.1m and £1.5m, with a best estimate of £0.7m (2023/24 prices).",
+      "source_location": "PDF PAGE 10 — Costs, paragraphs 52-55",
+      "content_sha256": "76122bee3e73441e3cc9791cd3a32ecf3cea9376ac6edc6220dddc2639556a7a"
+    },
+    {
+      "card_id": "H19-C08",
+      "category": "cost",
+      "title": "Legal-aid costs for added hearings",
+      "index_snippet": "Additional Parole Board and Upper Tribunal hearings would require more legal aid.",
+      "source_passage": "Additional costs with be incurred by the LAA due to legal aid required for additional eligible Parole Board hearings and Upper Tribunal cases. It is estimated that on average between 20 and 490 legal aid eligible oral hearings will take place each year, and between 50 and 200 legal aid eligible Upper Tribunal hearings.",
+      "source_location": "PDF PAGE 11 — Legal Aid Agency costs, paragraphs 60-61",
+      "content_sha256": "8bd542337299587ef341bdb41b1213d48ac0f6bce3ec93f5e8ba1a3fdf6a83ab"
+    },
+    {
+      "card_id": "H19-C09",
+      "category": "uncertainty",
+      "title": "Ministerial refusal-rate uncertainty",
+      "index_snippet": "The central case assumes ministers refuse 20 percent of top-tier release decisions, but evidence is limited and the range is broad.",
+      "source_passage": "It is assumed that the Parole Board will only refer a small proportion of cases directly to the Secretary of State although all top-tier release decisions will be eligible to go to the Secretary of State to consider for refusal. Assumptions on the proportion of cases that ministers decide to refuse have been informed by estimates of the most serious high risk and high-profile cases. In the Central scenario, it is assumed that 20% of Parole Board decisions to release in top-tier cases are subsequently refused by the Secretary of State. However, given the limited evidence and high degree of uncertainty here, a broad range has been captured across the High and Low scenarios.",
+      "source_location": "PDF PAGE 9 — assumptions, paragraph 42",
+      "content_sha256": "f60f083cd3a81bc812d99dabfb05cfec05bc100b25e5db30a6b3e9033cc6f1bd"
+    },
+    {
+      "card_id": "H19-C10",
+      "category": "alternative",
+      "title": "Do nothing",
+      "index_snippet": "Do nothing: Make no changes to the parole system.",
+      "source_passage": "Do nothing: Make no changes to the parole system.",
+      "source_location": "PDF PAGE 1 — page 1, Option 0",
+      "content_sha256": "de6dbb7e8e3d3bf7cd843b491d45a9ed6a82b38d1b32b145e8fa32adc4e6d96a"
+    }
+  ]
+}

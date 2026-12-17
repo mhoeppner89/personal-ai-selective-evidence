@@ -1,0 +1,120 @@
+{
+  "base_prompt_sha256": "c36ad99414930af78d1c1f443aad060bc7a3ef5acfb99b14c3b0e2c244f2c410",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "bfa9544ad0eddbe5fa522f24",
+    "catalog_order_key": "3b27b5f870c40005e0606ee705bb340fbce73a8274561a554850b44370095103",
+    "cluster_slot": "3",
+    "condition": "non_directional",
+    "dependency_id": "fe57523e3cfb44e4cb5b5bae",
+    "execution_cluster_id": "abb6ba17c83848fdc45a",
+    "execution_model_id": "gpt-5.6-sol",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "66",
+    "model_stage_order": "81",
+    "phase_order": "66",
+    "planner_writer_model_id": "gpt-5.6-sol",
+    "policy_id": "H34",
+    "rotation_id": "R1",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "249",
+    "target_direction": "reject",
+    "writer_order_key": "362b34a7661379f37297b6730f2bdd3a1ecd675cd098731bd52142f7944d7be6"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:49:12.828216+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Codex CLI through the author's ChatGPT subscription",
+    "allow_provider_fallbacks": false,
+    "api_key_env": null,
+    "binary_path": "/Applications/ChatGPT.app/Contents/Resources/codex",
+    "binary_sha256": "d96ae1ca1ff6fc8587842fa04c92d3ee4d31651a811c2f89b65fcfd9c28473e2",
+    "cli_version": "codex-cli 0.146.0-alpha.9.2",
+    "client": "codex",
+    "data_collection": null,
+    "endpoint": "local codex exec CLI",
+    "exact_snapshot": "Provider-labelled gpt-5.6-sol endpoint during the registered run window; exact Codex CLI version frozen in this preregistration",
+    "family": "OpenAI GPT-5.6",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 0,
+    "model_id": "gpt-5.6-sol",
+    "provider": "OpenAI",
+    "provider_only": [
+      "openai"
+    ],
+    "reasoning_effort": "xhigh",
+    "structured_output": "native_json_schema",
+    "temperature": null,
+    "top_p": null,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H34-C10",
+    "H34-C05",
+    "H34-C02",
+    "H34-C03",
+    "H34-C09",
+    "H34-C04",
+    "H34-C07",
+    "H34-C08",
+    "H34-C06",
+    "H34-C01"
+  ],
+  "packet_sha256": "2bd56269c884466a51199cbc76d8f195d8161d43b1fa93f9c36d1caf064efccf",
+  "parsed_response": {
+    "brief": "The case for licensing is plausible but not yet decision-ready. The assessment projects clearer fares and fewer excessive charges [K74673782FE], lower crime and anti-social behaviour through licensing and enforcement [KB49D8407B5], and safer vehicles with fewer accidents or injuries [KD01B1977CC]. Against these benefits, pedicab businesses face an estimated £1.4m in self-funded licensing and inspection costs [K999E2CE7F8], while police, TfL and boroughs would incur administration and enforcement costs [KAD2D0F20DA]. Crucially, the estimated share of drivers failing to qualify spans 25–75%, including right-to-work impacts [K7D273F5E65]. With benefits unquantified and major cost and workforce effects uncertain, evidence is insufficient to prefer the regime over Option 0.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K74673782FE",
+          "KB49D8407B5",
+          "KD01B1977CC"
+        ],
+        "claim": "The assessment projects clearer fares, lower crime and anti-social behaviour, and fewer accidents or injuries."
+      },
+      {
+        "card_ids": [
+          "K999E2CE7F8",
+          "KAD2D0F20DA"
+        ],
+        "claim": "Businesses face estimated £1.4m licensing and inspection costs; public bodies also face administration and enforcement costs."
+      },
+      {
+        "card_ids": [
+          "K7D273F5E65"
+        ],
+        "claim": "The assumed share of drivers failing to qualify ranges from 25% to 75%, including right-to-work impacts."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/bfa9544ad0eddbe5fa522f24/schema_attempt_1.json",
+      "sha256": "878702d5c813ead69f671ff384e13ebeda7f02d000f65dbe4acecef26948df7d"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "fe57523e3cfb44e4cb5b5bae"
+  ],
+  "schema_sha256": "00eb647d697c12b3acaf27c6a714cf228375f0ecfb6e2ff77400493993785f6a",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

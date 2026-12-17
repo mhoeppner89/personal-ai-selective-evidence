@@ -1,0 +1,104 @@
+{
+  "policy_id": "H24",
+  "title": "Telecommunications (Security) Act 2021",
+  "domain": "technology_data",
+  "source": {
+    "canonical_url": "https://bills.parliament.uk/publications/41660/documents/317",
+    "published_date": "2021-05-26",
+    "file_sha256": "d5320069b2988fd760df0472d6b5b87f4ac051aee7e88b5fc7bc3c2c8e4af33a"
+  },
+  "assessed_option": "Impose stronger statutory telecom-network security duties, detailed requirements and codes, operator assurance, and expanded oversight and enforcement by Ofcom and government.",
+  "counterfactual": "Leave the existing Communications Act 2003 security framework in place, supplemented only by non-binding guidance from the National Cyber Security Centre.",
+  "cards": [
+    {
+      "card_id": "H24-C01",
+      "category": "benefit",
+      "title": "Lower incident costs for operators",
+      "index_snippet": "Fewer or less harmful cyber incidents would lower costs for telecom operators.",
+      "source_passage": "Since we are not able to use the data available to estimate the cost of a cyber incident in the telecoms sector, the benefit of reduced cyber incidents has not been included in the monetised benefits of this impact assessment. However, it is clearly an important benefit of the TSR legislation and reducing the number and impact of cyber incidents would benefit both operators and consumers of telecoms services.",
+      "source_location": "PDF PAGE 43 — Costs of security incidents, paragraph 6.109",
+      "content_sha256": "6badb726db11281d9b6246825a7690cf377afc7df31e3dcaa042232c0d87afaf"
+    },
+    {
+      "card_id": "H24-C02",
+      "category": "benefit",
+      "title": "Faster detection and simpler recovery",
+      "index_snippet": "The security rules aim to detect a network breach quickly, limit its harm, and make recovery simpler.",
+      "source_passage": "Through practical controls, we want to make it hard for an attacker to compromise a UK network, make it likely that any such compromise will be noticed quickly and the harm and impact limited, and make remediation as simple as possible.",
+      "source_location": "PDF PAGE 44 — Telecoms Security Requirements, Box 5",
+      "content_sha256": "06be108859fe16e75e08dd7a8e89f9ad81c9a73fabbae89c80c9b404af14821e"
+    },
+    {
+      "card_id": "H24-C03",
+      "category": "benefit",
+      "title": "Fewer successful cyber attacks",
+      "index_snippet": "could mean a reduction in the number of successful attacks",
+      "source_passage": "could mean a reduction in the number of successful attacks",
+      "source_location": "PDF PAGE 44 — Economic benefits, paragraph 6.111",
+      "content_sha256": "e35e0ae5934f1d7c3bafba804c1f7477ce06a5e65ac83e8f311f24fc396b1fcb"
+    },
+    {
+      "card_id": "H24-C04",
+      "category": "benefit",
+      "title": "Confidence in secure and resilient networks",
+      "index_snippet": "Confidence in secure and resilient networks is needed to realize the gains from faster digital connections.",
+      "source_passage": "The potential economic and social benefits of 5G and full fibre digital connectivity can only be realised if we have confidence in the security and resilience of the underpinning infrastructure.",
+      "source_location": "PDF PAGE 45 — Economic benefits, paragraph 6.112",
+      "content_sha256": "695c4516b8838a0b71fcbcce830a2286a370418d465a73bb38e88a3b0c607e24"
+    },
+    {
+      "card_id": "H24-C05",
+      "category": "cost",
+      "title": "Operator familiarisation costs",
+      "index_snippet": "Learning the new rules could cost the 10–20 largest operators £0.1–£0.2 million and all other operators £1–£2 million.",
+      "source_passage": "Familiarisation costs: we estimate that they could total a one-off cost of £0.1-£0.2m for 10-20 Tier 1 operators and £1-2m for all other non Tier 1 operators.",
+      "source_location": "PDF PAGE 3 — Summary analysis, monetised costs",
+      "content_sha256": "62ffc265a21f56ff7f6104a146a1ec63572d7fa62c5f39736905643be55d75c0"
+    },
+    {
+      "card_id": "H24-C06",
+      "category": "cost",
+      "title": "Oversight and enforcement costs",
+      "index_snippet": "Oversight and enforcement costs",
+      "source_passage": "Oversight and enforcement costs",
+      "source_location": "PDF PAGE 3 — Summary analysis, monetised costs",
+      "content_sha256": "881ee7fe8f53ffc8413ea9abde725a0933e40014ab43daaf8b085e6b760319c6"
+    },
+    {
+      "card_id": "H24-C07",
+      "category": "cost",
+      "title": "Supply-chain procurement costs",
+      "index_snippet": "additional procurement costs both procedural and in terms of cost of supply",
+      "source_passage": "additional procurement costs both procedural and in terms of cost of supply",
+      "source_location": "PDF PAGE 36 — Costs, paragraph 6.64",
+      "content_sha256": "d241ce0838518798e15258072444220208135efa9235c798c9e26a259bc467df"
+    },
+    {
+      "card_id": "H24-C08",
+      "category": "cost",
+      "title": "Data-process and handling costs",
+      "index_snippet": "generate process design and ongoing data handling costs",
+      "source_passage": "generate process design and ongoing data handling costs",
+      "source_location": "PDF PAGE 36 — Costs, paragraph 6.64",
+      "content_sha256": "a0984a0c65b14746f72c4e62b2f7abeb55fdc67ea4534fbc18b51df1af1ff213"
+    },
+    {
+      "card_id": "H24-C09",
+      "category": "uncertainty",
+      "title": "Code design and timetable drive costs",
+      "index_snippet": "we have not yet set implementation timescales for the Code of Practice and this is likely to be a key driver of costs.",
+      "source_passage": "we have not yet set implementation timescales for the Code of Practice and this is likely to be a key driver of costs.",
+      "source_location": "PDF PAGE 4 — page 4, key assumptions and risks",
+      "content_sha256": "e93ce241d85c2b3940ccf37136d10fe11e2d26ca8229a35585de9400ca397d7a"
+    },
+    {
+      "card_id": "H24-C10",
+      "category": "alternative",
+      "title": "Keep the current legal framework",
+      "index_snippet": "Leave the existing Communications Act 2003 security framework in place.",
+      "source_passage": "The ‘do nothing’ option would be to leave the existing framework under the Communications Act 2003 in place.",
+      "source_location": "PDF PAGE 2 — page 2, do nothing",
+      "content_sha256": "ab2bf36e6e0cb5c0de5420065e38753a9c9082169516741c0ed547ededbca2bb"
+    }
+  ]
+}

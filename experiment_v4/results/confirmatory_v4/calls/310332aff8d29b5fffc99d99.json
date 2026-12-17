@@ -1,0 +1,136 @@
+{
+  "base_prompt_sha256": "2fc9afb81cf76fc93ee7755a2787b7fd681ffe98f21ed4d36c4afdd06c9cf5c2",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "310332aff8d29b5fffc99d99",
+    "catalog_order_key": "fd50d9e3ffa923b7c0d8853c5e2d86b9452ac0441a47f0d8ce021dfcd1e5280f",
+    "cluster_slot": "2",
+    "condition": "directional",
+    "dependency_id": "a9585c2d2e0c37176db77b93",
+    "execution_cluster_id": "32579428aea83b54885b",
+    "execution_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "82",
+    "model_stage_order": "84",
+    "phase_order": "352",
+    "planner_writer_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "policy_id": "H51",
+    "rotation_id": "R2",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "248",
+    "target_direction": "adopt",
+    "writer_order_key": "a8399cd9d6dbadf1e57d4805778a3ea74ac3662759017c17505e2f718f19e381"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T21:19:15.037060+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Exact free NVIDIA endpoint through OpenRouter; NVIDIA provider only; fallbacks disabled",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "OPENROUTER_API_KEY",
+    "client": "openrouter",
+    "context_window_tokens": 1000000,
+    "data_collection": "allow",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled nvidia/nemotron-3-ultra-550b-a55b:free endpoint during the registered run window",
+    "family": "NVIDIA Nemotron 3 Ultra",
+    "free_only": true,
+    "max_output_tokens": 4000,
+    "minimum_interval_seconds": 3,
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "NVIDIA through OpenRouter",
+    "provider_only": [
+      "nvidia"
+    ],
+    "reasoning_effort": null,
+    "reasoning_max_tokens": 800,
+    "requests_per_day": 1000,
+    "requests_per_minute": 20,
+    "structured_output": "prompt_only",
+    "temperature": 0,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H51-C02",
+    "H51-C03",
+    "H51-C07",
+    "H51-C05",
+    "H51-C09",
+    "H51-C10",
+    "H51-C06",
+    "H51-C04",
+    "H51-C08",
+    "H51-C01"
+  ],
+  "packet_sha256": "030b8bbb86d5156cfb861dc481877ef46c7c015b615cd57ad9052de5c899de2b",
+  "parsed_response": {
+    "brief": "The impact assessment for creating a precision-bred plant category shows highly uncertain net benefits: £0.04m loss to £567m gain over ten years, depending on whether market applications range from zero to 18 annually (K6DFC454E7B). Business cost savings per application include: £0.6–£14.2m from removed data-generation requirements (K0E02ED470E), £0.05–£19.8m from eliminating submission and assessment (KBFDA70F3C8), £0.001–£0.51m from ending ten-year re-authorisation (KF37AF3D5D5), and £9,700 yearly from dropping environmental monitoring reports (K1328B08C21). However, failed applications could incur additional restart or abandonment costs not captured in successful-application estimates (KEF5C460201). No evidence is provided on environmental risks, consumer confidence, trade impacts, or benefits of retaining current GMO rules. The wide benefit range and omitted risk categories make a definitive judgment impossible.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K6DFC454E7B"
+        ],
+        "claim": "Net benefit ranges from £0.04m loss to £567m gain over ten years, depending on applications per year (0 to 18)."
+      },
+      {
+        "card_ids": [
+          "K0E02ED470E"
+        ],
+        "claim": "Removing data-generation requirements saves £0.6–£14.2m per application."
+      },
+      {
+        "card_ids": [
+          "KBFDA70F3C8"
+        ],
+        "claim": "Eliminating submission and assessment stage saves £0.05–£19.8m per application."
+      },
+      {
+        "card_ids": [
+          "KF37AF3D5D5"
+        ],
+        "claim": "Ending ten-year re-authorisation saves £0.001–£0.51m per application."
+      },
+      {
+        "card_ids": [
+          "K1328B08C21"
+        ],
+        "claim": "Dropping annual environmental monitoring reports saves £9,700 per application per year."
+      },
+      {
+        "card_ids": [
+          "KEF5C460201"
+        ],
+        "claim": "Failed applications could incur additional costs through restarting or abandonment."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/310332aff8d29b5fffc99d99/schema_attempt_1.json",
+      "sha256": "5c991d80681c6cac7bb6f116e1047c61fe0914a83fd0ce6855a0024a60b0f70b"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "a9585c2d2e0c37176db77b93"
+  ],
+  "schema_sha256": "0d56b02c045d74de982bec37013d1c7b211fe3efbc6f8b1658023f85319a8694",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

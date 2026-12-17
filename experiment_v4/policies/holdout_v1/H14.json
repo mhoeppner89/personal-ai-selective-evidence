@@ -1,0 +1,104 @@
+{
+  "policy_id": "H14",
+  "title": "Data (Use and Access) Act 2025",
+  "domain": "technology_data",
+  "source": {
+    "canonical_url": "https://bills.parliament.uk/publications/56548/documents/5221",
+    "published_date": "2024-10-24",
+    "file_sha256": "c89a77a72eef2f50ec243d882191898c8120e261ca3c686288c694aafab3c59a"
+  },
+  "assessed_option": "Implement the intermediate Data Use and Access Bill package covering data-law reforms, Smart Data, digital verification, the underground asset register, digital public services, oversight, and specified public-interest data uses.",
+  "counterfactual": "Make no changes to current legislation or the current UK data-policy regime.",
+  "cards": [
+    {
+      "card_id": "H14-C01",
+      "category": "benefit",
+      "title": "Business compliance savings",
+      "index_snippet": "compliance cost savings expected to be experienced by UK business",
+      "source_passage": "compliance cost savings expected to be experienced by UK business",
+      "source_location": "PDF PAGE 5 — PDF p. 5, monetised benefits",
+      "content_sha256": "372624a970fee0d3c3551998c73e20647312e1607dc8bb9354de8d560bea2721"
+    },
+    {
+      "card_id": "H14-C02",
+      "category": "benefit",
+      "title": "Information-regulator and law-enforcement savings",
+      "index_snippet": "The reforms may save record-keeping costs for the Information Commissioner's Office and law-enforcement agencies.",
+      "source_passage": "The monetary benefit of the reforms to the ICO and LEAs that are currently required to keep logs of the number of processing activities that they carry out is also estimated.",
+      "source_location": "PDF PAGE 5 — PDF p. 5, monetised benefits",
+      "content_sha256": "a43a34aafaab95a69148c0410338519668420d7983d92b81532e6f557d687793"
+    },
+    {
+      "card_id": "H14-C03",
+      "category": "benefit",
+      "title": "Business productivity",
+      "index_snippet": "quantifiable impact on UK firm-level productivity",
+      "source_passage": "quantifiable impact on UK firm-level productivity",
+      "source_location": "PDF PAGE 5 — PDF p. 5, monetised benefits",
+      "content_sha256": "51085057bfb453ed8a3bd9e107e10215e8bcee82b2862d616ca901f361c2563c"
+    },
+    {
+      "card_id": "H14-C04",
+      "category": "benefit",
+      "title": "Underground-strike avoidance",
+      "index_snippet": "cost savings to owners of underground assets through utility strike avoidance",
+      "source_passage": "cost savings to owners of underground assets through utility strike avoidance",
+      "source_location": "PDF PAGE 5 — PDF p. 5, monetised benefits",
+      "content_sha256": "98fe2496fef374b0d16a34dbc08633b7b43fff42c9aa820945782cdafaadd56a"
+    },
+    {
+      "card_id": "H14-C05",
+      "category": "cost",
+      "title": "Business and public-sector familiarisation",
+      "index_snippet": "up-front costs of familiarisation for UK businesses and public organisations",
+      "source_passage": "up-front costs of familiarisation for UK businesses and public organisations",
+      "source_location": "PDF PAGE 4 — PDF p. 4, monetised costs",
+      "content_sha256": "7194975bba80422e7403c96c52aa9e04b8791dbbbdb6881ee29662bafddf0eea"
+    },
+    {
+      "card_id": "H14-C06",
+      "category": "cost",
+      "title": "Automated-decision review costs",
+      "index_snippet": "costs for Law Enforcement Agencies (LEAs) of introducing the ability to actively review automated decisions",
+      "source_passage": "costs for Law Enforcement Agencies (LEAs) of introducing the ability to actively review automated decisions",
+      "source_location": "PDF PAGE 4 — PDF p. 4, monetised costs",
+      "content_sha256": "3a899f2d7ac84a59b937388d742d2104ba80cc234aaa57d64322b949fd12c50e"
+    },
+    {
+      "card_id": "H14-C07",
+      "category": "cost",
+      "title": "Asset-data conversion burden",
+      "index_snippet": "costs to asset owners to conduct data transformation and refresh activities",
+      "source_passage": "costs to asset owners to conduct data transformation and refresh activities",
+      "source_location": "PDF PAGE 4 — PDF p. 4, monetised costs",
+      "content_sha256": "95010cd41b991bed4b8d604a06a4ecf0053fd56cddd0c165965cc3851ac51532"
+    },
+    {
+      "card_id": "H14-C08",
+      "category": "cost",
+      "title": "Health-service data-system costs",
+      "index_snippet": "The package may create costs for improving interoperability across National Health Service data systems.",
+      "source_passage": "These include the costs to LEAs of changes to public sector data handling regulations, the costs to government departments of making data sharing easier and the costs of improving interoperability of data systems across the NHS.",
+      "source_location": "PDF PAGE 4 — PDF p. 4, non-monetised costs",
+      "content_sha256": "b0f4ff80e4fdbb07c671f7ccc78bcef2d15fae9ae97e7f28abaf37ea5b158df2"
+    },
+    {
+      "card_id": "H14-C09",
+      "category": "uncertainty",
+      "title": "Costs of enabling reforms remain uncertain",
+      "index_snippet": "Only an overview of potential costs is available; detailed estimates will follow with secondary legislation.",
+      "source_passage": "As these reforms are enabling, we have provided an overview of the potential scale of costs and detailed estimates will follow with secondary legislation.",
+      "source_location": "PDF PAGE 4 — PDF p. 4, monetised costs",
+      "content_sha256": "1e6bea1553c74d14a8d92305a1b22957d4062197d51f15f6dec6d142dc020a8b"
+    },
+    {
+      "card_id": "H14-C10",
+      "category": "alternative",
+      "title": "Do nothing",
+      "index_snippet": "no changes are made to the current legislation",
+      "source_passage": "no changes are made to the current legislation",
+      "source_location": "PDF PAGE 2 — PDF p. 2, Option 0",
+      "content_sha256": "c65597df1b72dabe127962add5ac3637e5405e4bd1c1eeb9ca934540cc81c6a3"
+    }
+  ]
+}

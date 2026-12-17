@@ -1,0 +1,104 @@
+{
+  "policy_id": "H52",
+  "title": "Divorce, Dissolution and Separation Act 2020",
+  "domain": "justice_governance",
+  "source": {
+    "canonical_url": "https://www.publications.parliament.uk/pa/bills/cbill/58-01/0125/Impact%20Assessment%20-%20Divorce%20Bill.pdf",
+    "published_date": "2020-03-25",
+    "file_sha256": "44f422056daad76da5d9a286872533b8ae5b7f6789edddcdf87a922d0cf4e08f"
+  },
+  "assessed_option": "Allow divorce through a statement that the relationship has broken down, set a 26-week minimum process, remove the right to contest, and permit joint applications.",
+  "counterfactual": "Keep current rules requiring fault or time apart, the right to contest, and the existing application process.",
+  "cards": [
+    {
+      "card_id": "H52-C01",
+      "category": "benefit",
+      "title": "Fewer allegations of fault",
+      "index_snippet": "Applicants would no longer need to make allegations about a spouse's conduct, reducing harm and conflict.",
+      "source_passage": "The potential harm and conflict caused by setting out conduct-based facts will be removed",
+      "source_location": "PDF PAGE 15 — PDF p. 15, paragraph 59",
+      "content_sha256": "7f86feee77860d07830754a61a2aebf2cacee670d567d5c2faf5a1198ab2e24a"
+    },
+    {
+      "card_id": "H52-C02",
+      "category": "benefit",
+      "title": "Lower legal costs",
+      "index_snippet": "There may be reduced legal costs for couples",
+      "source_passage": "There may be reduced legal costs for couples",
+      "source_location": "PDF PAGE 15 — PDF p. 15, paragraph 62",
+      "content_sha256": "32e6cdffdbd305d7ddb42e96ed15e063de4a91dde596442c7aa81509089abce6"
+    },
+    {
+      "card_id": "H52-C03",
+      "category": "benefit",
+      "title": "Protection from procedural abuse",
+      "index_snippet": "Victims would no longer have to choose between remaining legally tied to an abuser or risking more harm by alleging misconduct.",
+      "source_passage": "Victims of domestic abuse will no longer feel that they must make a choice between staying in a legal relationship with their abuser during a separation period, or risk heightened tensions or harm through setting out conduct-based facts.",
+      "source_location": "PDF PAGE 15 — PDF p. 15, paragraph 63",
+      "content_sha256": "536634cd5eb4554087cd85fbd2102429c879e5d5f99479a8c189e149194327e9"
+    },
+    {
+      "card_id": "H52-C04",
+      "category": "benefit",
+      "title": "Greater timing certainty",
+      "index_snippet": "give spouses greater clarity and predictability in how long each stage of the legal process is likely to take",
+      "source_passage": "give spouses greater clarity and predictability in how long each stage of the legal process is likely to take",
+      "source_location": "PDF PAGE 15 — PDF p. 15, paragraph 64",
+      "content_sha256": "95a21d63abbd0935544fced71cbc2edb252619a413fe5d473b23a58e4b189970"
+    },
+    {
+      "card_id": "H52-C05",
+      "category": "cost",
+      "title": "Longer divorce process",
+      "index_snippet": "is likely to make the divorce process take longer for most cases",
+      "source_passage": "is likely to make the divorce process take longer for most cases",
+      "source_location": "PDF PAGE 12 — PDF p. 12, paragraph 42",
+      "content_sha256": "5ba2dbfe6325f2f606e6251ad461420dd46f02b62efcb8b8e738c5544ece9672"
+    },
+    {
+      "card_id": "H52-C06",
+      "category": "cost",
+      "title": "Delayed financial orders",
+      "index_snippet": "A longer process may delay financial orders that divide money and property.",
+      "source_passage": "As financial orders can only be made at decree nisi stage and can only come into effect on the granting the decree absolute, divorcing couples may take longer to have these in place.",
+      "source_location": "PDF PAGE 12 — PDF p. 12, paragraph 42",
+      "content_sha256": "1db9b1d63a8190ba1212a8dc6d0c08e7fb028b126f67a69017b24d6893f11d6e"
+    },
+    {
+      "card_id": "H52-C07",
+      "category": "cost",
+      "title": "No stated fault or reason in the legal record",
+      "index_snippet": "A spouse could no longer state the other spouse's conduct as the legal reason for divorce.",
+      "source_passage": "A spouse who wants in principle to specify the conduct which has led them to seek a divorce, dissolution or legal separation will be unable in future to use a fact to do this.",
+      "source_location": "PDF PAGE 12 — PDF pp. 12-13, paragraph 43",
+      "content_sha256": "c5c234fab669bc801ba02d417571e47ce27870674c127af12e4af4cfa1dac10d"
+    },
+    {
+      "card_id": "H52-C08",
+      "category": "cost",
+      "title": "Loss of contest right",
+      "index_snippet": "will no longer be able to apply to the court to prevent a divorce",
+      "source_passage": "will no longer be able to apply to the court to prevent a divorce",
+      "source_location": "PDF PAGE 13 — PDF p. 13, paragraph 45",
+      "content_sha256": "da04b6a8221788e228c3e01b225eb2d6e07a46ae5107068a49b01c6e4fab8842"
+    },
+    {
+      "card_id": "H52-C09",
+      "category": "uncertainty",
+      "title": "Possible spike in divorce cases after implementation",
+      "index_snippet": "The courts service may receive an unexpectedly large jump in cases after separation periods are removed.",
+      "source_passage": "HMCTS face the risk of an unexpectedly large spike in cases from the removal of the separation period, post implementation.",
+      "source_location": "PDF PAGE 2 — Summary analysis, risks",
+      "content_sha256": "403deeb86fd810773d56a088c1ecbe11bddbddda9dc0851bf18670f68f57e811"
+    },
+    {
+      "card_id": "H52-C10",
+      "category": "alternative",
+      "title": "Administrative divorce process",
+      "index_snippet": "Make the legal system for divorce, dissolution or legal separation an administrative process",
+      "source_passage": "Make the legal system for divorce, dissolution or legal separation an administrative process",
+      "source_location": "PDF PAGE 9 — Option 5",
+      "content_sha256": "98ad0c60f82ce40b344a1ae4d8d4e1fa4b26423a52c407a1c635a2b34b9bbaef"
+    }
+  ]
+}

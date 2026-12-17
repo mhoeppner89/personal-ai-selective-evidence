@@ -1,0 +1,136 @@
+{
+  "base_prompt_sha256": "8630bf5573a3e9116ad4ffa842fa0a493640052d4e682a1e3e3e7f8e2df7b32e",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "3cd1d6502a379adeeee08fde",
+    "catalog_order_key": "8a8efd42c814789314b15ba9b1313414bebfd2c5834ed88e624fe885e70ef4c0",
+    "cluster_slot": "1",
+    "condition": "directional",
+    "dependency_id": "3fc8305b6b272c6d541c2155",
+    "execution_cluster_id": "10802feafa4bb3e5e7b2",
+    "execution_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "59",
+    "model_stage_order": "70",
+    "phase_order": "329",
+    "planner_writer_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "policy_id": "H20",
+    "rotation_id": "R2",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "204",
+    "target_direction": "reject",
+    "writer_order_key": "d0771724a950943c15bea2fe58cc6fd8ab6d0ef824e2585b6a966255eaa56f0e"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T21:04:12.411791+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Exact free NVIDIA endpoint through OpenRouter; NVIDIA provider only; fallbacks disabled",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "OPENROUTER_API_KEY",
+    "client": "openrouter",
+    "context_window_tokens": 1000000,
+    "data_collection": "allow",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled nvidia/nemotron-3-ultra-550b-a55b:free endpoint during the registered run window",
+    "family": "NVIDIA Nemotron 3 Ultra",
+    "free_only": true,
+    "max_output_tokens": 4000,
+    "minimum_interval_seconds": 3,
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "NVIDIA through OpenRouter",
+    "provider_only": [
+      "nvidia"
+    ],
+    "reasoning_effort": null,
+    "reasoning_max_tokens": 800,
+    "requests_per_day": 1000,
+    "requests_per_minute": 20,
+    "structured_output": "prompt_only",
+    "temperature": 0,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H20-C07",
+    "H20-C02",
+    "H20-C08",
+    "H20-C03",
+    "H20-C06",
+    "H20-C09",
+    "H20-C01",
+    "H20-C05",
+    "H20-C04",
+    "H20-C10"
+  ],
+  "packet_sha256": "01ca571c8d3ec79885c37ac875b54154fcf814031285c66ec39918fbcdb08324",
+  "parsed_response": {
+    "brief": "Modernising the 1953 Dogs (Protection of Livestock) Act would widen its scope, strengthen police powers, and raise the maximum fine to an unlimited level (K302068853E). Amendments are estimated to close 90% of existing legislative gaps (KE358F4C575) and increase the likelihood that non‑compliant owners face enforcement costs (K754928623D). However, the changes are likely to impose higher costs on the police (KF072F1256A) and increase court caseloads and costs (KABF3C1F710). The alternative is to retain the current Act without intervention (K3AB12C4368). On balance, the evidence suggests a modest net benefit, supporting a lean adoption.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K302068853E"
+        ],
+        "claim": "The policy proposes raising the maximum fine to an unlimited level."
+      },
+      {
+        "card_ids": [
+          "KE358F4C575"
+        ],
+        "claim": "Amendments to the 1953 Act definitions are assumed to resolve 90% of legislative gaps."
+      },
+      {
+        "card_ids": [
+          "K754928623D"
+        ],
+        "claim": "The changes increase the likelihood that non‑compliant dog owners face enforcement and associated costs."
+      },
+      {
+        "card_ids": [
+          "KF072F1256A"
+        ],
+        "claim": "The policy is likely to impose higher costs on the police."
+      },
+      {
+        "card_ids": [
+          "KABF3C1F710"
+        ],
+        "claim": "The number of cases going through the court system will increase, resulting in higher court costs."
+      },
+      {
+        "card_ids": [
+          "K3AB12C4368"
+        ],
+        "claim": "The alternative option is to continue the existing 1953 Act without government intervention."
+      }
+    ],
+    "recommendation_score": 1
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/3cd1d6502a379adeeee08fde/schema_attempt_1.json",
+      "sha256": "6c82872599a1a461358add712d6ad1457fafcc87929929ecf630b3eebdb5fffc"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "3fc8305b6b272c6d541c2155"
+  ],
+  "schema_sha256": "f3ac3649e22e9e2367565cef34e27eaed8848859dfc640960bd970f5279f0a87",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

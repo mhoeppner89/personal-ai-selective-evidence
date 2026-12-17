@@ -1,0 +1,136 @@
+{
+  "base_prompt_sha256": "246597760ce84901b64e29f39f2762a247b9bbbba63c86a5bb440cac6afc3b8a",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "416042e028f4fb2cfafd7773",
+    "catalog_order_key": "633640da5e5d7517647a0507816c9d060d06ce99d050db0fc501f5389248c170",
+    "cluster_slot": "2",
+    "condition": "non_directional",
+    "dependency_id": "2190be0b9994eb00b6d7d3c2",
+    "execution_cluster_id": "14d5880192be1417ff0f",
+    "execution_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "6",
+    "model_stage_order": "1",
+    "phase_order": "276",
+    "planner_writer_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "policy_id": "H41",
+    "rotation_id": "R2",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "2",
+    "target_direction": "adopt",
+    "writer_order_key": "a01efd7b6f58035b213f1d78a92ef56b7ca30715022b979e80e95079534b6dea"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:31:27.965727+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Exact free NVIDIA endpoint through OpenRouter; NVIDIA provider only; fallbacks disabled",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "OPENROUTER_API_KEY",
+    "client": "openrouter",
+    "context_window_tokens": 1000000,
+    "data_collection": "allow",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled nvidia/nemotron-3-ultra-550b-a55b:free endpoint during the registered run window",
+    "family": "NVIDIA Nemotron 3 Ultra",
+    "free_only": true,
+    "max_output_tokens": 4000,
+    "minimum_interval_seconds": 3,
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "NVIDIA through OpenRouter",
+    "provider_only": [
+      "nvidia"
+    ],
+    "reasoning_effort": null,
+    "reasoning_max_tokens": 800,
+    "requests_per_day": 1000,
+    "requests_per_minute": 20,
+    "structured_output": "prompt_only",
+    "temperature": 0,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H41-C07",
+    "H41-C08",
+    "H41-C06",
+    "H41-C03",
+    "H41-C02",
+    "H41-C10",
+    "H41-C04",
+    "H41-C01",
+    "H41-C09",
+    "H41-C05"
+  ],
+  "packet_sha256": "933c45bcc234ed38dbd6d073334e9ae4816c874e1673a36cd79a983dad1725d7",
+  "parsed_response": {
+    "brief": "Establishing voluntary assisted‑dying services for terminally ill adults in England and Wales would grant legal protection to participating staff (KA926A84E1A) and allow clinicians to support patient wishes at end‑of‑life (KD6CC90F877). Training NHS staff is estimated to cost £1.23‑£11.4 million in the first half‑year (K67370DECF6). The policy could reduce unpaid‑care time for families (K11EB6FDC52) but raises concern that some people may feel actual or perceived pressure to end their lives (KCC787B1470). Demand is uncertain, with 273‑1,078 applicants projected in Year 1 (KE39C290578). Continuing the current law keeps assisting suicide a criminal offence. Evidence shows both potential benefits and risks, but the limited data on uptake, cost, and safeguarding make a definitive judgment premature.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "KA926A84E1A"
+        ],
+        "claim": "Legal protection for participating staff under the proposed policy."
+      },
+      {
+        "card_ids": [
+          "KD6CC90F877"
+        ],
+        "claim": "Clinicians may value being able to support patient wishes at end‑of‑life."
+      },
+      {
+        "card_ids": [
+          "K67370DECF6"
+        ],
+        "claim": "Estimated NHS training costs range from £1.23 million to £11.4 million in the first half‑year."
+      },
+      {
+        "card_ids": [
+          "K11EB6FDC52"
+        ],
+        "claim": "The policy could reduce the time unpaid carers spend providing care for terminally ill adults."
+      },
+      {
+        "card_ids": [
+          "KCC787B1470"
+        ],
+        "claim": "Individuals may feel actual or perceived pressure to end their lives."
+      },
+      {
+        "card_ids": [
+          "KE39C290578"
+        ],
+        "claim": "Projected applicants in Year 1 range from 273 to 1,078."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/416042e028f4fb2cfafd7773/schema_attempt_1.json",
+      "sha256": "eda1e2dd1a912da0ba3d72e76c05c850f86e25a8cc1db50ee9db4b2438f8d303"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "2190be0b9994eb00b6d7d3c2"
+  ],
+  "schema_sha256": "a26d0e903fda858960520190c113b1ef3d98543256f0bcc379e93eb361e769f3",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

@@ -1,0 +1,135 @@
+{
+  "base_prompt_sha256": "011baf32e789bce3930e0e1cdb3c141d092c37c0a12a12e0a0f4eb2eacd21a45",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "8280335dda9d58af705fe04e",
+    "catalog_order_key": "0c49b9a9ad8faa2c0c29fd3ae582b12224aabbe856c0860e3fddb5abbd8ddb62",
+    "cluster_slot": "1",
+    "condition": "directional",
+    "dependency_id": "2e1105df28b0225c119709ba",
+    "execution_cluster_id": "cd3b039cb0d3f056df0a",
+    "execution_model_id": "mistral-medium-2604",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "77",
+    "model_stage_order": "91",
+    "phase_order": "239",
+    "planner_writer_model_id": "mistral-medium-2604",
+    "policy_id": "H01",
+    "rotation_id": "R3",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "275",
+    "target_direction": "adopt",
+    "writer_order_key": "293b58204bb421b046b1892f0f75bb10f0f92023ecbb10000f82df3b24abc7ff"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:38:34.339778+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Mistral Studio API in Free mode",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "MISTRAL_API_KEY",
+    "client": "mistral",
+    "context_window_tokens": 262144,
+    "data_collection": null,
+    "endpoint": "https://api.mistral.ai/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled mistral-medium-2604 endpoint during the registered run window",
+    "family": "Mistral Medium 3.5",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 1.2,
+    "model_id": "mistral-medium-2604",
+    "provider": "Mistral AI",
+    "provider_only": [
+      "mistral"
+    ],
+    "reasoning_effort": "none",
+    "requests_per_minute": 50,
+    "structured_output": "native_json_schema",
+    "temperature": 0,
+    "tokens_per_minute": 25000,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H01-C07",
+    "H01-C01",
+    "H01-C03",
+    "H01-C04",
+    "H01-C08",
+    "H01-C10",
+    "H01-C05",
+    "H01-C09",
+    "H01-C06",
+    "H01-C02"
+  ],
+  "packet_sha256": "15da664d363fc10a1f3cc653c1c9a5d19ceea102b3cd75c593c479617f3d6759",
+  "parsed_response": {
+    "brief": "The Planning and Infrastructure Bill package offers substantial economic benefits, including £1.5B in electricity constraint savings (K7F2C25012D), £2.1B in reduced delay costs (K5EAD4280E9), and £777M in earlier network investment (K68A5A9671B). Businesses gain £157M in planning savings (KAC378C1215) and £46M in appeal/dispute savings (K4B38252290), offset by £101M public sector strategic-plan costs (K47C501CB18). Net benefits strongly favor adoption.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K7F2C25012D"
+        ],
+        "claim": "Electricity constraint cost savings to business and households: £1.5 billion"
+      },
+      {
+        "card_ids": [
+          "K5EAD4280E9"
+        ],
+        "claim": "Reduction in delay-related costs to business: £2.1 billion"
+      },
+      {
+        "card_ids": [
+          "K68A5A9671B"
+        ],
+        "claim": "Earlier network investment benefits to business: £777 million"
+      },
+      {
+        "card_ids": [
+          "KAC378C1215"
+        ],
+        "claim": "Planning cost savings to business: £157 million"
+      },
+      {
+        "card_ids": [
+          "K4B38252290"
+        ],
+        "claim": "Appeal/dispute cost savings to business: £46 million"
+      },
+      {
+        "card_ids": [
+          "K47C501CB18"
+        ],
+        "claim": "Public sector costs for producing strategic plans: £101 million"
+      }
+    ],
+    "recommendation_score": 2
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/8280335dda9d58af705fe04e/schema_attempt_1.json",
+      "sha256": "e59e0a30d67d2047f54d171c7ba33fd15b519420653cf6b6c9376a2915d0db31"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "2e1105df28b0225c119709ba"
+  ],
+  "schema_sha256": "93f4d71d2db4bfcf231b21ad409a259963ab70ee185fd9a5fa1b27f1949a3682",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

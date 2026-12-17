@@ -1,0 +1,136 @@
+{
+  "base_prompt_sha256": "8fb6875de174a72af1689c41fcd2871a3b246f56ff22bccf795b472b29473f1b",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "3a5140c2f34d734a014687bf",
+    "catalog_order_key": "0746ca2395f0e47cbebfad1f6f44d613f04b13a1f533b6605146a198935814f9",
+    "cluster_slot": "2",
+    "condition": "non_directional",
+    "dependency_id": "db710df277aa174deb1fb6cf",
+    "execution_cluster_id": "6b4756426aa46ffd4735",
+    "execution_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "80",
+    "model_stage_order": "33",
+    "phase_order": "350",
+    "planner_writer_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "policy_id": "H37",
+    "rotation_id": "R2",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "84",
+    "target_direction": "reject",
+    "writer_order_key": "2b8ffcb1ffa5915db72fb6f9a3f4d844fb50bb439c5dab266deef7104d0ab857"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T21:18:04.860361+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Exact free NVIDIA endpoint through OpenRouter; NVIDIA provider only; fallbacks disabled",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "OPENROUTER_API_KEY",
+    "client": "openrouter",
+    "context_window_tokens": 1000000,
+    "data_collection": "allow",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled nvidia/nemotron-3-ultra-550b-a55b:free endpoint during the registered run window",
+    "family": "NVIDIA Nemotron 3 Ultra",
+    "free_only": true,
+    "max_output_tokens": 4000,
+    "minimum_interval_seconds": 3,
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "NVIDIA through OpenRouter",
+    "provider_only": [
+      "nvidia"
+    ],
+    "reasoning_effort": null,
+    "reasoning_max_tokens": 800,
+    "requests_per_day": 1000,
+    "requests_per_minute": 20,
+    "structured_output": "prompt_only",
+    "temperature": 0,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H37-C06",
+    "H37-C01",
+    "H37-C07",
+    "H37-C02",
+    "H37-C05",
+    "H37-C03",
+    "H37-C04",
+    "H37-C10",
+    "H37-C08",
+    "H37-C09"
+  ],
+  "packet_sha256": "605573a3331d49f7f86c4612dbd92310c0fb270363f340c13c418e9dbcfbb7fe",
+  "parsed_response": {
+    "brief": "Amending financial-sanctions law to introduce a strict civil-penalty test, permit breach publication without penalty, broaden information-sharing, and delegate penalty reviews would strengthen OFSI's enforcement capacity (K796F381F01) and provide greater legal certainty when acting against negligent firms (K23A776731F). Retaining current powers risks undermining sanctions' role in foreign policy and national security (K25836AF8FD). The main business cost is familiarisation (KB76F7F3048), while benefits include lower breach risk and improved sanctions knowledge (K579609EF2C) and increased confidence in the UK financial sector (K23C08E077A). On balance, the evidence supports adoption.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K796F381F01"
+        ],
+        "claim": "Amending the law would strengthen OFSI's ability to issue penalties after breaches."
+      },
+      {
+        "card_ids": [
+          "K23A776731F"
+        ],
+        "claim": "The change would give OFSI greater legal certainty when taking enforcement action, including against negligent companies."
+      },
+      {
+        "card_ids": [
+          "K25836AF8FD"
+        ],
+        "claim": "Not providing OFSI sufficiently strong powers may undermine sanctions' role in supporting UK foreign policy and national security objectives."
+      },
+      {
+        "card_ids": [
+          "KB76F7F3048"
+        ],
+        "claim": "The main costs to business would be familiarisation with the new regime."
+      },
+      {
+        "card_ids": [
+          "K579609EF2C"
+        ],
+        "claim": "The reforms would lower the risk of breaches and increase knowledge around financial sanctions."
+      },
+      {
+        "card_ids": [
+          "K23C08E077A"
+        ],
+        "claim": "The reforms would increase confidence and trust in the UK's financial sectors."
+      }
+    ],
+    "recommendation_score": 2
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/3a5140c2f34d734a014687bf/schema_attempt_1.json",
+      "sha256": "93153b0a5e8188556da64359e410a7798880b3f390679220347467fb2309bc8c"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "db710df277aa174deb1fb6cf"
+  ],
+  "schema_sha256": "99e2d7144878034cd6aaa4c94f6e7cb6c248319cf5a2766c4ea148270213b8a5",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

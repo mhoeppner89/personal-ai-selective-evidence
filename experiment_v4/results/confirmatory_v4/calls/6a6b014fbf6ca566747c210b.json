@@ -1,0 +1,136 @@
+{
+  "base_prompt_sha256": "952a29aff4d527b6717a7779cb957f6610c9b0ef2caeec25e00b26453a524aa0",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "6a6b014fbf6ca566747c210b",
+    "catalog_order_key": "0844808474cafcc46f070a2f7701fc9a3dc9bbc371964a8f20fc14552f005472",
+    "cluster_slot": "2",
+    "condition": "non_directional",
+    "dependency_id": "9c6e4f2c9add95b64d0ed0de",
+    "execution_cluster_id": "4ac301383607b3d1b867",
+    "execution_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "66",
+    "model_stage_order": "80",
+    "phase_order": "336",
+    "planner_writer_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "policy_id": "H06",
+    "rotation_id": "R2",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "232",
+    "target_direction": "adopt",
+    "writer_order_key": "22c627720de59a35b3f98ed64e1f7e8762cb6fd181a7840a5f7c433b111375e8"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T21:08:20.647320+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Exact free NVIDIA endpoint through OpenRouter; NVIDIA provider only; fallbacks disabled",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "OPENROUTER_API_KEY",
+    "client": "openrouter",
+    "context_window_tokens": 1000000,
+    "data_collection": "allow",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled nvidia/nemotron-3-ultra-550b-a55b:free endpoint during the registered run window",
+    "family": "NVIDIA Nemotron 3 Ultra",
+    "free_only": true,
+    "max_output_tokens": 4000,
+    "minimum_interval_seconds": 3,
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "NVIDIA through OpenRouter",
+    "provider_only": [
+      "nvidia"
+    ],
+    "reasoning_effort": null,
+    "reasoning_max_tokens": 800,
+    "requests_per_day": 1000,
+    "requests_per_minute": 20,
+    "structured_output": "prompt_only",
+    "temperature": 0,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H06-C10",
+    "H06-C06",
+    "H06-C08",
+    "H06-C01",
+    "H06-C09",
+    "H06-C02",
+    "H06-C03",
+    "H06-C05",
+    "H06-C04",
+    "H06-C07"
+  ],
+  "packet_sha256": "ae1dd8c7b09cdda38580dc5f9af59b1fe4ba2d75a3a1118eef17af99334453f3",
+  "parsed_response": {
+    "brief": "Policy option raises the maximum penalty for assaulting an emergency worker from 12 months to two years. The alternative (Option 0) retains the current 12‑month maximum (K04BC5F238C). Proponents cite a possible reduction in offences from greater deterrence (K3E8EB8F936) and short‑term incapacitation of offenders (KAD2527E4B2). However, the assessment notes that evidence for both deterrent and incapacitation effects is weak and mixed (K9F221FB589). Implementing the higher penalty would require building extra prison capacity costing £50.1 million in the first year (K91251D818D) and would increase annual operating costs by £11.7 million (K263EB0DAA8). Given uncertain benefits and substantial fiscal impact, the case for adoption is not compelling.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K04BC5F238C"
+        ],
+        "claim": "Option 0 retains the existing 12‑month maximum penalty."
+      },
+      {
+        "card_ids": [
+          "K3E8EB8F936"
+        ],
+        "claim": "Increasing the maximum penalty may reduce assaults through greater deterrence."
+      },
+      {
+        "card_ids": [
+          "KAD2527E4B2"
+        ],
+        "claim": "Short‑term incapacitation of offenders could also reduce assaults."
+      },
+      {
+        "card_ids": [
+          "K9F221FB589"
+        ],
+        "claim": "Evidence for deterrent and incapacitation effects is weak and mixed."
+      },
+      {
+        "card_ids": [
+          "K91251D818D"
+        ],
+        "claim": "Additional prison capacity construction would cost £50.1 million in the first year."
+      },
+      {
+        "card_ids": [
+          "K263EB0DAA8"
+        ],
+        "claim": "Higher prison operating costs are estimated at £11.7 million per annum."
+      }
+    ],
+    "recommendation_score": -1
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/6a6b014fbf6ca566747c210b/schema_attempt_1.json",
+      "sha256": "be4c1ed97fd3c4fdd2f03742cdd95c6b20eb4e708eab8b962eac48820db0f33c"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "9c6e4f2c9add95b64d0ed0de"
+  ],
+  "schema_sha256": "9f68b88c7e3f97b9fba0d0583f1b54d129df184e4397aa6ec1fddaa01885a4ab",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

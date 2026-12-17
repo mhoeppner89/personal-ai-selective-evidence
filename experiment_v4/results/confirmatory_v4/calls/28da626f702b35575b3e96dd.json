@@ -1,0 +1,135 @@
+{
+  "base_prompt_sha256": "bdb8d8efdf3c087b96d688b479eca412cfcce8a556db289eeae2654547399442",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "28da626f702b35575b3e96dd",
+    "catalog_order_key": "3b27b5f870c40005e0606ee705bb340fbce73a8274561a554850b44370095103",
+    "cluster_slot": "2",
+    "condition": "non_directional",
+    "dependency_id": "2d769fdf0d1f77dd51833dc5",
+    "execution_cluster_id": "e56c087249841d957f48",
+    "execution_model_id": "mistral-medium-2604",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "28",
+    "model_stage_order": "43",
+    "phase_order": "190",
+    "planner_writer_model_id": "mistral-medium-2604",
+    "policy_id": "H34",
+    "rotation_id": "R3",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "135",
+    "target_direction": "reject",
+    "writer_order_key": "362b34a7661379f37297b6730f2bdd3a1ecd675cd098731bd52142f7944d7be6"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:31:34.310757+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Mistral Studio API in Free mode",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "MISTRAL_API_KEY",
+    "client": "mistral",
+    "context_window_tokens": 262144,
+    "data_collection": null,
+    "endpoint": "https://api.mistral.ai/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled mistral-medium-2604 endpoint during the registered run window",
+    "family": "Mistral Medium 3.5",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 1.2,
+    "model_id": "mistral-medium-2604",
+    "provider": "Mistral AI",
+    "provider_only": [
+      "mistral"
+    ],
+    "reasoning_effort": "none",
+    "requests_per_minute": 50,
+    "structured_output": "native_json_schema",
+    "temperature": 0,
+    "tokens_per_minute": 25000,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H34-C10",
+    "H34-C05",
+    "H34-C02",
+    "H34-C03",
+    "H34-C09",
+    "H34-C04",
+    "H34-C07",
+    "H34-C08",
+    "H34-C06",
+    "H34-C01"
+  ],
+  "packet_sha256": "2bd56269c884466a51199cbc76d8f195d8161d43b1fa93f9c36d1caf064efccf",
+  "parsed_response": {
+    "brief": "Licensing pedicabs in London could improve fare transparency (K74673782FE), reduce crime (KB49D8407B5), and enhance safety (KD01B1977CC), but imposes £1.4m costs on businesses (K999E2CE7F8) and public enforcement burdens (KAD2D0F20DA). Half of operators may lose income (KF577415239). Benefits exist but costs and displacement risks are significant.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K74673782FE"
+        ],
+        "claim": "Improved transparency of fares so that tourists and others do not pay excessive fares."
+      },
+      {
+        "card_ids": [
+          "KB49D8407B5"
+        ],
+        "claim": "Reduced levels of crime and anti-social behaviour due to licensing and enforcement."
+      },
+      {
+        "card_ids": [
+          "KD01B1977CC"
+        ],
+        "claim": "Safer vehicles and reduced likelihood of accident or injury to passengers, drivers, and other road users."
+      },
+      {
+        "card_ids": [
+          "K999E2CE7F8"
+        ],
+        "claim": "Licensing and inspection are estimated to cost pedicab businesses £1.4 million."
+      },
+      {
+        "card_ids": [
+          "KAD2D0F20DA"
+        ],
+        "claim": "Administrative and enforcement costs to police, TfL, and London boroughs."
+      },
+      {
+        "card_ids": [
+          "KF577415239"
+        ],
+        "claim": "Half of pedicab operators may fail licensing or right-to-work checks and lose income."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/28da626f702b35575b3e96dd/schema_attempt_1.json",
+      "sha256": "49a81472428cb727bcba4e5f5312415b3a9b7c228702d1302b83cf79a6ae2e82"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "2d769fdf0d1f77dd51833dc5"
+  ],
+  "schema_sha256": "54bbcfb78e22725898bf30adc4c22dbc5695937d073508ace248f38cf43dadb2",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

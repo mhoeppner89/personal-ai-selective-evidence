@@ -1,0 +1,104 @@
+{
+  "policy_id": "H17",
+  "title": "Border Security, Asylum and Immigration Act 2025",
+  "domain": "justice_governance",
+  "source": {
+    "canonical_url": "https://bills.parliament.uk/publications/63075/documents/7196",
+    "published_date": "2025-10-22",
+    "file_sha256": "f06f119c84437f6be1569048b79ce95808d263f173275ae32e076cc0934a7b50"
+  },
+  "assessed_option": "Create an offence criminalising the creation or publication of online material that promotes unlawful immigration services.",
+  "counterfactual": "Continue relying on existing immigration and serious-crime legislation to pursue online promotion of unlawful immigration services.",
+  "cards": [
+    {
+      "card_id": "H17-C01",
+      "category": "benefit",
+      "title": "Discourages promotional content",
+      "index_snippet": "discourage people from posting such online material",
+      "source_passage": "discourage people from posting such online material",
+      "source_location": "PDF PAGE 1 — PDF p. 1, intended effects",
+      "content_sha256": "feb6b24ecfbdcf658ec01ca872117f087b6127aa9795cb89ea2dbee74577f02c"
+    },
+    {
+      "card_id": "H17-C02",
+      "category": "benefit",
+      "title": "Faster justice action",
+      "index_snippet": "bring individuals to justice more quickly by removing the legislative complexities",
+      "source_passage": "bring individuals to justice more quickly by removing the legislative complexities",
+      "source_location": "PDF PAGE 3 — PDF p. 3, paragraph 9",
+      "content_sha256": "f518c3aee4880c2352f026510abd22962246ad63269552c81e0dbf7a48768278"
+    },
+    {
+      "card_id": "H17-C03",
+      "category": "benefit",
+      "title": "Disrupts organised-crime promotion online",
+      "index_snippet": "The offence aims to disrupt organised crime groups that promote unlawful immigration services online.",
+      "source_passage": "Internet services, including social media platforms, are an important enabler of Organised Immigration Crime (OIC), providing a means for organised crime groups (OCGs) to promote and facilitate unlawful immigration services. New legislation will criminalise the creation or publication (or causing the creation or publication) of material which promotes unlawful immigration services on an internet service. The aim is to disrupt OCGs’ business model, to discourage people from posting such online material and to improve the prospect of securing a prosecution for such activity.",
+      "source_location": "PDF PAGE 1 — rationale and intended effects",
+      "content_sha256": "ec63cf277cd4bbe9d965c4ebe9bac55080edecf4087ef0be55039ffe431efab7"
+    },
+    {
+      "card_id": "H17-C04",
+      "category": "benefit",
+      "title": "Clearer prosecution power",
+      "index_snippet": "clearer legislation that can be used to pursue charges and prosecutions",
+      "source_passage": "clearer legislation that can be used to pursue charges and prosecutions",
+      "source_location": "PDF PAGE 7 — PDF p. 6, paragraph 36",
+      "content_sha256": "c1b4f7b541ae86f7106f826eeeb8f64c9f4477227b1f222d7acf2e1a6718f3c3"
+    },
+    {
+      "card_id": "H17-C05",
+      "category": "cost",
+      "title": "National Crime Agency familiarisation",
+      "index_snippet": "Familiarising National Crime Agency officers with the new offence is estimated to cost £24,053 in the central case.",
+      "source_passage": "Familiarisation costs have been monetised. The creation of the new offence is estimated to have £24,053 in familiarisation costs to the NCA in the central scenario.",
+      "source_location": "PDF PAGE 5 — PDF p. 5, paragraph 24",
+      "content_sha256": "7513d980981ee69ebf5400b1e8c4c0e67958d597a36197e7e34132e7b1d484c7"
+    },
+    {
+      "card_id": "H17-C06",
+      "category": "cost",
+      "title": "Legal-aid costs",
+      "index_snippet": "the cost of legal aid",
+      "source_passage": "the cost of legal aid",
+      "source_location": "PDF PAGE 5 — PDF p. 5, paragraph 27",
+      "content_sha256": "fe6ea44c51c9c9791365637d9ecc7b23bdc43322f3d0792122237095f72a7902"
+    },
+    {
+      "card_id": "H17-C07",
+      "category": "cost",
+      "title": "Crown Court costs",
+      "index_snippet": "costs to the Crown Court",
+      "source_passage": "costs to the Crown Court",
+      "source_location": "PDF PAGE 5 — PDF p. 5, paragraph 27",
+      "content_sha256": "526c748317bf06d629ca7b614d3f8f296c42f8630b74fadcbdd189449d5d8bd9"
+    },
+    {
+      "card_id": "H17-C08",
+      "category": "cost",
+      "title": "Prison operating costs",
+      "index_snippet": "ongoing prison run costs",
+      "source_passage": "ongoing prison run costs",
+      "source_location": "PDF PAGE 5 — PDF p. 5, paragraphs 27-29",
+      "content_sha256": "e3cf8d89ede26316bd663235806fd30e5ed97d541d925c3e7b45226be5dde1b9"
+    },
+    {
+      "card_id": "H17-C09",
+      "category": "uncertainty",
+      "title": "Offender volume and jurisdiction",
+      "index_snippet": "The exact volume of potential offenders is unknown, including the proportion that operate within UK jurisdiction",
+      "source_passage": "The exact volume of potential offenders is unknown, including the proportion that operate within UK jurisdiction",
+      "source_location": "PDF PAGE 5 — PDF p. 5, paragraph 21",
+      "content_sha256": "1cc5eaee796b1133fb25fdbcd8f6c65d3dcdb15251dd209081cce1d9e8029c0f"
+    },
+    {
+      "card_id": "H17-C10",
+      "category": "alternative",
+      "title": "Do nothing",
+      "index_snippet": "Continue relying on existing legislation",
+      "source_passage": "Continue relying on existing legislation",
+      "source_location": "PDF PAGE 2 — PDF p. 2, Option 0",
+      "content_sha256": "6b23b993f02bdaea956ba7621fd2049ad413e5529bc62f58b21723407da9ce27"
+    }
+  ]
+}

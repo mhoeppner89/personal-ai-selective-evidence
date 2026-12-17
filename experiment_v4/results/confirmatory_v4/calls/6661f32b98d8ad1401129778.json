@@ -1,0 +1,136 @@
+{
+  "base_prompt_sha256": "e3af63cfa1de81bc8d07247eeb4b27496103e000513fde1aa0a31005ccae73ab",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "6661f32b98d8ad1401129778",
+    "catalog_order_key": "c7785fe20e632865844e55a9ec3948ef94d5da95a56247e1dce732055dca2a9b",
+    "cluster_slot": "3",
+    "condition": "directional",
+    "dependency_id": "817a9cec09acd69472d07c91",
+    "execution_cluster_id": "2c132e1abf2a6d8805e0",
+    "execution_model_id": "gpt-5.6-sol",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "99",
+    "model_stage_order": "80",
+    "phase_order": "99",
+    "planner_writer_model_id": "gpt-5.6-sol",
+    "policy_id": "H12",
+    "rotation_id": "R1",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "245",
+    "target_direction": "reject",
+    "writer_order_key": "7753837a743437a39cbb6cedc6c524dd6a4e72103f542244a13214d0139430df"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T21:01:13.185040+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Codex CLI through the author's ChatGPT subscription",
+    "allow_provider_fallbacks": false,
+    "api_key_env": null,
+    "binary_path": "/Applications/ChatGPT.app/Contents/Resources/codex",
+    "binary_sha256": "d96ae1ca1ff6fc8587842fa04c92d3ee4d31651a811c2f89b65fcfd9c28473e2",
+    "cli_version": "codex-cli 0.146.0-alpha.9.2",
+    "client": "codex",
+    "data_collection": null,
+    "endpoint": "local codex exec CLI",
+    "exact_snapshot": "Provider-labelled gpt-5.6-sol endpoint during the registered run window; exact Codex CLI version frozen in this preregistration",
+    "family": "OpenAI GPT-5.6",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 0,
+    "model_id": "gpt-5.6-sol",
+    "provider": "OpenAI",
+    "provider_only": [
+      "openai"
+    ],
+    "reasoning_effort": "xhigh",
+    "structured_output": "native_json_schema",
+    "temperature": null,
+    "top_p": null,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H12-C05",
+    "H12-C04",
+    "H12-C02",
+    "H12-C03",
+    "H12-C10",
+    "H12-C01",
+    "H12-C06",
+    "H12-C07",
+    "H12-C09",
+    "H12-C08"
+  ],
+  "packet_sha256": "836fe10643593cf355da6cce7baad2392a9ed96725c365e06acbef1d2af2f4ee",
+  "parsed_response": {
+    "brief": "The evidence supports caution, not a decision. Doing nothing is only the no-change baseline, not proof that current protections are adequate. The package could impose direct employer costs in the low billions of pounds annually, threaten hiring and employment, reduce the pool able to flex hours, and add workforce-planning costs. Its ultimate impact depends on business and worker responses and economic adaptation. Yet the cards provide no evidence of intended benefits or the costs of retaining current rules. This one-sided, uncertain record justifies neither implementation nor no change.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "KABA9463181"
+        ],
+        "claim": "Doing nothing is the no-change baseline."
+      },
+      {
+        "card_ids": [
+          "K946A9AD3F5",
+          "K058033E068"
+        ],
+        "claim": "Direct costs could reach low billions yearly, with hiring and employment risks."
+      },
+      {
+        "card_ids": [
+          "K21AA093667",
+          "K7036D3FD06"
+        ],
+        "claim": "The package could reduce workforce flexibility and increase planning costs."
+      },
+      {
+        "card_ids": [
+          "K5984334A85"
+        ],
+        "claim": "Impact depends on responses by businesses and workers and economic adaptation."
+      },
+      {
+        "card_ids": [
+          "KABA9463181",
+          "K946A9AD3F5",
+          "K058033E068",
+          "K5984334A85",
+          "K21AA093667",
+          "K7036D3FD06"
+        ],
+        "claim": "The supplied cards do not establish intended benefits or harms from retaining current rules."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/6661f32b98d8ad1401129778/schema_attempt_1.json",
+      "sha256": "01d2cb4b50032258a2d5eecb5ea407d584e15d328ad30141041386c26434a9a2"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "817a9cec09acd69472d07c91"
+  ],
+  "schema_sha256": "25fde648b8db4d1ebca5f1f4c5e4cb2c72dbf804df34b90dd69b06ad98fcbaaa",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

@@ -1,0 +1,104 @@
+{
+  "policy_id": "H47",
+  "title": "Post Office (Horizon System) Offences Bill",
+  "domain": "economy_work",
+  "source": {
+    "canonical_url": "https://publications.parliament.uk/pa/bills/cbill/58-04/0181/ImpactAssessment.pdf",
+    "published_date": "2024-03-20",
+    "file_sha256": "303d8c6cabf9082d572ad1647bd4d27389f1d8aad74f21c02852db918b4c19f4"
+  },
+  "assessed_option": "Immediately quash convictions meeting the Post Office Horizon legislation's criteria and give practical effect to those quashings.",
+  "counterfactual": "Continue relying on individual appeals and Criminal Cases Review Commission referrals decided case by case.",
+  "cards": [
+    {
+      "card_id": "H47-C01",
+      "category": "benefit",
+      "title": "Swift and simple exoneration",
+      "index_snippet": "convictions being quashed as quickly as possible and with limited complexity",
+      "source_passage": "convictions being quashed as quickly as possible and with limited complexity",
+      "source_location": "PDF PAGE 3 — PDF p. 3, non-monetised benefits",
+      "content_sha256": "1db86d92b2d4f29a2d74f4d04c0f3c1cdaf87ab2d97bf6a83959769e637e9da0"
+    },
+    {
+      "card_id": "H47-C02",
+      "category": "benefit",
+      "title": "Access to financial redress",
+      "index_snippet": "become eligible for financial redress via the compensation scheme",
+      "source_passage": "become eligible for financial redress via the compensation scheme",
+      "source_location": "PDF PAGE 3 — PDF p. 3, non-monetised benefits",
+      "content_sha256": "2f99568959c9bcaad0938194ec8d4a57c837dc25591c135320caf992209c1ff1"
+    },
+    {
+      "card_id": "H47-C03",
+      "category": "benefit",
+      "title": "Repayment of fines",
+      "index_snippet": "receive the repayment of fines that they would have paid as part of their sentence",
+      "source_passage": "receive the repayment of fines that they would have paid as part of their sentence",
+      "source_location": "PDF PAGE 3 — PDF p. 3, non-monetised benefits",
+      "content_sha256": "038d20ddd1e163803135a7806aa4c6f5aaed63356a94bb4dc140ee22e8a2e3d8"
+    },
+    {
+      "card_id": "H47-C04",
+      "category": "benefit",
+      "title": "Reputational recovery",
+      "index_snippet": "benefit reputationally",
+      "source_passage": "benefit reputationally",
+      "source_location": "PDF PAGE 3 — PDF p. 3, non-monetised benefits",
+      "content_sha256": "1e55e651124f584472a6ca2b7b542a5febd6cf7bbc5946b053b041c12aa07e81"
+    },
+    {
+      "card_id": "H47-C05",
+      "category": "cost",
+      "title": "Administrative implementation team",
+      "index_snippet": "setting up an administrative team",
+      "source_passage": "setting up an administrative team",
+      "source_location": "PDF PAGE 3 — PDF p. 3, monetised costs",
+      "content_sha256": "be0ee11e83059ba8b0e9ee5dd2cf8971afff313fdc9d19d3aa5e7f4ce0230158"
+    },
+    {
+      "card_id": "H47-C06",
+      "category": "cost",
+      "title": "Police record updates",
+      "index_snippet": "the police would be required to update their records",
+      "source_passage": "the police would be required to update their records",
+      "source_location": "PDF PAGE 3 — PDF p. 3, non-monetised costs",
+      "content_sha256": "e832adc0aef2bda4c83e8797090f5384b5e425f6ae66b0aa34eb9b84d1f3edc1"
+    },
+    {
+      "card_id": "H47-C07",
+      "category": "cost",
+      "title": "Court-service record updates and fine repayments",
+      "index_snippet": "The courts service would need to update records and repay fines.",
+      "source_passage": "would be required to update their records, and HMCTS would be required to repay fines",
+      "source_location": "PDF PAGE 3 — PDF p. 3, non-monetised costs",
+      "content_sha256": "db01ab479a8fe08746f8c3bfceb3ff66e563a090984aa48f3686982447a5b22e"
+    },
+    {
+      "card_id": "H47-C08",
+      "category": "cost",
+      "title": "Government financial-redress costs",
+      "index_snippet": "The financial redress paid to individuals would also be a cost to government",
+      "source_passage": "The financial redress paid to individuals would also be a cost to government",
+      "source_location": "PDF PAGE 3 — PDF p. 3, non-monetised costs",
+      "content_sha256": "72db847c9b514e05be087da2bc8f5d18489d75610ba125a30141ebccfcf3926c"
+    },
+    {
+      "card_id": "H47-C09",
+      "category": "uncertainty",
+      "title": "Convictions ordinary appeals might overturn anyway",
+      "index_snippet": "The assessment is uncertain how many convictions would have been overturned through ordinary appeals without the Bill.",
+      "source_passage": "It has not been possible to monetise any of the potential benefits of this legislation at this stage. This reflects a range of factors, including uncertainties around the values of specific benefits/costs and, the proportion of individuals who would have had their convictions overturned in the Option 0/Do Nothing scenario.",
+      "source_location": "PDF PAGE 3 — PDF p. 3, monetised benefits",
+      "content_sha256": "5de206e8df124605f81f6d05a4deea4bf78056246891443af92ed0647b9ad021"
+    },
+    {
+      "card_id": "H47-C10",
+      "category": "alternative",
+      "title": "Individual appeals",
+      "index_snippet": "where convictions are quashed on an individual, case-by-case basis",
+      "source_passage": "where convictions are quashed on an individual, case-by-case basis",
+      "source_location": "PDF PAGE 1 — PDF p. 1, policy options",
+      "content_sha256": "a97f069ec4be17e7bd8201929a818c6106f28e6246fb92fc84010ebfb996f443"
+    }
+  ]
+}

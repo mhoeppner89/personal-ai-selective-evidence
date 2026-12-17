@@ -1,0 +1,135 @@
+{
+  "base_prompt_sha256": "e88ee417fef3b7ebd50ee813a989e804543b150247bd25ef67d991971f094544",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "3a3db7f94d231c61c52a757d",
+    "catalog_order_key": "443a465b3cca76aa329a61e413363de97ac11c9c4055264b791788f100a59543",
+    "cluster_slot": "1",
+    "condition": "directional",
+    "dependency_id": "7d682487d3a58ffecc341c38",
+    "execution_cluster_id": "a9d5b6f9a7d2329c47d5",
+    "execution_model_id": "mistral-medium-2604",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "87",
+    "model_stage_order": "29",
+    "phase_order": "249",
+    "planner_writer_model_id": "mistral-medium-2604",
+    "policy_id": "H48",
+    "rotation_id": "R3",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "94",
+    "target_direction": "reject",
+    "writer_order_key": "172cc6a6f40badf16f1f3337495014b8dd6aade661957accb251b79c03660266"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:39:58.702587+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Mistral Studio API in Free mode",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "MISTRAL_API_KEY",
+    "client": "mistral",
+    "context_window_tokens": 262144,
+    "data_collection": null,
+    "endpoint": "https://api.mistral.ai/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled mistral-medium-2604 endpoint during the registered run window",
+    "family": "Mistral Medium 3.5",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 1.2,
+    "model_id": "mistral-medium-2604",
+    "provider": "Mistral AI",
+    "provider_only": [
+      "mistral"
+    ],
+    "reasoning_effort": "none",
+    "requests_per_minute": 50,
+    "structured_output": "native_json_schema",
+    "temperature": 0,
+    "tokens_per_minute": 25000,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H48-C09",
+    "H48-C04",
+    "H48-C07",
+    "H48-C03",
+    "H48-C01",
+    "H48-C10",
+    "H48-C02",
+    "H48-C06",
+    "H48-C05",
+    "H48-C08"
+  ],
+  "packet_sha256": "bd7116310944cf23a2f9e2dc60b39549556a5c3201ef9e436ba533ed7658f9b5",
+  "parsed_response": {
+    "brief": "Creating Great British Railways (GBR) incurs high set-up costs (£200–400M) and public-sector familiarisation costs (£0.43–3.01M), with additional business familiarisation costs (£0.33–2.29M) and public-sector admin costs (£1.97–3.07M). Business impacts are uncertain, depending on GBR’s design and future access decisions. The alternative retains separate passenger and infrastructure bodies under public ownership, avoiding integration but preserving the status quo.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "KF7B7A327B6"
+        ],
+        "claim": "Estimated set-up costs for GBR and the passenger watchdog are £200–400 million."
+      },
+      {
+        "card_ids": [
+          "K6F3BFD16F5"
+        ],
+        "claim": "One-off public-sector familiarisation costs are £0.43–3.01 million."
+      },
+      {
+        "card_ids": [
+          "K379DD8924A"
+        ],
+        "claim": "Business familiarisation costs are estimated at £0.33–2.29 million."
+      },
+      {
+        "card_ids": [
+          "KE625EA5E41"
+        ],
+        "claim": "Public-sector administrative costs are £1.97–3.07 million."
+      },
+      {
+        "card_ids": [
+          "K699B9638B2"
+        ],
+        "claim": "Effects on businesses are uncertain and depend on GBR design and future access decisions."
+      },
+      {
+        "card_ids": [
+          "K02064FA402"
+        ],
+        "claim": "The alternative option keeps passenger services and infrastructure management in separate organisations under public ownership."
+      }
+    ],
+    "recommendation_score": -1
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/3a3db7f94d231c61c52a757d/schema_attempt_1.json",
+      "sha256": "5dc7db7c79fc32d667656d6d32ef0b0f1a828063e9af0a6b73e9cd86ba8b4e39"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "7d682487d3a58ffecc341c38"
+  ],
+  "schema_sha256": "37cfdafb02f0bc2d7dfa5e1493c06e2d24f83562e84fc23f1d3424657ee4de85",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

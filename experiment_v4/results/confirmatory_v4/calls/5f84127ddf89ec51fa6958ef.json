@@ -1,0 +1,136 @@
+{
+  "base_prompt_sha256": "e090f231e7a9cbcfab07cf3c331d0804f9cfa924760d5a6a830e5c503fbfc56c",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "5f84127ddf89ec51fa6958ef",
+    "catalog_order_key": "194479aa22d10124af529d43108e1360eb3b53a0fb55920bd99182de934016de",
+    "cluster_slot": "1",
+    "condition": "directional",
+    "dependency_id": "137179c050d25ee94441dbf7",
+    "execution_cluster_id": "0c6f56e6c7ae0d2c906d",
+    "execution_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "25",
+    "model_stage_order": "107",
+    "phase_order": "295",
+    "planner_writer_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "policy_id": "H42",
+    "rotation_id": "R2",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "319",
+    "target_direction": "reject",
+    "writer_order_key": "0ee11a35e69813b08b63a179b99ed565b2d5abc7e4b54e0d217caec04de9c462"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:42:46.078603+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Exact free NVIDIA endpoint through OpenRouter; NVIDIA provider only; fallbacks disabled",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "OPENROUTER_API_KEY",
+    "client": "openrouter",
+    "context_window_tokens": 1000000,
+    "data_collection": "allow",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled nvidia/nemotron-3-ultra-550b-a55b:free endpoint during the registered run window",
+    "family": "NVIDIA Nemotron 3 Ultra",
+    "free_only": true,
+    "max_output_tokens": 4000,
+    "minimum_interval_seconds": 3,
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "NVIDIA through OpenRouter",
+    "provider_only": [
+      "nvidia"
+    ],
+    "reasoning_effort": null,
+    "reasoning_max_tokens": 800,
+    "requests_per_day": 1000,
+    "requests_per_minute": 20,
+    "structured_output": "prompt_only",
+    "temperature": 0,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H42-C04",
+    "H42-C07",
+    "H42-C05",
+    "H42-C08",
+    "H42-C10",
+    "H42-C02",
+    "H42-C06",
+    "H42-C01",
+    "H42-C03",
+    "H42-C09"
+  ],
+  "packet_sha256": "05a92e5422d37b06821ebc684ee6f15363c35a87b4ea51aba0bbbfc25872db04",
+  "parsed_response": {
+    "brief": "Modernising lasting powers of attorney would introduce earlier registration, digital and paper routes, identity checks, wider objections and allow Chartered Legal Executives to certify copies. The assessment identifies significant costs: identity verification projected at £7.3 million annually (K2C313BD462), staff and time expenses to build and run manual checks (K9644CAB90A), communications spending to raise awareness (K703D98C7D2), and extra Court of Protection fees if identities cannot be verified (K5706113370). The do‑nothing baseline (K86BFB18B7D) carries no new costs, while future application volumes are uncertain due to pandemic volatility (KD660FD43A7). No quantified benefits are presented, making the net impact unclear.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K86BFB18B7D"
+        ],
+        "claim": "Modernising LPAs would introduce earlier registration, digital and paper routes, identity checks, wider objections and allow Chartered Legal Executives to certify copies."
+      },
+      {
+        "card_ids": [
+          "K2C313BD462"
+        ],
+        "claim": "Identity verification is projected to cost £7.3 million per year, including a non‑digital alternative."
+      },
+      {
+        "card_ids": [
+          "K9644CAB90A"
+        ],
+        "claim": "Staff and time costs are required to create the system and carry out manual checks."
+      },
+      {
+        "card_ids": [
+          "K703D98C7D2"
+        ],
+        "claim": "Communications activity to raise awareness will incur costs."
+      },
+      {
+        "card_ids": [
+          "K5706113370"
+        ],
+        "claim": "If an identity cannot be verified, the donor may face extra Court of Protection time and fees."
+      },
+      {
+        "card_ids": [
+          "KD660FD43A7"
+        ],
+        "claim": "Future LPA application volumes are uncertain because the pandemic introduced volatility into forecasts."
+      }
+    ],
+    "recommendation_score": -1
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/5f84127ddf89ec51fa6958ef/schema_attempt_1.json",
+      "sha256": "ecbdad7f1465a3fb2add0dbc18fa01f27088eea6c024d670d0a40c0be3c83f2d"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "137179c050d25ee94441dbf7"
+  ],
+  "schema_sha256": "788d1e8369dfa64d91e97456d8af4d7e6de8ad3dfb227d8064e27e29d0cc84c0",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

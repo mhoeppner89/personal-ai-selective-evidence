@@ -1,0 +1,136 @@
+{
+  "base_prompt_sha256": "c9884217c8c5a19ece092a19569cb84b5af806399aa9a1b0a1c612022702c314",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "af857863e552789239803985",
+    "catalog_order_key": "4af457a57e130964ac25ff21221e30c04253ff96afa479a136189cfe083d297b",
+    "cluster_slot": "2",
+    "condition": "directional",
+    "dependency_id": "8a671b8dc7b529441291033b",
+    "execution_cluster_id": "041e839efe35cab9fb82",
+    "execution_model_id": "gpt-5.6-sol",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "8",
+    "model_stage_order": "8",
+    "phase_order": "8",
+    "planner_writer_model_id": "gpt-5.6-sol",
+    "policy_id": "H11",
+    "rotation_id": "R1",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "19",
+    "target_direction": "reject",
+    "writer_order_key": "9eb9e5c2805018807e06554863f75eba63bc7f70737c0b3362540aa4bf87555a"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:29:30.114523+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Codex CLI through the author's ChatGPT subscription",
+    "allow_provider_fallbacks": false,
+    "api_key_env": null,
+    "binary_path": "/Applications/ChatGPT.app/Contents/Resources/codex",
+    "binary_sha256": "d96ae1ca1ff6fc8587842fa04c92d3ee4d31651a811c2f89b65fcfd9c28473e2",
+    "cli_version": "codex-cli 0.146.0-alpha.9.2",
+    "client": "codex",
+    "data_collection": null,
+    "endpoint": "local codex exec CLI",
+    "exact_snapshot": "Provider-labelled gpt-5.6-sol endpoint during the registered run window; exact Codex CLI version frozen in this preregistration",
+    "family": "OpenAI GPT-5.6",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 0,
+    "model_id": "gpt-5.6-sol",
+    "provider": "OpenAI",
+    "provider_only": [
+      "openai"
+    ],
+    "reasoning_effort": "xhigh",
+    "structured_output": "native_json_schema",
+    "temperature": null,
+    "top_p": null,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H11-C02",
+    "H11-C03",
+    "H11-C10",
+    "H11-C07",
+    "H11-C01",
+    "H11-C06",
+    "H11-C05",
+    "H11-C04",
+    "H11-C08",
+    "H11-C09"
+  ],
+  "packet_sha256": "8dbd93f88657f6113399e55992ea972f78c150d526f3ba243ca3eae4b648c843",
+  "parsed_response": {
+    "brief": "Evidence is insufficient to prefer statutory powers over no legislative change. The required service levels have not been established, so the policy’s practical effects cannot be assessed [KBA46819C0D]. The cards identify higher operating costs for companies [K24DD1D40E4], government enforcement and court-administration costs [K24B945DAEB], and one-off familiarisation costs of £0.13 million for unions [K6679143BEC] and £4.3 million for employment businesses [K43DCDAFF72]. The alternative retains voluntary minimum-service derogations without legislation [K337917E524]. None of the supplied evidence quantifies improved service continuity or compares benefits with these costs. Further specification and evidence are needed before choosing statutory powers.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "KBA46819C0D"
+        ],
+        "claim": "Required minimum service levels have not been established."
+      },
+      {
+        "card_ids": [
+          "K24DD1D40E4",
+          "K24B945DAEB"
+        ],
+        "claim": "The policy would increase company operating costs and create government enforcement and court-administration costs."
+      },
+      {
+        "card_ids": [
+          "K6679143BEC",
+          "K43DCDAFF72"
+        ],
+        "claim": "One-off familiarisation costs are £0.13 million for unions and £4.3 million for employment businesses."
+      },
+      {
+        "card_ids": [
+          "K337917E524"
+        ],
+        "claim": "No legislative change would retain voluntary minimum-service derogations."
+      },
+      {
+        "card_ids": [
+          "K24B945DAEB",
+          "K24DD1D40E4",
+          "K6679143BEC",
+          "K43DCDAFF72",
+          "K337917E524",
+          "KBA46819C0D"
+        ],
+        "claim": "The supplied cards do not establish quantified benefits sufficient to compare with identified costs."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/af857863e552789239803985/schema_attempt_1.json",
+      "sha256": "d9da7c7ae289d2b28402fa7f7756eb06ceb6ab6bfc0802be1f8ffcda5aeca6a0"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "8a671b8dc7b529441291033b"
+  ],
+  "schema_sha256": "31948b8515c3eac96a2117ae95484f3eecaad7d8da7ecfba9b40bb1f108ba192",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

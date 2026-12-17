@@ -1,0 +1,104 @@
+{
+  "policy_id": "H31",
+  "title": "Public Authorities (Fraud, Error and Recovery) Act 2025",
+  "domain": "health_social",
+  "source": {
+    "canonical_url": "https://publications.parliament.uk/pa/bills/cbill/59-01/0167/ImpactAssessment.pdf",
+    "published_date": "2025-01-22",
+    "file_sha256": "2bc1114d7ebd429ca1d0693a210954109a6e69b8f107926f80f7b17a0b34a9bb"
+  },
+  "assessed_option": "Implement the Bill's coordinated Department for Work and Pensions and Public Sector Fraud Authority powers for benefit verification, information gathering, search and seizure, penalties, investigation, oversight, and recovery of public money.",
+  "counterfactual": "Continue using the existing limited verification, investigation, enforcement, and debt-recovery powers without the Bill.",
+  "cards": [
+    {
+      "card_id": "H31-C01",
+      "category": "benefit",
+      "title": "More accurate benefit payments",
+      "index_snippet": "The Department for Work and Pensions could correct wrongly paid claims sooner, preventing large debts from building up.",
+      "source_passage": "The EVM will help DWP identify claims which may be being incorrectly paid when those cases have breached capital and abroad rules. This will allow DWP to correct such claims quickly, preventing claimants accruing large debts, particularly in cases of claimant error.",
+      "source_location": "PDF PAGE 15 — Table 2, claimant impact",
+      "content_sha256": "a2a65ed7ec01a5b6875b25868c6cfd21187ab13452dbe5774c96e2ab226e2d63"
+    },
+    {
+      "card_id": "H31-C02",
+      "category": "benefit",
+      "title": "Benefit-overpayment savings",
+      "index_snippet": "The eligibility checks are expected to save the Department for Work and Pensions about £500 million per year after full rollout.",
+      "source_passage": "The measure is expected to generate around £900m in Annually Managed Expenditure (AME) savings for DWP over the next five years (up to 2029/30), and around £500m per year once full rollout is reached the same year.",
+      "source_location": "PDF PAGE 16 — Table 2, government impact",
+      "content_sha256": "22c1dc736c7ef048e589dcb745920c5248f460b3fed4e5353bcc00b32a2d59d1"
+    },
+    {
+      "card_id": "H31-C03",
+      "category": "benefit",
+      "title": "Additional debt recovery",
+      "index_snippet": "The Department for Work and Pensions estimates that the new debt powers would recover an additional £2.4 billion.",
+      "source_passage": "The department estimates additional recoveries of £2.4bn (nominal cash value) over the period.",
+      "source_location": "PDF PAGE 17 — Table 3, government impact",
+      "content_sha256": "1f17b3996674ceeafbcaccd5c2302da5917d50213159e19c0f7b59946f9d6efe"
+    },
+    {
+      "card_id": "H31-C04",
+      "category": "benefit",
+      "title": "Savings from fraud investigations",
+      "index_snippet": "The information powers are expected to support fraud investigations and save the department £4 million per year.",
+      "source_passage": "measure as it will support counter-fraud investigations generating an estimated £4m in departmental savings per annum at steady state.",
+      "source_location": "PDF PAGE 18 — Table 4, summary and government impact",
+      "content_sha256": "cbfe4fc44a55581bf84af6772688d0f911ce214f48feca3ba9ac33ce7ce7dee3"
+    },
+    {
+      "card_id": "H31-C05",
+      "category": "cost",
+      "title": "Information-request costs to business",
+      "index_snippet": "About 2,040 extra information requests per year are estimated to cost businesses £80,000 annually.",
+      "source_passage": "This is estimated to be an additional 2,040 information requests per year and a cost of approximately £40 per request, in steady state (2028 onwards). This results in annual costs to business worth £80,000 in steady state and an EANDCB of £56,000.",
+      "source_location": "PDF PAGE 18 — Table 4, third-party impact",
+      "content_sha256": "811d590dccfdd573657eb8b9eca5dd1030dac15aee8c0d3ccd346b8a86cd0f01"
+    },
+    {
+      "card_id": "H31-C06",
+      "category": "cost",
+      "title": "Digital-platform costs",
+      "index_snippet": "The digital platform for sending and receiving information requests is estimated to cost £530,000 per year to maintain.",
+      "source_passage": "Enabling information requests to be made and retrieved digitally will require investment into a digital platform and ongoing maintenance costs. DWP does not anticipate a need for any additional resources within fraud investigation teams such as staffing resources as existing information gathering processes are already in place. Ongoing costs have been modelled at £530,000 per year from 2027/28 onwards.",
+      "source_location": "PDF PAGE 18 — Table 4, government impact",
+      "content_sha256": "7e877136da7e6a932b5eeb7bfef17dcbd5b796d569b5eb13571093e92497ac58"
+    },
+    {
+      "card_id": "H31-C07",
+      "category": "cost",
+      "title": "Eligibility-verification operating costs",
+      "index_snippet": "Staffing, systems, checks, investigations, and decisions are estimated to cost the department about £420 million from 2024–25 to 2033–34.",
+      "source_passage": "Implementation requires the recruitment, reallocation, and training of staff for DWP to build systems and act on the data provided, and, where required, compliance activity or fraud investigation, and decision making. The department requires current and additional FTE to operate the policy, costs totalling around £420m from 24/25 to 33/34.",
+      "source_location": "PDF PAGE 37 — Eligibility Verification summary, monetised costs",
+      "content_sha256": "c4222d7cee06236ea28697652ce56c2e5dd1b18398d99159d539b026152f9d1a"
+    },
+    {
+      "card_id": "H31-C08",
+      "category": "cost",
+      "title": "Financial-institution transition and maintenance costs",
+      "index_snippet": "Banks and other financial institutions may face costs to learn the rules, set up digital processes, handle requests, and maintain their systems.",
+      "source_passage": "Banks and Financial Institutions may face transition and on-going costs. Transition costs include familiarisation (understanding requirements) and set-up costs (setting up a digital process). On-going costs include any labour cost associated with processing requests or costs associated with maintaining digital infrastructure.",
+      "source_location": "PDF PAGE 37 — Eligibility Verification summary, non-monetised costs",
+      "content_sha256": "4f2d23470076e2df0fd69ee35700363fcf8d95c04094ab943916f14737c396fc"
+    },
+    {
+      "card_id": "H31-C09",
+      "category": "uncertainty",
+      "title": "Financial-institution implementation costs",
+      "index_snippet": "The costs to banks and other financial institutions cannot yet be estimated reliably because the operating process is still being tested.",
+      "source_passage": "These costs are not monetised within this IA, as costs are dependent on implementation of a test and learn process, so a robust assessment cannot be made due to current legislation limitations.",
+      "source_location": "PDF PAGE 37 — Eligibility Verification summary, non-monetised costs",
+      "content_sha256": "32f91508fac59e8d82aa0faf28cbe9d0719f1ac69d742d58757c05d56c7b257b"
+    },
+    {
+      "card_id": "H31-C10",
+      "category": "alternative",
+      "title": "Do nothing",
+      "index_snippet": "Make no new government intervention and allow fraud, error, and debt to continue under current rules.",
+      "source_passage": "Option 0: ‘Do-nothing’, no new government intervention. Likely that fraud, error and debt will continue to grow under this option so has been ruled out.",
+      "source_location": "PDF PAGE 36 — Eligibility Verification options",
+      "content_sha256": "e96742a65bbc0a961caf7c7931f0301ae0c4bf6166e296f62df3347a60d92e5c"
+    }
+  ]
+}

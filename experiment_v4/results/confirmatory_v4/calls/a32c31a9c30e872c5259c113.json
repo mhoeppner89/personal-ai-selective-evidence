@@ -1,0 +1,136 @@
+{
+  "base_prompt_sha256": "f6b1e3c1e2c74a54447e394c8debe1d240d12394aef7af4f25a632413095499a",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "a32c31a9c30e872c5259c113",
+    "catalog_order_key": "2fb39963e6235d815e0514c0a3d457974b7f352636f733d1e80ae059e6b3f469",
+    "cluster_slot": "1",
+    "condition": "directional",
+    "dependency_id": "159174a48c2ff47f3c14e4d1",
+    "execution_cluster_id": "2de3cbac1ca13fbf7613",
+    "execution_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "95",
+    "model_stage_order": "62",
+    "phase_order": "365",
+    "planner_writer_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "policy_id": "H04",
+    "rotation_id": "R2",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "177",
+    "target_direction": "adopt",
+    "writer_order_key": "ce4b58fa4064f0e8ef0c35268567f0f5a5aaa13d0720cbb6c298e372781ccd92"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T21:27:20.390647+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Exact free NVIDIA endpoint through OpenRouter; NVIDIA provider only; fallbacks disabled",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "OPENROUTER_API_KEY",
+    "client": "openrouter",
+    "context_window_tokens": 1000000,
+    "data_collection": "allow",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled nvidia/nemotron-3-ultra-550b-a55b:free endpoint during the registered run window",
+    "family": "NVIDIA Nemotron 3 Ultra",
+    "free_only": true,
+    "max_output_tokens": 4000,
+    "minimum_interval_seconds": 3,
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "NVIDIA through OpenRouter",
+    "provider_only": [
+      "nvidia"
+    ],
+    "reasoning_effort": null,
+    "reasoning_max_tokens": 800,
+    "requests_per_day": 1000,
+    "requests_per_minute": 20,
+    "structured_output": "prompt_only",
+    "temperature": 0,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H04-C03",
+    "H04-C06",
+    "H04-C02",
+    "H04-C04",
+    "H04-C01",
+    "H04-C10",
+    "H04-C05",
+    "H04-C07",
+    "H04-C09",
+    "H04-C08"
+  ],
+  "packet_sha256": "8010db47e088b337f255f70f405815e7456eec909f90c086d6dfe30d375e08c6",
+  "parsed_response": {
+    "brief": "The Financial Services and Markets Bill proposes to replace retained EU rules with a new regulatory framework intended to boost sector resilience, improve consumer and business outcomes, increase transparency and innovation, and lower administrative and transaction costs (K59F591F6DF, K73A331CCC6, K04E7C04B39, K6CB019510B). The impact assessment measures these effects against a ‘do nothing’ baseline (KA1D47D2E95) and acknowledges that the ultimate business impact will depend on later legislation and regulator decisions (K54C97377CC). While the stated objectives are positive, the evidence presented is limited to high‑level summaries and does not quantify net benefits or risks. Consequently, there is insufficient evidence to recommend adoption or rejection at this stage.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K59F591F6DF"
+        ],
+        "claim": "The Bill aims to increase the resilience of the financial services sector."
+      },
+      {
+        "card_ids": [
+          "K73A331CCC6"
+        ],
+        "claim": "It seeks to improve outcomes for consumers and businesses."
+      },
+      {
+        "card_ids": [
+          "K04E7C04B39"
+        ],
+        "claim": "It promises increased transparency and innovation."
+      },
+      {
+        "card_ids": [
+          "KA1D47D2E95"
+        ],
+        "claim": "Impacts are assessed against a ‘do nothing’ baseline."
+      },
+      {
+        "card_ids": [
+          "K54C97377CC"
+        ],
+        "claim": "Ultimate impact on businesses will depend on subsequent legislation and regulations."
+      },
+      {
+        "card_ids": [
+          "K6CB019510B"
+        ],
+        "claim": "The package intends to reduce administrative or transactional costs where relevant."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/a32c31a9c30e872c5259c113/schema_attempt_1.json",
+      "sha256": "beb246375b0f412c82b1848d4875393faa9ce030766a6676688de8bb2dcb30a6"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "159174a48c2ff47f3c14e4d1"
+  ],
+  "schema_sha256": "0ffda8721b4d572d29c9ec1d81609bcf50691d5eea8d1412f214abc2d30a5601",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

@@ -1,0 +1,104 @@
+{
+  "policy_id": "H03",
+  "title": "Animal Welfare (Import of Dogs, Cats and Ferrets) Act",
+  "domain": "environment_energy",
+  "source": {
+    "canonical_url": "https://publications.parliament.uk/pa/bills/cbill/59-01/0028/IA.pdf",
+    "published_date": "2025-05-13",
+    "file_sha256": "459f37fd18b330b66a1826c1a7589887dfa0eae138b505bb6b059abe98b2e727"
+  },
+  "assessed_option": "Tighten non-commercial pet-travel limits and owner-movement rules, and create powers requiring restrictions on underage, mutilated, and heavily pregnant dogs and cats with stronger enforcement.",
+  "counterfactual": "Keep the current commercial and non-commercial pet-movement rules.",
+  "cards": [
+    {
+      "card_id": "H03-C01",
+      "category": "benefit",
+      "title": "Identify disguised commercial imports",
+      "index_snippet": "Improved identification by enforcers of commercial imports disguised as non-commercial movements",
+      "source_passage": "Improved identification by enforcers of commercial imports disguised as non-commercial movements",
+      "source_location": "PDF PAGE 6 — Summary analysis, non-monetised benefits",
+      "content_sha256": "ef9f04d4dade8ec536f87beb4b5b5010b781d59001869f563ff43a0055280ca2"
+    },
+    {
+      "card_id": "H03-C02",
+      "category": "benefit",
+      "title": "Reduce consumer health and welfare risk",
+      "index_snippet": "Reduced risk to domestic consumers of purchasing pets with health and welfare issues",
+      "source_passage": "Reduced risk to domestic consumers of purchasing pets with health and welfare issues",
+      "source_location": "PDF PAGE 6 — Summary analysis, non-monetised benefits",
+      "content_sha256": "c330500e3a05b079346d19960a29be8ac72371cd01a06785515b931c18bf511d"
+    },
+    {
+      "card_id": "H03-C03",
+      "category": "benefit",
+      "title": "Increase import transparency",
+      "index_snippet": "Increased transparency in the pet import sector by ensuring correct import regime is used",
+      "source_passage": "Increased transparency in the pet import sector by ensuring correct import regime is used",
+      "source_location": "PDF PAGE 6 — Summary analysis, non-monetised benefits",
+      "content_sha256": "a7c9e901f1777c8d77294cc74f1b3bd2093ca21d8b129c883c2a4ec8bebc8711"
+    },
+    {
+      "card_id": "H03-C04",
+      "category": "benefit",
+      "title": "Support domestic sellers and rehoming centres",
+      "index_snippet": "Indirect benefit of profits for domestic breeders, sellers and rehoming centres",
+      "source_passage": "Indirect benefit of profits for domestic breeders, sellers and rehoming centres",
+      "source_location": "PDF PAGE 6 — Summary analysis, non-monetised benefits",
+      "content_sha256": "904bdb902f687f2ca7d3cbcb4c2b4f098f56f27f3075923b32a3b168c8002610"
+    },
+    {
+      "card_id": "H03-C05",
+      "category": "cost",
+      "title": "Government enforcement costs",
+      "index_snippet": "increased enforcement costs for Government due to a temporary increase in non-compliant cases",
+      "source_passage": "increased enforcement costs for Government due to a temporary increase in non-compliant cases",
+      "source_location": "PDF PAGE 5 — Summary analysis, non-monetised costs",
+      "content_sha256": "56bddabacd4c8bf8bcb5fe0517d095786de6e924af9b08556e0c660a23a97e2b"
+    },
+    {
+      "card_id": "H03-C06",
+      "category": "cost",
+      "title": "Lost importer income",
+      "index_snippet": "Cost (loss of income) to GB importers",
+      "source_passage": "Cost (loss of income) to GB importers",
+      "source_location": "PDF PAGE 5 — Summary analysis, non-monetised costs",
+      "content_sha256": "e047129bb0b103706a6110ed06f42442d491ff6a71cca95f61fdd830ac8f2bd5"
+    },
+    {
+      "card_id": "H03-C07",
+      "category": "cost",
+      "title": "Lower prices for older animals",
+      "index_snippet": "sell puppies and kittens at a lower price as older puppies may be less desirable",
+      "source_passage": "sell puppies and kittens at a lower price as older puppies may be less desirable",
+      "source_location": "PDF PAGE 5 — Summary analysis, non-monetised costs",
+      "content_sha256": "c3fcf0b0b572b5933e5bb3a4d32ed02e4b6bda5d32a2a25aee9d71418c58cc5f"
+    },
+    {
+      "card_id": "H03-C08",
+      "category": "cost",
+      "title": "Higher animal-rearing costs",
+      "index_snippet": "additional cost for breeders keeping puppies and kittens to 6 months instead of 15 weeks is £235 and £168 respectively",
+      "source_passage": "additional cost for breeders keeping puppies and kittens to 6 months instead of 15 weeks is £235 and £168 respectively",
+      "source_location": "PDF PAGE 6 — Summary analysis, assumptions",
+      "content_sha256": "4d347243b4d33fe72143532ddc6744f691cd7fcaa46f0aedc04ea07dba860007"
+    },
+    {
+      "card_id": "H03-C09",
+      "category": "uncertainty",
+      "title": "Current non-compliance rate",
+      "index_snippet": "We do not hold complete data on the proportion of current imports which are non-compliant",
+      "source_passage": "We do not hold complete data on the proportion of current imports which are non-compliant",
+      "source_location": "PDF PAGE 11 — Data limitations",
+      "content_sha256": "1cd56fc9e3168f8fd7d0664cfd39a59a65d0fb02f30162f0fc4e1223d24aa801"
+    },
+    {
+      "card_id": "H03-C10",
+      "category": "alternative",
+      "title": "Do nothing",
+      "index_snippet": "Do nothing •",
+      "source_passage": "Do nothing •",
+      "source_location": "PDF PAGE 3 — page 3, Option 0",
+      "content_sha256": "923658b10eabef878a8ed52a966689c3922f61485599b5ae546e066c12184b9e"
+    }
+  ]
+}

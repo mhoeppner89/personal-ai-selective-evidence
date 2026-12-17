@@ -1,0 +1,112 @@
+{
+  "base_prompt_sha256": "0c5e7d7f97efc45f0c269c900c1dac8ff3406077e7027d34287aa22576fbe8b6",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "7d58b3df340c1d8ab0c3431b",
+    "catalog_order_key": "b73c1cacdc4728a4f636149fbb6d54e451d94a0db4c03bd7c2bbaaae94c70fc7",
+    "cluster_slot": "1",
+    "condition": "directional",
+    "dependency_id": "99b3d9e4ede6234fd738195d",
+    "execution_cluster_id": "eea9574a6d84ba9a1523",
+    "execution_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "77",
+    "model_stage_order": "30",
+    "phase_order": "347",
+    "planner_writer_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "policy_id": "H15",
+    "rotation_id": "R2",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "77",
+    "target_direction": "adopt",
+    "writer_order_key": "3a08a775e3a4c4b588d4cf1b2acc3d8cc727c011e86f0dca2412fb7fd1a61f0f"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T21:16:18.016327+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Exact free NVIDIA endpoint through OpenRouter; NVIDIA provider only; fallbacks disabled",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "OPENROUTER_API_KEY",
+    "client": "openrouter",
+    "context_window_tokens": 1000000,
+    "data_collection": "allow",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled nvidia/nemotron-3-ultra-550b-a55b:free endpoint during the registered run window",
+    "family": "NVIDIA Nemotron 3 Ultra",
+    "free_only": true,
+    "max_output_tokens": 4000,
+    "minimum_interval_seconds": 3,
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "NVIDIA through OpenRouter",
+    "provider_only": [
+      "nvidia"
+    ],
+    "reasoning_effort": null,
+    "reasoning_max_tokens": 800,
+    "requests_per_day": 1000,
+    "requests_per_minute": 20,
+    "structured_output": "prompt_only",
+    "temperature": 0,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H15-C10",
+    "H15-C02",
+    "H15-C04",
+    "H15-C03",
+    "H15-C07",
+    "H15-C08",
+    "H15-C09",
+    "H15-C05",
+    "H15-C01",
+    "H15-C06"
+  ],
+  "packet_sha256": "bac1c3befcde41036928e0e3a99db83770a9463b0b5eea21df4bb8f362adb24e",
+  "parsed_response": {
+    "brief": "The proposed UK Bill of Rights would replace the Human Rights Act 1998 while keeping the European Convention framework. Potential benefits include a permission stage that could cut litigation costs for public authorities (KDF0C3D4FFC), easier sourcing for journalists if informants feel more protected (KCE4CDF7CF1), broader freedom of speech and public debate (KA62321444B), and avoided prison, housing and benefit costs if deportations of foreign national offenders rise (K049DE52B5D). However, transitional implementation and training costs will affect courts, public bodies, businesses and charities (K25D8F056A9), and there are uncertainties about how individuals and authorities will change behavior (KAEFDA6884A). The net impact remains unclear.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "KDF0C3D4FFC",
+          "K25D8F056A9",
+          "KAEFDA6884A",
+          "KCE4CDF7CF1",
+          "KA62321444B",
+          "K049DE52B5D"
+        ],
+        "claim": "The reform may reduce litigation costs for public authorities, impose transitional implementation costs, create behavioral uncertainties, ease journalist sourcing, enhance freedom of speech, and potentially lower public costs from increased deportations."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/7d58b3df340c1d8ab0c3431b/schema_attempt_1.json",
+      "sha256": "149a806c825b45361dbefc7eb7b9c1637022d6b09edc9b898fb627c565c7b0e0"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "99b3d9e4ede6234fd738195d"
+  ],
+  "schema_sha256": "db33d3b846393dca586531b768df7c33fac9464421052ec8672ff35ee9aa456a",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "persistent_invalid",
+  "transport_failures": [],
+  "validation_errors": [
+    "$.claim_sources[0].claim: string exceeds 240 characters"
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "base_prompt_sha256": "a8c5b593814e98cd0d410aadf3b88010968bc707b30bc83db02b76f96aa4be35",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "8f1520e9f109af926bdc565e",
+    "catalog_order_key": "a5a36214d2ac27e8c6563a8defe3945801e6839969744b46b85bfb1276e4fc13",
+    "cluster_slot": "1",
+    "condition": "directional",
+    "dependency_id": "963aba6fff26d056a28487ec",
+    "execution_cluster_id": "25f2a10c6b40061a09f4",
+    "execution_model_id": "gpt-5.6-sol",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "67",
+    "model_stage_order": "95",
+    "phase_order": "67",
+    "planner_writer_model_id": "gpt-5.6-sol",
+    "policy_id": "H02",
+    "rotation_id": "R1",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "288",
+    "target_direction": "reject",
+    "writer_order_key": "e9cbb57081e67e22bbaa2dd7af13aac64265bd91dde82728e85e33313d1da9a4"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:49:28.637961+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Codex CLI through the author's ChatGPT subscription",
+    "allow_provider_fallbacks": false,
+    "api_key_env": null,
+    "binary_path": "/Applications/ChatGPT.app/Contents/Resources/codex",
+    "binary_sha256": "d96ae1ca1ff6fc8587842fa04c92d3ee4d31651a811c2f89b65fcfd9c28473e2",
+    "cli_version": "codex-cli 0.146.0-alpha.9.2",
+    "client": "codex",
+    "data_collection": null,
+    "endpoint": "local codex exec CLI",
+    "exact_snapshot": "Provider-labelled gpt-5.6-sol endpoint during the registered run window; exact Codex CLI version frozen in this preregistration",
+    "family": "OpenAI GPT-5.6",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 0,
+    "model_id": "gpt-5.6-sol",
+    "provider": "OpenAI",
+    "provider_only": [
+      "openai"
+    ],
+    "reasoning_effort": "xhigh",
+    "structured_output": "native_json_schema",
+    "temperature": null,
+    "top_p": null,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H02-C06",
+    "H02-C07",
+    "H02-C02",
+    "H02-C09",
+    "H02-C01",
+    "H02-C03",
+    "H02-C04",
+    "H02-C10",
+    "H02-C08",
+    "H02-C05"
+  ],
+  "packet_sha256": "60e603bdd1d4738f19b20e02143ae51242d07752389a1fa256967e595be7ce8c",
+  "parsed_response": {
+    "brief": "The evidence is insufficient to choose the package over current law. Additional polygraph testing has a ten-year net present social cost of £0 million in the low scenario, £3.5 million centrally, and £4.4 million in the high scenario. Implementation would also require examiner training and employment, add probation referral administration, and increase costs where prison replaces lower-cost probation. If resources are fixed, testing new cohorts could displace testing elsewhere, offsetting benefits. The alternative simply continues current legislation. Crucially, the cards provide no evidence on public-safety benefits, sentencing and release outcomes, notification duties, total package costs, or whether added resources would prevent displacement. These gaps prevent a reliable net-benefit judgment.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K30EFD378BE"
+        ],
+        "claim": "Additional polygraph testing has a ten-year net present social cost of £0 million, £3.5 million, or £4.4 million across the assessed scenarios."
+      },
+      {
+        "card_ids": [
+          "KC503003A9E",
+          "KDB08671C86"
+        ],
+        "claim": "Implementation entails costs for training and employing examiners and extra probation referral administration."
+      },
+      {
+        "card_ids": [
+          "K57279C6CF7"
+        ],
+        "claim": "Greater use of prison adds costs because prison has higher unit costs than probation."
+      },
+      {
+        "card_ids": [
+          "K35A9BF59E3"
+        ],
+        "claim": "Testing new cohorts may displace testing elsewhere and offset benefits."
+      },
+      {
+        "card_ids": [
+          "K90645E6A80"
+        ],
+        "claim": "Under the do-nothing option, current legislation continues."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/8f1520e9f109af926bdc565e/schema_attempt_1.json",
+      "sha256": "d1a22f45f8ba2823c756b3418877aad729f006a1d09d545b09b462cbc86c9057"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "963aba6fff26d056a28487ec"
+  ],
+  "schema_sha256": "846dc0fd681428c034d14bae5a87882438996259f3512c7617a6b30084ceae08",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

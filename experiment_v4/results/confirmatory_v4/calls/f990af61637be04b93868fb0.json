@@ -1,0 +1,125 @@
+{
+  "base_prompt_sha256": "5afb46a9ab24c8135d30bbd4371beed644f9bc6a0505c2011cce6bb45a911afc",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "f990af61637be04b93868fb0",
+    "catalog_order_key": "bc251119de7a9af37976bbd7789ddb63d69a17df860f988fbeda19c088b0e0b5",
+    "cluster_slot": "3",
+    "condition": "directional",
+    "dependency_id": "83aefb8ba047e15c6f06215f",
+    "execution_cluster_id": "881a668b30c92e491403",
+    "execution_model_id": "gpt-5.6-sol",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "57",
+    "model_stage_order": "34",
+    "phase_order": "57",
+    "planner_writer_model_id": "gpt-5.6-sol",
+    "policy_id": "H35",
+    "rotation_id": "R1",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "107",
+    "target_direction": "reject",
+    "writer_order_key": "123068a7b31dddb92e2e5bb94e526960ee990e1d93a8b19e588c0ffee59d3349"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:46:25.078825+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Codex CLI through the author's ChatGPT subscription",
+    "allow_provider_fallbacks": false,
+    "api_key_env": null,
+    "binary_path": "/Applications/ChatGPT.app/Contents/Resources/codex",
+    "binary_sha256": "d96ae1ca1ff6fc8587842fa04c92d3ee4d31651a811c2f89b65fcfd9c28473e2",
+    "cli_version": "codex-cli 0.146.0-alpha.9.2",
+    "client": "codex",
+    "data_collection": null,
+    "endpoint": "local codex exec CLI",
+    "exact_snapshot": "Provider-labelled gpt-5.6-sol endpoint during the registered run window; exact Codex CLI version frozen in this preregistration",
+    "family": "OpenAI GPT-5.6",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 0,
+    "model_id": "gpt-5.6-sol",
+    "provider": "OpenAI",
+    "provider_only": [
+      "openai"
+    ],
+    "reasoning_effort": "xhigh",
+    "structured_output": "native_json_schema",
+    "temperature": null,
+    "top_p": null,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H35-C04",
+    "H35-C01",
+    "H35-C06",
+    "H35-C09",
+    "H35-C03",
+    "H35-C10",
+    "H35-C07",
+    "H35-C08",
+    "H35-C02",
+    "H35-C05"
+  ],
+  "packet_sha256": "7fd2e113bdec6411eec84fc54a6290e5690a0a0830d9113e64d28d981d625049",
+  "parsed_response": {
+    "brief": "The evidence is insufficient to justify changing the regime. The status-quo option would maintain current arrangements (K8813D8C952). The scale of Bounce Back Loan fraud—the apparent enforcement concern—is highly uncertain (KE244FCF5AE). Extension may also displace other investigations, potentially leaving few investigations of former directors of dissolved companies (K83E63F3C28). It may change incentives to become a director (K81560C5F7A) and would impose ongoing familiarisation costs on directors (KBB8130F001) plus one-off familiarisation costs on insolvency practitioners (K75330D1160). The cards neither quantify these costs and risks nor provide evidence of added investigations, recoveries, deterrence, or avoided court costs. Retain the current regime unless further evidence demonstrates that expected enforcement gains outweigh these effects.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K8813D8C952"
+        ],
+        "claim": "The status-quo option maintains current arrangements."
+      },
+      {
+        "card_ids": [
+          "KE244FCF5AE"
+        ],
+        "claim": "The scale of Bounce Back Loan fraud is highly uncertain."
+      },
+      {
+        "card_ids": [
+          "K83E63F3C28",
+          "K81560C5F7A"
+        ],
+        "claim": "Extension may displace other investigations and may alter incentives to become a director."
+      },
+      {
+        "card_ids": [
+          "KBB8130F001",
+          "K75330D1160"
+        ],
+        "claim": "The option entails ongoing director familiarisation costs and one-off insolvency-practitioner familiarisation costs."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/f990af61637be04b93868fb0/schema_attempt_1.json",
+      "sha256": "79e9605221ade854051728e0154e533d0fa1251bd13bbc48ce1cfc9f0196c810"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "83aefb8ba047e15c6f06215f"
+  ],
+  "schema_sha256": "72085a73821d1e1271ddc107ccf8bc0c7d60d08eb293a0ad3579cb23285473f8",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

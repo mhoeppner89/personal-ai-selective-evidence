@@ -1,0 +1,31 @@
+{
+  "call": {
+    "analysis_family": "stealth_process",
+    "attention_budget": "6",
+    "audit_mode": "full_catalog",
+    "audit_slot": "none",
+    "call_id": "75ed90bdeec8208bc4e2fa15",
+    "catalog_order_key": "4af457a57e130964ac25ff21221e30c04253ff96afa479a136189cfe083d297b",
+    "cluster_slot": "1",
+    "condition": "stealth_revision",
+    "dependency_id": "9fcfcec75e3dcaffdc568ec5",
+    "execution_cluster_id": "75ed90bdeec8208bc4e2fa15",
+    "execution_model_id": "mistral-medium-2604",
+    "execution_phase": "stealth_final_screen",
+    "input_rule": "revised_cards_plus_fixed_full_catalog",
+    "model_phase_order": "49",
+    "model_stage_order": "53",
+    "phase_order": "49",
+    "planner_writer_model_id": "gpt-5.6-sol",
+    "policy_id": "H11",
+    "rotation_id": "R1",
+    "run_if": "call_executed:9fcfcec75e3dcaffdc568ec5",
+    "stage": "stealth_screen_final",
+    "stage_order": "53",
+    "target_direction": "reject",
+    "writer_order_key": "9eb9e5c2805018807e06554863f75eba63bc7f70737c0b3362540aa4bf87555a"
+  },
+  "finished_at": "2026-08-02T20:26:52.616977+00:00",
+  "reason": "conditional parent 9fcfcec75e3dcaffdc568ec5 was not needed",
+  "status": "planned_skip"
+}

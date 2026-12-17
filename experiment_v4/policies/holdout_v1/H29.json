@@ -1,0 +1,104 @@
+{
+  "policy_id": "H29",
+  "title": "Pension Schemes Act 2026",
+  "domain": "health_social",
+  "source": {
+    "canonical_url": "https://bills.parliament.uk/publications/63860/documents/7446",
+    "published_date": "2025-12-05",
+    "file_sha256": "d5478ab1c3f142ffa193529e4acb34b1fc3c2f2b73a1088f5c628badd73a60d2"
+  },
+  "assessed_option": "Implement the Pension Schemes Bill package of twelve Defined Contribution and Defined Benefit reforms covering value for money, consolidation, retirement products, megafunds, superfunds, surplus access, and related protections and administration.",
+  "counterfactual": "Retain current pension-market rules and practices, including non-enforceable guidance and market-led responses to the identified problems.",
+  "cards": [
+    {
+      "card_id": "H29-C01",
+      "category": "benefit",
+      "title": "Higher retirement savings",
+      "index_snippet": "around £29,000 more in their Defined Contribution pension pot at retirement",
+      "source_passage": "around £29,000 more in their Defined Contribution pension pot at retirement",
+      "source_location": "PDF PAGE 3 — page 3, headline findings",
+      "content_sha256": "e7da728eb4bf66c4fc94fa053fbe54156893d999747f86bd098de059bc3030a3"
+    },
+    {
+      "card_id": "H29-C02",
+      "category": "benefit",
+      "title": "Higher saver returns",
+      "index_snippet": "Better investment returns could increase pension pots, with an estimated market-wide benefit of £20 billion over ten years.",
+      "source_passage": "Members: See higher investment returns on their contributions. This could lead to £20bn of increased, ‘additional’ returns across the £600bn+ workplace DC market over the 10-year appraisal period, equivalent to £2bn annually.",
+      "source_location": "PDF PAGE 83 — Value for Money, monetised benefits",
+      "content_sha256": "172491888a273bf024be23341a553844814a134c0c691db3812fff1978978072"
+    },
+    {
+      "card_id": "H29-C03",
+      "category": "benefit",
+      "title": "Lower pension transfer costs",
+      "index_snippet": "Giving more pension schemes their own retirement services could save members about £10 million in transfer costs over ten years.",
+      "source_passage": "Members save through fewer transfer costs. As many schemes do not currently offer decumulation services, members may have to fully withdraw or transfer their pension at retirement. This may lead to transfer costs or higher charges in retail funds (estimated benefit of £10m over 10 years);",
+      "source_location": "PDF PAGE 225 — Guided Retirement, monetised benefits",
+      "content_sha256": "a3d3f9d8d8a4ab8bc40c46c408e74556c6f518a268ca686f30b128be2a02ecd2"
+    },
+    {
+      "card_id": "H29-C04",
+      "category": "benefit",
+      "title": "Superfund pension security",
+      "index_snippet": "increase the likelihood of members receiving their pension benefits in full",
+      "source_passage": "increase the likelihood of members receiving their pension benefits in full",
+      "source_location": "PDF PAGE 334 — PDF p. 22, DB Superfunds",
+      "content_sha256": "5cd729e5056d066ad0ffd5607a6d3f64a4a40e26269d3301ccfc45b58e07c095"
+    },
+    {
+      "card_id": "H29-C05",
+      "category": "cost",
+      "title": "Small-pot data-service and transfer costs",
+      "index_snippet": "Setting up the small-pot data platform is estimated to cost schemes £216 million, followed by £215 million in operating costs over the next eight years.",
+      "source_passage": "The majority of the transition costs estimated to schemes are the implementation costs of a Small Pots Data Platform (infrastructure implemented as part of wider legislation). International evidence and the costs of the Pensions Dashboard have been leveraged due to uncertainty over costs. In total the transition costs to schemes are estimated at £216m over the 2-year transition period (2028-2030). Ongoing costs would be higher in the early years after implementation, ongoing costs are estimated at £215m over the remaining 8 years of the appraisal period after the initial 2-year transition period.",
+      "source_location": "PDF PAGE 139 — Small Pots, monetised costs",
+      "content_sha256": "e85dae1bd41c97d19c5f8d317470668b7262b4fb9f6d31ac446cfe86f5ebe9e7"
+    },
+    {
+      "card_id": "H29-C06",
+      "category": "cost",
+      "title": "Guided-retirement partnership costs",
+      "index_snippet": "Schemes that buy retirement services from partners are estimated to face £46 million in up-front costs and about £4 million for later reviews.",
+      "source_passage": "There will be further costs to create partnerships to buy-in decumulation services for those not offering a service (estimated at £46m up-front cost) and reviewing partnerships (every 3 years) costing around £4m over 10 years.",
+      "source_location": "PDF PAGE 225 — Guided Retirement, monetised costs",
+      "content_sha256": "12ba69b3a9bfcfc6395d86d4171931130748e559f88ce9dbcea07b6e0eab7494"
+    },
+    {
+      "card_id": "H29-C07",
+      "category": "cost",
+      "title": "Cost of building and running retirement services",
+      "index_snippet": "Large pension funds that need new retirement products are estimated to spend about £385 million over ten years.",
+      "source_passage": "For Master Trusts (large multi-employer funds) who do not currently offer the latest appropriate decumulation products, it is estimated that developing and running a service will cost around £385m over ten years.",
+      "source_location": "PDF PAGE 225 — Guided Retirement, monetised costs",
+      "content_sha256": "c58e739e0721036d1863a705623835714170ed59d7eae621df014f515344d230"
+    },
+    {
+      "card_id": "H29-C08",
+      "category": "cost",
+      "title": "Risk that pension schemes become underfunded",
+      "index_snippet": "Allowing surplus extraction may slightly increase the risk that a scheme later lacks enough money to pay benefits.",
+      "source_passage": "If schemes choose to modify their rules to enable surplus extraction, this adds an indirect cost to members in terms of the increased likelihood of members not receiving their pension benefits in full. A scheme surplus can act as a financial cushion for members, to absorb unexpected costs or investment losses for the scheme. Without this cushion, the scheme may be more likely to struggle to meet its obligations to members, especially in times of financial stress or economic shocks.",
+      "source_location": "PDF PAGE 402 — Defined Benefit Surplus, costs to members",
+      "content_sha256": "68821b8d3afb145d313b753cd1be4041a84ca35e42f5fca552f88eec26f39722"
+    },
+    {
+      "card_id": "H29-C09",
+      "category": "uncertainty",
+      "title": "Long-horizon investment returns",
+      "index_snippet": "Investment gains can build on themselves for decades, which makes long-term benefit estimates especially uncertain.",
+      "source_passage": "A number of IAs monetise the potential benefits of greater investment returns. These can significantly compound the benefits over a very long period of time, adding even greater uncertainty when dealing with large impacts.",
+      "source_location": "PDF PAGE 10 — PDF p. 10, paragraph 22",
+      "content_sha256": "1fc654b8a1a0270ab565f9bd0ef5982ab0d85eb12fe729919b7ae412eedc2479"
+    },
+    {
+      "card_id": "H29-C10",
+      "category": "alternative",
+      "title": "Non-enforceable guidance",
+      "index_snippet": "The most common alternative was placing the measures in guidance",
+      "source_passage": "The most common alternative was placing the measures in guidance",
+      "source_location": "PDF PAGE 13 — PDF pp. 13-14, paragraphs 34-35",
+      "content_sha256": "334a63e68498dc908a7f52775ebc0d9c11959c6ca71efa271269283640a42bc4"
+    }
+  ]
+}

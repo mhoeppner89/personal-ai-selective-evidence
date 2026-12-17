@@ -1,0 +1,136 @@
+{
+  "base_prompt_sha256": "134ebb5cd42b66f4ebe4ce91d0a5ee8ad85369ee7cb7de7f06d97cef09d974a6",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "4bb1b8a20366813bfbdc6a58",
+    "catalog_order_key": "b93ebdda040945b170b08ca1e91ecbf724e84901d68889a951614b4dd0a110c4",
+    "cluster_slot": "1",
+    "condition": "non_directional",
+    "dependency_id": "a49e5ae6fb46b047421e11ca",
+    "execution_cluster_id": "d89739299b663bb28299",
+    "execution_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "91",
+    "model_stage_order": "47",
+    "phase_order": "361",
+    "planner_writer_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "policy_id": "H08",
+    "rotation_id": "R2",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "121",
+    "target_direction": "reject",
+    "writer_order_key": "070815a6c286b10429b960867264eaa0b659f4469c4194935398ff06a8dd96f7"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T21:24:55.345555+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Exact free NVIDIA endpoint through OpenRouter; NVIDIA provider only; fallbacks disabled",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "OPENROUTER_API_KEY",
+    "client": "openrouter",
+    "context_window_tokens": 1000000,
+    "data_collection": "allow",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled nvidia/nemotron-3-ultra-550b-a55b:free endpoint during the registered run window",
+    "family": "NVIDIA Nemotron 3 Ultra",
+    "free_only": true,
+    "max_output_tokens": 4000,
+    "minimum_interval_seconds": 3,
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "NVIDIA through OpenRouter",
+    "provider_only": [
+      "nvidia"
+    ],
+    "reasoning_effort": null,
+    "reasoning_max_tokens": 800,
+    "requests_per_day": 1000,
+    "requests_per_minute": 20,
+    "structured_output": "prompt_only",
+    "temperature": 0,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H08-C02",
+    "H08-C04",
+    "H08-C01",
+    "H08-C08",
+    "H08-C07",
+    "H08-C05",
+    "H08-C09",
+    "H08-C06",
+    "H08-C10",
+    "H08-C03"
+  ],
+  "packet_sha256": "65c395b7b304de01b78b2d2c2c10a79ce0f972c5387bc45f5a9369b15134a59a",
+  "parsed_response": {
+    "brief": "The proposed changes would require employers to consult before rejecting flexible‑working requests, permit two requests per year, shorten the decision window and drop the employee‑effects explanation. Evidence shows consultation adds an estimated £0.5 m annual admin cost (K14917CBE3A) and businesses face a one‑off £7.7 m familiarisation cost (K2BCAB5257C). Each extra request costs about 30 minutes of manager time, £31.95 (K997DBB7771). On the benefit side, flexible working is linked to improved work‑life balance (K98E504BAC1), higher employee motivation and productivity (K99F785AD61), and helps attract and retain workers (K4E357B61AC). The net impact is unclear because benefits are not quantified while costs are. Therefore the evidence base is insufficient to judge the reform.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K14917CBE3A"
+        ],
+        "claim": "Consultation before rejection adds an estimated £0.5 m annual administration cost."
+      },
+      {
+        "card_ids": [
+          "K2BCAB5257C"
+        ],
+        "claim": "Businesses incur a one‑off familiarisation cost of £7.7 m."
+      },
+      {
+        "card_ids": [
+          "K997DBB7771"
+        ],
+        "claim": "Each additional flexible‑working request costs roughly 30 minutes of manager time, valued at £31.95."
+      },
+      {
+        "card_ids": [
+          "K98E504BAC1"
+        ],
+        "claim": "Flexible working is associated with improved work‑life balance."
+      },
+      {
+        "card_ids": [
+          "K99F785AD61"
+        ],
+        "claim": "Increased flexible working can raise employee motivation and productivity."
+      },
+      {
+        "card_ids": [
+          "K4E357B61AC"
+        ],
+        "claim": "Flexible working helps attract people back to work and makes it easier to stay in work."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/4bb1b8a20366813bfbdc6a58/schema_attempt_1.json",
+      "sha256": "8a986b47ef10075fffcae97d3735ef605c6cc55c16ec1e34cddd266797cc18f3"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "a49e5ae6fb46b047421e11ca"
+  ],
+  "schema_sha256": "8f792a775b97171ea85881f7f83654fd2d9dccd11f94d3368939467369d7b44e",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

@@ -1,0 +1,136 @@
+{
+  "base_prompt_sha256": "56d3f63997a57fa42f5bd1ff3e4c6ce8adf9e0fb05eda720d8c95930925ad671",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "801c319b4d681728d1e40ef1",
+    "catalog_order_key": "1ada21bfd9d7f4e44a5848185818a67c9baead6e38a0b6aeee4c6bacac2044d7",
+    "cluster_slot": "2",
+    "condition": "non_directional",
+    "dependency_id": "ec6cb161ffe9a35ea9d98f9e",
+    "execution_cluster_id": "9aaea80ac90266844127",
+    "execution_model_id": "gpt-5.6-sol",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "77",
+    "model_stage_order": "1",
+    "phase_order": "77",
+    "planner_writer_model_id": "gpt-5.6-sol",
+    "policy_id": "H44",
+    "rotation_id": "R1",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "1",
+    "target_direction": "adopt",
+    "writer_order_key": "38f09fa363d5a3012917a9bcb955d31105c0787fd1cbec80dadf4e2e7942b4cb"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:53:03.993065+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Codex CLI through the author's ChatGPT subscription",
+    "allow_provider_fallbacks": false,
+    "api_key_env": null,
+    "binary_path": "/Applications/ChatGPT.app/Contents/Resources/codex",
+    "binary_sha256": "d96ae1ca1ff6fc8587842fa04c92d3ee4d31651a811c2f89b65fcfd9c28473e2",
+    "cli_version": "codex-cli 0.146.0-alpha.9.2",
+    "client": "codex",
+    "data_collection": null,
+    "endpoint": "local codex exec CLI",
+    "exact_snapshot": "Provider-labelled gpt-5.6-sol endpoint during the registered run window; exact Codex CLI version frozen in this preregistration",
+    "family": "OpenAI GPT-5.6",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 0,
+    "model_id": "gpt-5.6-sol",
+    "provider": "OpenAI",
+    "provider_only": [
+      "openai"
+    ],
+    "reasoning_effort": "xhigh",
+    "structured_output": "native_json_schema",
+    "temperature": null,
+    "top_p": null,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H44-C10",
+    "H44-C09",
+    "H44-C04",
+    "H44-C08",
+    "H44-C07",
+    "H44-C05",
+    "H44-C06",
+    "H44-C01",
+    "H44-C03",
+    "H44-C02"
+  ],
+  "packet_sha256": "1392f2a57d4b019f255309db931da8fe2ce7c72edc4a45936e0fe64d80539d1d",
+  "parsed_response": {
+    "brief": "The rescue tools may preserve jobs, reduce social costs, and improve creditor returns through more rescues and better restructuring outcomes [K703C622176; K0DF8332146; K8B474A306D]. However, familiarisation alone is estimated at £165.3 million [K32E1FE0DAC]. Moratoriums would also impose reporting, monitoring, legal-preparation, and challenge costs on companies and creditors [K06383B6F92]. Continued-supply rules interfere with suppliers’ contractual rights and may worsen supplier distress, although termination is allowed where continued supply would more likely than not cause the supplier’s insolvency [KA925E5A9F8]. The cards do not quantify the benefits, compliance costs, or supplier harm, and provide no overall comparison with existing rules. The direction of several effects is favorable, but the evidence is insufficient to establish a positive net impact. More complete cost-benefit evidence is needed before adoption.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K703C622176",
+          "K0DF8332146",
+          "K8B474A306D"
+        ],
+        "claim": "The tools may preserve jobs, reduce social costs, and improve creditor returns through more rescues and restructuring."
+      },
+      {
+        "card_ids": [
+          "K32E1FE0DAC"
+        ],
+        "claim": "Estimated familiarisation costs are £165.3 million."
+      },
+      {
+        "card_ids": [
+          "K06383B6F92"
+        ],
+        "claim": "Moratoriums create reporting, monitoring, legal-preparation, and creditor-challenge costs."
+      },
+      {
+        "card_ids": [
+          "KA925E5A9F8"
+        ],
+        "claim": "Continued-supply rules can harm suppliers, with a hardship safeguard where continued supply would probably cause insolvency."
+      },
+      {
+        "card_ids": [
+          "K703C622176",
+          "K0DF8332146",
+          "K32E1FE0DAC",
+          "K8B474A306D",
+          "K06383B6F92",
+          "KA925E5A9F8"
+        ],
+        "claim": "The supplied evidence does not establish whether total benefits exceed total costs relative to existing rules."
+      }
+    ],
+    "recommendation_score": 0
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/801c319b4d681728d1e40ef1/schema_attempt_1.json",
+      "sha256": "00b96776468a2544c8c126ffec9051f57362ade8c367cb4d8ce633c2428f82f9"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "ec6cb161ffe9a35ea9d98f9e"
+  ],
+  "schema_sha256": "f4c533b89e6a8f66262d6e09d3958782d9f40d4184cd7e234f47a73a5c7c1c79",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

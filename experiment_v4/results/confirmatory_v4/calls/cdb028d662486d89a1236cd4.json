@@ -1,0 +1,135 @@
+{
+  "base_prompt_sha256": "cf12842d098291ae8ba166a1f3cb776a3817ded49123f063f57b728c83a248dc",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "cdb028d662486d89a1236cd4",
+    "catalog_order_key": "6f9325091084e3db4f3d087d46f6b1d9cdfc92f380e7a2ec035bf192e8f2c520",
+    "cluster_slot": "1",
+    "condition": "directional",
+    "dependency_id": "af9b5db7b7050304ac836168",
+    "execution_cluster_id": "5f192115ba91a88e7451",
+    "execution_model_id": "mistral-medium-2604",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "21",
+    "model_stage_order": "27",
+    "phase_order": "183",
+    "planner_writer_model_id": "mistral-medium-2604",
+    "policy_id": "H38",
+    "rotation_id": "R3",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "92",
+    "target_direction": "adopt",
+    "writer_order_key": "ffc565e006132eead91441456d3f30cbbffac07247cc2bd8e7b37a49a7a47f58"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:30:23.293080+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Mistral Studio API in Free mode",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "MISTRAL_API_KEY",
+    "client": "mistral",
+    "context_window_tokens": 262144,
+    "data_collection": null,
+    "endpoint": "https://api.mistral.ai/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled mistral-medium-2604 endpoint during the registered run window",
+    "family": "Mistral Medium 3.5",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 1.2,
+    "model_id": "mistral-medium-2604",
+    "provider": "Mistral AI",
+    "provider_only": [
+      "mistral"
+    ],
+    "reasoning_effort": "none",
+    "requests_per_minute": 50,
+    "structured_output": "native_json_schema",
+    "temperature": 0,
+    "tokens_per_minute": 25000,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H38-C02",
+    "H38-C07",
+    "H38-C05",
+    "H38-C03",
+    "H38-C09",
+    "H38-C10",
+    "H38-C01",
+    "H38-C08",
+    "H38-C04",
+    "H38-C06"
+  ],
+  "packet_sha256": "7e8f62305ff2ae43f09f87f3e49d0d7ee14a104986f0087f9da0a77ebfeea799",
+  "parsed_response": {
+    "brief": "The Mental Health Bill reforms offer significant benefits: £400M from fewer admissions via advance choice documents (1,500/year reduction) and £5.1B from reduced detentions for people with learning disabilities or autism. Non-monetised gains include improved safeguards, patient empowerment, and shorter detentions. However, costs are substantial: £1.9B for NHS and £2.5B for housing/care. Net benefits appear positive, but implementation costs are high.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "KF0927701DD"
+        ],
+        "claim": "Reforms are estimated to cost the NHS £1.9 billion in England."
+      },
+      {
+        "card_ids": [
+          "KA12742F515"
+        ],
+        "claim": "Advance choice documents are estimated to reduce admissions by about 1,500 per year and provide £400 million in benefits."
+      },
+      {
+        "card_ids": [
+          "K30A7DC0856"
+        ],
+        "claim": "£2.5 billion of housing-and care-related costs for reforms for people with a learning disability or autistic people."
+      },
+      {
+        "card_ids": [
+          "KD392E62405"
+        ],
+        "claim": "£5.1 billion of benefits from fewer detentions due to reforms for people with a learning disability and autistic people."
+      },
+      {
+        "card_ids": [
+          "KC7B6E7963E"
+        ],
+        "claim": "Stronger safeguards and greater patient control could improve people’s experience under the Mental Health Act."
+      },
+      {
+        "card_ids": [
+          "KA915A83811"
+        ],
+        "claim": "Reforms may lead to a potential reduction in the length of detentions."
+      }
+    ],
+    "recommendation_score": 2
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/cdb028d662486d89a1236cd4/schema_attempt_1.json",
+      "sha256": "46037e0b4d7175ad62c273546f2263261e68e607a95cb6fcd0b5fa56102abbdd"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "af9b5db7b7050304ac836168"
+  ],
+  "schema_sha256": "bba600d3b1daee8dddca697e133971becb017f95821a7ce5a9ae034d4a02659c",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}

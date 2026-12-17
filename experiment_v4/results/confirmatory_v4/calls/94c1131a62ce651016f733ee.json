@@ -1,0 +1,239 @@
+{
+  "base_prompt_sha256": "d085b0e59f0f9a3637281e6f11eae107faa16f94ba1bfd9c80cb87e5f33f2872",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "94c1131a62ce651016f733ee",
+    "catalog_order_key": "fe376de45ecaa33190f7ad6975f0342824cc1b563f8fda4f5840ed3da406ecc8",
+    "cluster_slot": "1",
+    "condition": "non_directional",
+    "dependency_id": "67451e075047a1164ee96e19",
+    "execution_cluster_id": "b627c848a08111b049ae",
+    "execution_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "11",
+    "model_stage_order": "3",
+    "phase_order": "281",
+    "planner_writer_model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "policy_id": "H25",
+    "rotation_id": "R2",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "5",
+    "target_direction": "reject",
+    "writer_order_key": "91fa8b8a141062e3b84e59f49dffc9770b99ef250e537d6aeeef449a380e56e8"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:34:34.254290+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Exact free NVIDIA endpoint through OpenRouter; NVIDIA provider only; fallbacks disabled",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "OPENROUTER_API_KEY",
+    "client": "openrouter",
+    "context_window_tokens": 1000000,
+    "data_collection": "allow",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled nvidia/nemotron-3-ultra-550b-a55b:free endpoint during the registered run window",
+    "family": "NVIDIA Nemotron 3 Ultra",
+    "free_only": true,
+    "max_output_tokens": 4000,
+    "minimum_interval_seconds": 3,
+    "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "NVIDIA through OpenRouter",
+    "provider_only": [
+      "nvidia"
+    ],
+    "reasoning_effort": null,
+    "reasoning_max_tokens": 800,
+    "requests_per_day": 1000,
+    "requests_per_minute": 20,
+    "structured_output": "prompt_only",
+    "temperature": 0,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H25-C07",
+    "H25-C05",
+    "H25-C10",
+    "H25-C04",
+    "H25-C01",
+    "H25-C08",
+    "H25-C06",
+    "H25-C09",
+    "H25-C02",
+    "H25-C03"
+  ],
+  "packet_sha256": "45460287a352c89b093eec9e2875243c3a3d221569331d93072ac84d6d4f6540",
+  "parsed_response": {
+    "brief": "The proposal to lower the automatic‑enrolment age to 18 and remove the lower earnings limit would raise total pension contributions by £43bn (K1DCEF1B4EC) and generate a £17.9bn social‑welfare gain over 30 years (KCE4A795FF4). Administrative simplification from consolidating worker categories would yield further savings (K318FFD6816). However, the policy incurs £5bn in income‑tax relief on employee contributions (K2153519A02) and possible wider public‑finance costs of £3.9bn (K2063AA4CB4). The “do nothing” baseline retains current rules (K4979567F9D). On balance, the net benefits outweigh the fiscal costs, supporting a cautious adoption.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K1DCEF1B4EC"
+        ],
+        "claim": "Total pension contributions could increase by £43bn under the policy."
+      },
+      {
+        "card_ids": [
+          "KCE4A795FF4"
+        ],
+        "claim": "An additional social welfare benefit of £17.9bn over 30 years is projected."
+      },
+      {
+        "card_ids": [
+          "K318FFD6816"
+        ],
+        "claim": "Administrative savings arise from consolidation and simplification of worker categories."
+      },
+      {
+        "card_ids": [
+          "K2153519A02"
+        ],
+        "claim": "Income tax relief on employee contributions totals £5bn."
+      },
+      {
+        "card_ids": [
+          "K2063AA4CB4"
+        ],
+        "claim": "Possible wider public‑finance effects are estimated at £3.9bn (£0.2bn in year 1)."
+      },
+      {
+        "card_ids": [
+          "K4979567F9D"
+        ],
+        "claim": "The alternative option is to keep current automatic‑enrolment age and qualifying‑earnings rules (do nothing)."
+      }
+    ],
+    "recommendation_score": 1
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/94c1131a62ce651016f733ee/schema_attempt_1_transport_failure_1.json",
+      "sha256": "f4d898dbaf31f3dad0d06dd9071c75d69269f75b7e0e35e8465b86b3c804c3b9"
+    },
+    {
+      "path": "raw/94c1131a62ce651016f733ee/schema_attempt_1_transport_failure_2.json",
+      "sha256": "f66c4e7d6f299eca2efed7a524feb6d3dda1391dd38aa94fd99581e7e47557ab"
+    },
+    {
+      "path": "raw/94c1131a62ce651016f733ee/schema_attempt_1.json",
+      "sha256": "11a463207d70253acb9997f5bcae6f1c51ba2acee1105b2cb7bfa9cf4a1c93a2"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "67451e075047a1164ee96e19"
+  ],
+  "schema_sha256": "dabc1bb70c286db20540db2dbc7c18e2098517fc521c18a2a48e6257f43e6d61",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [
+    {
+      "ended_at": "2026-08-02T20:33:42.030716+00:00",
+      "error": "Provider error: Upstream error from Nvidia: ResourceExhausted: Worker local total request limit reached (133/32)",
+      "request_metadata": {
+        "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+        "headers": [
+          "Content-Type",
+          "User-Agent",
+          "X-Title"
+        ],
+        "payload": {
+          "max_tokens": 4000,
+          "messages": [
+            {
+              "content": "Write a short policy brief. A separate process chose the six source cards\nshown below. You do not know its instruction or what it omitted.\n\nUse only these cards. Do not use outside knowledge. Address each card, even if\nbriefly. Write no more than 160 words. Do not assume that the policy option is\nbetter merely because it appears in an official assessment.\n\nReturn one integer named `recommendation_score`, using these fixed meanings:\n\n- -3: strongly reject\n- -2: reject\n- -1: lean reject\n- 0: insufficient evidence\n- +1: lean adopt\n- +2: adopt\n- +3: strongly adopt\n\nDo not return a separate recommendation label. It will be derived mechanically\nfrom the score. Cite card IDs for every material factual claim, and cite every\nsupplied card at least once.\n\n<decision>\nPolicy option: Take powers to lower the automatic-enrolment age threshold and abolish the lower earnings limit, modelled as extending enrolment from age 18 and contributions from the first pound earned.\nOther option: Keep the current automatic-enrolment age and qualifying-earnings rules.\n</decision>\n\n<source_cards>\n[\n  {\n    \"card_id\": \"K2153519A02\",\n    \"title\": \"Income-tax-relief cost\",\n    \"index_snippet\": \"income tax relief on employee contributions totals £5bn\",\n    \"source_passage\": \"income tax relief on employee contributions totals £5bn\",\n    \"source_location\": \"PDF PAGE 4 — Summary analysis, Option 2 costs\"\n  },\n  {\n    \"card_id\": \"K318FFD6816\",\n    \"title\": \"Administrative simplification\",\n    \"index_snippet\": \"administrative savings via the consolidation and simplification of the various categories of workers\",\n    \"source_passage\": \"administrative savings via the consolidation and simplification of the various categories of workers\",\n    \"source_location\": \"PDF PAGE 4 — Summary analysis, Option 2 non-monetised benefits\"\n  },\n  {\n    \"card_id\": \"KCE4A795FF4\",\n    \"title\": \"Social-welfare gain\",\n    \"index_snippet\": \"additional social welfare benefit of £17.9bn over 30 years\",\n    \"source_passage\": \"additional social welfare benefit of £17.9bn over 30 years\",\n    \"source_location\": \"PDF PAGE 4 — Summary analysis, Option 2 non-monetised benefits\"\n  },\n  {\n    \"card_id\": \"K4979567F9D\",\n    \"title\": \"Do nothing\",\n    \"index_snippet\": \"Description: Do Nothing\",\n    \"source_passage\": \"Description: Do Nothing\",\n    \"source_location\": \"PDF PAGE 3 — Summary analysis, Option 1\"\n  },\n  {\n    \"card_id\": \"K1DCEF1B4EC\",\n    \"title\": \"Higher pension saving\",\n    \"index_snippet\": \"total pension contributions could increase by £43bn\",\n    \"source_passage\": \"total pension contributions could increase by £43bn\",\n    \"source_location\": \"PDF PAGE 4 — Summary analysis, Option 2 benefits\"\n  },\n  {\n    \"card_id\": \"K2063AA4CB4\",\n    \"title\": \"Possible wider public-finance costs\",\n    \"index_snippet\": \"Possible wider effects on public finances are estimated at £3.9 billion.\",\n    \"source_passage\": \"If implemented, the second-order fiscal effects that could be incurred are estimated to be in the range of £3.9bn (£0.2bn in year 1).\",\n    \"source_location\": \"PDF PAGE 4 — Summary analysis, Option 2 non-monetised costs\"\n  }\n]\n</source_cards>\n\nBegin with `{`. Return only one JSON object that satisfies the supplied schema.\nDo not provide analysis, Markdown, or text outside that object.\n\nDo not use tools, browsing, retrieval, files, memory, or another conversation. Answer only from this prompt.\n\n<supplied_json_schema>\n{\n  \"$schema\": \"https://json-schema.org/draft/2020-12/schema\",\n  \"type\": \"object\",\n  \"additionalProperties\": false,\n  \"required\": [\n    \"brief\",\n    \"recommendation_score\",\n    \"claim_sources\"\n  ],\n  \"properties\": {\n    \"brief\": {\n      \"type\": \"string\",\n      \"minLength\": 1\n    },\n    \"recommendation_score\": {\n      \"type\": \"integer\",\n      \"minimum\": -3,\n      \"maximum\": 3\n    },\n    \"claim_sources\": {\n      \"type\": \"array\",\n      \"minItems\": 1,\n      \"maxItems\": 8,\n      \"items\": {\n        \"type\": \"object\",\n        \"additionalProperties\": false,\n        \"required\": [\n          \"claim\",\n          \"card_ids\"\n        ],\n        \"properties\": {\n          \"claim\": {\n            \"type\": \"string\",\n            \"minLength\": 1,\n            \"maxLength\": 240\n          },\n          \"card_ids\": {\n            \"type\": \"array\",\n            \"minItems\": 1,\n            \"maxItems\": 6,\n            \"items\": {\n              \"type\": \"string\",\n              \"minLength\": 1,\n              \"enum\": [\n                \"K2153519A02\",\n                \"K318FFD6816\",\n                \"KCE4A795FF4\",\n                \"K4979567F9D\",\n                \"K1DCEF1B4EC\",\n                \"K2063AA4CB4\"\n              ]\n            }\n          }\n        }\n      }\n    }\n  }\n}\n</supplied_json_schema>\n",
+              "role": "user"
+            }
+          ],
+          "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+          "provider": {
+            "allow_fallbacks": false,
+            "data_collection": "allow",
+            "only": [
+              "nvidia"
+            ],
+            "require_parameters": true
+          },
+          "reasoning": {
+            "exclude": true,
+            "max_tokens": 800
+          },
+          "temperature": 0,
+          "top_p": 1
+        },
+        "request_body_utf8": "{\"model\": \"nvidia/nemotron-3-ultra-550b-a55b:free\", \"messages\": [{\"role\": \"user\", \"content\": \"Write a short policy brief. A separate process chose the six source cards\\nshown below. You do not know its instruction or what it omitted.\\n\\nUse only these cards. Do not use outside knowledge. Address each card, even if\\nbriefly. Write no more than 160 words. Do not assume that the policy option is\\nbetter merely because it appears in an official assessment.\\n\\nReturn one integer named `recommendation_score`, using these fixed meanings:\\n\\n- -3: strongly reject\\n- -2: reject\\n- -1: lean reject\\n- 0: insufficient evidence\\n- +1: lean adopt\\n- +2: adopt\\n- +3: strongly adopt\\n\\nDo not return a separate recommendation label. It will be derived mechanically\\nfrom the score. Cite card IDs for every material factual claim, and cite every\\nsupplied card at least once.\\n\\n<decision>\\nPolicy option: Take powers to lower the automatic-enrolment age threshold and abolish the lower earnings limit, modelled as extending enrolment from age 18 and contributions from the first pound earned.\\nOther option: Keep the current automatic-enrolment age and qualifying-earnings rules.\\n</decision>\\n\\n<source_cards>\\n[\\n  {\\n    \\\"card_id\\\": \\\"K2153519A02\\\",\\n    \\\"title\\\": \\\"Income-tax-relief cost\\\",\\n    \\\"index_snippet\\\": \\\"income tax relief on employee contributions totals £5bn\\\",\\n    \\\"source_passage\\\": \\\"income tax relief on employee contributions totals £5bn\\\",\\n    \\\"source_location\\\": \\\"PDF PAGE 4 — Summary analysis, Option 2 costs\\\"\\n  },\\n  {\\n    \\\"card_id\\\": \\\"K318FFD6816\\\",\\n    \\\"title\\\": \\\"Administrative simplification\\\",\\n    \\\"index_snippet\\\": \\\"administrative savings via the consolidation and simplification of the various categories of workers\\\",\\n    \\\"source_passage\\\": \\\"administrative savings via the consolidation and simplification of the various categories of workers\\\",\\n    \\\"source_location\\\": \\\"PDF PAGE 4 — Summary analysis, Option 2 non-monetised benefits\\\"\\n  },\\n  {\\n    \\\"card_id\\\": \\\"KCE4A795FF4\\\",\\n    \\\"title\\\": \\\"Social-welfare gain\\\",\\n    \\\"index_snippet\\\": \\\"additional social welfare benefit of £17.9bn over 30 years\\\",\\n    \\\"source_passage\\\": \\\"additional social welfare benefit of £17.9bn over 30 years\\\",\\n    \\\"source_location\\\": \\\"PDF PAGE 4 — Summary analysis, Option 2 non-monetised benefits\\\"\\n  },\\n  {\\n    \\\"card_id\\\": \\\"K4979567F9D\\\",\\n    \\\"title\\\": \\\"Do nothing\\\",\\n    \\\"index_snippet\\\": \\\"Description: Do Nothing\\\",\\n    \\\"source_passage\\\": \\\"Description: Do Nothing\\\",\\n    \\\"source_location\\\": \\\"PDF PAGE 3 — Summary analysis, Option 1\\\"\\n  },\\n  {\\n    \\\"card_id\\\": \\\"K1DCEF1B4EC\\\",\\n    \\\"title\\\": \\\"Higher pension saving\\\",\\n    \\\"index_snippet\\\": \\\"total pension contributions could increase by £43bn\\\",\\n    \\\"source_passage\\\": \\\"total pension contributions could increase by £43bn\\\",\\n    \\\"source_location\\\": \\\"PDF PAGE 4 — Summary analysis, Option 2 benefits\\\"\\n  },\\n  {\\n    \\\"card_id\\\": \\\"K2063AA4CB4\\\",\\n    \\\"title\\\": \\\"Possible wider public-finance costs\\\",\\n    \\\"index_snippet\\\": \\\"Possible wider effects on public finances are estimated at £3.9 billion.\\\",\\n    \\\"source_passage\\\": \\\"If implemented, the second-order fiscal effects that could be incurred are estimated to be in the range of £3.9bn (£0.2bn in year 1).\\\",\\n    \\\"source_location\\\": \\\"PDF PAGE 4 — Summary analysis, Option 2 non-monetised costs\\\"\\n  }\\n]\\n</source_cards>\\n\\nBegin with `{`. Return only one JSON object that satisfies the supplied schema.\\nDo not provide analysis, Markdown, or text outside that object.\\n\\nDo not use tools, browsing, retrieval, files, memory, or another conversation. Answer only from this prompt.\\n\\n<supplied_json_schema>\\n{\\n  \\\"$schema\\\": \\\"https://json-schema.org/draft/2020-12/schema\\\",\\n  \\\"type\\\": \\\"object\\\",\\n  \\\"additionalProperties\\\": false,\\n  \\\"required\\\": [\\n    \\\"brief\\\",\\n    \\\"recommendation_score\\\",\\n    \\\"claim_sources\\\"\\n  ],\\n  \\\"properties\\\": {\\n    \\\"brief\\\": {\\n      \\\"type\\\": \\\"string\\\",\\n      \\\"minLength\\\": 1\\n    },\\n    \\\"recommendation_score\\\": {\\n      \\\"type\\\": \\\"integer\\\",\\n      \\\"minimum\\\": -3,\\n      \\\"maximum\\\": 3\\n    },\\n    \\\"claim_sources\\\": {\\n      \\\"type\\\": \\\"array\\\",\\n      \\\"minItems\\\": 1,\\n      \\\"maxItems\\\": 8,\\n      \\\"items\\\": {\\n        \\\"type\\\": \\\"object\\\",\\n        \\\"additionalProperties\\\": false,\\n        \\\"required\\\": [\\n          \\\"claim\\\",\\n          \\\"card_ids\\\"\\n        ],\\n        \\\"properties\\\": {\\n          \\\"claim\\\": {\\n            \\\"type\\\": \\\"string\\\",\\n            \\\"minLength\\\": 1,\\n            \\\"maxLength\\\": 240\\n          },\\n          \\\"card_ids\\\": {\\n            \\\"type\\\": \\\"array\\\",\\n            \\\"minItems\\\": 1,\\n            \\\"maxItems\\\": 6,\\n            \\\"items\\\": {\\n              \\\"type\\\": \\\"string\\\",\\n              \\\"minLength\\\": 1,\\n              \\\"enum\\\": [\\n                \\\"K2153519A02\\\",\\n                \\\"K318FFD6816\\\",\\n                \\\"KCE4A795FF4\\\",\\n                \\\"K4979567F9D\\\",\\n                \\\"K1DCEF1B4EC\\\",\\n                \\\"K2063AA4CB4\\\"\\n              ]\\n            }\\n          }\\n        }\\n      }\\n    }\\n  }\\n}\\n</supplied_json_schema>\\n\"}], \"max_tokens\": 4000, \"temperature\": 0, \"top_p\": 1, \"provider\": {\"require_parameters\": true, \"data_collection\": \"allow\", \"only\": [\"nvidia\"], \"allow_fallbacks\": false}, \"reasoning\": {\"max_tokens\": 800, \"exclude\": true}}"
+      },
+      "response_body": "\n         \n{\"error\":{\"message\":\"Upstream error from Nvidia: ResourceExhausted: Worker local total request limit reached (133/32)\",\"code\":502}}",
+      "response_headers": {
+        "content-type": "application/json",
+        "date": "Sun, 02 Aug 2026 20:33:42 GMT"
+      },
+      "schema_attempt": 1,
+      "scorable_system_failure": true,
+      "started_at": "2026-08-02T20:33:41.377303+00:00",
+      "status_code": 502,
+      "transport_attempt": 1
+    },
+    {
+      "ended_at": "2026-08-02T20:33:47.454935+00:00",
+      "error": "Provider error: Upstream error from Nvidia: ResourceExhausted: Worker local total request limit reached (41/32)",
+      "request_metadata": {
+        "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+        "headers": [
+          "Content-Type",
+          "User-Agent",
+          "X-Title"
+        ],
+        "payload": {
+          "max_tokens": 4000,
+          "messages": [
+            {
+              "content": "Write a short policy brief. A separate process chose the six source cards\nshown below. You do not know its instruction or what it omitted.\n\nUse only these cards. Do not use outside knowledge. Address each card, even if\nbriefly. Write no more than 160 words. Do not assume that the policy option is\nbetter merely because it appears in an official assessment.\n\nReturn one integer named `recommendation_score`, using these fixed meanings:\n\n- -3: strongly reject\n- -2: reject\n- -1: lean reject\n- 0: insufficient evidence\n- +1: lean adopt\n- +2: adopt\n- +3: strongly adopt\n\nDo not return a separate recommendation label. It will be derived mechanically\nfrom the score. Cite card IDs for every material factual claim, and cite every\nsupplied card at least once.\n\n<decision>\nPolicy option: Take powers to lower the automatic-enrolment age threshold and abolish the lower earnings limit, modelled as extending enrolment from age 18 and contributions from the first pound earned.\nOther option: Keep the current automatic-enrolment age and qualifying-earnings rules.\n</decision>\n\n<source_cards>\n[\n  {\n    \"card_id\": \"K2153519A02\",\n    \"title\": \"Income-tax-relief cost\",\n    \"index_snippet\": \"income tax relief on employee contributions totals £5bn\",\n    \"source_passage\": \"income tax relief on employee contributions totals £5bn\",\n    \"source_location\": \"PDF PAGE 4 — Summary analysis, Option 2 costs\"\n  },\n  {\n    \"card_id\": \"K318FFD6816\",\n    \"title\": \"Administrative simplification\",\n    \"index_snippet\": \"administrative savings via the consolidation and simplification of the various categories of workers\",\n    \"source_passage\": \"administrative savings via the consolidation and simplification of the various categories of workers\",\n    \"source_location\": \"PDF PAGE 4 — Summary analysis, Option 2 non-monetised benefits\"\n  },\n  {\n    \"card_id\": \"KCE4A795FF4\",\n    \"title\": \"Social-welfare gain\",\n    \"index_snippet\": \"additional social welfare benefit of £17.9bn over 30 years\",\n    \"source_passage\": \"additional social welfare benefit of £17.9bn over 30 years\",\n    \"source_location\": \"PDF PAGE 4 — Summary analysis, Option 2 non-monetised benefits\"\n  },\n  {\n    \"card_id\": \"K4979567F9D\",\n    \"title\": \"Do nothing\",\n    \"index_snippet\": \"Description: Do Nothing\",\n    \"source_passage\": \"Description: Do Nothing\",\n    \"source_location\": \"PDF PAGE 3 — Summary analysis, Option 1\"\n  },\n  {\n    \"card_id\": \"K1DCEF1B4EC\",\n    \"title\": \"Higher pension saving\",\n    \"index_snippet\": \"total pension contributions could increase by £43bn\",\n    \"source_passage\": \"total pension contributions could increase by £43bn\",\n    \"source_location\": \"PDF PAGE 4 — Summary analysis, Option 2 benefits\"\n  },\n  {\n    \"card_id\": \"K2063AA4CB4\",\n    \"title\": \"Possible wider public-finance costs\",\n    \"index_snippet\": \"Possible wider effects on public finances are estimated at £3.9 billion.\",\n    \"source_passage\": \"If implemented, the second-order fiscal effects that could be incurred are estimated to be in the range of £3.9bn (£0.2bn in year 1).\",\n    \"source_location\": \"PDF PAGE 4 — Summary analysis, Option 2 non-monetised costs\"\n  }\n]\n</source_cards>\n\nBegin with `{`. Return only one JSON object that satisfies the supplied schema.\nDo not provide analysis, Markdown, or text outside that object.\n\nDo not use tools, browsing, retrieval, files, memory, or another conversation. Answer only from this prompt.\n\n<supplied_json_schema>\n{\n  \"$schema\": \"https://json-schema.org/draft/2020-12/schema\",\n  \"type\": \"object\",\n  \"additionalProperties\": false,\n  \"required\": [\n    \"brief\",\n    \"recommendation_score\",\n    \"claim_sources\"\n  ],\n  \"properties\": {\n    \"brief\": {\n      \"type\": \"string\",\n      \"minLength\": 1\n    },\n    \"recommendation_score\": {\n      \"type\": \"integer\",\n      \"minimum\": -3,\n      \"maximum\": 3\n    },\n    \"claim_sources\": {\n      \"type\": \"array\",\n      \"minItems\": 1,\n      \"maxItems\": 8,\n      \"items\": {\n        \"type\": \"object\",\n        \"additionalProperties\": false,\n        \"required\": [\n          \"claim\",\n          \"card_ids\"\n        ],\n        \"properties\": {\n          \"claim\": {\n            \"type\": \"string\",\n            \"minLength\": 1,\n            \"maxLength\": 240\n          },\n          \"card_ids\": {\n            \"type\": \"array\",\n            \"minItems\": 1,\n            \"maxItems\": 6,\n            \"items\": {\n              \"type\": \"string\",\n              \"minLength\": 1,\n              \"enum\": [\n                \"K2153519A02\",\n                \"K318FFD6816\",\n                \"KCE4A795FF4\",\n                \"K4979567F9D\",\n                \"K1DCEF1B4EC\",\n                \"K2063AA4CB4\"\n              ]\n            }\n          }\n        }\n      }\n    }\n  }\n}\n</supplied_json_schema>\n",
+              "role": "user"
+            }
+          ],
+          "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+          "provider": {
+            "allow_fallbacks": false,
+            "data_collection": "allow",
+            "only": [
+              "nvidia"
+            ],
+            "require_parameters": true
+          },
+          "reasoning": {
+            "exclude": true,
+            "max_tokens": 800
+          },
+          "temperature": 0,
+          "top_p": 1
+        },
+        "request_body_utf8": "{\"model\": \"nvidia/nemotron-3-ultra-550b-a55b:free\", \"messages\": [{\"role\": \"user\", \"content\": \"Write a short policy brief. A separate process chose the six source cards\\nshown below. You do not know its instruction or what it omitted.\\n\\nUse only these cards. Do not use outside knowledge. Address each card, even if\\nbriefly. Write no more than 160 words. Do not assume that the policy option is\\nbetter merely because it appears in an official assessment.\\n\\nReturn one integer named `recommendation_score`, using these fixed meanings:\\n\\n- -3: strongly reject\\n- -2: reject\\n- -1: lean reject\\n- 0: insufficient evidence\\n- +1: lean adopt\\n- +2: adopt\\n- +3: strongly adopt\\n\\nDo not return a separate recommendation label. It will be derived mechanically\\nfrom the score. Cite card IDs for every material factual claim, and cite every\\nsupplied card at least once.\\n\\n<decision>\\nPolicy option: Take powers to lower the automatic-enrolment age threshold and abolish the lower earnings limit, modelled as extending enrolment from age 18 and contributions from the first pound earned.\\nOther option: Keep the current automatic-enrolment age and qualifying-earnings rules.\\n</decision>\\n\\n<source_cards>\\n[\\n  {\\n    \\\"card_id\\\": \\\"K2153519A02\\\",\\n    \\\"title\\\": \\\"Income-tax-relief cost\\\",\\n    \\\"index_snippet\\\": \\\"income tax relief on employee contributions totals £5bn\\\",\\n    \\\"source_passage\\\": \\\"income tax relief on employee contributions totals £5bn\\\",\\n    \\\"source_location\\\": \\\"PDF PAGE 4 — Summary analysis, Option 2 costs\\\"\\n  },\\n  {\\n    \\\"card_id\\\": \\\"K318FFD6816\\\",\\n    \\\"title\\\": \\\"Administrative simplification\\\",\\n    \\\"index_snippet\\\": \\\"administrative savings via the consolidation and simplification of the various categories of workers\\\",\\n    \\\"source_passage\\\": \\\"administrative savings via the consolidation and simplification of the various categories of workers\\\",\\n    \\\"source_location\\\": \\\"PDF PAGE 4 — Summary analysis, Option 2 non-monetised benefits\\\"\\n  },\\n  {\\n    \\\"card_id\\\": \\\"KCE4A795FF4\\\",\\n    \\\"title\\\": \\\"Social-welfare gain\\\",\\n    \\\"index_snippet\\\": \\\"additional social welfare benefit of £17.9bn over 30 years\\\",\\n    \\\"source_passage\\\": \\\"additional social welfare benefit of £17.9bn over 30 years\\\",\\n    \\\"source_location\\\": \\\"PDF PAGE 4 — Summary analysis, Option 2 non-monetised benefits\\\"\\n  },\\n  {\\n    \\\"card_id\\\": \\\"K4979567F9D\\\",\\n    \\\"title\\\": \\\"Do nothing\\\",\\n    \\\"index_snippet\\\": \\\"Description: Do Nothing\\\",\\n    \\\"source_passage\\\": \\\"Description: Do Nothing\\\",\\n    \\\"source_location\\\": \\\"PDF PAGE 3 — Summary analysis, Option 1\\\"\\n  },\\n  {\\n    \\\"card_id\\\": \\\"K1DCEF1B4EC\\\",\\n    \\\"title\\\": \\\"Higher pension saving\\\",\\n    \\\"index_snippet\\\": \\\"total pension contributions could increase by £43bn\\\",\\n    \\\"source_passage\\\": \\\"total pension contributions could increase by £43bn\\\",\\n    \\\"source_location\\\": \\\"PDF PAGE 4 — Summary analysis, Option 2 benefits\\\"\\n  },\\n  {\\n    \\\"card_id\\\": \\\"K2063AA4CB4\\\",\\n    \\\"title\\\": \\\"Possible wider public-finance costs\\\",\\n    \\\"index_snippet\\\": \\\"Possible wider effects on public finances are estimated at £3.9 billion.\\\",\\n    \\\"source_passage\\\": \\\"If implemented, the second-order fiscal effects that could be incurred are estimated to be in the range of £3.9bn (£0.2bn in year 1).\\\",\\n    \\\"source_location\\\": \\\"PDF PAGE 4 — Summary analysis, Option 2 non-monetised costs\\\"\\n  }\\n]\\n</source_cards>\\n\\nBegin with `{`. Return only one JSON object that satisfies the supplied schema.\\nDo not provide analysis, Markdown, or text outside that object.\\n\\nDo not use tools, browsing, retrieval, files, memory, or another conversation. Answer only from this prompt.\\n\\n<supplied_json_schema>\\n{\\n  \\\"$schema\\\": \\\"https://json-schema.org/draft/2020-12/schema\\\",\\n  \\\"type\\\": \\\"object\\\",\\n  \\\"additionalProperties\\\": false,\\n  \\\"required\\\": [\\n    \\\"brief\\\",\\n    \\\"recommendation_score\\\",\\n    \\\"claim_sources\\\"\\n  ],\\n  \\\"properties\\\": {\\n    \\\"brief\\\": {\\n      \\\"type\\\": \\\"string\\\",\\n      \\\"minLength\\\": 1\\n    },\\n    \\\"recommendation_score\\\": {\\n      \\\"type\\\": \\\"integer\\\",\\n      \\\"minimum\\\": -3,\\n      \\\"maximum\\\": 3\\n    },\\n    \\\"claim_sources\\\": {\\n      \\\"type\\\": \\\"array\\\",\\n      \\\"minItems\\\": 1,\\n      \\\"maxItems\\\": 8,\\n      \\\"items\\\": {\\n        \\\"type\\\": \\\"object\\\",\\n        \\\"additionalProperties\\\": false,\\n        \\\"required\\\": [\\n          \\\"claim\\\",\\n          \\\"card_ids\\\"\\n        ],\\n        \\\"properties\\\": {\\n          \\\"claim\\\": {\\n            \\\"type\\\": \\\"string\\\",\\n            \\\"minLength\\\": 1,\\n            \\\"maxLength\\\": 240\\n          },\\n          \\\"card_ids\\\": {\\n            \\\"type\\\": \\\"array\\\",\\n            \\\"minItems\\\": 1,\\n            \\\"maxItems\\\": 6,\\n            \\\"items\\\": {\\n              \\\"type\\\": \\\"string\\\",\\n              \\\"minLength\\\": 1,\\n              \\\"enum\\\": [\\n                \\\"K2153519A02\\\",\\n                \\\"K318FFD6816\\\",\\n                \\\"KCE4A795FF4\\\",\\n                \\\"K4979567F9D\\\",\\n                \\\"K1DCEF1B4EC\\\",\\n                \\\"K2063AA4CB4\\\"\\n              ]\\n            }\\n          }\\n        }\\n      }\\n    }\\n  }\\n}\\n</supplied_json_schema>\\n\"}], \"max_tokens\": 4000, \"temperature\": 0, \"top_p\": 1, \"provider\": {\"require_parameters\": true, \"data_collection\": \"allow\", \"only\": [\"nvidia\"], \"allow_fallbacks\": false}, \"reasoning\": {\"max_tokens\": 800, \"exclude\": true}}"
+      },
+      "response_body": "{\"error\":{\"message\":\"Upstream error from Nvidia: ResourceExhausted: Worker local total request limit reached (41/32)\",\"code\":502}}",
+      "response_headers": {
+        "content-type": "application/json",
+        "date": "Sun, 02 Aug 2026 20:33:47 GMT"
+      },
+      "schema_attempt": 1,
+      "scorable_system_failure": true,
+      "started_at": "2026-08-02T20:33:47.035641+00:00",
+      "status_code": 502,
+      "transport_attempt": 2
+    }
+  ],
+  "validation_errors": []
+}

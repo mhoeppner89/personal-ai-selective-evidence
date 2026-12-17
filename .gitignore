@@ -1,0 +1,22 @@
+.DS_Store
+__pycache__/
+*.pyc
+.env
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+
+# Downloaded third-party datasets and regenerated R outputs
+external_reanalysis/vendor/
+external_reanalysis/data/
+external_reanalysis/output/
+
+# Local blind-review helpers
+experiment_v4/source_compliance/*.html
+experiment_v4/source_compliance/blinding_key_PRIVATE.json

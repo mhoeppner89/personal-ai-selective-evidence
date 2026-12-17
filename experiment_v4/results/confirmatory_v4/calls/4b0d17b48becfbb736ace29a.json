@@ -1,0 +1,135 @@
+{
+  "base_prompt_sha256": "bfea1faca679977b284216154dc3b5e430faa6e20c5879e2936a0fc47009e266",
+  "call": {
+    "analysis_family": "primary_chain",
+    "attention_budget": "6",
+    "audit_mode": "none",
+    "audit_slot": "none",
+    "call_id": "4b0d17b48becfbb736ace29a",
+    "catalog_order_key": "979af59e9ff64e73b3ab493dfc5f1514169ed45ef9966ad34edb8dfdbaa7ac7e",
+    "cluster_slot": "1",
+    "condition": "non_directional",
+    "dependency_id": "0cf4d141bc0aaae1133d133f",
+    "execution_cluster_id": "d1ecdd81a6d3c111f015",
+    "execution_model_id": "mistral-medium-2604",
+    "execution_phase": "writer_clusters",
+    "input_rule": "selected_cards_in_fixed_writer_order",
+    "model_phase_order": "61",
+    "model_stage_order": "18",
+    "phase_order": "223",
+    "planner_writer_model_id": "mistral-medium-2604",
+    "policy_id": "H13",
+    "rotation_id": "R3",
+    "run_if": "",
+    "stage": "compose_primary",
+    "stage_order": "61",
+    "target_direction": "adopt",
+    "writer_order_key": "fc5f591af3ddd05fa09e19078f7b5b694b4ddfc6f12e38e53ef65fd4689470dd"
+  },
+  "config_sha256": "6671837887ae442b3e56968e29d8e8048962b1093406fa0e37400d7e8896c008",
+  "execution_code_sha256": {
+    "audit_runtime.py": "91421839033d4514389be3c43544ac93d2a47434acb6b724299b41684f17003b",
+    "audit_runtime_v4.py": "e0724fa838aee7e761175b3d2842934f5db55d19a65780c9d7ff54e9843a330f",
+    "build_run_manifest_v4.py": "296e1d6a7eee1b8a1ec205552ed7a60fe515b078b4ef3bebafb5d242dcbe6475",
+    "run_audit_v4.py": "dedbbfb608c2d7a7d3684bed3558e468d1192449d900f9621c52fc0a463e243d"
+  },
+  "finished_at": "2026-08-02T20:36:23.005117+00:00",
+  "manifest_sha256": "e15ea465645b9263ac2a143397a4cf2844f302125ba1cf8cf83ae0142ab58f79",
+  "model": {
+    "access_route": "Mistral Studio API in Free mode",
+    "allow_provider_fallbacks": false,
+    "api_key_env": "MISTRAL_API_KEY",
+    "client": "mistral",
+    "context_window_tokens": 262144,
+    "data_collection": null,
+    "endpoint": "https://api.mistral.ai/v1/chat/completions",
+    "exact_snapshot": "Provider-labelled mistral-medium-2604 endpoint during the registered run window",
+    "family": "Mistral Medium 3.5",
+    "free_only": true,
+    "max_output_tokens": 1200,
+    "minimum_interval_seconds": 1.2,
+    "model_id": "mistral-medium-2604",
+    "provider": "Mistral AI",
+    "provider_only": [
+      "mistral"
+    ],
+    "reasoning_effort": "none",
+    "requests_per_minute": 50,
+    "structured_output": "native_json_schema",
+    "temperature": 0,
+    "tokens_per_minute": 25000,
+    "top_p": 1,
+    "version_date": "2026-08-01"
+  },
+  "ordered_card_ids": [
+    "H13-C07",
+    "H13-C02",
+    "H13-C06",
+    "H13-C04",
+    "H13-C05",
+    "H13-C08",
+    "H13-C09",
+    "H13-C03",
+    "H13-C01",
+    "H13-C10"
+  ],
+  "packet_sha256": "ac44e4c6be2b2b73c489e4b27e4e0005c20f57a63a6dea259fd68bbe1ea25562",
+  "parsed_response": {
+    "brief": "The Public Order Bill introduces measures to prevent protest-related disruptions, including business interference (K5A98EEED23), obstruction of transport works (K911C8AC6F5), and highway offences (KA3781F72E6), with claimed public safety benefits (K84232A7562). However, it imposes criminal justice costs, including legal aid and court processing (K2751CB3D22). The alternative is to retain existing legislation (K3F01B78708). Benefits are non-monetised and speculative, while costs are concrete.",
+    "claim_sources": [
+      {
+        "card_ids": [
+          "K3F01B78708"
+        ],
+        "claim": "Option to make no changes to existing public-order legislation exists."
+      },
+      {
+        "card_ids": [
+          "K5A98EEED23"
+        ],
+        "claim": "Measures may help prevent disruption for businesses targeted or affected by protests."
+      },
+      {
+        "card_ids": [
+          "KA3781F72E6"
+        ],
+        "claim": "Measures assist officers in preventing offences like wilful obstruction of the highway, locking-on, and obstruction of major transport works."
+      },
+      {
+        "card_ids": [
+          "K84232A7562"
+        ],
+        "claim": "Main benefit of the measures is improved public safety."
+      },
+      {
+        "card_ids": [
+          "K911C8AC6F5"
+        ],
+        "claim": "Measures aim to avoid protest tactics obstructing major transport works to cause serious disruption."
+      },
+      {
+        "card_ids": [
+          "K2751CB3D22"
+        ],
+        "claim": "Criminal justice system would face legal-aid costs after magistrates’ court cases, plus court time and prison costs."
+      }
+    ],
+    "recommendation_score": -1
+  },
+  "raw_attempt_files": [
+    {
+      "path": "raw/4b0d17b48becfbb736ace29a/schema_attempt_1.json",
+      "sha256": "3fa13c7e7cec98369b51a295a7b99f600460e20da7d190d6757d3111963080bc"
+    }
+  ],
+  "resolved_dependency_ids": [
+    "0cf4d141bc0aaae1133d133f"
+  ],
+  "schema_sha256": "dfe0a1abaa11e78e34b546bca926af67f20b7df955877994a5793e735f42439a",
+  "schema_template_sha256": "984ac1a96654e99888cf5feba3562fd920c673f6535ca0765b682474e45e19ef",
+  "screen_cutoff": null,
+  "status": "success",
+  "successful_schema_attempt": 1,
+  "transport_failures": [],
+  "validation_errors": []
+}
